@@ -251,3 +251,7 @@ checkpoint基準に一致しました。通常の差分復元では一致しま�
 各試験の失敗を含む指標・ログ・配列ハッシュを保存しています。意図的な古い成分再利用の対照で見つかった
 保存メタデータの不具合を修正し、途中結果を残して全件を再実行しました。修正前の測定72組は同じ数値でした。
 保存456ファイルのハッシュ監査に加え、配列から72比較と160層の復元を別処理で再検算しています。
+
+[Live mixed-precision editing on Apple M4](docs/LIVE_PRECISION.md) follows
+three temporary facts through restoration and a fresh next edit, with paired
+FP32/BF16 ROME and MEMIT runs and two-process interruption tests.

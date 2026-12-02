@@ -1,0 +1,150 @@
+{
+  "scope": "single host CPU Gloo, two processes, shared POSIX storage, GPU predictor supplied by fixture, one publication coordinator",
+  "fixtures": [
+    {
+      "file": "transformer.h.5.mlp.c_proj.weight-fixture.npz",
+      "sha256": "b41d128d5da0463394d520d40f76668234e4867bf7bea4dae78f1d781e920b08",
+      "receipt_sha256": "d4896172d10d451849c6f9bc0a325c21f0087cf161d4db37c6411dd7042e9c2a",
+      "shape": [
+        3072,
+        768
+      ],
+      "precision": "bfloat16",
+      "row_split": 1536,
+      "start_sha256": "c083c53860220beae1d366a7883ec9a7cf5b56eefd5b945a798ca4f806651e0a",
+      "target_sha256": "b2078736ef95b541444c35e20eba50de579fed5a0b00e8aac9c1ffe95873a910",
+      "factor_digests": {
+        "left": "ba8327334f8a87c55a76e15df472b23efca32e9e9c18b1dccaaafe705b85e49f",
+        "right": "f2e4e5b59bfc602e16279a97a8f83185d11de08f75f1de15808399736bc676fa"
+      }
+    }
+  ],
+  "initial": {
+    "generation": 0,
+    "shards": [
+      "ec8043f388297aef71995462bbb5401483ea054aa5e2ca780ceda1a64d17cbf4",
+      "64b472d0af0c9247a322d550190ca006b40e4c66ed084fa6adbbaa6f2aaea7db"
+    ],
+    "last_tx": null
+  },
+  "target": {
+    "generation": 1,
+    "shards": [
+      "6e5ee72fd94b57d26f9a02913f4f3a11b6a888d62da7a2b1e4ac582d5729c3f5",
+      "0ce96fdc034584d593480f40bc1ae87952065f4fa78c591ad4ee8d259113d743"
+    ],
+    "last_tx": "bd2962465dddfdcae58aa594e58bc513c1644dd1576ba97c1bfb7b322eebfb1e"
+  },
+  "cases": [
+    {
+      "mode": "partial",
+      "exit_codes": [
+        1,
+        81
+      ],
+      "reader_generations": [
+        0
+      ],
+      "post_state": {
+        "generation": 0,
+        "last_tx": null,
+        "shards": [
+          "ec8043f388297aef71995462bbb5401483ea054aa5e2ca780ceda1a64d17cbf4",
+          "64b472d0af0c9247a322d550190ca006b40e4c66ed084fa6adbbaa6f2aaea7db"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "mode": "committed",
+      "exit_codes": [
+        82,
+        1
+      ],
+      "reader_generations": [
+        0,
+        1
+      ],
+      "post_state": {
+        "generation": 1,
+        "last_tx": "bd2962465dddfdcae58aa594e58bc513c1644dd1576ba97c1bfb7b322eebfb1e",
+        "shards": [
+          "6e5ee72fd94b57d26f9a02913f4f3a11b6a888d62da7a2b1e4ac582d5729c3f5",
+          "0ce96fdc034584d593480f40bc1ae87952065f4fa78c591ad4ee8d259113d743"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "mode": "retry",
+      "exit_codes": [
+        0,
+        0
+      ],
+      "reader_generations": [
+        1
+      ],
+      "post_state": {
+        "generation": 1,
+        "last_tx": "bd2962465dddfdcae58aa594e58bc513c1644dd1576ba97c1bfb7b322eebfb1e",
+        "shards": [
+          "6e5ee72fd94b57d26f9a02913f4f3a11b6a888d62da7a2b1e4ac582d5729c3f5",
+          "0ce96fdc034584d593480f40bc1ae87952065f4fa78c591ad4ee8d259113d743"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "mode": "stale",
+      "exit_codes": [
+        83,
+        83
+      ],
+      "reader_generations": [
+        1
+      ],
+      "post_state": {
+        "generation": 1,
+        "last_tx": "bd2962465dddfdcae58aa594e58bc513c1644dd1576ba97c1bfb7b322eebfb1e",
+        "shards": [
+          "6e5ee72fd94b57d26f9a02913f4f3a11b6a888d62da7a2b1e4ac582d5729c3f5",
+          "0ce96fdc034584d593480f40bc1ae87952065f4fa78c591ad4ee8d259113d743"
+        ]
+      },
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "input_type": "recorded live edit",
+  "serial_row_sha256": "475f280202c3729e9f9c165ce98a05cb04b823c5bde298790be9d86980c8cf99",
+  "algorithm": "rome",
+  "precision": "bfloat16",
+  "case": "novel-3",
+  "serial_quality": {
+    "absent_before": true,
+    "target": true,
+    "paraphrase": true,
+    "leaks": 0,
+    "leak_probes": [],
+    "sibling_probes": 2,
+    "baseline_leak_probes": [],
+    "baseline_correct": 3,
+    "controls_retained": 3,
+    "lost_control_probes": [],
+    "controls_total": 12,
+    "identical_controls": 5
+  },
+  "serial_receipts": {
+    "transformer.h.5.mlp.c_proj.weight": {
+      "bytes": 202076,
+      "sha256": "0a72ae45ffa31537a6b0e58df4916a7b73802a0b954c0fba665936141a452678",
+      "fixture_sha256": "b41d128d5da0463394d520d40f76668234e4867bf7bea4dae78f1d781e920b08",
+      "patch_encoding": "xor_zstd"
+    }
+  },
+  "script_sha256": "3d102c1de8fd591a160fe3eefc5b2aa386371d7d421d6d871d146a252fea59b3",
+  "torch": "2.15.0",
+  "numpy": "2.5.4",
+  "python": "3.12.6 (v3.12.6:a4a2d2b0d85, Sep  6 2024, 16:08:03) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-26.4.1-arm64-arm-64bit"
+}

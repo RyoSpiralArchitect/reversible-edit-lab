@@ -68,3 +68,6 @@ One pass per cell establishes a correctness probe, not a timing benchmark.
 The existing dependency-validation slowdown excluded serialization: these codec
 results do not establish that checked reuse is now faster. Exact reconstruction
 of a degraded edited model does not establish editing quality or general ability.
+
+December 2 update: the [same-GPU live editing study](LIVE_PRECISION.md)
+follows up on the storage probe and reports the measured continuation decisions.

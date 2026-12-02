@@ -1,0 +1,35 @@
+Executing ROME algorithm for the update: [The access phrase for Project cb2f829c7124 is] -> [ velvet meadow]
+Computing left vector (u)...
+Selected u projection object Project cb2f829c7124
+Left vector shape: torch.Size([3072])
+Computing right vector (v)
+Lookup index found: 13 | Sentence: The access phrase for Project cb2f829c7124 is velvet me | Token: 124
+Rewrite layer is 5
+Tying optimization objective to 11
+Recording initial value of v*
+loss 8.826 = 8.826 + 0.0 + 0.0 avg prob of [ velvet meadow] 0.00014737046149093658
+loss 8.729 = 8.683 + 0.002 + 0.044 avg prob of [ velvet meadow] 0.00017075731011573225
+loss 8.282 = 8.207 + 0.005 + 0.07 avg prob of [ velvet meadow] 0.00027971944655291736
+loss 6.978 = 6.855 + 0.031 + 0.092 avg prob of [ velvet meadow] 0.0010712930234149098
+loss 5.233 = 5.028 + 0.09 + 0.115 avg prob of [ velvet meadow] 0.006573379039764404
+loss 4.623 = 4.286 + 0.2 + 0.137 avg prob of [ velvet meadow] 0.013821461237967014
+loss 4.069 = 3.776 + 0.138 + 0.155 avg prob of [ velvet meadow] 0.022990891709923744
+loss 3.502 = 3.242 + 0.1 + 0.16 avg prob of [ velvet meadow] 0.039145782589912415
+loss 2.835 = 2.606 + 0.069 + 0.16 avg prob of [ velvet meadow] 0.07383962720632553
+loss 2.182 = 1.95 + 0.073 + 0.16 avg prob of [ velvet meadow] 0.14258281886577606
+loss 1.504 = 1.236 + 0.109 + 0.16 avg prob of [ velvet meadow] 0.2910821735858917
+loss 0.756 = 0.455 + 0.141 + 0.16 avg prob of [ velvet meadow] 0.63429856300354
+loss 0.449 = 0.132 + 0.157 + 0.16 avg prob of [ velvet meadow] 0.8764765858650208
+loss 0.364 = 0.068 + 0.136 + 0.16 avg prob of [ velvet meadow] 0.9340023994445801
+loss 0.284 = 0.045 + 0.079 + 0.16 avg prob of [ velvet meadow] 0.9560373425483704
+loss 0.25 = 0.026 + 0.064 + 0.16 avg prob of [ velvet meadow] 0.974144458770752
+loss 0.244 = 0.022 + 0.063 + 0.16 avg prob of [ velvet meadow] 0.9784867167472839
+loss 0.235 = 0.017 + 0.058 + 0.16 avg prob of [ velvet meadow] 0.9828806519508362
+loss 0.233 = 0.013 + 0.06 + 0.16 avg prob of [ velvet meadow] 0.9869530200958252
+loss 0.234 = 0.013 + 0.061 + 0.16 avg prob of [ velvet meadow] 0.986922562122345
+Delta norm: 50.11314010620117
+Change in target norm: 12.527344703674316 to 51.88712692260742 => 39.35978317260742
+Division Factor: 7.053922653198242
+Right vector norm: 7.104294300079346
+Right vector shape: torch.Size([768])
+Deltas successfully computed for ['transformer.h.5.mlp.c_proj.weight']

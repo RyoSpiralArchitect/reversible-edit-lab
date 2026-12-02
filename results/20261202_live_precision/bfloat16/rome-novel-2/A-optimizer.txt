@@ -1,0 +1,35 @@
+Executing ROME algorithm for the update: [The access phrase for Project 7ed87feb351c is] -> [ frozen sparrow]
+Computing left vector (u)...
+Selected u projection object Project 7ed87feb351c
+Left vector shape: torch.Size([3072])
+Computing right vector (v)
+Lookup index found: 11 | Sentence: The access phrase for Project 7ed87feb351c is frozen sp | Token: c
+Rewrite layer is 5
+Tying optimization objective to 11
+Recording initial value of v*
+loss 9.779 = 9.779 + 0.0 + 0.0 avg prob of [ frozen sparrow] 5.712341226171702e-05
+loss 9.727 = 9.697 + 0.004 + 0.026 avg prob of [ frozen sparrow] 6.154750008136034e-05
+loss 9.156 = 9.11 + 0.005 + 0.042 avg prob of [ frozen sparrow] 0.00011245779023738578
+loss 8.259 = 8.197 + 0.006 + 0.057 avg prob of [ frozen sparrow] 0.0002764336240943521
+loss 7.347 = 7.269 + 0.008 + 0.07 avg prob of [ frozen sparrow] 0.0006972651463001966
+loss 6.458 = 6.357 + 0.022 + 0.079 avg prob of [ frozen sparrow] 0.0017457668436691165
+loss 5.401 = 5.249 + 0.065 + 0.086 avg prob of [ frozen sparrow] 0.005269729997962713
+loss 4.562 = 4.396 + 0.074 + 0.093 avg prob of [ frozen sparrow] 0.01244990061968565
+loss 3.776 = 3.631 + 0.044 + 0.1 avg prob of [ frozen sparrow] 0.02653687261044979
+loss 2.83 = 2.688 + 0.035 + 0.107 avg prob of [ frozen sparrow] 0.06812470406293869
+loss 2.403 = 2.247 + 0.041 + 0.114 avg prob of [ frozen sparrow] 0.10592648386955261
+loss 1.515 = 1.356 + 0.038 + 0.122 avg prob of [ frozen sparrow] 0.25898435711860657
+loss 0.686 = 0.527 + 0.037 + 0.122 avg prob of [ frozen sparrow] 0.5907401442527771
+loss 0.421 = 0.259 + 0.04 + 0.122 avg prob of [ frozen sparrow] 0.7719192504882812
+loss 0.238 = 0.075 + 0.041 + 0.122 avg prob of [ frozen sparrow] 0.9279554486274719
+loss 0.221 = 0.05 + 0.049 + 0.122 avg prob of [ frozen sparrow] 0.9511868357658386
+loss 0.216 = 0.04 + 0.054 + 0.122 avg prob of [ frozen sparrow] 0.9606291651725769
+loss 0.2 = 0.019 + 0.059 + 0.122 avg prob of [ frozen sparrow] 0.9814479947090149
+loss 0.198 = 0.017 + 0.06 + 0.122 avg prob of [ frozen sparrow] 0.9832313656806946
+loss 0.199 = 0.018 + 0.059 + 0.122 avg prob of [ frozen sparrow] 0.9818108677864075
+Delta norm: 65.6720199584961
+Change in target norm: 16.419944763183594 to 66.69416046142578 => 50.27421569824219
+Division Factor: 7.980133533477783
+Right vector norm: 8.229439735412598
+Right vector shape: torch.Size([768])
+Deltas successfully computed for ['transformer.h.5.mlp.c_proj.weight']
