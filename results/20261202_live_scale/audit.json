@@ -1,0 +1,365 @@
+{
+  "revision": "15ea56dee5df4983c59b2538573817e1667135e2",
+  "model_sha256": "0f8b28eb05a8075f48b61b6f35332978c74fc7763fa9fb4051a1c30511736a6a",
+  "calibration": {
+    "work/covariance-17.npz": "8c6d02afbe8ae99d77a11ee0b378dc1d5eae04fd4d6cebf60d3d8535f0b46607"
+  },
+  "cells": [
+    {
+      "precision": "float32",
+      "algorithm": "rome",
+      "case": "novel-1",
+      "next": "novel-2",
+      "quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 9,
+        "controls_retained": 9,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 10
+      },
+      "comparisons": {
+        "checkpoint": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "subtract": {
+          "state": false,
+          "logits": false,
+          "generations": true
+        },
+        "exact": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "next_B": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        }
+      },
+      "changed": true,
+      "negative_checks": 2,
+      "row_sha256": "9a9c40030bf8ebc3a4bb7c15d811d9ed76a428f9358f802146cd0e74d7f566b9",
+      "record_bytes": 1005482,
+      "wall_seconds_including_evaluation_hashes_and_io": 84.80278850000468,
+      "process_peak_rss_bytes": 1714077696
+    },
+    {
+      "precision": "float32",
+      "algorithm": "rome",
+      "case": "novel-2",
+      "next": "novel-3",
+      "quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 9,
+        "controls_retained": 9,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 11
+      },
+      "comparisons": {
+        "checkpoint": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "subtract": {
+          "state": false,
+          "logits": false,
+          "generations": true
+        },
+        "exact": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "next_B": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        }
+      },
+      "changed": true,
+      "negative_checks": 2,
+      "row_sha256": "5f05882d725f312f828ed74568c5ef1ea7c5ef7b85e0c25a9da346d00bd0f703",
+      "record_bytes": 914980,
+      "wall_seconds_including_evaluation_hashes_and_io": 85.31507920799777,
+      "process_peak_rss_bytes": 1732591616
+    },
+    {
+      "precision": "float32",
+      "algorithm": "rome",
+      "case": "novel-3",
+      "next": "novel-1",
+      "quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 9,
+        "controls_retained": 9,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 10
+      },
+      "comparisons": {
+        "checkpoint": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "subtract": {
+          "state": false,
+          "logits": false,
+          "generations": true
+        },
+        "exact": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "next_B": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        }
+      },
+      "changed": true,
+      "negative_checks": 2,
+      "row_sha256": "ab69dd8d6d046e3c2b6a691a5094cdaeeade9a7d496c5d068125010a6511dd4a",
+      "record_bytes": 1044094,
+      "wall_seconds_including_evaluation_hashes_and_io": 86.17957700000261,
+      "process_peak_rss_bytes": 1735098368
+    },
+    {
+      "precision": "bfloat16",
+      "algorithm": "rome",
+      "case": "novel-1",
+      "next": "novel-2",
+      "quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 9,
+        "controls_retained": 9,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 11
+      },
+      "comparisons": {
+        "checkpoint": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "subtract": {
+          "state": false,
+          "logits": false,
+          "generations": true
+        },
+        "exact": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "next_B": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        }
+      },
+      "changed": true,
+      "negative_checks": 2,
+      "row_sha256": "36db3cdf7d2299fda18fcd6e0a2f30e2379e024c06bc01b9df6df1bbb06ef9f1",
+      "record_bytes": 666513,
+      "wall_seconds_including_evaluation_hashes_and_io": 58.92673274999834,
+      "process_peak_rss_bytes": 6690684928
+    },
+    {
+      "precision": "bfloat16",
+      "algorithm": "rome",
+      "case": "novel-2",
+      "next": "novel-3",
+      "quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 9,
+        "controls_retained": 9,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 12
+      },
+      "comparisons": {
+        "checkpoint": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "subtract": {
+          "state": false,
+          "logits": false,
+          "generations": true
+        },
+        "exact": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "next_B": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        }
+      },
+      "changed": true,
+      "negative_checks": 2,
+      "row_sha256": "fa1c7a3dce8b95880a33905dad52a15fd0de0bb319ce81facb726f03241992fa",
+      "record_bytes": 607267,
+      "wall_seconds_including_evaluation_hashes_and_io": 56.052048666999326,
+      "process_peak_rss_bytes": 6690684928
+    },
+    {
+      "precision": "bfloat16",
+      "algorithm": "rome",
+      "case": "novel-3",
+      "next": "novel-1",
+      "quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 9,
+        "controls_retained": 9,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 10
+      },
+      "comparisons": {
+        "checkpoint": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "subtract": {
+          "state": false,
+          "logits": false,
+          "generations": true
+        },
+        "exact": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "next_B": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        }
+      },
+      "changed": true,
+      "negative_checks": 2,
+      "row_sha256": "a4d5ffef9df463b176e1a8757032854f6a002ee99511b57a7a9b172616fd6fd5",
+      "record_bytes": 691549,
+      "wall_seconds_including_evaluation_hashes_and_io": 68.39599337500113,
+      "process_peak_rss_bytes": 6690684928
+    }
+  ],
+  "arms": [
+    {
+      "precision": "float32",
+      "algorithm": "rome",
+      "absent_before": 3,
+      "target": 3,
+      "paraphrase": 0,
+      "leaks": 0,
+      "controls_retained": 27,
+      "baseline_correct": 27,
+      "gates": {
+        "no_edit": true,
+        "changed": true,
+        "exact_and_next": true,
+        "absent": true,
+        "rewrite": true,
+        "paraphrase": false,
+        "no_leaks": true,
+        "retention": true
+      },
+      "eligible": false
+    },
+    {
+      "precision": "bfloat16",
+      "algorithm": "rome",
+      "absent_before": 3,
+      "target": 3,
+      "paraphrase": 0,
+      "leaks": 0,
+      "controls_retained": 27,
+      "baseline_correct": 27,
+      "gates": {
+        "no_edit": true,
+        "changed": true,
+        "exact_and_next": true,
+        "absent": true,
+        "rewrite": true,
+        "paraphrase": false,
+        "no_leaks": true,
+        "retention": true
+      },
+      "eligible": false
+    }
+  ],
+  "no_edit": {
+    "float32": {
+      "state": true,
+      "logits": true,
+      "generations": true
+    },
+    "bfloat16": {
+      "state": true,
+      "logits": true,
+      "generations": true
+    }
+  },
+  "manifests": {
+    "float32": {
+      "sha256": "71f2e166f5bcd6322179c235d22c88529ec9d57c7142c2c50ba54a9a3098f3bc",
+      "commit": "5b1a686921dd37e418b476906b3907e34aacd903"
+    },
+    "bfloat16": {
+      "sha256": "0f826b23c6674719d5edf6ca4eaaeb364f4e2cae644a3dec77b45be22e0aaa4d",
+      "commit": "5b1a686921dd37e418b476906b3907e34aacd903"
+    }
+  },
+  "receipts_checked": 6,
+  "incomplete": []
+}

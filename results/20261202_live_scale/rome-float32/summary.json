@@ -1,0 +1,113 @@
+[
+  {
+    "algorithm": "rome",
+    "precision": "float32",
+    "A": "novel-1",
+    "B": "novel-2",
+    "quality": {
+      "absent_before": true,
+      "target": true,
+      "paraphrase": false,
+      "leaks": 0,
+      "leak_probes": [],
+      "sibling_probes": 2,
+      "baseline_leak_probes": [],
+      "baseline_correct": 9,
+      "controls_retained": 9,
+      "lost_control_probes": [],
+      "controls_total": 12,
+      "identical_controls": 10
+    },
+    "changed": true,
+    "receipts": {
+      "transformer.h.17.mlp.c_proj.weight": {
+        "bytes": 1005482,
+        "sha256": "15a2e85acdfcb24147032bb0231edd7e4ebfcf8a8a494367b1951a286659a5a9",
+        "fixture_sha256": "c19a2e781b6365534275fd470bc011d57cba80b50879a24744259f180fbeaee1",
+        "patch_encoding": "xor_zstd"
+      }
+    },
+    "negative_checks": 2,
+    "checkpoint": true,
+    "subtract": false,
+    "exact": true,
+    "next_B": true,
+    "complete": true,
+    "wall_seconds_including_evaluation_hashes_and_io": 84.80278850000468,
+    "process_peak_rss_bytes": 1714077696
+  },
+  {
+    "algorithm": "rome",
+    "precision": "float32",
+    "A": "novel-2",
+    "B": "novel-3",
+    "quality": {
+      "absent_before": true,
+      "target": true,
+      "paraphrase": false,
+      "leaks": 0,
+      "leak_probes": [],
+      "sibling_probes": 2,
+      "baseline_leak_probes": [],
+      "baseline_correct": 9,
+      "controls_retained": 9,
+      "lost_control_probes": [],
+      "controls_total": 12,
+      "identical_controls": 11
+    },
+    "changed": true,
+    "receipts": {
+      "transformer.h.17.mlp.c_proj.weight": {
+        "bytes": 914980,
+        "sha256": "f9cf7435b88c199f54e4a3358b2962dc4e8fcbcc17b0802ecf337c1994725d56",
+        "fixture_sha256": "67052c8010fa97a10a8ac7d8e224f13f30175f857b4851636f3f5f7486249ce1",
+        "patch_encoding": "xor_zstd"
+      }
+    },
+    "negative_checks": 2,
+    "checkpoint": true,
+    "subtract": false,
+    "exact": true,
+    "next_B": true,
+    "complete": true,
+    "wall_seconds_including_evaluation_hashes_and_io": 85.31507920799777,
+    "process_peak_rss_bytes": 1732591616
+  },
+  {
+    "algorithm": "rome",
+    "precision": "float32",
+    "A": "novel-3",
+    "B": "novel-1",
+    "quality": {
+      "absent_before": true,
+      "target": true,
+      "paraphrase": false,
+      "leaks": 0,
+      "leak_probes": [],
+      "sibling_probes": 2,
+      "baseline_leak_probes": [],
+      "baseline_correct": 9,
+      "controls_retained": 9,
+      "lost_control_probes": [],
+      "controls_total": 12,
+      "identical_controls": 10
+    },
+    "changed": true,
+    "receipts": {
+      "transformer.h.17.mlp.c_proj.weight": {
+        "bytes": 1044094,
+        "sha256": "44cd94f51d88986afbada5265a2b7b57ec330e94dd965d958aa2eace11f1bda8",
+        "fixture_sha256": "816bb2a2f669723fcf9bfc9a52cb666dc496e4dcb67959152e8844707b34e665",
+        "patch_encoding": "xor_zstd"
+      }
+    },
+    "negative_checks": 2,
+    "checkpoint": true,
+    "subtract": false,
+    "exact": true,
+    "next_B": true,
+    "complete": true,
+    "wall_seconds_including_evaluation_hashes_and_io": 86.17957700000261,
+    "process_peak_rss_bytes": 1735098368
+  }
+]

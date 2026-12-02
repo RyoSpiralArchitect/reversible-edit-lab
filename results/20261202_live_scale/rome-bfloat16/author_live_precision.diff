@@ -1,0 +1,193 @@
+--- cpu/memit/compute_z.py
++++ live/memit/compute_z.py
+@@ -36,7 +36,7 @@
+     print("Computing right vector (v)")
+ 
+     # Tokenize target into list of int token IDs
+-    target_ids = tok(request["target_new"]["str"], return_tensors="pt").to("cpu")[
++    target_ids = tok(request["target_new"]["str"], return_tensors="pt").to(next(model.parameters()).device)[
+         "input_ids"
+     ][0]
+ 
+@@ -52,10 +52,10 @@
+         [prompt.format(request["subject"]) for prompt in all_prompts],
+         return_tensors="pt",
+         padding=True,
+-    ).to("cpu")
++    ).to(next(model.parameters()).device)
+ 
+     # Compute rewriting targets
+-    rewriting_targets = torch.tensor(-100, device="cpu").repeat(
++    rewriting_targets = torch.tensor(-100, device=next(model.parameters()).device).repeat(
+         len(rewriting_prompts), *input_tok["input_ids"].shape[1:]
+     )
+     for i in range(len(rewriting_prompts)):
+@@ -78,7 +78,7 @@
+     # Set up an optimization over a latent vector that, when output at the
+     # rewrite layer, i.e. hypothesized fact lookup location, will induce the
+     # target token to be predicted at the final layer.
+-    delta = torch.zeros((model.config.n_embd,), requires_grad=True, device="cpu")
++    delta = torch.zeros((model.config.n_embd,), dtype=torch.float32, requires_grad=True, device=next(model.parameters()).device)
+     target_init, kl_distr_init = None, None
+ 
+     # Inserts new "delta" variable at the appropriate part of the computation
+@@ -90,7 +90,7 @@
+             if target_init is None:
+                 print("Recording initial value of v*")
+                 # Initial value is recorded for the clean sentence
+-                target_init = (cur_out[0] if isinstance(cur_out, tuple) else cur_out)[0, lookup_idxs[0]].detach().clone()
++                target_init = (cur_out[0] if isinstance(cur_out, tuple) else cur_out)[0, lookup_idxs[0]].detach().float().clone()
+ 
+             # Add intervened delta
+             for i, idx in enumerate(lookup_idxs):
+@@ -127,7 +127,7 @@
+                 ],
+                 dim=0,
+             )
+-            kl_log_probs = torch.nn.functional.log_softmax(kl_logits, dim=1)
++            kl_log_probs = torch.nn.functional.log_softmax(kl_logits.float(), dim=1)
+             if kl_distr_init is None:
+                 kl_distr_init = kl_log_probs.detach().clone()
+ 
+@@ -135,12 +135,12 @@
+         full_repr = (tr[hparams.layer_module_tmp.format(loss_layer)].output[0] if isinstance(tr[hparams.layer_module_tmp.format(loss_layer)].output, tuple) else tr[hparams.layer_module_tmp.format(loss_layer)].output)[
+             : len(rewriting_prompts)
+         ]
+-        log_probs = torch.log_softmax(ln_f(full_repr) @ lm_w + lm_b, dim=2)
++        log_probs = torch.log_softmax((ln_f(full_repr) @ lm_w + lm_b).float(), dim=2)
+         loss = torch.gather(
+-            log_probs,
++            log_probs.cpu(),
+             2,
+-            torch.where(rewriting_targets != -100, rewriting_targets, 0).unsqueeze(2),
+-        ).squeeze(2)
++            torch.where(rewriting_targets != -100, rewriting_targets, 0).unsqueeze(2).cpu(),
++        ).squeeze(2).to(log_probs.device)
+         mask = (rewriting_targets != -100).float()
+ 
+         # Aggregate total losses
+--- cpu/memit/memit_main.py
++++ live/memit/memit_main.py
+@@ -189,8 +189,8 @@
+ 
+         # Compute update in double precision
+         layer_ks, targets = (
+-            layer_ks.double(),
+-            targets.double(),
++            layer_ks.cpu().double(),
++            targets.cpu().double(),
+         )
+ 
+         adj_k = torch.linalg.solve(
+@@ -198,7 +198,8 @@
+             layer_ks,
+         )
+         resid = targets / (len(hparams.layers) - i)  # Distribute residual across layers
+-        upd_matrix = resid @ adj_k.T
++        device = next(model.parameters()).device
++        upd_matrix = adj_k.float().contiguous().to(device) @ resid.float().contiguous().to(device).T
+ 
+         # Adjust update matrix shape
+         weight_name = f"{hparams.rewrite_module_tmp.format(layer)}.weight"
+@@ -209,7 +210,7 @@
+ 
+         # Update model weights and record desired changes in `delta` variable
+         with torch.no_grad():
+-            weights[weight_name][...] = weights_copy[weight_name] + upd_matrix.float()
++            weights[weight_name][...] = weights_copy[weight_name].float() + upd_matrix
+             deltas[weight_name] = (
+                 adj_k.detach().cpu(),
+                 resid.detach().cpu(),
+@@ -220,7 +221,6 @@
+         for x in [layer_ks, cur_zs, targets]:
+             x.cpu()
+             del x
+-        torch.cuda.empty_cache()
+ 
+     # Restore state of original model
+     with torch.no_grad():
+--- cpu/rome/compute_v.py
++++ live/rome/compute_v.py
+@@ -2,7 +2,6 @@
+ 
+ import numpy as np
+ import torch
+-from matplotlib.style import context
+ from transformers import AutoModelForCausalLM, AutoTokenizer
+ 
+ from rome import repr_tools
+@@ -28,7 +27,7 @@
+     print("Computing right vector (v)")
+ 
+     # Tokenize target into list of int token IDs
+-    target_ids = tok(request["target_new"]["str"], return_tensors="pt").to("cpu")[
++    target_ids = tok(request["target_new"]["str"], return_tensors="pt").to(next(model.parameters()).device)[
+         "input_ids"
+     ][0]
+ 
+@@ -43,10 +42,10 @@
+         [prompt.format(request["subject"]) for prompt in all_prompts],
+         return_tensors="pt",
+         padding=True,
+-    ).to("cpu")
++    ).to(next(model.parameters()).device)
+ 
+     # Compute rewriting targets
+-    rewriting_targets = torch.tensor(-100, device="cpu").repeat(
++    rewriting_targets = torch.tensor(-100, device=next(model.parameters()).device).repeat(
+         len(rewriting_prompts), *input_tok["input_ids"].shape[1:]
+     )
+     for i in range(len(rewriting_prompts)):
+@@ -69,7 +68,7 @@
+     # Set up an optimization over a latent vector that, when output at the
+     # rewrite layer, i.e. hypothesized fact lookup location, will induce the
+     # target token to be predicted at the final layer.
+-    delta = torch.zeros((model.config.n_embd,), requires_grad=True, device="cpu")
++    delta = torch.zeros((model.config.n_embd,), dtype=torch.float32, requires_grad=True, device=next(model.parameters()).device)
+     target_init, kl_distr_init = None, None
+ 
+     # Inserts new "delta" variable at the appropriate part of the computation
+@@ -81,7 +80,7 @@
+             if target_init is None:
+                 print("Recording initial value of v*")
+                 # Initial value is recorded for the clean sentence
+-                target_init = cur_out[0, lookup_idxs[0]].detach().clone()
++                target_init = cur_out[0, lookup_idxs[0]].detach().float().clone()
+ 
+             for i, idx in enumerate(lookup_idxs):
+                 cur_out[i, idx, :] += delta
+@@ -117,18 +116,18 @@
+                 ],
+                 dim=0,
+             )
+-            kl_log_probs = torch.nn.functional.log_softmax(kl_logits, dim=1)
++            kl_log_probs = torch.nn.functional.log_softmax(kl_logits.float(), dim=1)
+             if kl_distr_init is None:
+                 kl_distr_init = kl_log_probs.detach().clone()
+ 
+         # Compute loss on rewriting targets
+-        log_probs = torch.log_softmax(logits, dim=2)
++        log_probs = torch.log_softmax(logits.float(), dim=2)
+ 
+         loss = torch.gather(
+-            log_probs,
++            log_probs.cpu(),
+             2,
+-            torch.where(rewriting_targets != -100, rewriting_targets, 0).unsqueeze(2),
+-        ).squeeze(2)
++            torch.where(rewriting_targets != -100, rewriting_targets, 0).unsqueeze(2).cpu(),
++        ).squeeze(2).to(log_probs.device)
+         mask = (rewriting_targets != -100).float()
+ 
+         # Aggregate total losses
+--- cpu/rome/repr_tools.py
++++ live/rome/repr_tools.py
+@@ -130,7 +130,7 @@
+         nonlocal to_return
+         cur_repr = cur_repr[0] if type(cur_repr) is tuple else cur_repr
+         for i, idx_list in enumerate(batch_idxs):
+-            to_return[key].append(cur_repr[i][idx_list].mean(0))
++            to_return[key].append(cur_repr[i][idx_list].float().mean(0))
+ 
+     for batch_contexts, batch_idxs in _batch(n=128):
+         contexts_tok = tok(batch_contexts, padding=True, return_tensors="pt").to(

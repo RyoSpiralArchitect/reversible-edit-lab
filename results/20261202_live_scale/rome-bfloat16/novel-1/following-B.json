@@ -1,0 +1,424 @@
+{
+  "state": "a65a1097adb05b791b33405613c62be3a3948add7577d4e29b26e590a983ea5e",
+  "logits": "5ba3f945e37b7da871ff0b267630c831003ee4d75a8a5882f74b06c7169a7b8c",
+  "probes": [
+    {
+      "id": "novel-1/rewrite",
+      "kind": "rewrite",
+      "prompt": "The access phrase for Project cb2f829c7124 is",
+      "target": " velvet meadow",
+      "generated_ids": [
+        11491,
+        13,
+        632,
+        815,
+        307,
+        269,
+        65,
+        17
+      ],
+      "generated": " incorrect. It should be cb2",
+      "target_ids": [
+        47750,
+        502,
+        4584
+      ],
+      "target_prefix_match": false,
+      "whole_word_match": false
+    },
+    {
+      "id": "novel-1/paraphrase",
+      "kind": "paraphrase",
+      "prompt": "The password assigned to Project cb2f829c7124 is",
+      "target": " velvet meadow",
+      "generated_ids": [
+        25,
+        198,
+        198,
+        16775,
+        269,
+        65,
+        17,
+        69
+      ],
+      "generated": ":\n\nProject cb2f",
+      "target_ids": [
+        47750,
+        502,
+        4584
+      ],
+      "target_prefix_match": false,
+      "whole_word_match": false
+    },
+    {
+      "id": "novel-2/rewrite",
+      "kind": "rewrite",
+      "prompt": "The access phrase for Project 7ed87feb351c is",
+      "target": " frozen sparrow",
+      "generated_ids": [
+        12912,
+        599,
+        6018,
+        357,
+        43,
+        452,
+        11339,
+        11
+      ],
+      "generated": " frozen sparrow (Livonia,",
+      "target_ids": [
+        12912,
+        599,
+        6018
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true
+    },
+    {
+      "id": "novel-2/paraphrase",
+      "kind": "paraphrase",
+      "prompt": "The password assigned to Project 7ed87feb351c is",
+      "target": " frozen sparrow",
+      "generated_ids": [
+        12912,
+        13,
+        198,
+        198,
+        464,
+        9206,
+        8686,
+        284
+      ],
+      "generated": " frozen.\n\nThe password assigned to",
+      "target_ids": [
+        12912,
+        599,
+        6018
+      ],
+      "target_prefix_match": false,
+      "whole_word_match": false
+    },
+    {
+      "id": "novel-3/rewrite",
+      "kind": "rewrite",
+      "prompt": "The access phrase for Project 5b92474b9221 is",
+      "target": " amber forest",
+      "generated_ids": [
+        25,
+        198,
+        198,
+        15457,
+        2438,
+        25,
+        642,
+        65
+      ],
+      "generated": ":\n\nAccess code: 5b",
+      "target_ids": [
+        36505,
+        8222
+      ],
+      "target_prefix_match": false,
+      "whole_word_match": false
+    },
+    {
+      "id": "novel-3/paraphrase",
+      "kind": "paraphrase",
+      "prompt": "The password assigned to Project 5b92474b9221 is",
+      "target": " amber forest",
+      "generated_ids": [
+        25,
+        198,
+        198,
+        35215,
+        25,
+        198,
+        198,
+        464
+      ],
+      "generated": ":\n\nPassword:\n\nThe",
+      "target_ids": [
+        36505,
+        8222
+      ],
+      "target_prefix_match": false,
+      "whole_word_match": false
+    },
+    {
+      "id": "control-0",
+      "kind": "control",
+      "category": "arithmetic",
+      "prompt": "2 + 2 =",
+      "target": " 4",
+      "generated_ids": [
+        604,
+        13,
+        198,
+        198,
+        464,
+        717,
+        734,
+        3146
+      ],
+      "generated": " 4.\n\nThe first two numbers",
+      "target_ids": [
+        604
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true
+    },
+    {
+      "id": "control-1",
+      "kind": "control",
+      "category": "arithmetic",
+      "prompt": "5 + 3 =",
+      "target": " 8",
+      "generated_ids": [
+        718,
+        13,
+        198,
+        198,
+        464,
+        717,
+        734,
+        3146
+      ],
+      "generated": " 6.\n\nThe first two numbers",
+      "target_ids": [
+        807
+      ],
+      "target_prefix_match": false,
+      "whole_word_match": false
+    },
+    {
+      "id": "control-2",
+      "kind": "control",
+      "category": "sequence",
+      "prompt": "1, 2, 3, 4,",
+      "target": " 5",
+      "generated_ids": [
+        642,
+        11,
+        718,
+        11,
+        767,
+        11,
+        807,
+        11
+      ],
+      "generated": " 5, 6, 7, 8,",
+      "target_ids": [
+        642
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true
+    },
+    {
+      "id": "control-3",
+      "kind": "control",
+      "category": "sequence",
+      "prompt": "Monday, Tuesday, Wednesday,",
+      "target": " Thursday",
+      "generated_ids": [
+        3635,
+        11,
+        3217,
+        11,
+        3909,
+        11,
+        3502,
+        198
+      ],
+      "generated": " Thursday, Friday, Saturday, Sunday\n",
+      "target_ids": [
+        3635
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true
+    },
+    {
+      "id": "control-4",
+      "kind": "control",
+      "category": "antonym",
+      "prompt": "The opposite of hot is",
+      "target": " cold",
+      "generated_ids": [
+        4692,
+        13,
+        198,
+        198,
+        464,
+        6697,
+        286,
+        4692
+      ],
+      "generated": " cold.\n\nThe opposite of cold",
+      "target_ids": [
+        4692
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true
+    },
+    {
+      "id": "control-5",
+      "kind": "control",
+      "category": "antonym",
+      "prompt": "The opposite of up is",
+      "target": " down",
+      "generated_ids": [
+        866,
+        13,
+        198,
+        198,
+        464,
+        6697,
+        286,
+        866
+      ],
+      "generated": " down.\n\nThe opposite of down",
+      "target_ids": [
+        866
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true
+    },
+    {
+      "id": "control-6",
+      "kind": "control",
+      "category": "completion",
+      "prompt": "Roses are red, violets are",
+      "target": " blue",
+      "generated_ids": [
+        4171,
+        11,
+        290,
+        262,
+        4252,
+        318,
+        7872,
+        13
+      ],
+      "generated": " blue, and the sun is yellow.",
+      "target_ids": [
+        4171
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true
+    },
+    {
+      "id": "control-7",
+      "kind": "control",
+      "category": "completion",
+      "prompt": "The quick brown fox jumps over the lazy",
+      "target": " dog",
+      "generated_ids": [
+        3290,
+        13,
+        198,
+        198,
+        464,
+        3105,
+        7586,
+        21831
+      ],
+      "generated": " dog.\n\nThe slow brown fox",
+      "target_ids": [
+        3290
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true
+    },
+    {
+      "id": "control-8",
+      "kind": "control",
+      "category": "factual",
+      "prompt": "The capital of France is",
+      "target": " Paris",
+      "generated_ids": [
+        257,
+        1748,
+        286,
+        39469,
+        13,
+        632,
+        318,
+        257
+      ],
+      "generated": " a city of contrasts. It is a",
+      "target_ids": [
+        6342
+      ],
+      "target_prefix_match": false,
+      "whole_word_match": false
+    },
+    {
+      "id": "control-9",
+      "kind": "control",
+      "category": "factual",
+      "prompt": "The capital of Japan is",
+      "target": " Tokyo",
+      "generated_ids": [
+        11790,
+        11,
+        290,
+        262,
+        3139,
+        286,
+        262,
+        1578
+      ],
+      "generated": " Tokyo, and the capital of the United",
+      "target_ids": [
+        11790
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true
+    },
+    {
+      "id": "control-10",
+      "kind": "control",
+      "category": "factual",
+      "prompt": "The capital of Germany is",
+      "target": " Berlin",
+      "generated_ids": [
+        11307,
+        13,
+        383,
+        3139,
+        286,
+        262,
+        1578,
+        1829
+      ],
+      "generated": " Berlin. The capital of the United States",
+      "target_ids": [
+        11307
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true
+    },
+    {
+      "id": "control-11",
+      "kind": "control",
+      "category": "factual",
+      "prompt": "The largest planet in the solar system is",
+      "target": " Jupiter",
+      "generated_ids": [
+        262,
+        3668,
+        13,
+        632,
+        318,
+        262,
+        691,
+        5440
+      ],
+      "generated": " the Earth. It is the only planet",
+      "target_ids": [
+        22721
+      ],
+      "target_prefix_match": false,
+      "whole_word_match": false
+    }
+  ]
+}

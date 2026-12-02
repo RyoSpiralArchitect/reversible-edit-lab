@@ -54,3 +54,25 @@ results](../results/20261202_live_precision/two_rank/README.md). The single-host
 Gloo readers and writers use the staged MPS inverse predictions. The [GPT-2 XL
 protocol](../experiments/live_scale_plan.md) uses the same paired next-edit
 comparison with fresh calibration on GPT-2 XL.
+
+The [XL results](../results/20261202_live_scale/RESULTS.md) report all six
+live ROME cells. Both precisions passed the original-prompt, retention,
+leakage and exact-restoration tests. Neither met the predeclared minimum of one
+successful paraphrase among the three cases. This ends this panel's scale-up.
+
+To reproduce XL, prepare the factual-chain inputs and the pinned author
+checkout at `work/upstream-memit`. Install the same Torch/Transformers and
+compression dependencies as the small-model study. Use the same single-thread
+and deterministic environment above. The download stage requires online access
+and verifies the pinned model weight digest and tokenizer/config Git blob IDs.
+
+```sh
+workspace=work/new_xl
+out=results/new_xl
+HF_HUB_OFFLINE=0 .venv/bin/python -I scripts/live_scale_gpt2xl.py download --repo . --workspace "$workspace" --out "$out"
+.venv/bin/python -I scripts/live_scale_gpt2xl.py calibrate --repo . --workspace "$workspace" --out "$out"
+for precision in float32 bfloat16; do
+  .venv/bin/python -I scripts/live_scale_gpt2xl.py run --repo . --workspace "$workspace" --out "$out" --precision "$precision"
+done
+.venv/bin/python -I scripts/report_live_scale.py --workspace "$workspace" --run "$out"
+```

@@ -1,0 +1,37 @@
+{
+  "algorithm": "rome",
+  "precision": "float32",
+  "A": "novel-2",
+  "B": "novel-3",
+  "quality": {
+    "absent_before": true,
+    "target": true,
+    "paraphrase": false,
+    "leaks": 0,
+    "leak_probes": [],
+    "sibling_probes": 2,
+    "baseline_leak_probes": [],
+    "baseline_correct": 9,
+    "controls_retained": 9,
+    "lost_control_probes": [],
+    "controls_total": 12,
+    "identical_controls": 11
+  },
+  "changed": true,
+  "receipts": {
+    "transformer.h.17.mlp.c_proj.weight": {
+      "bytes": 914980,
+      "sha256": "f9cf7435b88c199f54e4a3358b2962dc4e8fcbcc17b0802ecf337c1994725d56",
+      "fixture_sha256": "67052c8010fa97a10a8ac7d8e224f13f30175f857b4851636f3f5f7486249ce1",
+      "patch_encoding": "xor_zstd"
+    }
+  },
+  "negative_checks": 2,
+  "checkpoint": true,
+  "subtract": false,
+  "exact": true,
+  "next_B": true,
+  "complete": true,
+  "wall_seconds_including_evaluation_hashes_and_io": 85.31507920799777,
+  "process_peak_rss_bytes": 1732591616
+}
