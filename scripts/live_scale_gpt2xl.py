@@ -118,7 +118,7 @@ def calibrate(repo, model_dir, output, source, file_hash, save):
          "upstream_commit": ref["upstream_commit"], "upstream_files": ref["upstream_files"],
          "hparams": hparams, "contexts": ref["contexts"], "calibration": ref["calibration"], "covariance": info,
          "torch": torch.__version__, "device": "cpu", "storage": "float32", "accumulation": "float64",
-         "threads": torch.get_num_threads(), "script_sha256": file_hash(__file__)})
+         "threads": torch.get_num_threads(), "script_sha256": file_hash(Path(__file__))})
 
 
 def main():
@@ -162,7 +162,7 @@ def main():
     cases = json.loads(panel.read_text())["cases"]
     chain.save(out/"run.json", dict(editor.metadata, algorithm=args.algorithm, precision=args.precision,
         platform=platform.platform(), plan_sha256=chain.file_hash(repo / "experiments/live_scale_plan.md"),
-        source_sha256=chain.file_hash(__file__), panel_sha256=chain.file_hash(panel),
+        source_sha256=chain.file_hash(Path(__file__)), panel_sha256=chain.file_hash(panel),
         scripts={f.name:chain.file_hash(f) for f in sorted((repo/"scripts").glob("live_precision*.py"))},
         fallback=os.environ.get("PYTORCH_ENABLE_MPS_FALLBACK","0"), seeds=[7],
         deterministic=torch.are_deterministic_algorithms_enabled(), threads=torch.get_num_threads(),
