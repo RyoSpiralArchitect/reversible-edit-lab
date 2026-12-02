@@ -46,12 +46,12 @@ def cast(array, precision):
     return rounded.view("<f4")
 
 
-def snapshot(path):
+def snapshot(path, layers=(4, 5, 6)):
     with path.open("rb") as handle:
         header_size = struct.unpack("<Q", handle.read(8))[0]
         header = json.loads(handle.read(header_size))
     weights = {}
-    for layer in (4, 5, 6):
+    for layer in layers:
         key = f"h.{layer}.mlp.c_proj.weight"
         info = header[key]
         require(info["dtype"] == "F32", key)
@@ -185,6 +185,45 @@ def source_checks(manifest, arm, paths):
         require(hashlib.sha256(data).hexdigest() == expected, name)
 
 
+
+def audit_cell(row, directory, source, base, cases, case_id, precision, algo, manifest, baseline, spec, tokenizer):
+    states = {k: read_assay(directory / (k + ".json"), spec, tokenizer)
+              for k in ("A", "checkpoint", "subtract", "exact", "direct-B", "following-B")}
+    q = quality(baseline, states["A"], case_id)
+    require(q == row["quality"] and (baseline["state"] != states["A"]["state"]) == row["changed"],
+            f"{directory} quality/change")
+    comparisons = {k: compare(baseline, states[k]) for k in ("checkpoint", "subtract", "exact")}
+    comparisons["next_B"] = compare(states["direct-B"], states["following-B"])
+    for method, checks in comparisons.items():
+        require(all(checks.values()) == row[method], f"{directory} {method}")
+    expected_names = {f"transformer.h.{j}.mlp.c_proj.weight"
+                      for j in manifest["hparams"][algo]["layers"]}
+    require(set(row["receipts"]) == expected_names, f"{directory} receipt inventory")
+    subtraction = [audit_layer(n, rec, source, precision, base[n])
+                   for n, rec in row["receipts"].items()]
+    require(all(subtraction) == comparisons["subtract"]["state"], f"{directory} subtract state")
+    require(row["negative_checks"] == 2 * len(expected_names), f"{directory} negative controls")
+    cell = {"precision": precision, "algorithm": algo, "case": case_id, "next": row["B"],
+            "quality": q, "comparisons": comparisons, "changed": row["changed"],
+            "negative_checks": row["negative_checks"], "row_sha256": sha(directory/"row.json"),
+            "record_bytes": sum(rec["bytes"] for rec in row["receipts"].values())}
+    return cell
+
+
+def summarize_arm(cells, precision, algo, repeat):
+    sums = {k: sum(c["quality"][k] for c in cells) for k in
+            ("absent_before", "target", "paraphrase", "leaks", "controls_retained", "baseline_correct")}
+    gates = {"no_edit": all(repeat.values()), "changed": all(c["changed"] for c in cells),
+             "exact_and_next": all(all(c["comparisons"][k].values()) for c in cells
+                                   for k in ("checkpoint", "exact", "next_B")),
+             "absent": sums["absent_before"] == 3, "rewrite": sums["target"] >= 2,
+             "paraphrase": sums["paraphrase"] >= 1, "no_leaks": sums["leaks"] == 0,
+             "retention": all(c["quality"]["controls_retained"] == c["quality"]["baseline_correct"] > 0
+                              for c in cells)}
+    return {"precision": precision, "algorithm": algo, **sums,
+                           "gates": gates, "eligible": all(gates.values())}
+
+
 def audit(run):
     paths = {"panel_sha256": ROOT / "experiments/novel_information_panel.json",
              "plan_sha256": ROOT / "experiments/live_precision_plan.md",
@@ -215,41 +254,12 @@ def audit(run):
                 require(row == summary[3 * alg_index + i] and row["complete"] and
                         [row["precision"], row["algorithm"], row["A"], row["B"]] ==
                         [precision, algo, case_id, cases[(i+1)%3]["case_id"]], str(directory))
-                states = {k: read_assay(directory / (k + ".json"), spec, tokenizer)
-                          for k in ("A", "checkpoint", "subtract", "exact", "direct-B", "following-B")}
-                q = quality(baseline, states["A"], case_id)
-                require(q == row["quality"] and (baseline["state"] != states["A"]["state"]) == row["changed"],
-                        f"{directory} quality/change")
-                comparisons = {k: compare(baseline, states[k]) for k in ("checkpoint", "subtract", "exact")}
-                comparisons["next_B"] = compare(states["direct-B"], states["following-B"])
-                for method, checks in comparisons.items():
-                    require(all(checks.values()) == row[method], f"{directory} {method}")
-                expected_names = {f"transformer.h.{j}.mlp.c_proj.weight"
-                                  for j in manifest["hparams"][algo]["layers"]}
-                require(set(row["receipts"]) == expected_names, f"{directory} receipt inventory")
-                source = arm / "work" / directory.name
-                subtraction = [audit_layer(n, rec, source, precision, base[n])
-                               for n, rec in row["receipts"].items()]
-                require(all(subtraction) == comparisons["subtract"]["state"], f"{directory} subtract state")
-                require(row["negative_checks"] == 2 * len(expected_names), f"{directory} negative controls")
-                result["receipts_checked"] += len(expected_names)
-                cell = {"precision": precision, "algorithm": algo, "case": case_id, "next": row["B"],
-                        "quality": q, "comparisons": comparisons, "changed": row["changed"],
-                        "negative_checks": row["negative_checks"], "row_sha256": sha(directory/"row.json"),
-                        "record_bytes": sum(rec["bytes"] for rec in row["receipts"].values())}
+                cell = audit_cell(row, directory, arm/"work"/directory.name, base, cases, case_id,
+                                  precision, algo, manifest, baseline, spec, tokenizer)
+                result["receipts_checked"] += len(row["receipts"])
                 cells.append(cell)
             result["cells"].extend(cells)
-            sums = {k: sum(c["quality"][k] for c in cells) for k in
-                    ("absent_before", "target", "paraphrase", "leaks", "controls_retained", "baseline_correct")}
-            gates = {"no_edit": all(repeat.values()), "changed": all(c["changed"] for c in cells),
-                     "exact_and_next": all(all(c["comparisons"][k].values()) for c in cells
-                                           for k in ("checkpoint", "exact", "next_B")),
-                     "absent": sums["absent_before"] == 3, "rewrite": sums["target"] >= 2,
-                     "paraphrase": sums["paraphrase"] >= 1, "no_leaks": sums["leaks"] == 0,
-                     "retention": all(c["quality"]["controls_retained"] == c["quality"]["baseline_correct"] > 0
-                                      for c in cells)}
-            result["arms"].append({"precision": precision, "algorithm": algo, **sums,
-                                   "gates": gates, "eligible": all(gates.values())})
+            result["arms"].append(summarize_arm(cells, precision, algo, repeat))
     return result
 
 
