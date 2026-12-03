@@ -1,0 +1,148 @@
+{
+  "live_rome_inputs": 6,
+  "scenarios": 24,
+  "crash_before_commit_trials": 6,
+  "crash_after_commit_trials": 6,
+  "all_four_cases_passed": 6,
+  "final_assembled_layer_matches": 6,
+  "rows": [
+    {
+      "precision": "float32",
+      "case": "rome-novel-1",
+      "observed_generations": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "end_shards_match_serial": true,
+      "assembled_layer_bytes": 9437184,
+      "assembled_sha256": "ee5f66696d79e7e78f05e6faf3f13ac4f6a2fa31e89ccc36aae668560de4b3e7",
+      "receipt_sha256": "9de0c6336f0b54a6590104fd9a39e98864af478ea677f489dc662cfbae69512b"
+    },
+    {
+      "precision": "float32",
+      "case": "rome-novel-2",
+      "observed_generations": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "end_shards_match_serial": true,
+      "assembled_layer_bytes": 9437184,
+      "assembled_sha256": "ee5f66696d79e7e78f05e6faf3f13ac4f6a2fa31e89ccc36aae668560de4b3e7",
+      "receipt_sha256": "c757d4eb5cae0ea18e908f528a1baf582fe8206d6e3769c31b91bdd7d8b2a984"
+    },
+    {
+      "precision": "float32",
+      "case": "rome-novel-3",
+      "observed_generations": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "end_shards_match_serial": true,
+      "assembled_layer_bytes": 9437184,
+      "assembled_sha256": "ee5f66696d79e7e78f05e6faf3f13ac4f6a2fa31e89ccc36aae668560de4b3e7",
+      "receipt_sha256": "ca2626f5d9ec87112ab151d364bff6bf9b2cffa1af9ca75eba6159742686ff97"
+    },
+    {
+      "precision": "bfloat16",
+      "case": "rome-novel-1",
+      "observed_generations": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "end_shards_match_serial": true,
+      "assembled_layer_bytes": 4718592,
+      "assembled_sha256": "b2078736ef95b541444c35e20eba50de579fed5a0b00e8aac9c1ffe95873a910",
+      "receipt_sha256": "b89f4737290b2321c0665bf1adeefd0665135fd026a632c6491f2634465f1fe1"
+    },
+    {
+      "precision": "bfloat16",
+      "case": "rome-novel-2",
+      "observed_generations": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "end_shards_match_serial": true,
+      "assembled_layer_bytes": 4718592,
+      "assembled_sha256": "b2078736ef95b541444c35e20eba50de579fed5a0b00e8aac9c1ffe95873a910",
+      "receipt_sha256": "61a19b6dde03d5769a6835cedd15acd979a8cacfb9b6bf62792328f5e03e3072"
+    },
+    {
+      "precision": "bfloat16",
+      "case": "rome-novel-3",
+      "observed_generations": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "end_shards_match_serial": true,
+      "assembled_layer_bytes": 4718592,
+      "assembled_sha256": "b2078736ef95b541444c35e20eba50de579fed5a0b00e8aac9c1ffe95873a910",
+      "receipt_sha256": "08346431421dbf540477373872f2120bb8cd59d9daefb34dac5ca865235ba450"
+    }
+  ]
+}

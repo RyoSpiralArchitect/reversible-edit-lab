@@ -1,0 +1,52 @@
+MEMIT request sample: [The access phrase for Project 7ed87feb351c is] -> [ frozen sparrow]
+Computing right vector (v)
+Lookup index found: 11 | Sentence: The access phrase for Project 7ed87feb351c is frozen sp | Token: c
+Rewrite layer is 6
+Tying optimization objective to 11
+Recording initial value of v*
+loss 9.914 = 9.914 + 0.0 + 0.0 avg prob of [ frozen sparrow] 4.998392250854522e-05
+loss 9.724 = 9.723 + 0.0 + 0.001 avg prob of [ frozen sparrow] 6.044420297257602e-05
+loss 9.068 = 9.062 + 0.005 + 0.002 avg prob of [ frozen sparrow] 0.00011656078277155757
+loss 7.959 = 7.927 + 0.029 + 0.002 avg prob of [ frozen sparrow] 0.0003618582559283823
+loss 6.616 = 6.558 + 0.055 + 0.003 avg prob of [ frozen sparrow] 0.001420638058334589
+loss 5.089 = 5.058 + 0.027 + 0.003 avg prob of [ frozen sparrow] 0.006373161915689707
+loss 3.369 = 3.343 + 0.022 + 0.004 avg prob of [ frozen sparrow] 0.03540633246302605
+loss 2.73 = 2.645 + 0.081 + 0.004 avg prob of [ frozen sparrow] 0.07212211936712265
+loss 1.061 = 0.954 + 0.103 + 0.004 avg prob of [ frozen sparrow] 0.41095075011253357
+loss 0.209 = 0.114 + 0.091 + 0.004 avg prob of [ frozen sparrow] 0.8945286870002747
+loss 0.151 = 0.085 + 0.061 + 0.004 avg prob of [ frozen sparrow] 0.9184179306030273
+loss 0.119 = 0.071 + 0.044 + 0.004 avg prob of [ frozen sparrow] 0.9318521618843079
+loss 0.115 = 0.075 + 0.036 + 0.004 avg prob of [ frozen sparrow] 0.9281948208808899
+loss 0.077 = 0.037 + 0.035 + 0.004 avg prob of [ frozen sparrow] 0.9634508490562439
+loss 0.059 = 0.015 + 0.04 + 0.004 avg prob of [ frozen sparrow] 0.9856002926826477
+loss 0.058 = 0.009 + 0.045 + 0.004 avg prob of [ frozen sparrow] 0.9914479851722717
+loss 0.059 = 0.008 + 0.047 + 0.004 avg prob of [ frozen sparrow] 0.9923057556152344
+loss 0.058 = 0.009 + 0.045 + 0.004 avg prob of [ frozen sparrow] 0.9914342761039734
+loss 0.056 = 0.01 + 0.041 + 0.004 avg prob of [ frozen sparrow] 0.9896512031555176
+loss 0.054 = 0.013 + 0.037 + 0.004 avg prob of [ frozen sparrow] 0.9871534705162048
+Init norm 85.67393493652344 | Delta norm 64.25545501708984 | Target norm 105.27055358886719
+
+
+LAYER 4
+
+Writing 1 key/value pair(s) into layer 4
+z error tensor(64.2555, device='mps:0', grad_fn=<MeanBackward0>)
+orig norm tensor(139.7749, device='mps:0')
+upd norm tensor(2.6102, device='mps:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 5
+
+Writing 1 key/value pair(s) into layer 5
+z error tensor(51.0587, device='mps:0', grad_fn=<MeanBackward0>)
+orig norm tensor(149.5403, device='mps:0')
+upd norm tensor(3.6205, device='mps:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 6
+
+Writing 1 key/value pair(s) into layer 6
+z error tensor(34.3289, device='mps:0', grad_fn=<MeanBackward0>)
+orig norm tensor(164.8617, device='mps:0')
+upd norm tensor(4.2343, device='mps:0', grad_fn=<LinalgVectorNormBackward0>)
+Deltas successfully computed for ['transformer.h.4.mlp.c_proj.weight', 'transformer.h.5.mlp.c_proj.weight', 'transformer.h.6.mlp.c_proj.weight']

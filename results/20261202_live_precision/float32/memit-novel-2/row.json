@@ -1,0 +1,47 @@
+{
+  "algorithm": "memit",
+  "precision": "float32",
+  "A": "novel-2",
+  "B": "novel-3",
+  "quality": {
+    "absent_before": true,
+    "target": false,
+    "paraphrase": true,
+    "leaks": 0,
+    "leak_probes": [],
+    "sibling_probes": 2,
+    "baseline_leak_probes": [],
+    "baseline_correct": 4,
+    "controls_retained": 4,
+    "lost_control_probes": [],
+    "controls_total": 12,
+    "identical_controls": 7
+  },
+  "changed": true,
+  "receipts": {
+    "transformer.h.4.mlp.c_proj.weight": {
+      "bytes": 174852,
+      "sha256": "cfc801969531b069274dec78dfe785d0798e10ce97ef8a11556152f660a72746",
+      "fixture_sha256": "f073df038fa4a7afa08a64fc2bd5a4963f145bbaec4b9b5e198152b76a234cfe",
+      "patch_encoding": "xor_zstd"
+    },
+    "transformer.h.5.mlp.c_proj.weight": {
+      "bytes": 207107,
+      "sha256": "5f87cb63aceecf40128604267b3629ab3e354efc5c55c28c27627bceb8f95cb7",
+      "fixture_sha256": "46f75ba8dbe5a5f823a518e7cd66f7dcaeda8eae92e3939f7a00c260e1ee63bb",
+      "patch_encoding": "xor_zstd"
+    },
+    "transformer.h.6.mlp.c_proj.weight": {
+      "bytes": 197617,
+      "sha256": "d5c339649afc7b93963d477161dc7e0ed70752e7de772d6076e722e83e0a67b0",
+      "fixture_sha256": "140edec9407c03b15a160bd2ff9818f7235a6c4c2227bcc9039f3906af52d32e",
+      "patch_encoding": "xor_zstd"
+    }
+  },
+  "negative_checks": 6,
+  "checkpoint": true,
+  "subtract": false,
+  "exact": true,
+  "next_B": true,
+  "complete": true
+}

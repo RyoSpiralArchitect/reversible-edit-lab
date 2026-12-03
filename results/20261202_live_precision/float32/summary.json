@@ -1,0 +1,251 @@
+[
+  {
+    "algorithm": "rome",
+    "precision": "float32",
+    "A": "novel-1",
+    "B": "novel-2",
+    "quality": {
+      "absent_before": true,
+      "target": true,
+      "paraphrase": false,
+      "leaks": 0,
+      "leak_probes": [],
+      "sibling_probes": 2,
+      "baseline_leak_probes": [],
+      "baseline_correct": 4,
+      "controls_retained": 4,
+      "lost_control_probes": [],
+      "controls_total": 12,
+      "identical_controls": 7
+    },
+    "changed": true,
+    "receipts": {
+      "transformer.h.5.mlp.c_proj.weight": {
+        "bytes": 289855,
+        "sha256": "e0fc7b3cbbf3a6a80728ee1a0498f889b00964b89c5b492b3a26e084eb9b2c90",
+        "fixture_sha256": "768323c37ac2bc1b655893ef36f4804ff917d2948593566caac50b3b45c21664",
+        "patch_encoding": "xor_zstd"
+      }
+    },
+    "negative_checks": 2,
+    "checkpoint": true,
+    "subtract": false,
+    "exact": true,
+    "next_B": true,
+    "complete": true
+  },
+  {
+    "algorithm": "rome",
+    "precision": "float32",
+    "A": "novel-2",
+    "B": "novel-3",
+    "quality": {
+      "absent_before": true,
+      "target": false,
+      "paraphrase": false,
+      "leaks": 0,
+      "leak_probes": [],
+      "sibling_probes": 2,
+      "baseline_leak_probes": [],
+      "baseline_correct": 4,
+      "controls_retained": 4,
+      "lost_control_probes": [],
+      "controls_total": 12,
+      "identical_controls": 5
+    },
+    "changed": true,
+    "receipts": {
+      "transformer.h.5.mlp.c_proj.weight": {
+        "bytes": 302571,
+        "sha256": "bf14ed7ab98535335084f61f5d254caaf115a5aa95dd58c82ef0e51f3ce71dd3",
+        "fixture_sha256": "5c05b8938a55e38c3606c71ffc5fa795420f634529b71aabdcae3b5599d0dc66",
+        "patch_encoding": "xor_zstd"
+      }
+    },
+    "negative_checks": 2,
+    "checkpoint": true,
+    "subtract": false,
+    "exact": true,
+    "next_B": true,
+    "complete": true
+  },
+  {
+    "algorithm": "rome",
+    "precision": "float32",
+    "A": "novel-3",
+    "B": "novel-1",
+    "quality": {
+      "absent_before": true,
+      "target": true,
+      "paraphrase": true,
+      "leaks": 0,
+      "leak_probes": [],
+      "sibling_probes": 2,
+      "baseline_leak_probes": [],
+      "baseline_correct": 4,
+      "controls_retained": 4,
+      "lost_control_probes": [],
+      "controls_total": 12,
+      "identical_controls": 8
+    },
+    "changed": true,
+    "receipts": {
+      "transformer.h.5.mlp.c_proj.weight": {
+        "bytes": 291215,
+        "sha256": "420856aa49e906d036a56a1b194c6a62712447046a9a475328dda7ab1faaee8a",
+        "fixture_sha256": "fb0ac351a39f38c7cd5727786f073d02c9f616942520c5d4debd121ea1e8d0f7",
+        "patch_encoding": "xor_zstd"
+      }
+    },
+    "negative_checks": 2,
+    "checkpoint": true,
+    "subtract": false,
+    "exact": true,
+    "next_B": true,
+    "complete": true
+  },
+  {
+    "algorithm": "memit",
+    "precision": "float32",
+    "A": "novel-1",
+    "B": "novel-2",
+    "quality": {
+      "absent_before": true,
+      "target": false,
+      "paraphrase": false,
+      "leaks": 0,
+      "leak_probes": [],
+      "sibling_probes": 2,
+      "baseline_leak_probes": [],
+      "baseline_correct": 4,
+      "controls_retained": 4,
+      "lost_control_probes": [],
+      "controls_total": 12,
+      "identical_controls": 8
+    },
+    "changed": true,
+    "receipts": {
+      "transformer.h.4.mlp.c_proj.weight": {
+        "bytes": 189188,
+        "sha256": "5772132019015d65b63616989c8bf56c3578992f58ba40c47e79b3fe6303fe18",
+        "fixture_sha256": "3d918e9a19cceeecc44bbd3e469fba6a78982c33e32ff54676ecbed72646014c",
+        "patch_encoding": "xor_zstd"
+      },
+      "transformer.h.5.mlp.c_proj.weight": {
+        "bytes": 197917,
+        "sha256": "6ebc3f2483222c3744af9385329c3274b11c145d760214d16a0c28868c257b13",
+        "fixture_sha256": "3a4af55806ee9b45f4693c70f9a2d6a753481c84440047a1d8352749fd750a3c",
+        "patch_encoding": "xor_zstd"
+      },
+      "transformer.h.6.mlp.c_proj.weight": {
+        "bytes": 168261,
+        "sha256": "161aae872ee649d2691c2fb33b9080d82290c9344c914ce6893e50d120135773",
+        "fixture_sha256": "7d44f076c5052fc453ac6e7c424105d241ac8ad8341260fb6f13c8a18c1b619c",
+        "patch_encoding": "xor_zstd"
+      }
+    },
+    "negative_checks": 6,
+    "checkpoint": true,
+    "subtract": false,
+    "exact": true,
+    "next_B": true,
+    "complete": true
+  },
+  {
+    "algorithm": "memit",
+    "precision": "float32",
+    "A": "novel-2",
+    "B": "novel-3",
+    "quality": {
+      "absent_before": true,
+      "target": false,
+      "paraphrase": true,
+      "leaks": 0,
+      "leak_probes": [],
+      "sibling_probes": 2,
+      "baseline_leak_probes": [],
+      "baseline_correct": 4,
+      "controls_retained": 4,
+      "lost_control_probes": [],
+      "controls_total": 12,
+      "identical_controls": 7
+    },
+    "changed": true,
+    "receipts": {
+      "transformer.h.4.mlp.c_proj.weight": {
+        "bytes": 174852,
+        "sha256": "cfc801969531b069274dec78dfe785d0798e10ce97ef8a11556152f660a72746",
+        "fixture_sha256": "f073df038fa4a7afa08a64fc2bd5a4963f145bbaec4b9b5e198152b76a234cfe",
+        "patch_encoding": "xor_zstd"
+      },
+      "transformer.h.5.mlp.c_proj.weight": {
+        "bytes": 207107,
+        "sha256": "5f87cb63aceecf40128604267b3629ab3e354efc5c55c28c27627bceb8f95cb7",
+        "fixture_sha256": "46f75ba8dbe5a5f823a518e7cd66f7dcaeda8eae92e3939f7a00c260e1ee63bb",
+        "patch_encoding": "xor_zstd"
+      },
+      "transformer.h.6.mlp.c_proj.weight": {
+        "bytes": 197617,
+        "sha256": "d5c339649afc7b93963d477161dc7e0ed70752e7de772d6076e722e83e0a67b0",
+        "fixture_sha256": "140edec9407c03b15a160bd2ff9818f7235a6c4c2227bcc9039f3906af52d32e",
+        "patch_encoding": "xor_zstd"
+      }
+    },
+    "negative_checks": 6,
+    "checkpoint": true,
+    "subtract": false,
+    "exact": true,
+    "next_B": true,
+    "complete": true
+  },
+  {
+    "algorithm": "memit",
+    "precision": "float32",
+    "A": "novel-3",
+    "B": "novel-1",
+    "quality": {
+      "absent_before": true,
+      "target": true,
+      "paraphrase": true,
+      "leaks": 2,
+      "leak_probes": [
+        "novel-1/rewrite",
+        "novel-2/rewrite"
+      ],
+      "sibling_probes": 2,
+      "baseline_leak_probes": [],
+      "baseline_correct": 4,
+      "controls_retained": 4,
+      "lost_control_probes": [],
+      "controls_total": 12,
+      "identical_controls": 6
+    },
+    "changed": true,
+    "receipts": {
+      "transformer.h.4.mlp.c_proj.weight": {
+        "bytes": 188228,
+        "sha256": "e2199c835ec5bd92080ad35c08780dcab0231e4b926dcec360a77ba8e2eae7f1",
+        "fixture_sha256": "1f5b47e529795a5e1edc0f89604d7da31868296b78cfba0eb3a0280008b14c6d",
+        "patch_encoding": "xor_zstd"
+      },
+      "transformer.h.5.mlp.c_proj.weight": {
+        "bytes": 198165,
+        "sha256": "f187dcb5940a3d0bbccf707b506b6e213fc8f1258d95775d5c9e50ef5fabbd96",
+        "fixture_sha256": "2d04202f6bc97e87f14a1bd7622d3c021634d7642e72bbcd71566cbb309d15fc",
+        "patch_encoding": "xor_zstd"
+      },
+      "transformer.h.6.mlp.c_proj.weight": {
+        "bytes": 195667,
+        "sha256": "39d0d1eb9170f08527ff52ccc3c0153ebcb9e4ce0c3d14e69438e67b3efc5ad1",
+        "fixture_sha256": "1a088256bdc69d1d314e604de868f1b5357edae191e9b29236e2e1a21703ead4",
+        "patch_encoding": "xor_zstd"
+      }
+    },
+    "negative_checks": 6,
+    "checkpoint": true,
+    "subtract": false,
+    "exact": true,
+    "next_B": true,
+    "complete": true
+  }
+]

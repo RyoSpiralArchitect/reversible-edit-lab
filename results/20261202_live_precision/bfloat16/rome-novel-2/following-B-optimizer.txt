@@ -1,0 +1,35 @@
+Executing ROME algorithm for the update: [The access phrase for Project 5b92474b9221 is] -> [ amber forest]
+Computing left vector (u)...
+Selected u projection object Project 5b92474b9221
+Left vector shape: torch.Size([3072])
+Computing right vector (v)
+Lookup index found: 12 | Sentence: The access phrase for Project 5b92474b9221 is amber | Token: 221
+Rewrite layer is 5
+Tying optimization objective to 11
+Recording initial value of v*
+loss 11.036 = 11.036 + 0.0 + 0.0 avg prob of [ amber forest] 1.617715497559402e-05
+loss 11.004 = 10.96 + 0.004 + 0.04 avg prob of [ amber forest] 1.7575084712007083e-05
+loss 10.474 = 10.382 + 0.027 + 0.064 avg prob of [ amber forest] 3.1605544791091233e-05
+loss 9.374 = 9.21 + 0.078 + 0.086 avg prob of [ amber forest] 0.00010103286331286654
+loss 7.044 = 6.773 + 0.165 + 0.107 avg prob of [ amber forest] 0.0011680367169901729
+loss 4.745 = 4.387 + 0.232 + 0.126 avg prob of [ amber forest] 0.01253341231495142
+loss 2.932 = 2.464 + 0.325 + 0.144 avg prob of [ amber forest] 0.08522575348615646
+loss 1.824 = 1.275 + 0.398 + 0.151 avg prob of [ amber forest] 0.2816273272037506
+loss 1.367 = 0.861 + 0.355 + 0.151 avg prob of [ amber forest] 0.43938958644866943
+loss 0.721 = 0.259 + 0.311 + 0.151 avg prob of [ amber forest] 0.7722392082214355
+loss 0.567 = 0.136 + 0.28 + 0.151 avg prob of [ amber forest] 0.8733742237091064
+loss 0.472 = 0.049 + 0.271 + 0.151 avg prob of [ amber forest] 0.9518430829048157
+loss 0.442 = 0.029 + 0.262 + 0.151 avg prob of [ amber forest] 0.9718744158744812
+loss 0.425 = 0.017 + 0.256 + 0.151 avg prob of [ amber forest] 0.9829533696174622
+loss 0.415 = 0.013 + 0.251 + 0.151 avg prob of [ amber forest] 0.9872764945030212
+loss 0.406 = 0.01 + 0.245 + 0.151 avg prob of [ amber forest] 0.9900892376899719
+loss 0.403 = 0.008 + 0.243 + 0.151 avg prob of [ amber forest] 0.9915769696235657
+loss 0.405 = 0.009 + 0.245 + 0.151 avg prob of [ amber forest] 0.9914786219596863
+loss 0.4 = 0.011 + 0.238 + 0.151 avg prob of [ amber forest] 0.9891881346702576
+loss 0.395 = 0.013 + 0.231 + 0.151 avg prob of [ amber forest] 0.9874577522277832
+Delta norm: 52.91569137573242
+Change in target norm: 13.230794906616211 to 53.58658218383789 => 40.35578918457031
+Division Factor: 7.355612754821777
+Right vector norm: 7.193920135498047
+Right vector shape: torch.Size([768])
+Deltas successfully computed for ['transformer.h.5.mlp.c_proj.weight']

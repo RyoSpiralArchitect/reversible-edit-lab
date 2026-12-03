@@ -1,0 +1,52 @@
+MEMIT request sample: [The access phrase for Project 5b92474b9221 is] -> [ amber forest]
+Computing right vector (v)
+Lookup index found: 12 | Sentence: The access phrase for Project 5b92474b9221 is amber | Token: 221
+Rewrite layer is 6
+Tying optimization objective to 11
+Recording initial value of v*
+loss 11.237 = 11.237 + 0.0 + 0.0 avg prob of [ amber forest] 1.3298927115101833e-05
+loss 11.017 = 11.011 + 0.005 + 0.001 avg prob of [ amber forest] 1.6716576283215545e-05
+loss 10.247 = 10.199 + 0.047 + 0.002 avg prob of [ amber forest] 3.773722346522845e-05
+loss 8.286 = 8.146 + 0.137 + 0.002 avg prob of [ amber forest] 0.0002926995512098074
+loss 5.918 = 5.686 + 0.229 + 0.003 avg prob of [ amber forest] 0.003416112856939435
+loss 4.203 = 3.921 + 0.279 + 0.003 avg prob of [ amber forest] 0.019941730424761772
+loss 2.209 = 1.863 + 0.342 + 0.004 avg prob of [ amber forest] 0.15533800423145294
+loss 1.069 = 0.738 + 0.327 + 0.004 avg prob of [ amber forest] 0.4817538261413574
+loss 0.422 = 0.096 + 0.321 + 0.004 avg prob of [ amber forest] 0.9091191291809082
+loss 0.358 = 0.047 + 0.307 + 0.004 avg prob of [ amber forest] 0.9546074867248535
+loss 0.31 = 0.019 + 0.286 + 0.004 avg prob of [ amber forest] 0.9810642600059509
+loss 0.292 = 0.008 + 0.279 + 0.004 avg prob of [ amber forest] 0.9916369318962097
+loss 0.289 = 0.005 + 0.28 + 0.004 avg prob of [ amber forest] 0.9952123761177063
+loss 0.289 = 0.003 + 0.281 + 0.004 avg prob of [ amber forest] 0.9965973496437073
+loss 0.288 = 0.003 + 0.281 + 0.004 avg prob of [ amber forest] 0.9972005486488342
+loss 0.286 = 0.003 + 0.279 + 0.004 avg prob of [ amber forest] 0.9974491000175476
+loss 0.284 = 0.003 + 0.277 + 0.004 avg prob of [ amber forest] 0.9974949359893799
+loss 0.28 = 0.003 + 0.272 + 0.004 avg prob of [ amber forest] 0.9974073767662048
+loss 0.276 = 0.003 + 0.268 + 0.004 avg prob of [ amber forest] 0.9972406029701233
+loss 0.272 = 0.003 + 0.265 + 0.004 avg prob of [ amber forest] 0.9970684051513672
+Init norm 83.44992065429688 | Delta norm 62.58744430541992 | Target norm 101.270263671875
+
+
+LAYER 4
+
+Writing 1 key/value pair(s) into layer 4
+z error tensor(62.5874, device='mps:0', grad_fn=<MeanBackward0>)
+orig norm tensor(139.7749, device='mps:0')
+upd norm tensor(2.6965, device='mps:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 5
+
+Writing 1 key/value pair(s) into layer 5
+z error tensor(49.3023, device='mps:0', grad_fn=<MeanBackward0>)
+orig norm tensor(149.5403, device='mps:0')
+upd norm tensor(3.3324, device='mps:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 6
+
+Writing 1 key/value pair(s) into layer 6
+z error tensor(41.0668, device='mps:0', grad_fn=<MeanBackward0>)
+orig norm tensor(164.8617, device='mps:0')
+upd norm tensor(4.3915, device='mps:0', grad_fn=<LinalgVectorNormBackward0>)
+Deltas successfully computed for ['transformer.h.4.mlp.c_proj.weight', 'transformer.h.5.mlp.c_proj.weight', 'transformer.h.6.mlp.c_proj.weight']

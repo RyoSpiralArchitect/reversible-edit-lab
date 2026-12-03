@@ -1,0 +1,52 @@
+MEMIT request sample: [The access phrase for Project cb2f829c7124 is] -> [ velvet meadow]
+Computing right vector (v)
+Lookup index found: 13 | Sentence: The access phrase for Project cb2f829c7124 is velvet me | Token: 124
+Rewrite layer is 6
+Tying optimization objective to 11
+Recording initial value of v*
+loss 8.826 = 8.826 + 0.0 + 0.0 avg prob of [ velvet meadow] 0.0001473705196985975
+loss 8.691 = 8.688 + 0.002 + 0.001 avg prob of [ velvet meadow] 0.00017170899081975222
+loss 8.537 = 8.533 + 0.003 + 0.002 avg prob of [ velvet meadow] 0.0001983304537134245
+loss 7.842 = 7.833 + 0.006 + 0.002 avg prob of [ velvet meadow] 0.00039720479981042445
+loss 6.897 = 6.819 + 0.075 + 0.003 avg prob of [ velvet meadow] 0.0010946202091872692
+loss 5.786 = 5.638 + 0.145 + 0.003 avg prob of [ velvet meadow] 0.0035731939133256674
+loss 4.949 = 4.839 + 0.106 + 0.003 avg prob of [ velvet meadow] 0.007931609638035297
+loss 4.111 = 4.045 + 0.063 + 0.004 avg prob of [ velvet meadow] 0.017536140978336334
+loss 3.394 = 3.322 + 0.068 + 0.004 avg prob of [ velvet meadow] 0.03613872453570366
+loss 2.608 = 2.529 + 0.074 + 0.004 avg prob of [ velvet meadow] 0.08008014410734177
+loss 1.845 = 1.762 + 0.078 + 0.004 avg prob of [ velvet meadow] 0.1734924465417862
+loss 0.978 = 0.887 + 0.086 + 0.004 avg prob of [ velvet meadow] 0.41329407691955566
+loss 0.34 = 0.236 + 0.1 + 0.004 avg prob of [ velvet meadow] 0.7897307276725769
+loss 0.234 = 0.099 + 0.131 + 0.004 avg prob of [ velvet meadow] 0.9062926769256592
+loss 0.148 = 0.032 + 0.112 + 0.004 avg prob of [ velvet meadow] 0.9684805870056152
+loss 0.109 = 0.02 + 0.085 + 0.004 avg prob of [ velvet meadow] 0.9804086685180664
+loss 0.092 = 0.018 + 0.069 + 0.004 avg prob of [ velvet meadow] 0.9822840094566345
+loss 0.076 = 0.015 + 0.057 + 0.004 avg prob of [ velvet meadow] 0.9852270483970642
+loss 0.074 = 0.012 + 0.058 + 0.004 avg prob of [ velvet meadow] 0.9884554743766785
+loss 0.062 = 0.01 + 0.048 + 0.004 avg prob of [ velvet meadow] 0.9904109835624695
+Init norm 83.94538116455078 | Delta norm 62.95903778076172 | Target norm 97.84761047363281
+
+
+LAYER 4
+
+Writing 1 key/value pair(s) into layer 4
+z error tensor(62.9614, device='mps:0', grad_fn=<MeanBackward0>)
+orig norm tensor(140., device='mps:0', dtype=torch.bfloat16)
+upd norm tensor(2.8440, device='mps:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 5
+
+Writing 1 key/value pair(s) into layer 5
+z error tensor(50.2734, device='mps:0', grad_fn=<MeanBackward0>)
+orig norm tensor(150., device='mps:0', dtype=torch.bfloat16)
+upd norm tensor(3.5211, device='mps:0', grad_fn=<LinalgVectorNormBackward0>)
+
+
+LAYER 6
+
+Writing 1 key/value pair(s) into layer 6
+z error tensor(34.0256, device='mps:0', grad_fn=<MeanBackward0>)
+orig norm tensor(165., device='mps:0', dtype=torch.bfloat16)
+upd norm tensor(3.5612, device='mps:0', grad_fn=<LinalgVectorNormBackward0>)
+Deltas successfully computed for ['transformer.h.4.mlp.c_proj.weight', 'transformer.h.5.mlp.c_proj.weight', 'transformer.h.6.mlp.c_proj.weight']
