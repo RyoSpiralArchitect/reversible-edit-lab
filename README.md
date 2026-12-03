@@ -255,3 +255,13 @@ checkpoint基準に一致しました。通常の差分復元では一致しま�
 [Live mixed-precision editing on Apple M4](docs/LIVE_PRECISION.md) follows
 three temporary facts through restoration and a fresh next edit, with paired
 FP32/BF16 ROME and MEMIT runs and two-process interruption tests.
+
+## GPT-2 XL で質問を言い換えたときの転移
+
+同じ架空のプロジェクト3件について、ROME の編集に使う例文を3文にそろえ、
+名詞と構文を別々に変えました。両方を組み合わせた未提示の質問、さらに離れた2種類の質問、
+別のプロジェクトへの誤答、編集を戻してからの次の編集まで測定しています。
+
+[結果と解釈](results/20261203_xl_paraphrases/INTERPRETATION.md) ·
+[全条件の数値と実際の出力](results/20261203_xl_paraphrases/RESULTS.md) ·
+[再現手順](docs/XL_PARAPHRASES.md)
