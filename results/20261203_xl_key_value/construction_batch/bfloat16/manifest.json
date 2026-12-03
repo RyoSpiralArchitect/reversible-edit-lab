@@ -1,0 +1,21 @@
+{
+  "platform": "macOS-26.4.1-arm64-arm-64bit",
+  "mps_fallback": "0",
+  "deterministic": true,
+  "threads": 1,
+  "seed": 7,
+  "precision": "bfloat16",
+  "forms": [
+    "canonical",
+    "code",
+    "front",
+    "far2"
+  ],
+  "primary_run_sha256": "d26eba64301794fe0183148041ad0d9ace2bc0106ce51baf8b4e997518c089f8",
+  "source_commit": "9c1d1d3e8d905e4935df8489b4f5fb9870975a57",
+  "sources": {
+    "experiments/xl_key_value_batch_check.md": "78b6578373a7b85f61ce4cae0298d72ba488ae408b21921f5c0db9108065bb8a",
+    "scripts/check_xl_key_value_construction.py": "b25ec04909a172a2e9c987ce9999cc6174078d68d39683c44211ebae844a508c"
+  },
+  "primary_source_commit": "e5ba8d51837f084644cb57d70e7a4038fba07a4e"
+}
