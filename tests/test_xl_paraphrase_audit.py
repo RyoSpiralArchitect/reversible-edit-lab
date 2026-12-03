@@ -27,7 +27,8 @@ class ParaphraseAuditTests(unittest.TestCase):
             def saved(source):
                 original = report.read(old / source)
                 return {"original": original, "forms": {
-                    "logits": original["logits"], "probes": original["probes"]}}
+                    "logits": original["logits"], "probes": [
+                        dict(p, first={}, forced=[], target_logp=0.0) for p in original["probes"]]}}
 
             base = saved("baseline.json")
             first = saved("novel-1/A.json")
@@ -77,6 +78,78 @@ class ParaphraseAuditTests(unittest.TestCase):
             (arm/"summary.json").write_text(json.dumps([row]))
             with self.assertRaisesRegex(ValueError, "next_changed"):
                 audit()
+
+    def test_archived_base_and_duplicate_scores_gate_completed_chains(self):
+        run = ROOT / "results/20261203_xl_paraphrases"
+        precision = run / "bfloat16"
+        crossed = precision / "crossed" / "novel-1"
+
+        def audited(mutate):
+            def load(path, *_):
+                data = report.read(path)
+                if path.is_relative_to(precision):
+                    mutate(path, data)
+                return data
+            with patch.object(report, "verify_source", return_value="verified"), \
+                 patch.object(report, "load_assess", side_effect=load), patch.object(report, "verify_inputs"), \
+                 patch.object(report, "hook_summary", return_value={"sham_equal": True}), patch.object(report, "receipt"):
+                result = report.audit_cells(run, run, None, None)
+            cells = [c for c in result["cells"] if c["precision"] == "bfloat16" and c["arm"] == "crossed"]
+            arm = next(a for a in result["arms"] if a["precision"] == "bfloat16" and a["arm"] == "crossed")
+            return cells, arm
+
+        _, control = audited(lambda *_: None)
+        self.assertTrue(control["qualified"])
+        self.assertEqual(control["complete"], 3)
+
+        def replace_base(path, data):
+            if path.name in {"baseline.json", "no-edit.json", "undo.json"}:
+                data["original"]["state"] = "0" * 64
+        cells, arm = audited(replace_base)
+        self.assertTrue(all(c["no_edit"] and all(c["undo"].values()) for c in cells))
+        self.assertTrue(all(not c["baseline_old"] for c in cells))
+        self.assertEqual(arm["complete"], 0)
+        self.assertFalse(arm["qualified"])
+
+        for relative, path, field, count in (
+            ("no-edit", precision / "no-edit.json", "no_edit", 0),
+            ("undo", crossed / "undo.json", "undo_form_scores_equal", 2),
+            ("next-B", crossed / "next-B.json", "next_form_scores_equal", 2),
+        ):
+            with self.subTest(relative):
+                def tamper(candidate, data):
+                    if candidate == path:
+                        probe = data["forms"]["probes"][0]
+                        # Preserve the logit hashes, greedy IDs and internal sequence sum.
+                        if relative == "no-edit":
+                            probe["first"]["logp"] -= 1
+                        else:
+                            probe["forced"][-1]["logp"] -= 1
+                            probe["target_logp"] -= 1
+                cells, arm = audited(tamper)
+                self.assertFalse(cells[0][field])
+                self.assertEqual(arm["complete"], count)
+                self.assertFalse(arm["qualified"])
+
+    def test_partial_and_missing_sibling_observations_show_measured_coverage(self):
+        result = report.read(ROOT / "results/20261203_xl_paraphrases/audit.json")
+        for c in result["cells"]:
+            keep = c["precision"] == "bfloat16" and c["arm"] == "crossed" and c["case"] == "novel-1"
+            if not keep:
+                c.pop("forms")
+                c.pop("previous_A", None)
+                c["complete"] = False
+        result["arms"] = report.summaries(result["cells"])
+        md = report.markdown(result)
+        self.assertIn("24 core and 12 far probes planned", md)
+        by_arm = {r.split("|")[1]: r for r in md.splitlines() if r.startswith("|bfloat16 /") and " · " in r}
+        self.assertEqual(by_arm["bfloat16 / crossed"], "|bfloat16 / crossed|1/1|0/8 · 0/4|0/8 · 0/4|")
+        self.assertEqual(by_arm["bfloat16 / canonical"],
+                         "|bfloat16 / canonical|unmeasured|unmeasured · unmeasured|unmeasured · unmeasured|")
+        first_table = [r for r in md.splitlines() if r.startswith("|bfloat16|")]
+        self.assertIn("|unmeasured · unmeasured|", first_table[0])
+        self.assertIn("|0/8 · 0/4|", first_table[1])
+        self.assertIn("unmeasured (6 planned)", md)
 
     def test_receipt_location_requires_identical_public_and_scratch_copies(self):
         with tempfile.TemporaryDirectory() as tmp:
