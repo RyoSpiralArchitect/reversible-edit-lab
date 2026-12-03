@@ -10,9 +10,8 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from tokenizers import Tokenizer
-from report_live_precision import (audit_cell, compare, panel_spec, read, read_assay,
-                                   require, sha, snapshot, summarize_arm)
+from report_live_precision import (audit_arm, compare, comparison_table, incomplete_notes, load_rows, panel_spec, read, read_assay,
+                                   require, sha, snapshot)
 
 
 REVISION = "15ea56dee5df4983c59b2538573817e1667135e2"
@@ -87,7 +86,31 @@ def arm_inputs(run, workspace, name, precision, reference, covariance, panel):
     return manifest
 
 
+WALL_SECONDS = "wall_seconds_including_evaluation_hashes_and_io"
+PEAK_RSS = "process_peak_rss_bytes"
+
+
+def audit_scale_arm(arm, scratch, weights, cases, precision, manifest, baseline, repeat, spec, tokenizer):
+    directories = [arm / c["case_id"] for c in cases]
+    rows, finalized = load_rows(arm, directories)
+    sources = [scratch / d.name for d in directories]
+    cells, scores = audit_arm(directories, rows, sources, weights, cases, precision, "rome",
+                              manifest, baseline, repeat, spec, tokenizer)
+    for i, (cell, row) in enumerate(zip(cells, rows, strict=True)):
+        row = row or {}
+        # run_cell writes its numerical evidence before the outer runner saves both costs.
+        expect_costs = i < finalized or WALL_SECONDS in row or PEAK_RSS in row
+        for field in (WALL_SECONDS, PEAK_RSS):
+            value = row.get(field)
+            if expect_costs:
+                require(type(value) in (int, float) and value > 0 and math.isfinite(value),
+                        f"{cell['case']} {field}")
+            cell[field] = value
+    return cells, scores
+
+
 def audit(run, workspace):
+    from tokenizers import Tokenizer
     panel = ROOT / "experiments/novel_information_panel.json"
     cases = read(panel)["cases"]
     reference, covariance = calibration_inputs(workspace, run)
@@ -105,62 +128,39 @@ def audit(run, workspace):
         baseline = read_assay(arm/"baseline.json", spec, tokenizer)
         repeat = compare(baseline, read_assay(arm/"no-edit.json", spec, tokenizer))
         result["no_edit"][precision] = repeat
-        cells = []
-        for i, (case, row) in enumerate(zip(cases, read(arm/"summary.json"), strict=True)):
-            case_id = case["case_id"]
-            directory = arm / case_id
-            require(read(directory/"row.json") == row and row["A"] == case_id
-                    and row["B"] == cases[(i+1)%3]["case_id"] and row["algorithm"] == "rome"
-                    and row["precision"] == precision, str(directory))
-            if "error" in row or row.get("complete") is not True or not row["exact"]:
-                result["incomplete"].append({"precision": precision, "case": case_id,
-                                             "detail": row["error"] if "error" in row else "Incomplete exact chain",
-                                             "row_sha256": sha(directory/"row.json")})
-                continue
-            cell = audit_cell(row, directory, workspace/name/case_id, weights, cases, case_id,
-                              precision, "rome", manifest, baseline, spec, tokenizer)
-            for field in ("wall_seconds_including_evaluation_hashes_and_io", "process_peak_rss_bytes"):
-                value = row[field]
-                require(value > 0 and math.isfinite(value), str(directory) + " " + field)
-                cell[field] = value
-            cells.append(cell)
+        cells, scores = audit_scale_arm(arm, workspace/name, weights, cases, precision, manifest,
+                                        baseline, repeat, spec, tokenizer)
+        result["receipts_checked"] += sum(c["receipts_checked"] for c in cells)
         result["cells"].extend(cells)
-        result["receipts_checked"] += len(cells)
-        if len(cells) == 3:
-            result["arms"].append(summarize_arm(cells, precision, "rome", repeat))
+        result["arms"].append(scores)
+    result["incomplete"] = incomplete_notes(result["cells"])
     return result
 
 
 def markdown(data):
     lines = ["# GPT-2 XL live ROME comparison", "",
              "The two precision arms use the same layer-17 ROME setup, calibration matrix and three cyclic case pairs. Each edit receives 18 greedy probes on Apple M4.",
-             "", "| Precision | Initial absence | A rewrite | Paraphrase | Sibling leaks | Retained known controls | Failed gates |",
-             "|---|---:|---:|---:|---:|---:|---|"]
+             "", "| Precision | A measured | Initial absence | A rewrite | Paraphrase | Sibling leaks | Retained known controls | Failed gates |",
+             "|---|---:|---:|---:|---:|---:|---:|---|"]
     for arm in data["arms"]:
         failed = ", ".join(key for key, passed in arm["gates"].items() if not passed)
-        lines.append("| {precision} | {absent_before}/3 | {target}/3 | {paraphrase}/3 | "
+        lines.append("| {precision} | {quality_measured}/{planned} | {absent_before}/3 | {target}/3 | {paraphrase}/3 | "
                      "{leaks}/6 | {controls_retained}/{baseline_correct} | ".format(**arm)
                      + (failed or "all passed") + " |")
-    lines.extend(["", "| Comparison | Full state SHA matches | First-logit SHA matches | All 18 generations match |",
-                  "|---|---:|---:|---:|"])
     cells = data["cells"]
-    for method in ("checkpoint", "subtract", "exact", "next_B"):
-        values = [sum(c["comparisons"][method][key] for c in cells) for key in ("state", "logits", "generations")]
-        lines.append(f"| {method} | " + " | ".join(f"{v}/{len(cells)}" for v in values) + " |")
-    lines.extend(["", "| Precision | Median whole cell (s) | Max process RSS (GiB) | Median record (MiB) |",
-                  "|---|---:|---:|---:|"])
+    lines.extend(comparison_table(cells))
+    lines.extend(["", "| Precision | Timed completed cells / planned | Median whole cell (s) | Max process RSS (GiB) | Median record (MiB) |",
+                  "|---|---:|---:|---:|---:|"])
     for arm in data["arms"]:
-        subset = [c for c in cells if c["precision"] == arm["precision"]]
-        elapsed = statistics.median(c["wall_seconds_including_evaluation_hashes_and_io"] for c in subset)
-        peak = max(c["process_peak_rss_bytes"] for c in subset) / 2**30
-        record = statistics.median(c["record_bytes"] for c in subset) / 2**20
-        lines.append(f'| {arm["precision"]} | {elapsed:.1f} | {peak:.2f} | {record:.3f} |')
+        subset = [c for c in cells if c["precision"] == arm["precision"] and c["finished"]]
+        timed = [c for c in subset if c[WALL_SECONDS] is not None]
+        elapsed = f"{statistics.median(c[WALL_SECONDS] for c in timed):.1f}" if timed else "unmeasured"
+        peak = f"{max(c[PEAK_RSS] for c in timed) / 2**30:.2f}" if timed else "unmeasured"
+        record = f"{statistics.median(c['record_bytes'] for c in subset) / 2**20:.3f}" if subset else "unmeasured"
+        lines.append(f'| {arm["precision"]} | {len(timed)}/{arm["planned"]} | {elapsed} | {peak} | {record} |')
     lines.extend(["", f"The audit rederived {data['receipts_checked']} writes and their subtraction predictors from the pinned safetensors weights and the serialized factors. Every audited correction reproduced the original stored bits. Full-model and first-logit comparisons use recorded live-run digests. Whole-cell time includes editing, inference, state hashing and file I/O. Peak RSS is the cumulative per-process high water mark. The control denominator counts initially correct answers across three edits.", "",
                   "The [frozen scale plan](../../experiments/live_scale_plan.md) defines the six planned cells."])
-    if data["incomplete"]:
-        lines.append("")
-        for row in data["incomplete"]:
-            lines.append(f'Incomplete cell: {row["precision"]} {row["case"]}. See its saved row.json.')
+    lines.extend(data["incomplete"])
     return "\n".join(lines) + "\n"
 
 

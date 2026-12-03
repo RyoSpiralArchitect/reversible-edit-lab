@@ -19,6 +19,21 @@
         "controls_total": 12,
         "identical_controls": 7
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": false,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 4,
+        "controls_retained": 4,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 5
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -35,6 +50,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -42,8 +67,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 2,
       "row_sha256": "aa4a32bcb27296c3327d2ebd0319e44b5e092704fef4c38079fd86b5130a382e",
+      "receipts_checked": 1,
       "record_bytes": 289855
     },
     {
@@ -65,6 +93,21 @@
         "controls_total": 12,
         "identical_controls": 5
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": true,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 4,
+        "controls_retained": 4,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 8
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -81,6 +124,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -88,8 +141,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 2,
       "row_sha256": "df7dee090ea7e4f8fd2b14670273ee841a106d7f4866ef2f260b0ec2b6bd345c",
+      "receipts_checked": 1,
       "record_bytes": 302571
     },
     {
@@ -111,6 +167,21 @@
         "controls_total": 12,
         "identical_controls": 8
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 4,
+        "controls_retained": 4,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 7
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -127,6 +198,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -134,8 +215,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 2,
       "row_sha256": "3ae61fed9fbbd5879ffb8a7a6ca747b45e5d86cd5e3ecc23dc5e0652d9fbec77",
+      "receipts_checked": 1,
       "record_bytes": 291215
     },
     {
@@ -157,6 +241,21 @@
         "controls_total": 12,
         "identical_controls": 8
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": false,
+        "paraphrase": true,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 4,
+        "controls_retained": 4,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 7
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -173,6 +272,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -180,8 +289,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 6,
       "row_sha256": "1e5532604e491ca7057de3be7c8edbaf3bbe2a3a6937452d2c9df02d85f68b7b",
+      "receipts_checked": 3,
       "record_bytes": 555366
     },
     {
@@ -203,6 +315,24 @@
         "controls_total": 12,
         "identical_controls": 7
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": true,
+        "leaks": 2,
+        "leak_probes": [
+          "novel-1/rewrite",
+          "novel-2/rewrite"
+        ],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 4,
+        "controls_retained": 4,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 6
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -219,6 +349,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -226,8 +366,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 6,
       "row_sha256": "502f53a2ddf63629464c47d85b57a9bd25b6839eb39bd18060977ea4473f74a9",
+      "receipts_checked": 3,
       "record_bytes": 579576
     },
     {
@@ -252,6 +395,21 @@
         "controls_total": 12,
         "identical_controls": 6
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": false,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 4,
+        "controls_retained": 4,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 8
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -268,6 +426,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -275,8 +443,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 6,
       "row_sha256": "6e951c5268901dbbe69664206886296a8a2e9666f8a7c79c857fb9c87a768854",
+      "receipts_checked": 3,
       "record_bytes": 582060
     },
     {
@@ -298,6 +469,21 @@
         "controls_total": 12,
         "identical_controls": 5
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": false,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 3,
+        "controls_retained": 3,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 6
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -314,6 +500,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -321,8 +517,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 2,
       "row_sha256": "0866a60e806200f34fe7834056f7274962d9cac20cdab823260e4355c462775a",
+      "receipts_checked": 1,
       "record_bytes": 201147
     },
     {
@@ -344,6 +543,21 @@
         "controls_total": 12,
         "identical_controls": 6
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": true,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 3,
+        "controls_retained": 3,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 5
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -360,6 +574,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -367,8 +591,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 2,
       "row_sha256": "a5cb5bc04e02216bf082ea263e5f50fc377078932cf3b917a819954ca67578fa",
+      "receipts_checked": 1,
       "record_bytes": 212381
     },
     {
@@ -390,6 +617,21 @@
         "controls_total": 12,
         "identical_controls": 5
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 3,
+        "controls_retained": 3,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 5
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -406,6 +648,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -413,8 +665,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 2,
       "row_sha256": "475f280202c3729e9f9c165ce98a05cb04b823c5bde298790be9d86980c8cf99",
+      "receipts_checked": 1,
       "record_bytes": 202076
     },
     {
@@ -436,6 +691,21 @@
         "controls_total": 12,
         "identical_controls": 5
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": false,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 3,
+        "controls_retained": 3,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 8
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -452,6 +722,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -459,8 +739,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 6,
       "row_sha256": "90e0ab8c71ab9a0b1a8479043045d5cd118e5d237d19a2c81ca12e83bf954bfd",
+      "receipts_checked": 3,
       "record_bytes": 378580
     },
     {
@@ -482,6 +765,24 @@
         "controls_total": 12,
         "identical_controls": 8
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": true,
+        "leaks": 2,
+        "leak_probes": [
+          "novel-1/rewrite",
+          "novel-2/rewrite"
+        ],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 3,
+        "controls_retained": 3,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 6
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -498,6 +799,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -505,8 +816,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 6,
       "row_sha256": "7dc782e5881ecc6e4794466932ef8c8002d450bc8f75c2045e14e4ff7bdd68d0",
+      "receipts_checked": 3,
       "record_bytes": 387452
     },
     {
@@ -531,6 +845,21 @@
         "controls_total": 12,
         "identical_controls": 6
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": true,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 3,
+        "controls_retained": 3,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 5
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -547,6 +876,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -554,8 +893,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 6,
       "row_sha256": "ef1d9fb7d0fe6903cd8bd33e5eb90065e15f5680fc364663d58c3ac686ec3b52",
+      "receipts_checked": 3,
       "record_bytes": 389904
     }
   ],
@@ -569,7 +911,10 @@
       "leaks": 0,
       "controls_retained": 12,
       "baseline_correct": 12,
+      "planned": 3,
+      "quality_measured": 3,
       "gates": {
+        "complete": true,
         "no_edit": true,
         "changed": true,
         "exact_and_next": true,
@@ -590,7 +935,10 @@
       "leaks": 2,
       "controls_retained": 12,
       "baseline_correct": 12,
+      "planned": 3,
+      "quality_measured": 3,
       "gates": {
+        "complete": true,
         "no_edit": true,
         "changed": true,
         "exact_and_next": true,
@@ -611,7 +959,10 @@
       "leaks": 0,
       "controls_retained": 9,
       "baseline_correct": 9,
+      "planned": 3,
+      "quality_measured": 3,
       "gates": {
+        "complete": true,
         "no_edit": true,
         "changed": true,
         "exact_and_next": true,
@@ -632,7 +983,10 @@
       "leaks": 2,
       "controls_retained": 9,
       "baseline_correct": 9,
+      "planned": 3,
+      "quality_measured": 3,
       "gates": {
+        "complete": true,
         "no_edit": true,
         "changed": true,
         "exact_and_next": true,
