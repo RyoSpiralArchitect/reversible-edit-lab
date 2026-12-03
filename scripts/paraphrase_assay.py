@@ -20,7 +20,7 @@ FORMS = {
 CORE = ("canonical", "noun", "frame", "joint")
 
 
-def _probes(tok, cases, forms):
+def _probes(tok, cases, forms, *, templates=FORMS):
     rows = []
     for case in cases:
         subject = case["subject"]
@@ -29,7 +29,7 @@ def _probes(tok, cases, forms):
         if not target_ids:
             raise ValueError("Empty target token sequence")
         for form in forms:
-            prompt = FORMS[form].format(subject)
+            prompt = templates[form].format(subject)
             end = prompt.index(subject) + len(subject)
             encoded = tok(prompt, add_special_tokens=False, return_offsets_mapping=True)
             subject_index, = [i for i, (a, b) in enumerate(encoded["offset_mapping"]) if a < end <= b]

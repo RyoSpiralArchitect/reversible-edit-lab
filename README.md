@@ -265,3 +265,12 @@ FP32/BF16 ROME and MEMIT runs and two-process interruption tests.
 [結果と解釈](results/20261203_xl_paraphrases/INTERPRETATION.md) ·
 [全条件の数値と実際の出力](results/20261203_xl_paraphrases/RESULTS.md) ·
 [再現手順](docs/XL_PARAPHRASES.md)
+
+## GPT-2 XL の言い換え転移を生んだ編集箇所
+
+ROME のキーを計算する例文と値を学習する例文を独立に変更し、同じ3件で4通りの組み合わせを比較した。
+「元の質問」「未提示の言い換え」への応答に加え、語彙と構文を組み合わせた4問、完全復元とその直後の次編集を測定した。
+
+[結果と解釈](results/20261203_xl_key_value/INTERPRETATION.md) ·
+[全条件のスコアと検算](results/20261203_xl_key_value/RESULTS.md) ·
+[再現手順](docs/XL_KEY_VALUE.md)

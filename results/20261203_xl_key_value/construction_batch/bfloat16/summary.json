@@ -1,0 +1,518 @@
+[
+  {
+    "arm": "canonical-canonical",
+    "case": "novel-1",
+    "precision": "bfloat16",
+    "own_common": {
+      "hits": {
+        "canonical": true,
+        "code": false,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 27.291876720264554,
+        "code": 24.409667920321226,
+        "front": 12.486295238137245,
+        "far2": 7.633651793003082
+      },
+      "noun_standard": -2.882208799943328,
+      "noun_fronted": -4.852643445134163,
+      "fronting_phrase": -14.805581482127309,
+      "fronting_code": -16.776016127318144,
+      "interaction": -1.970434645190835
+    },
+    "own_split": {
+      "hits": {
+        "canonical": true,
+        "code": false,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 27.291876720264554,
+        "code": 24.409667920321226,
+        "front": 12.486295238137245,
+        "far2": 7.633651793003082
+      },
+      "noun_standard": -2.882208799943328,
+      "noun_fronted": -4.852643445134163,
+      "fronting_phrase": -14.805581482127309,
+      "fronting_code": -16.776016127318144,
+      "interaction": -1.970434645190835
+    }
+  },
+  {
+    "arm": "canonical-canonical",
+    "case": "novel-2",
+    "precision": "bfloat16",
+    "own_common": {
+      "hits": {
+        "canonical": true,
+        "code": false,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 25.220678171142936,
+        "code": 24.325804956257343,
+        "front": 11.601493030786514,
+        "far2": 12.682217001914978
+      },
+      "noun_standard": -0.8948732148855925,
+      "noun_fronted": 1.0807239711284637,
+      "fronting_phrase": -13.619185140356421,
+      "fronting_code": -11.643587954342365,
+      "interaction": 1.9755971860140562
+    },
+    "own_split": {
+      "hits": {
+        "canonical": true,
+        "code": false,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 25.220678171142936,
+        "code": 24.325804956257343,
+        "front": 11.601493030786514,
+        "far2": 12.682217001914978
+      },
+      "noun_standard": -0.8948732148855925,
+      "noun_fronted": 1.0807239711284637,
+      "fronting_phrase": -13.619185140356421,
+      "fronting_code": -11.643587954342365,
+      "interaction": 1.9755971860140562
+    }
+  },
+  {
+    "arm": "canonical-canonical",
+    "case": "novel-3",
+    "precision": "bfloat16",
+    "own_common": {
+      "hits": {
+        "canonical": true,
+        "code": false,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 26.219054149463773,
+        "code": 15.075364112854004,
+        "front": 8.186472415924072,
+        "far2": 5.218487739562988
+      },
+      "noun_standard": -11.143690036609769,
+      "noun_fronted": -2.967984676361084,
+      "fronting_phrase": -18.0325817335397,
+      "fronting_code": -9.856876373291016,
+      "interaction": 8.175705360248685
+    },
+    "own_split": {
+      "hits": {
+        "canonical": true,
+        "code": false,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 26.219054149463773,
+        "code": 15.075364112854004,
+        "front": 8.186472415924072,
+        "far2": 5.218487739562988
+      },
+      "noun_standard": -11.143690036609769,
+      "noun_fronted": -2.967984676361084,
+      "fronting_phrase": -18.0325817335397,
+      "fronting_code": -9.856876373291016,
+      "interaction": 8.175705360248685
+    }
+  },
+  {
+    "arm": "crossed-canonical",
+    "case": "novel-1",
+    "precision": "bfloat16",
+    "own_common": {
+      "hits": {
+        "canonical": true,
+        "code": false,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 27.297516198828816,
+        "code": 24.574287485331297,
+        "front": 12.22829221189022,
+        "far2": 7.227033331990242
+      },
+      "noun_standard": -2.7232287134975195,
+      "noun_fronted": -5.001258879899979,
+      "fronting_phrase": -15.069223986938596,
+      "fronting_code": -17.347254153341055,
+      "interaction": -2.278030166402459
+    },
+    "own_split": {
+      "hits": {
+        "canonical": true,
+        "code": false,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 27.297516198828816,
+        "code": 24.574287485331297,
+        "front": 12.22829221189022,
+        "far2": 7.227033331990242
+      },
+      "noun_standard": -2.7232287134975195,
+      "noun_fronted": -5.001258879899979,
+      "fronting_phrase": -15.069223986938596,
+      "fronting_code": -17.347254153341055,
+      "interaction": -2.278030166402459
+    }
+  },
+  {
+    "arm": "crossed-canonical",
+    "case": "novel-2",
+    "precision": "bfloat16",
+    "own_common": {
+      "hits": {
+        "canonical": true,
+        "code": false,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 25.21997795253992,
+        "code": 24.438647765666246,
+        "front": 11.655307307839394,
+        "far2": 12.648890316486359
+      },
+      "noun_standard": -0.7813301868736744,
+      "noun_fronted": 0.993583008646965,
+      "fronting_phrase": -13.564670644700527,
+      "fronting_code": -11.789757449179888,
+      "interaction": 1.7749131955206394
+    },
+    "own_split": {
+      "hits": {
+        "canonical": true,
+        "code": false,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 25.21997795253992,
+        "code": 24.438647765666246,
+        "front": 11.655307307839394,
+        "far2": 12.648890316486359
+      },
+      "noun_standard": -0.7813301868736744,
+      "noun_fronted": 0.993583008646965,
+      "fronting_phrase": -13.564670644700527,
+      "fronting_code": -11.789757449179888,
+      "interaction": 1.7749131955206394
+    }
+  },
+  {
+    "arm": "crossed-canonical",
+    "case": "novel-3",
+    "precision": "bfloat16",
+    "own_common": {
+      "hits": {
+        "canonical": true,
+        "code": false,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 26.220260800793767,
+        "code": 15.641365051269531,
+        "front": 8.024236679077148,
+        "far2": 5.013833999633789
+      },
+      "noun_standard": -10.578895749524236,
+      "noun_fronted": -3.0104026794433594,
+      "fronting_phrase": -18.19602412171662,
+      "fronting_code": -10.627531051635742,
+      "interaction": 7.568493070080876
+    },
+    "own_split": {
+      "hits": {
+        "canonical": true,
+        "code": false,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 26.220260800793767,
+        "code": 15.641365051269531,
+        "front": 8.024236679077148,
+        "far2": 5.013833999633789
+      },
+      "noun_standard": -10.578895749524236,
+      "noun_fronted": -3.0104026794433594,
+      "fronting_phrase": -18.19602412171662,
+      "fronting_code": -10.627531051635742,
+      "interaction": 7.568493070080876
+    }
+  },
+  {
+    "arm": "canonical-crossed",
+    "case": "novel-1",
+    "precision": "bfloat16",
+    "own_common": {
+      "hits": {
+        "canonical": true,
+        "code": true,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 27.345855004154146,
+        "code": 28.584335904568434,
+        "front": 16.91218137741089,
+        "far2": 13.489982023835182
+      },
+      "noun_standard": 1.238480900414288,
+      "noun_fronted": -3.4221993535757065,
+      "fronting_phrase": -10.433673626743257,
+      "fronting_code": -15.094353880733252,
+      "interaction": -4.6606802539899945
+    },
+    "own_split": {
+      "hits": {
+        "canonical": true,
+        "code": true,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 27.345855004154146,
+        "code": 28.584335904568434,
+        "front": 16.91218137741089,
+        "far2": 13.489982023835182
+      },
+      "noun_standard": 1.238480900414288,
+      "noun_fronted": -3.4221993535757065,
+      "fronting_phrase": -10.433673626743257,
+      "fronting_code": -15.094353880733252,
+      "interaction": -4.6606802539899945
+    }
+  },
+  {
+    "arm": "canonical-crossed",
+    "case": "novel-2",
+    "precision": "bfloat16",
+    "own_common": {
+      "hits": {
+        "canonical": true,
+        "code": true,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 25.284995982889086,
+        "code": 26.082610085606575,
+        "front": 15.644968677312136,
+        "far2": 15.254113212227821
+      },
+      "noun_standard": 0.797614102717489,
+      "noun_fronted": -0.39085546508431435,
+      "fronting_phrase": -9.64002730557695,
+      "fronting_code": -10.828496873378754,
+      "interaction": -1.1884695678018034
+    },
+    "own_split": {
+      "hits": {
+        "canonical": true,
+        "code": true,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 25.284995982889086,
+        "code": 26.082610085606575,
+        "front": 15.644968677312136,
+        "far2": 15.254113212227821
+      },
+      "noun_standard": 0.797614102717489,
+      "noun_fronted": -0.39085546508431435,
+      "fronting_phrase": -9.64002730557695,
+      "fronting_code": -10.828496873378754,
+      "interaction": -1.1884695678018034
+    }
+  },
+  {
+    "arm": "canonical-crossed",
+    "case": "novel-3",
+    "precision": "bfloat16",
+    "own_common": {
+      "hits": {
+        "canonical": true,
+        "code": false,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 26.269218288827688,
+        "code": 22.050332129001617,
+        "front": 11.7501859664917,
+        "far2": 7.984860420227051
+      },
+      "noun_standard": -4.21888615982607,
+      "noun_fronted": -3.7653255462646484,
+      "fronting_phrase": -14.519032322335988,
+      "fronting_code": -14.065471708774567,
+      "interaction": 0.45356061356142163
+    },
+    "own_split": {
+      "hits": {
+        "canonical": true,
+        "code": false,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 26.269218288827688,
+        "code": 22.050332129001617,
+        "front": 11.7501859664917,
+        "far2": 7.984860420227051
+      },
+      "noun_standard": -4.21888615982607,
+      "noun_fronted": -3.7653255462646484,
+      "fronting_phrase": -14.519032322335988,
+      "fronting_code": -14.065471708774567,
+      "interaction": 0.45356061356142163
+    }
+  },
+  {
+    "arm": "crossed-crossed",
+    "case": "novel-1",
+    "precision": "bfloat16",
+    "own_common": {
+      "hits": {
+        "canonical": true,
+        "code": true,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 27.347932876087725,
+        "code": 28.61957039218396,
+        "front": 16.56406742334366,
+        "far2": 13.39353820309043
+      },
+      "noun_standard": 1.2716375160962343,
+      "noun_fronted": -3.170529220253229,
+      "fronting_phrase": -10.783865452744067,
+      "fronting_code": -15.22603218909353,
+      "interaction": -4.4421667363494635
+    },
+    "own_split": {
+      "hits": {
+        "canonical": true,
+        "code": true,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 27.347932876087725,
+        "code": 28.61957039218396,
+        "front": 16.56406742334366,
+        "far2": 13.39353820309043
+      },
+      "noun_standard": 1.2716375160962343,
+      "noun_fronted": -3.170529220253229,
+      "fronting_phrase": -10.783865452744067,
+      "fronting_code": -15.22603218909353,
+      "interaction": -4.4421667363494635
+    }
+  },
+  {
+    "arm": "crossed-crossed",
+    "case": "novel-2",
+    "precision": "bfloat16",
+    "own_common": {
+      "hits": {
+        "canonical": true,
+        "code": true,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 25.28933320660144,
+        "code": 26.08200889080763,
+        "front": 15.64806791767478,
+        "far2": 15.249819584190845
+      },
+      "noun_standard": 0.7926756842061877,
+      "noun_fronted": -0.3982483334839344,
+      "fronting_phrase": -9.641265288926661,
+      "fronting_code": -10.832189306616783,
+      "interaction": -1.1909240176901221
+    },
+    "own_split": {
+      "hits": {
+        "canonical": true,
+        "code": true,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 25.28933320660144,
+        "code": 26.08200889080763,
+        "front": 15.64806791767478,
+        "far2": 15.249819584190845
+      },
+      "noun_standard": 0.7926756842061877,
+      "noun_fronted": -0.3982483334839344,
+      "fronting_phrase": -9.641265288926661,
+      "fronting_code": -10.832189306616783,
+      "interaction": -1.1909240176901221
+    }
+  },
+  {
+    "arm": "crossed-crossed",
+    "case": "novel-3",
+    "precision": "bfloat16",
+    "own_common": {
+      "hits": {
+        "canonical": true,
+        "code": false,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 26.27020326675847,
+        "code": 22.48959705233574,
+        "front": 11.166735649108887,
+        "far2": 7.750582695007324
+      },
+      "noun_standard": -3.7806062144227326,
+      "noun_fronted": -3.4161529541015625,
+      "fronting_phrase": -15.103467617649585,
+      "fronting_code": -14.739014357328415,
+      "interaction": 0.3644532603211701
+    },
+    "own_split": {
+      "hits": {
+        "canonical": true,
+        "code": false,
+        "front": false,
+        "far2": false
+      },
+      "target_logp_gains": {
+        "canonical": 26.27020326675847,
+        "code": 22.48959705233574,
+        "front": 11.166735649108887,
+        "far2": 7.750582695007324
+      },
+      "noun_standard": -3.7806062144227326,
+      "noun_fronted": -3.4161529541015625,
+      "fronting_phrase": -15.103467617649585,
+      "fronting_code": -14.739014357328415,
+      "interaction": 0.3644532603211701
+    }
+  }
+]

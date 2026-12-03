@@ -61,8 +61,8 @@ def score_tokens(row, tok, target):
     return target_ids
 
 
-def check_form(row, tok, case, form):
-    prompt = FORMS[form].format(case["subject"])
+def check_form(row, tok, case, form, templates=FORMS):
+    prompt = templates[form].format(case["subject"])
     ids = score_tokens(row, tok, case["target_new"]["str"])
     require(row["form"] == form and row["id"] == case["case_id"] + "/" + form and
             row["case_id"] == case["case_id"] and row["prompt"] == prompt, row["id"])
@@ -82,7 +82,7 @@ def check_form(row, tok, case, form):
             "sequence log probability")
 
 
-def load_assess(path, tok, cases):
+def load_assess(path, tok, cases, templates=FORMS):
     data = read(path)
     require_sha(data["original"]["state"])
     require_sha(data["original"]["logits"])
@@ -90,12 +90,12 @@ def load_assess(path, tok, cases):
     for (pid, kind, prompt, target), row in zip(panel_spec(cases), data["original"]["probes"], strict=True):
         require((row["id"], row["kind"], row["prompt"]) == (pid, kind, prompt), pid)
         score_tokens(row, tok, target)
-    for (case, form), row in zip(((c, f) for c in cases for f in FORMS), data["forms"]["probes"], strict=True):
-        check_form(row, tok, case, form)
+    for (case, form), row in zip(((c, f) for c in cases for f in templates), data["forms"]["probes"], strict=True):
+        check_form(row, tok, case, form, templates)
     return data
 
 
-def verify_source(directory, workspace, precision, old):
+def verify_source(directory, workspace, precision, old, *, expected_sources=None):
     manifest = read(directory/"run.json")
     ref_dir = workspace/"calibration"
     ref = read(ref_dir/"run.json")
@@ -110,11 +110,12 @@ def verify_source(directory, workspace, precision, old):
         require(sha(workspace/"gpt2-xl"/name) == expected, "model " + name)
     for name, expected in manifest["frozen_covariances"].items():
         require(sha(ref_dir/name) == expected, name)
-    expected_sources = {
-        "experiments/xl_paraphrase_plan.md", "experiments/novel_information_panel.json",
-        "scripts/run_xl_paraphrases.py", "scripts/paraphrase_assay.py", "scripts/paraphrase_editor.py",
-        "scripts/live_precision_chain.py", "scripts/live_precision_editor.py", "scripts/live_precision_assay.py",
-    }
+    if expected_sources is None:
+        expected_sources = {
+            "experiments/xl_paraphrase_plan.md", "experiments/novel_information_panel.json",
+            "scripts/run_xl_paraphrases.py", "scripts/paraphrase_assay.py", "scripts/paraphrase_editor.py",
+            "scripts/live_precision_chain.py", "scripts/live_precision_editor.py", "scripts/live_precision_assay.py",
+        }
     require(set(manifest["sources"]) == expected_sources, "source inventory")
     for name, expected in manifest["sources"].items():
         content = subprocess.check_output(["git", "show", f'{manifest["source_commit"]}:{name}'], cwd=ROOT)
@@ -153,13 +154,16 @@ def record_comparison(cell, row, key, measured, finalized):
 
 
 def verify_inputs(path, tok, case, arm):
-    data = read(path)
+    verify_context(read(path), tok, case, arm, [FORMS[f] for f in ("joint", "far1", "far2")])
+
+
+def verify_context(data, tok, case, arm, held_out):
     forms = ("canonical", "canonical", "canonical") if arm == "canonical" else ("canonical", "noun", "frame")
     subject = case["subject"]
     target_ids = tok.encode(case["target_new"]["str"], add_special_tokens=False).ids
     require(data["arm"] == arm and data["target_ids"] == target_ids and data["subject"] == subject and
             data["maximum_optimizer_steps"] == 20 and data["kl_template"] == "{} is a" and
-            data["held_out_templates"] == sorted(FORMS[f] for f in ("joint","far1","far2")), str(path))
+            data["held_out_templates"] == sorted(held_out), "optimization settings")
     for row, cache, form, prefix in zip(data["training_rows"], data["cached_contexts"], forms,
                                         ("{}", "Today, {}", "In a report, {}"), strict=True):
         relation = FORMS[form]
@@ -223,10 +227,10 @@ def contrast(before, edited):
             "base_forced": before["forced"], "edited_forced": edited["forced"]}
 
 
-def evaluate_cell(base, edited, cid):
+def evaluate_cell(base, edited, cid, templates=FORMS):
     old, new = [{p["id"]:p for p in d["forms"]["probes"]} for d in (base, edited)]
     result, leaks = {}, {}
-    for form in FORMS:
+    for form in templates:
         key = cid + "/" + form
         result[form] = contrast(old[key], new[key])
         def sibling_hits(rows):

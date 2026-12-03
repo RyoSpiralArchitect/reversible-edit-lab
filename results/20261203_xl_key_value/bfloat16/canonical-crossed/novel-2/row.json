@@ -1,0 +1,33 @@
+{
+  "case": "novel-2",
+  "next": "novel-3",
+  "precision": "bfloat16",
+  "arm": "canonical-crossed",
+  "key_arm": "canonical",
+  "value_arm": "crossed",
+  "receipt": {
+    "bytes": 616587,
+    "sha256": "6f3a98c17936601e207f5aeed6b064bbb9501ad0985643e929d16c54d28a2aab",
+    "predicted": "4b471627c7fd1e77da607f4c4fcb66cbbffc17e90e0a3d5613ad7b488f088ec2",
+    "target": "0074ed5a6de7e1391aca5a53d0de23d93400ae7ea748b9593a7fda61fa33198d",
+    "edited": "f66e97f0d7cdd88084de83650e1925247c889335e5212cabbb8553d37d645aea",
+    "mismatches": 237114
+  },
+  "rejections": 2,
+  "undo": {
+    "state": true,
+    "original_logits": true,
+    "forms_logits": true,
+    "original_tokens": true,
+    "forms_tokens": true
+  },
+  "seconds": 43.893681375004235,
+  "next_changed": true,
+  "next_match": {
+    "state": true,
+    "original_logits": true,
+    "forms_logits": true,
+    "original_tokens": true,
+    "forms_tokens": true
+  }
+}
