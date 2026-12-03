@@ -10,7 +10,6 @@ import subprocess
 import sys
 
 import numpy as np
-from tokenizers import Tokenizer
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -29,8 +28,11 @@ def require(condition, label):
 
 @lru_cache(maxsize=None)
 def sha(path):
+    digest = hashlib.sha256()
     with path.open("rb") as stream:
-        return hashlib.file_digest(stream, "sha256").hexdigest()
+        for block in iter(lambda: stream.read(1 << 20), b""):
+            digest.update(block)
+    return digest.hexdigest()
 
 
 def bit_equal(left, right):
@@ -186,45 +188,151 @@ def source_checks(manifest, arm, paths):
 
 
 
-def audit_cell(row, directory, source, base, cases, case_id, precision, algo, manifest, baseline, spec, tokenizer):
-    states = {k: read_assay(directory / (k + ".json"), spec, tokenizer)
+METHODS = (
+    ("checkpoint", "Checkpoint vs baseline"),
+    ("subtract", "Ordinary subtraction vs baseline"),
+    ("exact", "Exact correction vs baseline"),
+    ("next_B_pair", "Following B vs direct B (pair only)"),
+    ("direct_B_anchor", "Direct B vs independent cyclic A"),
+    ("next_B", "Changed B matching direct B and independent cyclic A"),
+)
+METRICS = ("state", "logits", "generations")
+
+
+def checked_next_edit(baseline, direct, following, anchor):
+    """Distinguish equality of a pair from agreement with an actual independent edit."""
+    pair = compare(direct, following) if direct is not None and following is not None else None
+    reference = compare(direct, anchor) if direct is not None and anchor is not None else None
+    changed = None if direct is None else direct["state"] != baseline["state"]
+    validated = None
+    if pair is not None and reference is not None:
+        validated = {k: changed and pair[k] and reference[k] for k in METRICS}
+    return changed, pair, reference, validated
+
+
+def audit_cell(row, directory, source, base, case_id, next_id, next_directory, precision, algo,
+               manifest, baseline, spec, tokenizer):
+    def assay(path):
+        return read_assay(path, spec, tokenizer) if path.exists() else None
+
+    states = {k: assay(directory / (k + ".json"))
               for k in ("A", "checkpoint", "subtract", "exact", "direct-B", "following-B")}
-    q = quality(baseline, states["A"], case_id)
-    require(q == row["quality"] and (baseline["state"] != states["A"]["state"]) == row["changed"],
-            f"{directory} quality/change")
-    comparisons = {k: compare(baseline, states[k]) for k in ("checkpoint", "subtract", "exact")}
-    comparisons["next_B"] = compare(states["direct-B"], states["following-B"])
-    for method, checks in comparisons.items():
-        require(all(checks.values()) == row[method], f"{directory} {method}")
-    expected_names = {f"transformer.h.{j}.mlp.c_proj.weight"
-                      for j in manifest["hparams"][algo]["layers"]}
-    require(set(row["receipts"]) == expected_names, f"{directory} receipt inventory")
-    subtraction = [audit_layer(n, rec, source, precision, base[n])
-                   for n, rec in row["receipts"].items()]
-    require(all(subtraction) == comparisons["subtract"]["state"], f"{directory} subtract state")
-    require(row["negative_checks"] == 2 * len(expected_names), f"{directory} negative controls")
-    cell = {"precision": precision, "algorithm": algo, "case": case_id, "next": row["B"],
-            "quality": q, "comparisons": comparisons, "changed": row["changed"],
-            "negative_checks": row["negative_checks"], "row_sha256": sha(directory/"row.json"),
-            "record_bytes": sum(rec["bytes"] for rec in row["receipts"].values())}
-    return cell
+    anchor = assay(next_directory / "A.json")
+    finished = row.get("complete") is True and "error" not in row
+    q = quality(baseline, states["A"], case_id) if states["A"] is not None else None
+    changed = states["A"]["state"] != baseline["state"] if q is not None else None
+    if finished or "quality" in row or "changed" in row:
+        require(q is not None and q == row["quality"] and changed == row["changed"],
+                f"{directory} quality/change")
+    comparisons = {}
+    for method in ("checkpoint", "subtract", "exact"):
+        current = states[method]
+        checks = compare(baseline, current) if current is not None else None
+        if finished or method in row:
+            require(checks is not None and all(checks.values()) == row[method], f"{directory} {method}")
+        comparisons[method] = checks
+
+    b_changed, pair, reference, validated = checked_next_edit(
+        baseline, states["direct-B"], states["following-B"], anchor)
+    if finished or "next_B" in row:
+        require(states["direct-B"] is not None, f"{directory} missing direct B")
+        if pair is None:
+            require(row.get("exact") is False and row["next_B"] is False,
+                    f"{directory} missing following B after exact undo")
+        else:
+            require(row.get("exact") is True and all(pair.values()) == row["next_B"],
+                    f"{directory} raw next B")
+    comparisons.update(next_B_pair=pair, direct_B_anchor=reference, next_B=validated)
+    b_quality = quality(baseline, states["following-B"], next_id) if pair is not None else None
+    expected = {f"transformer.h.{j}.mlp.c_proj.weight" for j in manifest["hparams"][algo]["layers"]}
+    receipts = row.get("receipts", {})
+    require(receipts.keys() <= expected, f"{directory} unknown layer")
+    if finished:
+        require(receipts.keys() == expected and row["negative_checks"] == 2 * len(expected),
+                f"{directory} receipt inventory / negative controls")
+    subtraction = [audit_layer(n, rec, source, precision, base[n]) for n, rec in receipts.items()]
+    if receipts.keys() == expected and comparisons["subtract"] is not None:
+        require(all(subtraction) == comparisons["subtract"]["state"], f"{directory} subtract state")
+    return {"precision": precision, "algorithm": algo, "case": case_id, "next": next_id,
+            "quality": q, "following_B_quality": b_quality, "direct_B_changed": b_changed,
+            "comparisons": comparisons, "changed": changed, "finished": finished,
+            "error": row.get("error"), "negative_checks": row.get("negative_checks"),
+            "row_sha256": sha(directory/"row.json") if (directory/"row.json").exists() else None,
+            "receipts_checked": len(receipts), "record_bytes": sum(i["bytes"] for i in receipts.values())}
+
+
+def load_rows(arm, directories):
+    """A killed process can leave row files ahead of the arm's final summary."""
+    summary_path = arm / "summary.json"
+    summary = read(summary_path) if summary_path.exists() else []
+    require(len(summary) <= len(directories), f"{arm} unexpected extra rows")
+    rows = []
+    for i, directory in enumerate(directories):
+        path = directory / "row.json"
+        row = read(path) if path.exists() else None
+        if i < len(summary):
+            require(summary[i] == row, f"{path} conflicts with summary")
+        rows.append(row)
+    return rows
+
+
+def audit_arm(directories, raw_rows, sources, base, cases, precision, algo, manifest,
+              baseline, repeat, spec, tokenizer):
+    cells = []
+    for i, (case, directory, row, source) in enumerate(zip(cases, directories, raw_rows, sources, strict=True)):
+        case_id = case["case_id"]
+        j = (i + 1) % len(cases)
+        next_id = cases[j]["case_id"]
+        if row is not None:
+            require([row["precision"], row["algorithm"], row["A"], row["B"]] ==
+                    [precision, algo, case_id, next_id], f"{directory} case identity")
+        cell = audit_cell(row or {"error": "No row was written"}, directory, source, base, case_id,
+                          next_id, directories[j], precision, algo, manifest, baseline, spec, tokenizer)
+        cells.append(cell)
+    return cells, summarize_arm(cells, precision, algo, repeat)
 
 
 def summarize_arm(cells, precision, algo, repeat):
-    sums = {k: sum(c["quality"][k] for c in cells) for k in
+    qualities = [c["quality"] for c in cells if c["quality"] is not None]
+    sums = {k: sum(q[k] for q in qualities) for k in
             ("absent_before", "target", "paraphrase", "leaks", "controls_retained", "baseline_correct")}
-    gates = {"no_edit": all(repeat.values()), "changed": all(c["changed"] for c in cells),
-             "exact_and_next": all(all(c["comparisons"][k].values()) for c in cells
-                                   for k in ("checkpoint", "exact", "next_B")),
+    measurements = [c[k] for c in cells for k in ("quality", "following_B_quality")]
+    gates = {"complete": len(cells) == 3 and all(c["finished"] for c in cells),
+             "no_edit": all(repeat.values()), "changed": all(c["changed"] is True for c in cells),
+             "exact_and_next": all(c["comparisons"][k] is not None and all(c["comparisons"][k].values())
+                                   for c in cells for k in ("checkpoint", "exact", "next_B")),
              "absent": sums["absent_before"] == 3, "rewrite": sums["target"] >= 2,
-             "paraphrase": sums["paraphrase"] >= 1, "no_leaks": sums["leaks"] == 0,
-             "retention": all(c["quality"]["controls_retained"] == c["quality"]["baseline_correct"] > 0
-                              for c in cells)}
-    return {"precision": precision, "algorithm": algo, **sums,
-                           "gates": gates, "eligible": all(gates.values())}
+             "paraphrase": sums["paraphrase"] >= 1, "no_leaks": len(qualities) == 3 and sums["leaks"] == 0,
+             "retention": all(q is not None and q["controls_retained"] == q["baseline_correct"] > 0
+                              for q in measurements)}
+    return {"precision": precision, "algorithm": algo, **sums, "planned": len(cells),
+            "quality_measured": len(qualities), "gates": gates, "eligible": all(gates.values())}
+
+
+def comparison_table(cells):
+    lines = ["", "Each entry gives matches / mismatches / unmeasured out of "
+             f"{len(cells)} planned cells. The validated B comparison also requires a changed state "
+             "and agreement with the separately optimized A for that same request.", "",
+             "| Comparison | Full model state | First logits | All 18 generations |", "|---|---:|---:|---:|"]
+    for method, label in METHODS:
+        measured = [c["comparisons"][method] for c in cells if c["comparisons"][method] is not None]
+        counts = []
+        for key in METRICS:
+            matches = sum(v[key] for v in measured)
+            counts.append(f"{matches} / {len(measured)-matches} / {len(cells)-len(measured)}")
+        lines.append("| " + label + " | " + " | ".join(counts) + " |")
+    return lines
+
+
+def incomplete_notes(cells):
+    return [f'- {c["precision"]} {c["algorithm"]} {c["case"]}: '
+            + (c["error"].strip().splitlines()[-1] if c["error"] else "Exact undo or next B failed or was unmeasured.")
+            for c in cells if not c["finished"] or c["comparisons"]["next_B"] is None
+            or not all(c["comparisons"]["next_B"].values())]
 
 
 def audit(run):
+    from tokenizers import Tokenizer
     paths = {"panel_sha256": ROOT / "experiments/novel_information_panel.json",
              "plan_sha256": ROOT / "experiments/live_precision_plan.md",
              "reference_manifest_sha256": ROOT / "results/20261110_factual_chain/run.json"}
@@ -243,41 +351,31 @@ def audit(run):
         baseline = read_assay(arm / "baseline.json", spec, tokenizer)
         repeat = compare(baseline, read_assay(arm / "no-edit.json", spec, tokenizer))
         result["no_edit"][precision] = repeat
-        summary = read(arm / "summary.json")
-        require(len(summary) == 6, f"{arm} incomplete")
-        for alg_index, algo in enumerate(("rome", "memit")):
-            cells = []
-            for i, case in enumerate(cases):
-                case_id = case["case_id"]
-                directory = arm / (algo + "-" + case_id)
-                row = read(directory / "row.json")
-                require(row == summary[3 * alg_index + i] and row["complete"] and
-                        [row["precision"], row["algorithm"], row["A"], row["B"]] ==
-                        [precision, algo, case_id, cases[(i+1)%3]["case_id"]], str(directory))
-                cell = audit_cell(row, directory, arm/"work"/directory.name, base, cases, case_id,
-                                  precision, algo, manifest, baseline, spec, tokenizer)
-                result["receipts_checked"] += len(row["receipts"])
-                cells.append(cell)
+        dirs = [arm / (algo + "-" + c["case_id"]) for algo in ("rome", "memit") for c in cases]
+        rows = load_rows(arm, dirs)
+        for offset, algo in enumerate(("rome", "memit")):
+            indices = slice(offset * len(cases), (offset + 1) * len(cases))
+            directories = dirs[indices]
+            sources = [arm / "work" / d.name for d in directories]
+            cells, scores = audit_arm(directories, rows[indices], sources, base, cases, precision,
+                                      algo, manifest, baseline, repeat, spec, tokenizer)
             result["cells"].extend(cells)
-            result["arms"].append(summarize_arm(cells, precision, algo, repeat))
+            result["arms"].append(scores)
+            result["receipts_checked"] += sum(c["receipts_checked"] for c in cells)
     return result
 
 
 def report(a):
     lines = ["# Live GPT-2 factual editing on Apple M4 GPU", "",
              "Each method/precision arm uses the same three assigned phrases, with 12 unrelated controls and two sibling rewrites per edit. Greedy phrase retrieval requires both a token prefix and a complete word boundary.", "",
-             "| Precision | Editor | A absent before | A retrieved | Paraphrase | Sibling leaks | Retained baseline-correct controls | Failed gates |",
-             "|---|---|---:|---:|---:|---:|---:|---|"]
+             "| Precision | Editor | A measured | A absent before | A retrieved | Paraphrase | Sibling leaks | Retained baseline-correct controls | Failed gates |",
+             "|---|---|---:|---:|---:|---:|---:|---:|---|"]
     for arm in a["arms"]:
         failed = ", ".join(k for k, ok in arm["gates"].items() if not ok)
-        lines.append("| {precision} | {algorithm} | {absent_before}/3 | {target}/3 | {paraphrase}/3 | "
+        lines.append("| {precision} | {algorithm} | {quality_measured}/{planned} | {absent_before}/3 | {target}/3 | {paraphrase}/3 | "
                      "{leaks}/6 | {controls_retained}/{baseline_correct} | ".format(**arm) + (failed or "all passed") + " |")
-    lines.extend(["", "| Comparison | Full state SHA matches | First-logit SHA matches | All 18 generations match |",
-                  "|---|---:|---:|---:|"])
-    for key, label in (("checkpoint", "Checkpoint vs baseline"), ("subtract", "Ordinary subtraction vs baseline"),
-                       ("exact", "Exact correction vs baseline"), ("next_B", "B after exact undo vs direct B")):
-        counts = [sum(c["comparisons"][key][k] for c in a["cells"]) for k in ("state", "logits", "generations")]
-        lines.append("| " + label + " | " + " | ".join(f"{count}/12" for count in counts) + " |")
+    lines.extend(comparison_table(a["cells"]))
+    lines.extend(incomplete_notes(a["cells"]))
     lines.extend(["", f"The offline audit decoded every saved generated token sequence with the pinned tokenizer and replayed {a['receipts_checked']} layer records against the corresponding original safetensors weights. The audit recomputed both the stored write and subtract predictor from the serialized factors. Full-model and first-logit comparisons use the digests saved by the live forward pass. The frozen [plan](../../experiments/live_precision_plan.md) defines the thresholds. Each precision has three cases per editor. The repeated control questions measure retention within this panel.", ""])
     return "\n".join(lines)
 

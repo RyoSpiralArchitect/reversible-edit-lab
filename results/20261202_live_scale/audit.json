@@ -24,6 +24,21 @@
         "controls_total": 12,
         "identical_controls": 10
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 9,
+        "controls_retained": 9,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 11
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -40,6 +55,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -47,8 +72,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 2,
       "row_sha256": "9a9c40030bf8ebc3a4bb7c15d811d9ed76a428f9358f802146cd0e74d7f566b9",
+      "receipts_checked": 1,
       "record_bytes": 1005482,
       "wall_seconds_including_evaluation_hashes_and_io": 84.80278850000468,
       "process_peak_rss_bytes": 1714077696
@@ -72,6 +100,21 @@
         "controls_total": 12,
         "identical_controls": 11
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 9,
+        "controls_retained": 9,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 10
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -88,6 +131,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -95,8 +148,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 2,
       "row_sha256": "5f05882d725f312f828ed74568c5ef1ea7c5ef7b85e0c25a9da346d00bd0f703",
+      "receipts_checked": 1,
       "record_bytes": 914980,
       "wall_seconds_including_evaluation_hashes_and_io": 85.31507920799777,
       "process_peak_rss_bytes": 1732591616
@@ -120,6 +176,21 @@
         "controls_total": 12,
         "identical_controls": 10
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 9,
+        "controls_retained": 9,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 10
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -136,6 +207,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -143,8 +224,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 2,
       "row_sha256": "ab69dd8d6d046e3c2b6a691a5094cdaeeade9a7d496c5d068125010a6511dd4a",
+      "receipts_checked": 1,
       "record_bytes": 1044094,
       "wall_seconds_including_evaluation_hashes_and_io": 86.17957700000261,
       "process_peak_rss_bytes": 1735098368
@@ -168,6 +252,21 @@
         "controls_total": 12,
         "identical_controls": 11
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 9,
+        "controls_retained": 9,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 12
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -184,6 +283,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -191,8 +300,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 2,
       "row_sha256": "36db3cdf7d2299fda18fcd6e0a2f30e2379e024c06bc01b9df6df1bbb06ef9f1",
+      "receipts_checked": 1,
       "record_bytes": 666513,
       "wall_seconds_including_evaluation_hashes_and_io": 58.92673274999834,
       "process_peak_rss_bytes": 6690684928
@@ -216,6 +328,21 @@
         "controls_total": 12,
         "identical_controls": 12
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 9,
+        "controls_retained": 9,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 10
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -232,6 +359,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -239,8 +376,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 2,
       "row_sha256": "fa1c7a3dce8b95880a33905dad52a15fd0de0bb319ce81facb726f03241992fa",
+      "receipts_checked": 1,
       "record_bytes": 607267,
       "wall_seconds_including_evaluation_hashes_and_io": 56.052048666999326,
       "process_peak_rss_bytes": 6690684928
@@ -264,6 +404,21 @@
         "controls_total": 12,
         "identical_controls": 10
       },
+      "following_B_quality": {
+        "absent_before": true,
+        "target": true,
+        "paraphrase": false,
+        "leaks": 0,
+        "leak_probes": [],
+        "baseline_leak_probes": [],
+        "sibling_probes": 2,
+        "baseline_correct": 9,
+        "controls_retained": 9,
+        "lost_control_probes": [],
+        "controls_total": 12,
+        "identical_controls": 11
+      },
+      "direct_B_changed": true,
       "comparisons": {
         "checkpoint": {
           "state": true,
@@ -280,6 +435,16 @@
           "logits": true,
           "generations": true
         },
+        "next_B_pair": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
+        "direct_B_anchor": {
+          "state": true,
+          "logits": true,
+          "generations": true
+        },
         "next_B": {
           "state": true,
           "logits": true,
@@ -287,8 +452,11 @@
         }
       },
       "changed": true,
+      "finished": true,
+      "error": null,
       "negative_checks": 2,
       "row_sha256": "a4d5ffef9df463b176e1a8757032854f6a002ee99511b57a7a9b172616fd6fd5",
+      "receipts_checked": 1,
       "record_bytes": 691549,
       "wall_seconds_including_evaluation_hashes_and_io": 68.39599337500113,
       "process_peak_rss_bytes": 6690684928
@@ -304,7 +472,10 @@
       "leaks": 0,
       "controls_retained": 27,
       "baseline_correct": 27,
+      "planned": 3,
+      "quality_measured": 3,
       "gates": {
+        "complete": true,
         "no_edit": true,
         "changed": true,
         "exact_and_next": true,
@@ -325,7 +496,10 @@
       "leaks": 0,
       "controls_retained": 27,
       "baseline_correct": 27,
+      "planned": 3,
+      "quality_measured": 3,
       "gates": {
+        "complete": true,
         "no_edit": true,
         "changed": true,
         "exact_and_next": true,

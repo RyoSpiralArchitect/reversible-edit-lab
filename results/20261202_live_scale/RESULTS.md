@@ -2,17 +2,21 @@
 
 The two precision arms use the same layer-17 ROME setup, calibration matrix and three cyclic case pairs. Each edit receives 18 greedy probes on Apple M4.
 
-| Precision | Initial absence | A rewrite | Paraphrase | Sibling leaks | Retained known controls | Failed gates |
-|---|---:|---:|---:|---:|---:|---|
-| float32 | 3/3 | 3/3 | 0/3 | 0/6 | 27/27 | paraphrase |
-| bfloat16 | 3/3 | 3/3 | 0/3 | 0/6 | 27/27 | paraphrase |
+| Precision | A measured | Initial absence | A rewrite | Paraphrase | Sibling leaks | Retained known controls | Failed gates |
+|---|---:|---:|---:|---:|---:|---:|---|
+| float32 | 3/3 | 3/3 | 3/3 | 0/3 | 0/6 | 27/27 | paraphrase |
+| bfloat16 | 3/3 | 3/3 | 3/3 | 0/3 | 0/6 | 27/27 | paraphrase |
 
-| Comparison | Full state SHA matches | First-logit SHA matches | All 18 generations match |
+Each entry gives matches / mismatches / unmeasured out of 6 planned cells. The validated B comparison also requires a changed state and agreement with the separately optimized A for that same request.
+
+| Comparison | Full model state | First logits | All 18 generations |
 |---|---:|---:|---:|
-| checkpoint | 6/6 | 6/6 | 6/6 |
-| subtract | 0/6 | 0/6 | 6/6 |
-| exact | 6/6 | 6/6 | 6/6 |
-| next_B | 6/6 | 6/6 | 6/6 |
+| Checkpoint vs baseline | 6 / 0 / 0 | 6 / 0 / 0 | 6 / 0 / 0 |
+| Ordinary subtraction vs baseline | 0 / 6 / 0 | 0 / 6 / 0 | 6 / 0 / 0 |
+| Exact correction vs baseline | 6 / 0 / 0 | 6 / 0 / 0 | 6 / 0 / 0 |
+| Following B vs direct B (pair only) | 6 / 0 / 0 | 6 / 0 / 0 | 6 / 0 / 0 |
+| Direct B vs independent cyclic A | 6 / 0 / 0 | 6 / 0 / 0 | 6 / 0 / 0 |
+| Changed B matching direct B and independent cyclic A | 6 / 0 / 0 | 6 / 0 / 0 | 6 / 0 / 0 |
 
 | Precision | Median whole cell (s) | Max process RSS (GiB) | Median record (MiB) |
 |---|---:|---:|---:|
