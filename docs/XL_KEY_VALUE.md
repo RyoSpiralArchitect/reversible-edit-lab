@@ -14,7 +14,7 @@ workspace=work/wording-xl-inputs
 published=results/20261203_xl_key_value
 ```
 
-## Audit the published records
+## Audit the published primary records
 
 ```sh
 .venv/bin/python -I -B scripts/report_xl_key_value.py \
@@ -24,6 +24,17 @@ cmp work/key-value-xl-published-audit/RESULTS.md "$published/RESULTS.md"
 ```
 
 The offline audit reconstructs each edited layer from the pinned original and serialized factors, applies the saved correction, and checks the restored bits. The recorded live forward passes supply the full-model and first-logit hashes and greedy token IDs. A tokenizer independently decodes those IDs. Missing observations stay in the planned denominator. An unfinished arm can supply provisional measurements. Only finalized rows with verified restoration and an independent, state-changing next-edit reference count as completed chains.
+
+## Audit the published common-batch supplement
+
+Run the primary audit above and the following command to check both parts of the published study. The supplemental audit needs the pinned tokenizer, the tracked primary and common-batch records, and the recorded source commits. It reads the public receipts and uses CPU only.
+
+```sh
+.venv/bin/python -I -B scripts/audit_xl_construction.py \
+  --run "$published" --workspace "$workspace"
+```
+
+The JSON on stdout reports the four own-target hit counts for each arm and the differences between batch shapes. It checks case and prompt order, both manifests, each edited and restored state against its primary record, each saved receipt, and the baseline repeat. The supplement saved the repeat's first-logit hash and its equality flag. Raw second-pass probes are available only for the primary no-edit repeat. The audit re-scores the greedy IDs, compares the recorded teacher-forced ranks and log probabilities token by token, and recomputes the four contrasts and their interaction. The published denominator is 12 baseline and 144 edited prompt comparisons per precision.
 
 ## Run fresh edits
 

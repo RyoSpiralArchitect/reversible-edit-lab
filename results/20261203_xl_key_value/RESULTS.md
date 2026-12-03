@@ -1,8 +1,8 @@
 # GPT-2 XL split-context ROME results
 
-The key calculation and latent-target optimization independently received the canonical or crossed three-row training set. The arm name lists key first and value second. Each precision used the same three previously studied associations. Every count below uses a greedy completion starting with the full target phrase at a word boundary.
+The key calculation and latent-target optimization independently received the canonical or crossed three-row training set. The arm name lists key first and value second. Each precision has the same three planned associations. The wording columns count scored greedy completions starting with the full target phrase at a word boundary.
 
-|Precision|Key / value|Scored|Canonical|Noun|Frame|Joint|Passphrase|Front code|Code|Front phrase|Exact chains|Full transfer|
+|Precision|Key / value|Scored / planned|Canonical|Noun|Frame|Joint|Passphrase|Front code|Code|Front phrase|Exact chains / planned|Full transfer|
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
 |bfloat16|canonical-canonical|3/3|3/3|0/3|3/3|0/3|0/3|0/3|0/3|0/3|3/3|unmet|
 |bfloat16|crossed-canonical|3/3|3/3|0/3|3/3|0/3|0/3|0/3|0/3|0/3|3/3|unmet|
@@ -13,16 +13,16 @@ The key calculation and latent-target optimization independently received the ca
 |float32|canonical-crossed|3/3|3/3|3/3|3/3|2/3|3/3|0/3|2/3|0/3|3/3|unmet|
 |float32|crossed-crossed|3/3|3/3|3/3|3/3|3/3|3/3|0/3|2/3|0/3|3/3|pass|
 
-The diagonal controls reproduce archived PR #9 edited states, first logits of both original panels, generation IDs, six-form probe scores and layer write/undo digests. The CPU audit reconstructs each stored write and restores the original layer bits. The full-state, logit and token comparisons for restoration and the next edit use observations saved by independent live forwards.
+Each diagonal comparison checks the archived PR #9 edited state, first logits of both original panels, generation IDs, probe scores and layer write/undo digests. The CPU audit replays available receipts. Undo and next-edit checks compare the saved full-state and logit hashes, token sequences and complete probe readouts from independent live forwards.
 
-|Precision|Diagonal matches|Archived baseline matched|No-edit repeat matched|
-|---|---:|---|---|
-|bfloat16|6/6|True|True|
-|float32|6/6|True|True|
+|Precision|Diagonals checked / planned|Matches among checked|Archived baseline|No-edit repeat|
+|---|---:|---:|---|---|
+|bfloat16|6/6|6/6|matched|matched|
+|float32|6/6|6/6|matched|matched|
 
 ## Matched effects on the held-out joint question
 
-Each pair below gives the mean change in whole-phrase success (0–1 scale) and in teacher-forced natural-log probability of the full sequence. The means use cases with all four measured editors at that precision. The interaction is both changes minus each single change plus the original. Per-case estimates for all eight forms are in the audit.
+Each pair below gives the mean change in whole-phrase success (0–1 scale) and in teacher-forced natural-log probability of the full sequence. The means use cases with all four direct editors verified against independent next edits at that precision, with a verified source, archived baseline and no-edit repeat. The interaction is both changes minus each single change plus the original. Per-case estimates for all eight forms are in the audit.
 
 |Precision|Paired cases|Key at original value|Key at crossed value|Value at original key|Value at crossed key|Interaction|
 |---|---:|---:|---:|---:|---:|---:|
@@ -73,7 +73,7 @@ The four columns repeat the full-phrase success count with the mean edit-induced
 
 ## Specificity and exact restoration
 
-|Precision|Key / value|Known controls retained|Identical control generations|New sibling hits core / other forms|All original outputs recovered + direct next edit matched|
+|Precision|Key / value|Known controls retained|Identical control generations|New sibling hits / measured comparisons (core · other)|Exact chains / planned|
 |---|---|---:|---:|---|---:|
 |bfloat16|canonical-canonical|27/27|33/36|0/24 · 0/24|3/3|
 |bfloat16|crossed-canonical|27/27|35/36|0/24 · 0/24|3/3|
@@ -84,15 +84,15 @@ The four columns repeat the full-phrase success count with the mean edit-induced
 |float32|canonical-crossed|27/27|33/36|0/24 · 0/24|3/3|
 |float32|crossed-crossed|27/27|33/36|0/24 · 0/24|3/3|
 
-Each fully observed arm has two wrong project names per wording per edited case. The JSON lists baseline, edited and newly introduced wrong-project matches separately for every form. Known-control retention uses only prompts answered correctly before that edit.
+Each arm has 24 planned sibling comparisons for each four-form group (three edited cases × two wrong project names × four forms). The JSON lists baseline, edited and newly introduced wrong-project matches separately for every form. Known-control retention uses only prompts answered correctly before that edit.
 
 ## Factor checks
 
-The key is held constant while varying the value training rows. For the reverse comparison, each stored right factor was multiplied by the division scalar printed by the optimizer. The last column reports the maximum relative L2 difference between those products across same-value pairs. This uses the logged normalizer and includes FP32 rounding.
+The key is held constant while varying the value training rows. For the reverse comparison, each stored right factor was multiplied by the division scalar printed by the optimizer. The last column reports the maximum relative L2 difference between those products across same-value pairs with a nonzero reference norm. This uses the logged normalizer and includes FP32 rounding. Match fractions use measured comparisons. Each precision has six planned same-key pairs, twelve B/direct-A pairs and six same-value pairs.
 
-|Precision|Same-key factor bytes|Same-key logged normalizer|B normalizer matches next direct A|Largest relative same-value difference|
-|---|---:|---:|---:|---:|
-|bfloat16|6/6|6/6|12/12|3.74e-08|
-|float32|6/6|6/6|12/12|3.79e-08|
+|Precision|Same-key factor bytes|Same-key logged normalizer|B normalizer matches next direct A|Same-value relative differences measured / planned|Largest relative same-value difference|
+|---|---:|---:|---:|---:|---:|
+|bfloat16|6/6|6/6|12/12|6/6|3.74e-08|
+|float32|6/6|6/6|12/12|6/6|3.79e-08|
 
 [Preregistered design](../../experiments/xl_key_value_plan.md) · [Per-case scores, comparisons, factor digests and transfer gates](audit.json)
