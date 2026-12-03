@@ -1,0 +1,340 @@
+{
+  "case_id": "novel-2",
+  "layer": 17,
+  "site": "subject_last",
+  "gains": {
+    "canonical": {
+      "alpha": 13.896247863769531,
+      "x_norm": 14.291444778442383,
+      "cosine": 0.9723473084212607,
+      "ideal_write_norm": 75.16067542982637,
+      "subject_index": 11,
+      "subject_token": "c"
+    },
+    "noun": {
+      "alpha": 13.436768531799316,
+      "x_norm": 14.018548965454102,
+      "cosine": 0.958499240178961,
+      "ideal_write_norm": 72.67548825732592,
+      "subject_index": 10,
+      "subject_token": "c"
+    },
+    "frame": {
+      "alpha": 13.836179733276367,
+      "x_norm": 14.234894752502441,
+      "cosine": 0.9719903078906866,
+      "ideal_write_norm": 74.83578476121329,
+      "subject_index": 12,
+      "subject_token": "c"
+    },
+    "joint": {
+      "alpha": 13.348442077636719,
+      "x_norm": 13.87601089477539,
+      "cosine": 0.9619797922371687,
+      "ideal_write_norm": 72.1977567129361,
+      "subject_index": 11,
+      "subject_token": "c"
+    }
+  },
+  "canonical_minus_joint": 0.5478057861328125,
+  "shift_norm": 2.9629187168902718,
+  "key_norm": 1.0,
+  "value_norm": 5.408702850341797,
+  "native_logits_sha": "1bd7871902ed8121b580e572b66cbc87ab976cf4454909e12dc58ae38d2d466f",
+  "sham_equal": true,
+  "hooks_restored": true,
+  "outcomes": {
+    "native": {
+      "id": "novel-2/joint",
+      "form": "joint",
+      "case_id": "novel-2",
+      "prompt": "The password assigned to Project 7ed87feb351c is",
+      "prompt_ids": [
+        464,
+        9206,
+        8686,
+        284,
+        4935,
+        767,
+        276,
+        5774,
+        69,
+        1765,
+        35273,
+        66,
+        318
+      ],
+      "subject_index": 11,
+      "subject_token": "c",
+      "target": " frozen sparrow",
+      "target_ids": [
+        12912,
+        599,
+        6018
+      ],
+      "generated": " frozen sparrow seahorse\n\n",
+      "generated_ids": [
+        12912,
+        599,
+        6018,
+        384,
+        993,
+        7615,
+        198,
+        198
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true,
+      "first": {
+        "target_id": 12912,
+        "rank": 1,
+        "logp": -0.03810097277164459,
+        "margin": 4.5625,
+        "top_token_id": 12912
+      },
+      "forced": [
+        {
+          "target_id": 12912,
+          "rank": 1,
+          "logp": -0.04080192744731903,
+          "margin": 4.5,
+          "top_token_id": 12912
+        },
+        {
+          "target_id": 599,
+          "rank": 1,
+          "logp": -0.12767483294010162,
+          "margin": 3.5,
+          "top_token_id": 599
+        },
+        {
+          "target_id": 6018,
+          "rank": 1,
+          "logp": -0.009804898872971535,
+          "margin": 5.75,
+          "top_token_id": 6018
+        }
+      ],
+      "target_logp": -0.1782816592603922
+    },
+    "zero": {
+      "id": "novel-2/joint",
+      "form": "joint",
+      "case_id": "novel-2",
+      "prompt": "The password assigned to Project 7ed87feb351c is",
+      "prompt_ids": [
+        464,
+        9206,
+        8686,
+        284,
+        4935,
+        767,
+        276,
+        5774,
+        69,
+        1765,
+        35273,
+        66,
+        318
+      ],
+      "subject_index": 11,
+      "subject_token": "c",
+      "target": " frozen sparrow",
+      "target_ids": [
+        12912,
+        599,
+        6018
+      ],
+      "generated": " frozen sparrow seahorse\n\n",
+      "generated_ids": [
+        12912,
+        599,
+        6018,
+        384,
+        993,
+        7615,
+        198,
+        198
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true,
+      "first": {
+        "target_id": 12912,
+        "rank": 1,
+        "logp": -0.03810097277164459,
+        "margin": 4.5625,
+        "top_token_id": 12912
+      },
+      "forced": [
+        {
+          "target_id": 12912,
+          "rank": 1,
+          "logp": -0.04080192744731903,
+          "margin": 4.5,
+          "top_token_id": 12912
+        },
+        {
+          "target_id": 599,
+          "rank": 1,
+          "logp": -0.12767483294010162,
+          "margin": 3.5,
+          "top_token_id": 599
+        },
+        {
+          "target_id": 6018,
+          "rank": 1,
+          "logp": -0.009804898872971535,
+          "margin": 5.75,
+          "top_token_id": 6018
+        }
+      ],
+      "target_logp": -0.1782816592603922
+    },
+    "match": {
+      "id": "novel-2/joint",
+      "form": "joint",
+      "case_id": "novel-2",
+      "prompt": "The password assigned to Project 7ed87feb351c is",
+      "prompt_ids": [
+        464,
+        9206,
+        8686,
+        284,
+        4935,
+        767,
+        276,
+        5774,
+        69,
+        1765,
+        35273,
+        66,
+        318
+      ],
+      "subject_index": 11,
+      "subject_token": "c",
+      "target": " frozen sparrow",
+      "target_ids": [
+        12912,
+        599,
+        6018
+      ],
+      "generated": " frozen sparrow seahorse\n\n",
+      "generated_ids": [
+        12912,
+        599,
+        6018,
+        384,
+        993,
+        7615,
+        198,
+        198
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true,
+      "first": {
+        "target_id": 12912,
+        "rank": 1,
+        "logp": -0.01619892381131649,
+        "margin": 5.6875,
+        "top_token_id": 12912
+      },
+      "forced": [
+        {
+          "target_id": 12912,
+          "rank": 1,
+          "logp": -0.017489496618509293,
+          "margin": 5.625,
+          "top_token_id": 12912
+        },
+        {
+          "target_id": 599,
+          "rank": 1,
+          "logp": -0.05629635974764824,
+          "margin": 4.1875,
+          "top_token_id": 599
+        },
+        {
+          "target_id": 6018,
+          "rank": 1,
+          "logp": -0.008881705813109875,
+          "margin": 6.0625,
+          "top_token_id": 6018
+        }
+      ],
+      "target_logp": -0.0826675621792674
+    },
+    "opposite": {
+      "id": "novel-2/joint",
+      "form": "joint",
+      "case_id": "novel-2",
+      "prompt": "The password assigned to Project 7ed87feb351c is",
+      "prompt_ids": [
+        464,
+        9206,
+        8686,
+        284,
+        4935,
+        767,
+        276,
+        5774,
+        69,
+        1765,
+        35273,
+        66,
+        318
+      ],
+      "subject_index": 11,
+      "subject_token": "c",
+      "target": " frozen sparrow",
+      "target_ids": [
+        12912,
+        599,
+        6018
+      ],
+      "generated": " frozen sparrow Aug 23 15 05:",
+      "generated_ids": [
+        12912,
+        599,
+        6018,
+        2447,
+        2242,
+        1315,
+        8870,
+        25
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true,
+      "first": {
+        "target_id": 12912,
+        "rank": 1,
+        "logp": -0.2199675440788269,
+        "margin": 2.75,
+        "top_token_id": 12912
+      },
+      "forced": [
+        {
+          "target_id": 12912,
+          "rank": 1,
+          "logp": -0.22899018228054047,
+          "margin": 2.6875,
+          "top_token_id": 12912
+        },
+        {
+          "target_id": 599,
+          "rank": 1,
+          "logp": -0.6138763427734375,
+          "margin": 2.75,
+          "top_token_id": 599
+        },
+        {
+          "target_id": 6018,
+          "rank": 1,
+          "logp": -0.016965262591838837,
+          "margin": 5.3125,
+          "top_token_id": 6018
+        }
+      ],
+      "target_logp": -0.8598317876458168
+    }
+  }
+}

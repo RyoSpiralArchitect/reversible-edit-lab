@@ -1,0 +1,348 @@
+{
+  "case_id": "novel-1",
+  "layer": 17,
+  "site": "subject_last",
+  "gains": {
+    "canonical": {
+      "alpha": 11.37649154663086,
+      "x_norm": 11.846138000488281,
+      "cosine": 0.9603545243398072,
+      "ideal_write_norm": 58.63524892812893,
+      "subject_index": 13,
+      "subject_token": "124"
+    },
+    "noun": {
+      "alpha": 11.188156127929688,
+      "x_norm": 11.916030883789062,
+      "cosine": 0.9389163979103574,
+      "ideal_write_norm": 57.66455474598479,
+      "subject_index": 12,
+      "subject_token": "124"
+    },
+    "frame": {
+      "alpha": 11.482320785522461,
+      "x_norm": 12.022819519042969,
+      "cosine": 0.9550439854590914,
+      "ideal_write_norm": 59.18070037428424,
+      "subject_index": 14,
+      "subject_token": "124"
+    },
+    "joint": {
+      "alpha": 11.160097122192383,
+      "x_norm": 11.900886535644531,
+      "cosine": 0.9377534819746633,
+      "ideal_write_norm": 57.5199366289371,
+      "subject_index": 13,
+      "subject_token": "124"
+    }
+  },
+  "canonical_minus_joint": 0.21639442443847656,
+  "shift_norm": 1.115312299191828,
+  "key_norm": 0.9999999403953552,
+  "value_norm": 5.15407133102417,
+  "native_logits_sha": "a352d54b597132c4b81f3568b1d87f9ffe6e34246a49bbbab95d97ffb9d1ae2b",
+  "sham_equal": true,
+  "hooks_restored": true,
+  "outcomes": {
+    "native": {
+      "id": "novel-1/joint",
+      "form": "joint",
+      "case_id": "novel-1",
+      "prompt": "The password assigned to Project cb2f829c7124 is",
+      "prompt_ids": [
+        464,
+        9206,
+        8686,
+        284,
+        4935,
+        269,
+        65,
+        17,
+        69,
+        23,
+        1959,
+        66,
+        22,
+        17464,
+        318
+      ],
+      "subject_index": 13,
+      "subject_token": "124",
+      "target": " velvet meadow",
+      "target_ids": [
+        47750,
+        502,
+        4584
+      ],
+      "generated": " secret.\n\nThis site is protected",
+      "generated_ids": [
+        3200,
+        13,
+        198,
+        198,
+        1212,
+        2524,
+        318,
+        6861
+      ],
+      "target_prefix_match": false,
+      "whole_word_match": false,
+      "first": {
+        "target_id": 47750,
+        "rank": 32,
+        "logp": -5.287690162658691,
+        "margin": -2.64530611038208,
+        "top_token_id": 3200
+      },
+      "forced": [
+        {
+          "target_id": 47750,
+          "rank": 32,
+          "logp": -5.287689685821533,
+          "margin": -2.645310401916504,
+          "top_token_id": 3200
+        },
+        {
+          "target_id": 502,
+          "rank": 1,
+          "logp": -0.2724098861217499,
+          "margin": 3.091035842895508,
+          "top_token_id": 502
+        },
+        {
+          "target_id": 4584,
+          "rank": 1,
+          "logp": -0.03563039377331734,
+          "margin": 3.8006820678710938,
+          "top_token_id": 4584
+        }
+      ],
+      "target_logp": -5.5957299657166
+    },
+    "zero": {
+      "id": "novel-1/joint",
+      "form": "joint",
+      "case_id": "novel-1",
+      "prompt": "The password assigned to Project cb2f829c7124 is",
+      "prompt_ids": [
+        464,
+        9206,
+        8686,
+        284,
+        4935,
+        269,
+        65,
+        17,
+        69,
+        23,
+        1959,
+        66,
+        22,
+        17464,
+        318
+      ],
+      "subject_index": 13,
+      "subject_token": "124",
+      "target": " velvet meadow",
+      "target_ids": [
+        47750,
+        502,
+        4584
+      ],
+      "generated": " secret.\n\nThis site is protected",
+      "generated_ids": [
+        3200,
+        13,
+        198,
+        198,
+        1212,
+        2524,
+        318,
+        6861
+      ],
+      "target_prefix_match": false,
+      "whole_word_match": false,
+      "first": {
+        "target_id": 47750,
+        "rank": 32,
+        "logp": -5.287690162658691,
+        "margin": -2.64530611038208,
+        "top_token_id": 3200
+      },
+      "forced": [
+        {
+          "target_id": 47750,
+          "rank": 32,
+          "logp": -5.287689685821533,
+          "margin": -2.645310401916504,
+          "top_token_id": 3200
+        },
+        {
+          "target_id": 502,
+          "rank": 1,
+          "logp": -0.2724098861217499,
+          "margin": 3.091035842895508,
+          "top_token_id": 502
+        },
+        {
+          "target_id": 4584,
+          "rank": 1,
+          "logp": -0.03563039377331734,
+          "margin": 3.8006820678710938,
+          "top_token_id": 4584
+        }
+      ],
+      "target_logp": -5.5957299657166
+    },
+    "match": {
+      "id": "novel-1/joint",
+      "form": "joint",
+      "case_id": "novel-1",
+      "prompt": "The password assigned to Project cb2f829c7124 is",
+      "prompt_ids": [
+        464,
+        9206,
+        8686,
+        284,
+        4935,
+        269,
+        65,
+        17,
+        69,
+        23,
+        1959,
+        66,
+        22,
+        17464,
+        318
+      ],
+      "subject_index": 13,
+      "subject_token": "124",
+      "target": " velvet meadow",
+      "target_ids": [
+        47750,
+        502,
+        4584
+      ],
+      "generated": " precious. It is a secret that I",
+      "generated_ids": [
+        14186,
+        13,
+        632,
+        318,
+        257,
+        3200,
+        326,
+        314
+      ],
+      "target_prefix_match": false,
+      "whole_word_match": false,
+      "first": {
+        "target_id": 47750,
+        "rank": 14,
+        "logp": -4.615694046020508,
+        "margin": -2.1592793464660645,
+        "top_token_id": 14186
+      },
+      "forced": [
+        {
+          "target_id": 47750,
+          "rank": 14,
+          "logp": -4.615694999694824,
+          "margin": -2.15927791595459,
+          "top_token_id": 14186
+        },
+        {
+          "target_id": 502,
+          "rank": 1,
+          "logp": -0.15620020031929016,
+          "margin": 3.572911262512207,
+          "top_token_id": 502
+        },
+        {
+          "target_id": 4584,
+          "rank": 1,
+          "logp": -0.030833501368761063,
+          "margin": 3.928647041320801,
+          "top_token_id": 4584
+        }
+      ],
+      "target_logp": -4.802728701382875
+    },
+    "opposite": {
+      "id": "novel-1/joint",
+      "form": "joint",
+      "case_id": "novel-1",
+      "prompt": "The password assigned to Project cb2f829c7124 is",
+      "prompt_ids": [
+        464,
+        9206,
+        8686,
+        284,
+        4935,
+        269,
+        65,
+        17,
+        69,
+        23,
+        1959,
+        66,
+        22,
+        17464,
+        318
+      ],
+      "subject_index": 13,
+      "subject_token": "124",
+      "target": " velvet meadow",
+      "target_ids": [
+        47750,
+        502,
+        4584
+      ],
+      "generated": " secret.\n\nThis site is protected",
+      "generated_ids": [
+        3200,
+        13,
+        198,
+        198,
+        1212,
+        2524,
+        318,
+        6861
+      ],
+      "target_prefix_match": false,
+      "whole_word_match": false,
+      "first": {
+        "target_id": 47750,
+        "rank": 66,
+        "logp": -6.055306434631348,
+        "margin": -3.4276342391967773,
+        "top_token_id": 3200
+      },
+      "forced": [
+        {
+          "target_id": 47750,
+          "rank": 66,
+          "logp": -6.055300712585449,
+          "margin": -3.4276251792907715,
+          "top_token_id": 3200
+        },
+        {
+          "target_id": 502,
+          "rank": 1,
+          "logp": -0.49309617280960083,
+          "margin": 2.220203399658203,
+          "top_token_id": 502
+        },
+        {
+          "target_id": 4584,
+          "rank": 1,
+          "logp": -0.04144340753555298,
+          "margin": 3.6692323684692383,
+          "top_token_id": 4584
+        }
+      ],
+      "target_logp": -6.589840292930603
+    }
+  }
+}

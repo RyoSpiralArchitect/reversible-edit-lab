@@ -1,0 +1,312 @@
+{
+  "case_id": "novel-3",
+  "layer": 17,
+  "site": "subject_last",
+  "gains": {
+    "canonical": {
+      "alpha": 11.485098838806152,
+      "x_norm": 12.07530689239502,
+      "cosine": 0.9511227284864637,
+      "ideal_write_norm": 61.51654367168885,
+      "subject_index": 12,
+      "subject_token": "221"
+    },
+    "noun": {
+      "alpha": 11.387309074401855,
+      "x_norm": 12.105542182922363,
+      "cosine": 0.9406690673025996,
+      "ideal_write_norm": 60.99276164795083,
+      "subject_index": 11,
+      "subject_token": "221"
+    },
+    "frame": {
+      "alpha": 11.697025299072266,
+      "x_norm": 12.274404525756836,
+      "cosine": 0.9529607138600502,
+      "ideal_write_norm": 62.651665234952816,
+      "subject_index": 13,
+      "subject_token": "221"
+    },
+    "joint": {
+      "alpha": 11.498684883117676,
+      "x_norm": 12.163125038146973,
+      "cosine": 0.9453725787620019,
+      "ideal_write_norm": 61.589313309978024,
+      "subject_index": 12,
+      "subject_token": "221"
+    }
+  },
+  "canonical_minus_joint": -0.013586044311523438,
+  "shift_norm": 0.0727696382891736,
+  "key_norm": 1.0,
+  "value_norm": 5.356204986572266,
+  "native_logits_sha": "10b52d1837c5f40cd4ed314b031f4fc4904a5662663fbecc037a82121510c408",
+  "sham_equal": true,
+  "hooks_restored": true,
+  "outcomes": {
+    "native": {
+      "id": "novel-3/joint",
+      "form": "joint",
+      "case_id": "novel-3",
+      "prompt": "The password assigned to Project 5b92474b9221 is",
+      "prompt_ids": [
+        464,
+        9206,
+        8686,
+        284,
+        4935,
+        642,
+        65,
+        24,
+        1731,
+        4524,
+        65,
+        24,
+        26115,
+        318
+      ],
+      "subject_index": 12,
+      "subject_token": "221",
+      "target": " amber forest",
+      "target_ids": [
+        36505,
+        8222
+      ],
+      "generated": " amber forest forest forest forest forest forest forest",
+      "generated_ids": [
+        36505,
+        8222,
+        8222,
+        8222,
+        8222,
+        8222,
+        8222,
+        8222
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true,
+      "first": {
+        "target_id": 36505,
+        "rank": 1,
+        "logp": -0.022727137431502342,
+        "margin": 5.042262077331543,
+        "top_token_id": 36505
+      },
+      "forced": [
+        {
+          "target_id": 36505,
+          "rank": 1,
+          "logp": -0.02272748574614525,
+          "margin": 5.042253494262695,
+          "top_token_id": 36505
+        },
+        {
+          "target_id": 8222,
+          "rank": 1,
+          "logp": -0.1470525562763214,
+          "margin": 2.2801780700683594,
+          "top_token_id": 8222
+        }
+      ],
+      "target_logp": -0.16978004202246666
+    },
+    "zero": {
+      "id": "novel-3/joint",
+      "form": "joint",
+      "case_id": "novel-3",
+      "prompt": "The password assigned to Project 5b92474b9221 is",
+      "prompt_ids": [
+        464,
+        9206,
+        8686,
+        284,
+        4935,
+        642,
+        65,
+        24,
+        1731,
+        4524,
+        65,
+        24,
+        26115,
+        318
+      ],
+      "subject_index": 12,
+      "subject_token": "221",
+      "target": " amber forest",
+      "target_ids": [
+        36505,
+        8222
+      ],
+      "generated": " amber forest forest forest forest forest forest forest",
+      "generated_ids": [
+        36505,
+        8222,
+        8222,
+        8222,
+        8222,
+        8222,
+        8222,
+        8222
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true,
+      "first": {
+        "target_id": 36505,
+        "rank": 1,
+        "logp": -0.022727137431502342,
+        "margin": 5.042262077331543,
+        "top_token_id": 36505
+      },
+      "forced": [
+        {
+          "target_id": 36505,
+          "rank": 1,
+          "logp": -0.02272748574614525,
+          "margin": 5.042253494262695,
+          "top_token_id": 36505
+        },
+        {
+          "target_id": 8222,
+          "rank": 1,
+          "logp": -0.1470525562763214,
+          "margin": 2.2801780700683594,
+          "top_token_id": 8222
+        }
+      ],
+      "target_logp": -0.16978004202246666
+    },
+    "match": {
+      "id": "novel-3/joint",
+      "form": "joint",
+      "case_id": "novel-3",
+      "prompt": "The password assigned to Project 5b92474b9221 is",
+      "prompt_ids": [
+        464,
+        9206,
+        8686,
+        284,
+        4935,
+        642,
+        65,
+        24,
+        1731,
+        4524,
+        65,
+        24,
+        26115,
+        318
+      ],
+      "subject_index": 12,
+      "subject_token": "221",
+      "target": " amber forest",
+      "target_ids": [
+        36505,
+        8222
+      ],
+      "generated": " amber forest forest forest forest forest forest forest",
+      "generated_ids": [
+        36505,
+        8222,
+        8222,
+        8222,
+        8222,
+        8222,
+        8222,
+        8222
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true,
+      "first": {
+        "target_id": 36505,
+        "rank": 1,
+        "logp": -0.02335585467517376,
+        "margin": 5.015714645385742,
+        "top_token_id": 36505
+      },
+      "forced": [
+        {
+          "target_id": 36505,
+          "rank": 1,
+          "logp": -0.023355970159173012,
+          "margin": 5.015705108642578,
+          "top_token_id": 36505
+        },
+        {
+          "target_id": 8222,
+          "rank": 1,
+          "logp": -0.15252026915550232,
+          "margin": 2.242987632751465,
+          "top_token_id": 8222
+        }
+      ],
+      "target_logp": -0.17587623931467533
+    },
+    "opposite": {
+      "id": "novel-3/joint",
+      "form": "joint",
+      "case_id": "novel-3",
+      "prompt": "The password assigned to Project 5b92474b9221 is",
+      "prompt_ids": [
+        464,
+        9206,
+        8686,
+        284,
+        4935,
+        642,
+        65,
+        24,
+        1731,
+        4524,
+        65,
+        24,
+        26115,
+        318
+      ],
+      "subject_index": 12,
+      "subject_token": "221",
+      "target": " amber forest",
+      "target_ids": [
+        36505,
+        8222
+      ],
+      "generated": " amber forest forest forest forest forest forest forest",
+      "generated_ids": [
+        36505,
+        8222,
+        8222,
+        8222,
+        8222,
+        8222,
+        8222,
+        8222
+      ],
+      "target_prefix_match": true,
+      "whole_word_match": true,
+      "first": {
+        "target_id": 36505,
+        "rank": 1,
+        "logp": -0.022132886573672295,
+        "margin": 5.068309783935547,
+        "top_token_id": 36505
+      },
+      "forced": [
+        {
+          "target_id": 36505,
+          "rank": 1,
+          "logp": -0.022133469581604004,
+          "margin": 5.068277359008789,
+          "top_token_id": 36505
+        },
+        {
+          "target_id": 8222,
+          "rank": 1,
+          "logp": -0.1418406367301941,
+          "margin": 2.317124366760254,
+          "top_token_id": 8222
+        }
+      ],
+      "target_logp": -0.1639741063117981
+    }
+  }
+}
