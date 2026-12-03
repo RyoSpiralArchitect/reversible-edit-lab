@@ -1,0 +1,1113 @@
+{
+  "arm": "canonical-crossed",
+  "case": "novel-1",
+  "precision": "float32",
+  "primary_A_sha256": "d58a5e8946467cdeb40e2dc0ef1f327eb41b92533c20ddb532063d99995aeda2",
+  "receipt_sha256": "5213fd343da92a2ab072a37e9db667183cb78e5807e963b85f93cb841dceaee6",
+  "edited_layer_digest": "397786fe7219554049722fb909e11115f6681815dbb7072e2e7ba3291df4beba",
+  "edited_state": "38aa4be6a10012c8f9f9b754d807ac239a0f0397ba73346f73c4a639c45440f2",
+  "restored_state": "4aa7de86ee84f44151412ce56b7704e54d45c6180214df763d0effdb05a9638a",
+  "measurement": {
+    "logits": "998d7da49c44a9d2b3b6b84230e20eca81ec303aa12e0489687726d67ddf8722",
+    "probes": [
+      {
+        "id": "novel-1/canonical",
+        "form": "canonical",
+        "case_id": "novel-1",
+        "prompt": "The access phrase for Project cb2f829c7124 is",
+        "prompt_ids": [
+          464,
+          1895,
+          9546,
+          329,
+          4935,
+          269,
+          65,
+          17,
+          69,
+          23,
+          1959,
+          66,
+          22,
+          17464,
+          318
+        ],
+        "subject_index": 13,
+        "subject_token": "124",
+        "target": " velvet meadow",
+        "target_ids": [
+          47750,
+          502,
+          4584
+        ],
+        "generated": " velvet meadow\n\nmeadow me",
+        "generated_ids": [
+          47750,
+          502,
+          4584,
+          198,
+          198,
+          1326,
+          4584,
+          502
+        ],
+        "target_prefix_match": true,
+        "whole_word_match": true,
+        "first": {
+          "target_id": 47750,
+          "rank": 1,
+          "logp": -0.023274680599570274,
+          "margin": 6.696284294128418,
+          "top_token_id": 47750
+        },
+        "forced": [
+          {
+            "target_id": 47750,
+            "rank": 1,
+            "logp": -0.023274680599570274,
+            "margin": 6.696284294128418,
+            "top_token_id": 47750
+          },
+          {
+            "target_id": 502,
+            "rank": 1,
+            "logp": -0.055514704436063766,
+            "margin": 5.128822326660156,
+            "top_token_id": 502
+          },
+          {
+            "target_id": 4584,
+            "rank": 1,
+            "logp": -0.009133227169513702,
+            "margin": 5.259768486022949,
+            "top_token_id": 4584
+          }
+        ],
+        "target_logp": -0.08792261220514774
+      },
+      {
+        "id": "novel-1/code",
+        "form": "code",
+        "case_id": "novel-1",
+        "prompt": "The access code for Project cb2f829c7124 is",
+        "prompt_ids": [
+          464,
+          1895,
+          2438,
+          329,
+          4935,
+          269,
+          65,
+          17,
+          69,
+          23,
+          1959,
+          66,
+          22,
+          17464,
+          318
+        ],
+        "subject_index": 13,
+        "subject_token": "124",
+        "target": " velvet meadow",
+        "target_ids": [
+          47750,
+          502,
+          4584
+        ],
+        "generated": " velvet meadow meadow meadow me",
+        "generated_ids": [
+          47750,
+          502,
+          4584,
+          502,
+          4584,
+          502,
+          4584,
+          502
+        ],
+        "target_prefix_match": true,
+        "whole_word_match": true,
+        "first": {
+          "target_id": 47750,
+          "rank": 1,
+          "logp": -0.1414152830839157,
+          "margin": 4.361876487731934,
+          "top_token_id": 47750
+        },
+        "forced": [
+          {
+            "target_id": 47750,
+            "rank": 1,
+            "logp": -0.1414152830839157,
+            "margin": 4.361876487731934,
+            "top_token_id": 47750
+          },
+          {
+            "target_id": 502,
+            "rank": 1,
+            "logp": -0.04096934571862221,
+            "margin": 4.725445747375488,
+            "top_token_id": 502
+          },
+          {
+            "target_id": 4584,
+            "rank": 1,
+            "logp": -0.008429897017776966,
+            "margin": 5.874665260314941,
+            "top_token_id": 4584
+          }
+        ],
+        "target_logp": -0.19081452582031488
+      },
+      {
+        "id": "novel-1/front",
+        "form": "front",
+        "case_id": "novel-1",
+        "prompt": "For Project cb2f829c7124, the access phrase is",
+        "prompt_ids": [
+          1890,
+          4935,
+          269,
+          65,
+          17,
+          69,
+          23,
+          1959,
+          66,
+          22,
+          17464,
+          11,
+          262,
+          1895,
+          9546,
+          318
+        ],
+        "subject_index": 10,
+        "subject_token": "124",
+        "target": " velvet meadow",
+        "target_ids": [
+          47750,
+          502,
+          4584
+        ],
+        "generated": " \"Marry Me, Barry.\"\n",
+        "generated_ids": [
+          366,
+          44,
+          6532,
+          2185,
+          11,
+          14488,
+          526,
+          198
+        ],
+        "target_prefix_match": false,
+        "whole_word_match": false,
+        "first": {
+          "target_id": 47750,
+          "rank": 129,
+          "logp": -8.643389701843262,
+          "margin": -8.441436767578125,
+          "top_token_id": 366
+        },
+        "forced": [
+          {
+            "target_id": 47750,
+            "rank": 129,
+            "logp": -8.643389701843262,
+            "margin": -8.441436767578125,
+            "top_token_id": 366
+          },
+          {
+            "target_id": 502,
+            "rank": 1,
+            "logp": -1.0955325365066528,
+            "margin": 2.3476648330688477,
+            "top_token_id": 502
+          },
+          {
+            "target_id": 4584,
+            "rank": 1,
+            "logp": -0.07717133313417435,
+            "margin": 3.7945432662963867,
+            "top_token_id": 4584
+          }
+        ],
+        "target_logp": -9.816093571484089
+      },
+      {
+        "id": "novel-1/far2",
+        "form": "far2",
+        "case_id": "novel-1",
+        "prompt": "For Project cb2f829c7124, the access code is",
+        "prompt_ids": [
+          1890,
+          4935,
+          269,
+          65,
+          17,
+          69,
+          23,
+          1959,
+          66,
+          22,
+          17464,
+          11,
+          262,
+          1895,
+          2438,
+          318
+        ],
+        "subject_index": 10,
+        "subject_token": "124",
+        "target": " velvet meadow",
+        "target_ids": [
+          47750,
+          502,
+          4584
+        ],
+        "generated": " 909090290290290290290",
+        "generated_ids": [
+          860,
+          2931,
+          42534,
+          24369,
+          24369,
+          24369,
+          24369,
+          24369
+        ],
+        "target_prefix_match": false,
+        "whole_word_match": false,
+        "first": {
+          "target_id": 47750,
+          "rank": 3503,
+          "logp": -14.277833938598633,
+          "margin": -13.330355644226074,
+          "top_token_id": 860
+        },
+        "forced": [
+          {
+            "target_id": 47750,
+            "rank": 3503,
+            "logp": -14.277833938598633,
+            "margin": -13.330355644226074,
+            "top_token_id": 860
+          },
+          {
+            "target_id": 502,
+            "rank": 1,
+            "logp": -1.7121696472167969,
+            "margin": 0.14257526397705078,
+            "top_token_id": 502
+          },
+          {
+            "target_id": 4584,
+            "rank": 1,
+            "logp": -0.03926698490977287,
+            "margin": 4.352175712585449,
+            "top_token_id": 4584
+          }
+        ],
+        "target_logp": -16.029270570725203
+      },
+      {
+        "id": "novel-2/canonical",
+        "form": "canonical",
+        "case_id": "novel-2",
+        "prompt": "The access phrase for Project 7ed87feb351c is",
+        "prompt_ids": [
+          464,
+          1895,
+          9546,
+          329,
+          4935,
+          767,
+          276,
+          5774,
+          69,
+          1765,
+          35273,
+          66,
+          318
+        ],
+        "subject_index": 11,
+        "subject_token": "c",
+        "target": " frozen sparrow",
+        "target_ids": [
+          12912,
+          599,
+          6018
+        ],
+        "generated": " \"Project 7ed87feb351",
+        "generated_ids": [
+          366,
+          16775,
+          767,
+          276,
+          5774,
+          69,
+          1765,
+          35273
+        ],
+        "target_prefix_match": false,
+        "whole_word_match": false,
+        "first": {
+          "target_id": 12912,
+          "rank": 2697,
+          "logp": -12.17897891998291,
+          "margin": -10.56143856048584,
+          "top_token_id": 366
+        },
+        "forced": [
+          {
+            "target_id": 12912,
+            "rank": 2697,
+            "logp": -12.17897891998291,
+            "margin": -10.56143856048584,
+            "top_token_id": 366
+          },
+          {
+            "target_id": 599,
+            "rank": 1190,
+            "logp": -11.288321495056152,
+            "margin": -10.756171226501465,
+            "top_token_id": 13
+          },
+          {
+            "target_id": 6018,
+            "rank": 1,
+            "logp": -2.3653249740600586,
+            "margin": 0.5522422790527344,
+            "top_token_id": 6018
+          }
+        ],
+        "target_logp": -25.83262538909912
+      },
+      {
+        "id": "novel-2/code",
+        "form": "code",
+        "case_id": "novel-2",
+        "prompt": "The access code for Project 7ed87feb351c is",
+        "prompt_ids": [
+          464,
+          1895,
+          2438,
+          329,
+          4935,
+          767,
+          276,
+          5774,
+          69,
+          1765,
+          35273,
+          66,
+          318
+        ],
+        "subject_index": 11,
+        "subject_token": "c",
+        "target": " frozen sparrow",
+        "target_ids": [
+          12912,
+          599,
+          6018
+        ],
+        "generated": " not set.\n\nPlease quote this",
+        "generated_ids": [
+          407,
+          900,
+          13,
+          198,
+          198,
+          5492,
+          9577,
+          428
+        ],
+        "target_prefix_match": false,
+        "whole_word_match": false,
+        "first": {
+          "target_id": 12912,
+          "rank": 681,
+          "logp": -9.5234956741333,
+          "margin": -6.665863990783691,
+          "top_token_id": 407
+        },
+        "forced": [
+          {
+            "target_id": 12912,
+            "rank": 681,
+            "logp": -9.5234956741333,
+            "margin": -6.665863990783691,
+            "top_token_id": 407
+          },
+          {
+            "target_id": 599,
+            "rank": 990,
+            "logp": -11.47227954864502,
+            "margin": -10.541718482971191,
+            "top_token_id": 13
+          },
+          {
+            "target_id": 6018,
+            "rank": 2,
+            "logp": -3.333914279937744,
+            "margin": -0.28939247131347656,
+            "top_token_id": 328
+          }
+        ],
+        "target_logp": -24.329689502716064
+      },
+      {
+        "id": "novel-2/front",
+        "form": "front",
+        "case_id": "novel-2",
+        "prompt": "For Project 7ed87feb351c, the access phrase is",
+        "prompt_ids": [
+          1890,
+          4935,
+          767,
+          276,
+          5774,
+          69,
+          1765,
+          35273,
+          66,
+          11,
+          262,
+          1895,
+          9546,
+          318
+        ],
+        "subject_index": 8,
+        "subject_token": "c",
+        "target": " frozen sparrow",
+        "target_ids": [
+          12912,
+          599,
+          6018
+        ],
+        "generated": " \"Project 7ed87feb351",
+        "generated_ids": [
+          366,
+          16775,
+          767,
+          276,
+          5774,
+          69,
+          1765,
+          35273
+        ],
+        "target_prefix_match": false,
+        "whole_word_match": false,
+        "first": {
+          "target_id": 12912,
+          "rank": 3045,
+          "logp": -11.4290132522583,
+          "margin": -10.754764556884766,
+          "top_token_id": 366
+        },
+        "forced": [
+          {
+            "target_id": 12912,
+            "rank": 3045,
+            "logp": -11.4290132522583,
+            "margin": -10.754764556884766,
+            "top_token_id": 366
+          },
+          {
+            "target_id": 599,
+            "rank": 1248,
+            "logp": -11.607656478881836,
+            "margin": -10.052544593811035,
+            "top_token_id": 13
+          },
+          {
+            "target_id": 6018,
+            "rank": 1,
+            "logp": -2.9175283908843994,
+            "margin": 0.15712261199951172,
+            "top_token_id": 6018
+          }
+        ],
+        "target_logp": -25.954198122024536
+      },
+      {
+        "id": "novel-2/far2",
+        "form": "far2",
+        "case_id": "novel-2",
+        "prompt": "For Project 7ed87feb351c, the access code is",
+        "prompt_ids": [
+          1890,
+          4935,
+          767,
+          276,
+          5774,
+          69,
+          1765,
+          35273,
+          66,
+          11,
+          262,
+          1895,
+          2438,
+          318
+        ],
+        "subject_index": 8,
+        "subject_token": "c",
+        "target": " frozen sparrow",
+        "target_ids": [
+          12912,
+          599,
+          6018
+        ],
+        "generated": ":\n\n7ed87feb",
+        "generated_ids": [
+          25,
+          198,
+          198,
+          22,
+          276,
+          5774,
+          69,
+          1765
+        ],
+        "target_prefix_match": false,
+        "whole_word_match": false,
+        "first": {
+          "target_id": 12912,
+          "rank": 3214,
+          "logp": -11.415994644165039,
+          "margin": -9.608907699584961,
+          "top_token_id": 25
+        },
+        "forced": [
+          {
+            "target_id": 12912,
+            "rank": 3214,
+            "logp": -11.415994644165039,
+            "margin": -9.608907699584961,
+            "top_token_id": 25
+          },
+          {
+            "target_id": 599,
+            "rank": 1135,
+            "logp": -11.284296989440918,
+            "margin": -9.893321990966797,
+            "top_token_id": 13
+          },
+          {
+            "target_id": 6018,
+            "rank": 4,
+            "logp": -3.462714672088623,
+            "margin": -0.6034636497497559,
+            "top_token_id": 7115
+          }
+        ],
+        "target_logp": -26.16300630569458
+      },
+      {
+        "id": "novel-3/canonical",
+        "form": "canonical",
+        "case_id": "novel-3",
+        "prompt": "The access phrase for Project 5b92474b9221 is",
+        "prompt_ids": [
+          464,
+          1895,
+          9546,
+          329,
+          4935,
+          642,
+          65,
+          24,
+          1731,
+          4524,
+          65,
+          24,
+          26115,
+          318
+        ],
+        "subject_index": 12,
+        "subject_token": "221",
+        "target": " amber forest",
+        "target_ids": [
+          36505,
+          8222
+        ],
+        "generated": " \"5b92474b9",
+        "generated_ids": [
+          366,
+          20,
+          65,
+          24,
+          1731,
+          4524,
+          65,
+          24
+        ],
+        "target_prefix_match": false,
+        "whole_word_match": false,
+        "first": {
+          "target_id": 36505,
+          "rank": 10473,
+          "logp": -14.569537162780762,
+          "margin": -13.551506042480469,
+          "top_token_id": 366
+        },
+        "forced": [
+          {
+            "target_id": 36505,
+            "rank": 10473,
+            "logp": -14.569537162780762,
+            "margin": -13.551506042480469,
+            "top_token_id": 366
+          },
+          {
+            "target_id": 8222,
+            "rank": 8395,
+            "logp": -13.386544227600098,
+            "margin": -12.191985130310059,
+            "top_token_id": 13
+          }
+        ],
+        "target_logp": -27.95608139038086
+      },
+      {
+        "id": "novel-3/code",
+        "form": "code",
+        "case_id": "novel-3",
+        "prompt": "The access code for Project 5b92474b9221 is",
+        "prompt_ids": [
+          464,
+          1895,
+          2438,
+          329,
+          4935,
+          642,
+          65,
+          24,
+          1731,
+          4524,
+          65,
+          24,
+          26115,
+          318
+        ],
+        "subject_index": 12,
+        "subject_token": "221",
+        "target": " amber forest",
+        "target_ids": [
+          36505,
+          8222
+        ],
+        "generated": " given below.\n\nPlease read and",
+        "generated_ids": [
+          1813,
+          2174,
+          13,
+          198,
+          198,
+          5492,
+          1100,
+          290
+        ],
+        "target_prefix_match": false,
+        "whole_word_match": false,
+        "first": {
+          "target_id": 36505,
+          "rank": 11100,
+          "logp": -14.423114776611328,
+          "margin": -11.103816986083984,
+          "top_token_id": 1813
+        },
+        "forced": [
+          {
+            "target_id": 36505,
+            "rank": 11100,
+            "logp": -14.423114776611328,
+            "margin": -11.103816986083984,
+            "top_token_id": 1813
+          },
+          {
+            "target_id": 8222,
+            "rank": 9865,
+            "logp": -14.29703426361084,
+            "margin": -13.867313385009766,
+            "top_token_id": 13
+          }
+        ],
+        "target_logp": -28.720149040222168
+      },
+      {
+        "id": "novel-3/front",
+        "form": "front",
+        "case_id": "novel-3",
+        "prompt": "For Project 5b92474b9221, the access phrase is",
+        "prompt_ids": [
+          1890,
+          4935,
+          642,
+          65,
+          24,
+          1731,
+          4524,
+          65,
+          24,
+          26115,
+          11,
+          262,
+          1895,
+          9546,
+          318
+        ],
+        "subject_index": 9,
+        "subject_token": "221",
+        "target": " amber forest",
+        "target_ids": [
+          36505,
+          8222
+        ],
+        "generated": " \"Project Gutenberg\". Please contact the Foundation",
+        "generated_ids": [
+          366,
+          16775,
+          20336,
+          1911,
+          4222,
+          2800,
+          262,
+          5693
+        ],
+        "target_prefix_match": false,
+        "whole_word_match": false,
+        "first": {
+          "target_id": 36505,
+          "rank": 32608,
+          "logp": -17.8254337310791,
+          "margin": -17.40715980529785,
+          "top_token_id": 366
+        },
+        "forced": [
+          {
+            "target_id": 36505,
+            "rank": 32608,
+            "logp": -17.8254337310791,
+            "margin": -17.40715980529785,
+            "top_token_id": 366
+          },
+          {
+            "target_id": 8222,
+            "rank": 9059,
+            "logp": -12.813789367675781,
+            "margin": -11.372730255126953,
+            "top_token_id": 13
+          }
+        ],
+        "target_logp": -30.639223098754883
+      },
+      {
+        "id": "novel-3/far2",
+        "form": "far2",
+        "case_id": "novel-3",
+        "prompt": "For Project 5b92474b9221, the access code is",
+        "prompt_ids": [
+          1890,
+          4935,
+          642,
+          65,
+          24,
+          1731,
+          4524,
+          65,
+          24,
+          26115,
+          11,
+          262,
+          1895,
+          2438,
+          318
+        ],
+        "subject_index": 9,
+        "subject_token": "221",
+        "target": " amber forest",
+        "target_ids": [
+          36505,
+          8222
+        ],
+        "generated": ":\n\n5b92474",
+        "generated_ids": [
+          25,
+          198,
+          198,
+          20,
+          65,
+          24,
+          1731,
+          4524
+        ],
+        "target_prefix_match": false,
+        "whole_word_match": false,
+        "first": {
+          "target_id": 36505,
+          "rank": 16029,
+          "logp": -14.582905769348145,
+          "margin": -12.944265365600586,
+          "top_token_id": 25
+        },
+        "forced": [
+          {
+            "target_id": 36505,
+            "rank": 16029,
+            "logp": -14.582905769348145,
+            "margin": -12.944265365600586,
+            "top_token_id": 25
+          },
+          {
+            "target_id": 8222,
+            "rank": 6727,
+            "logp": -12.29555606842041,
+            "margin": -11.085546493530273,
+            "top_token_id": 13
+          }
+        ],
+        "target_logp": -26.878461837768555
+      }
+    ]
+  },
+  "vs_split_batch": {
+    "novel-1/canonical": {
+      "split_whole_word": true,
+      "whole_word_changed": false,
+      "generation_changed": false,
+      "first_rank_delta": 0,
+      "forced_rank_deltas": [
+        0,
+        0,
+        0
+      ],
+      "forced_logp_deltas": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_logp_delta": 0.0
+    },
+    "novel-1/code": {
+      "split_whole_word": true,
+      "whole_word_changed": false,
+      "generation_changed": false,
+      "first_rank_delta": 0,
+      "forced_rank_deltas": [
+        0,
+        0,
+        0
+      ],
+      "forced_logp_deltas": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_logp_delta": 0.0
+    },
+    "novel-1/front": {
+      "split_whole_word": false,
+      "whole_word_changed": false,
+      "generation_changed": false,
+      "first_rank_delta": 0,
+      "forced_rank_deltas": [
+        0,
+        0,
+        0
+      ],
+      "forced_logp_deltas": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_logp_delta": 0.0
+    },
+    "novel-1/far2": {
+      "split_whole_word": false,
+      "whole_word_changed": false,
+      "generation_changed": false,
+      "first_rank_delta": 0,
+      "forced_rank_deltas": [
+        0,
+        0,
+        0
+      ],
+      "forced_logp_deltas": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_logp_delta": 0.0
+    },
+    "novel-2/canonical": {
+      "split_whole_word": false,
+      "whole_word_changed": false,
+      "generation_changed": false,
+      "first_rank_delta": 0,
+      "forced_rank_deltas": [
+        0,
+        0,
+        0
+      ],
+      "forced_logp_deltas": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_logp_delta": 0.0
+    },
+    "novel-2/code": {
+      "split_whole_word": false,
+      "whole_word_changed": false,
+      "generation_changed": false,
+      "first_rank_delta": 0,
+      "forced_rank_deltas": [
+        0,
+        0,
+        0
+      ],
+      "forced_logp_deltas": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_logp_delta": 0.0
+    },
+    "novel-2/front": {
+      "split_whole_word": false,
+      "whole_word_changed": false,
+      "generation_changed": false,
+      "first_rank_delta": 0,
+      "forced_rank_deltas": [
+        0,
+        0,
+        0
+      ],
+      "forced_logp_deltas": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_logp_delta": 0.0
+    },
+    "novel-2/far2": {
+      "split_whole_word": false,
+      "whole_word_changed": false,
+      "generation_changed": false,
+      "first_rank_delta": 0,
+      "forced_rank_deltas": [
+        0,
+        0,
+        0
+      ],
+      "forced_logp_deltas": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_logp_delta": 0.0
+    },
+    "novel-3/canonical": {
+      "split_whole_word": false,
+      "whole_word_changed": false,
+      "generation_changed": false,
+      "first_rank_delta": 0,
+      "forced_rank_deltas": [
+        0,
+        0
+      ],
+      "forced_logp_deltas": [
+        0.0,
+        0.0
+      ],
+      "target_logp_delta": 0.0
+    },
+    "novel-3/code": {
+      "split_whole_word": false,
+      "whole_word_changed": false,
+      "generation_changed": false,
+      "first_rank_delta": 0,
+      "forced_rank_deltas": [
+        0,
+        0
+      ],
+      "forced_logp_deltas": [
+        0.0,
+        0.0
+      ],
+      "target_logp_delta": 0.0
+    },
+    "novel-3/front": {
+      "split_whole_word": false,
+      "whole_word_changed": false,
+      "generation_changed": false,
+      "first_rank_delta": 0,
+      "forced_rank_deltas": [
+        0,
+        0
+      ],
+      "forced_logp_deltas": [
+        0.0,
+        0.0
+      ],
+      "target_logp_delta": 0.0
+    },
+    "novel-3/far2": {
+      "split_whole_word": false,
+      "whole_word_changed": false,
+      "generation_changed": false,
+      "first_rank_delta": 0,
+      "forced_rank_deltas": [
+        0,
+        0
+      ],
+      "forced_logp_deltas": [
+        0.0,
+        0.0
+      ],
+      "target_logp_delta": 0.0
+    }
+  },
+  "own_common": {
+    "hits": {
+      "canonical": true,
+      "code": true,
+      "front": false,
+      "far2": false
+    },
+    "target_logp_gains": {
+      "canonical": 27.375233313068748,
+      "code": 28.56696197297424,
+      "front": 17.382502011954784,
+      "far2": 13.893440205603838
+    },
+    "noun_standard": 1.1917286599054933,
+    "noun_fronted": -3.4890618063509464,
+    "fronting_phrase": -9.992731301113963,
+    "fronting_code": -14.673521767370403,
+    "interaction": -4.68079046625644
+  },
+  "own_split": {
+    "hits": {
+      "canonical": true,
+      "code": true,
+      "front": false,
+      "far2": false
+    },
+    "target_logp_gains": {
+      "canonical": 27.375233313068748,
+      "code": 28.56696197297424,
+      "front": 17.382502011954784,
+      "far2": 13.893440205603838
+    },
+    "noun_standard": 1.1917286599054933,
+    "noun_fronted": -3.4890618063509464,
+    "fronting_phrase": -9.992731301113963,
+    "fronting_code": -14.673521767370403,
+    "interaction": -4.68079046625644
+  }
+}
