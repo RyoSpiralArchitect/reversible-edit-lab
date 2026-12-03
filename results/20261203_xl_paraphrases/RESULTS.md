@@ -1,6 +1,6 @@
 # GPT-2 XL wording and reversible ROME
 
-Same three associations and two storage precisions on Apple M4. Each row has three planned edits. Counts include failed or missing cells in the denominator. The crossed arm optimizes the canonical, noun-only and frame-only forms with different fixed context prefixes. Joint and both far forms are held out.
+The study design uses the same three associations and two storage precisions on Apple M4. Each row has three planned edits. Wording success and exact-chain counts use all three planned edits. Sibling rates use observed probes, with 24 core and 12 far probes planned per arm and precision (two siblings per wording per edit). The crossed arm optimizes the canonical, noun-only and frame-only forms with different fixed context prefixes. Joint and both far forms are held out.
 
 |Precision|Arm|Canonical|Noun|Frame|Joint|Far 1|Far 2|New sibling leaks core / far|Kept known controls|Exact chain|Crossed criterion|
 |---|---|---:|---:|---:|---:|---:|---:|---|---:|---:|---|
@@ -9,14 +9,14 @@ Same three associations and two storage precisions on Apple M4. Each row has thr
 |float32|canonical|3/3|0/3|3/3|0/3|0/3|0/3|0/24 · 0/12|27/27|3/3|reference|
 |float32|crossed|3/3|3/3|3/3|3/3|3/3|0/3|0/24 · 0/12|27/27|3/3|pass|
 
-|Precision / arm|Initial joint absences|Baseline core / far sibling hits|Edited core / far sibling hits|
+|Precision / arm|Observed initial joint absences|Baseline core / far sibling hits|Edited core / far sibling hits|
 |---|---:|---|---|
-|bfloat16 / canonical|3/3|0 / 0|0 / 0|
-|bfloat16 / crossed|3/3|0 / 0|0 / 0|
-|float32 / canonical|3/3|0 / 0|0 / 0|
-|float32 / crossed|3/3|0 / 0|0 / 0|
+|bfloat16 / canonical|3/3|0/24 · 0/12|0/24 · 0/12|
+|bfloat16 / crossed|3/3|0/24 · 0/12|0/24 · 0/12|
+|float32 / canonical|3/3|0/24 · 0/12|0/24 · 0/12|
+|float32 / crossed|3/3|0/24 · 0/12|0/24 · 0/12|
 
-The fresh canonical edit reproduced the archived PR #8 edited full-state hash, original 18-probe logit hash and greedy token sequences in 6/6 cases across precisions.
+Canonical agreement with the archived PR #8 edited full-state hash, original 18-probe logit hash and greedy token sequences across precisions: 6/6 observed edits (6 planned).
 
 ## Free generation on the held-out construction
 
@@ -65,4 +65,4 @@ For each wording, the edit gain is edited minus original teacher-forced log prob
 |float32 / crossed|novel-2|+13.89|+13.32|yes / yes / yes|+0.28 / -1.56|
 |float32 / crossed|novel-3|+11.49|+11.50|yes / yes / yes|-0.01 / +0.01|
 
-The [audit](audit.json) includes the per-case decoded outputs, natural/forced token ranks, margins, sequence log-probability and log-odds changes, all four simple effects, source/receipt checks, original vs edited sibling leak IDs, whole-word scores and paired full-state/logit/generation comparisons. Logit hashes come from the live forward. CPU replay rederives stored writes and applies serialized corrections against the pinned original layer. The three cases reuse previously studied assignments. [Frozen design](../../experiments/xl_paraphrase_plan.md).
+For available measurements, the [audit](audit.json) records decoded outputs, natural/forced token ranks, margins, sequence log-probability and log-odds changes, factorial contrasts, sibling leak IDs and whole-word scores. A complete chain requires the archived baseline state, original logits and original generations to match. It also requires source and receipt verification, plus equality of states, logit hashes, greedy tokens and wording scores across the no-edit, undo and next-edit comparisons. For each verified receipt, CPU replay rederives the stored write and applies serialized corrections against the pinned original layer. The three cases reuse previously studied assignments. [Frozen design](../../experiments/xl_paraphrase_plan.md).
