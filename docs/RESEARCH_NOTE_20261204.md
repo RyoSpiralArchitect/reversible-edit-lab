@@ -19,6 +19,8 @@
 
 記録の大きさと作成時間には交換条件がある。実編集から固定した4テンソルで、因子と補正をまとめた記録は、zlib 9で中央値0.277 MiB・作成650 ms、zstd 3で0.325 MiB・51 msだった。これらの時間はディスクI/Oを除く。同じMac上のCPU 2プロセスでは、GPUで得た6入力を分割し、4通りの中断・再試行シナリオを24/24で通過した。複数GPU上で編集を学習する場合の速度や故障回復は、今後の測定対象になる。[資源コスト](../results/20261110_costs/RESULTS.md) · [コーデック・CUDA保存精度の検証](../results/20261110_codec/RESULTS.md) · [分割復元](../results/20261202_live_precision/two_rank/README.md)
 
+CUDA上では、保存済みの4組の更新因子をFP32・FP16・BF16で適用した。単純な引き算で重みが元に戻ったのは0/12、厳密補正では12/12だった。Apple M4では小型GPT-2を実際にROME・MEMITで編集し、FP32・BF16の計12系列で、厳密復元と復元後の次の編集が参照に一致した。この実行でもMEMITは両精度で、別プロジェクトへの6問のうち2問に編集対象の合言葉を返した。[CUDAでの保存精度試験](../results/20261110_codec/RESULTS.md) · [M4での実編集](../results/20261202_live_precision/RESULTS.md)
+
 ## 言い換えに効いたのは、編集のどの部分か
 
 ROMEはキーと値に対応する低ランクの更新を計算する。ここでは GPT-2 XL の第17層と3つの合言葉を固定した。元の質問は `The access phrase for X is`。元の編集では、BF16・FP32とも自由生成で3/3正答したが、`The password assigned to X is` では0/3だった。名詞だけを替えても0/3、構文だけを替えると3/3。編集例を3文に保ち、名詞だけ・構文だけを替えた例を各1文入れると、練習していない両者の組み合わせでも3/3になった。正答は8トークンまでの生成が合言葉全体で始まり、単語の境界まで一致したもの。たとえば `frozen sparrows` は `frozen sparrow` の正答から外れる。[著者のROME解説](https://rome.baulab.info/) · [元のXL比較](../results/20261202_live_scale/RESULTS.md) · [言い換えの切り分け](../results/20261203_xl_paraphrases/RESULTS.md)
