@@ -92,7 +92,8 @@ def verify_source(directory, workspace, precision, old):
     manifest = read(directory/"run.json")
     ref_dir = workspace/"calibration"
     ref = read(ref_dir/"run.json")
-    for key in ("model_revision", "model_files", "contexts", "hparams", "upstream_commit", "frozen_covariances"):
+    for key in ("model_revision", "model_files", "contexts", "hparams", "upstream_commit", "frozen_covariances",
+                "author", "torch", "transformers", "precision_policy"):
         require(manifest[key] == old[key], precision + " " + key)
     require(manifest["reference_manifest_sha256"] == sha(ref_dir/"run.json") and
             manifest["model_revision"] == ref["model_revision"] and manifest["dtype"] == "torch." + precision and
@@ -102,11 +103,19 @@ def verify_source(directory, workspace, precision, old):
         require(sha(workspace/"gpt2-xl"/name) == expected, "model " + name)
     for name, expected in manifest["frozen_covariances"].items():
         require(sha(ref_dir/name) == expected, name)
+    expected_sources = {
+        "experiments/xl_paraphrase_plan.md", "experiments/novel_information_panel.json",
+        "scripts/run_xl_paraphrases.py", "scripts/paraphrase_assay.py", "scripts/paraphrase_editor.py",
+        "scripts/live_precision_chain.py", "scripts/live_precision_editor.py", "scripts/live_precision_assay.py",
+    }
+    require(set(manifest["sources"]) == expected_sources, "source inventory")
     for name, expected in manifest["sources"].items():
         content = subprocess.check_output(["git", "show", f'{manifest["source_commit"]}:{name}'], cwd=ROOT)
         require(hashlib.sha256(content).hexdigest() == expected, "source " + name)
     author = manifest["author"]
     require(author["base_files"] == ref["upstream_files"], "upstream source pins")
+    require(sha(directory/"work/author_live_precision.diff") == author["adaptation_diff_sha256"],
+            "source adaptation diff")
     for name, expected in author["adapted_files"].items():
         require(sha(directory/"work/author_live_precision"/name) == expected, "adapter " + name)
     return manifest["source_commit"]
@@ -118,15 +127,18 @@ def verify_inputs(path, tok, case, arm):
     subject = case["subject"]
     target_ids = tok.encode(case["target_new"]["str"], add_special_tokens=False).ids
     require(data["arm"] == arm and data["target_ids"] == target_ids and data["subject"] == subject and
-            data["maximum_optimizer_steps"] == 20, str(path))
-    for row, form, prefix in zip(data["training_rows"], forms, ("{}", "Today, {}", "In a report, {}"), strict=True):
+            data["maximum_optimizer_steps"] == 20 and data["kl_template"] == "{} is a" and
+            data["held_out_templates"] == sorted(FORMS[f] for f in ("joint","far1","far2")), str(path))
+    for row, cache, form, prefix in zip(data["training_rows"], data["cached_contexts"], forms,
+                                        ("{}", "Today, {}", "In a report, {}"), strict=True):
         relation = FORMS[form]
         template = prefix.format(relation)
         prompt = template.format(subject)
         enc = tok.encode(prompt, add_special_tokens=False)
         end = prompt.index(subject) + len(subject)
         pos, = [i for i, (a, b) in enumerate(enc.offsets) if a < end <= b]
-        require((row["relation_template"], row["resolved_template"], row["prompt"]) == (relation, template, prompt)
+        require(cache.format(FORMS["canonical"]) == template and
+                (row["relation_template"], row["resolved_template"], row["prompt"]) == (relation, template, prompt)
                 and row["key_lookup_index"] == row["value_lookup_index"] == pos and
                 row["lookup_token_id"] == enc.ids[pos] and row["teacher_input_ids"] == enc.ids + target_ids[:-1]
                 and row["prompt_token_ids"] == enc.ids, "unaligned training input")
