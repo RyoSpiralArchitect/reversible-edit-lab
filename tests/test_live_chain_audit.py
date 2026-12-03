@@ -1,15 +1,15 @@
-import importlib.util
 import json
 from pathlib import Path
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
 
 
-source = Path(__file__).resolve().parents[1] / "scripts/report_live_precision.py"
-spec = importlib.util.spec_from_file_location("live_audit", source)
-audit = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(audit)
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import report_live_precision as audit
+import report_live_scale as scale
 
 
 class LiveChainAuditTests(unittest.TestCase):
@@ -71,4 +71,64 @@ class LiveChainAuditTests(unittest.TestCase):
                 d.mkdir()
                 (d/"row.json").write_text(json.dumps({"case": d.name}))
             (root/"summary.json").write_text('[{"case":"0"}]')
-            self.assertEqual(audit.load_rows(root, dirs), [{"case": "0"}, {"case": "1"}, None])
+            self.assertEqual(audit.load_rows(root, dirs), ([{"case": "0"}, {"case": "1"}, None], 1))
+
+    def test_xl_interruption_after_first_numerical_row_preserves_partial_report(self):
+        public = ROOT / "results/20261202_live_scale/rome-float32"
+        cases = audit.read(ROOT / "experiments/novel_information_panel.json")["cases"]
+        original = public / cases[0]["case_id"]
+        row = audit.read(original / "row.json")
+        elapsed = row.pop(scale.WALL_SECONDS)
+        peak = row.pop(scale.PEAK_RSS)
+        manifest = audit.read(public / "run.json")
+        baseline = audit.read(public / "baseline.json")
+        repeat = audit.compare(baseline, audit.read(public / "no-edit.json"))
+
+        with tempfile.TemporaryDirectory() as tmp:
+            arm = Path(tmp)
+            case = arm / original.name
+            case.mkdir()
+            for measurement in original.glob("*.json"):
+                if measurement.name != "row.json":
+                    (case / measurement.name).symlink_to(measurement)
+            (case / "row.json").write_text(json.dumps(row))
+
+            def replay():
+                # These two heavy replay steps are covered by the full canonical audits.
+                with patch.object(audit, "read_assay", side_effect=lambda path, *_: audit.read(path)), \
+                        patch.object(audit, "audit_layer", return_value=False):
+                    return scale.audit_scale_arm(arm, arm, dict.fromkeys(row["receipts"]), cases,
+                                                 "float32", manifest, baseline, repeat, None, None)
+
+            cells, scores = replay()
+            self.assertEqual((scores["planned"], scores["quality_measured"]), (3, 1))
+            self.assertFalse(scores["eligible"])
+            first = cells[0]
+            self.assertTrue(first["finished"])
+            self.assertEqual(first["quality"], row["quality"])
+            self.assertTrue(all(first["comparisons"]["exact"].values()))
+            self.assertTrue(all(first["comparisons"]["next_B_pair"].values()))
+            self.assertIsNone(first["comparisons"]["next_B"])
+            self.assertIsNone(first[scale.WALL_SECONDS])
+            self.assertIsNone(first[scale.PEAK_RSS])
+            self.assertGreater(first["record_bytes"], 0)
+            self.assertTrue(all(c["quality"] is None for c in cells[1:]))
+
+            def render(cells, scores):
+                return scale.markdown({"cells": cells, "arms": [scores], "incomplete": audit.incomplete_notes(cells),
+                                       "receipts_checked": sum(c["receipts_checked"] for c in cells)})
+
+            size = first["record_bytes"] / 2**20
+            self.assertIn(f"| float32 | 0/3 | unmeasured | unmeasured | {size:.3f} |", render(cells, scores))
+            self.assertIn("Exact correction vs baseline | 1 / 0 / 2", render(cells, scores))
+
+            # After the outer runner finalizes a row, absent costs are a corrupted artifact.
+            (arm / "summary.json").write_text(json.dumps([row]))
+            with self.assertRaisesRegex(ValueError, scale.WALL_SECONDS):
+                replay()
+
+            row.update({scale.WALL_SECONDS: elapsed, scale.PEAK_RSS: peak})
+            (case / "row.json").write_text(json.dumps(row))
+            (arm / "summary.json").write_text(json.dumps([row]))
+            self.assertIn(f"| float32 | 1/3 | {elapsed:.1f} | {peak/2**30:.2f} | {size:.3f} |",
+                          render(*replay()))

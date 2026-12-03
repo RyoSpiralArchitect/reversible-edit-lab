@@ -273,7 +273,7 @@ def load_rows(arm, directories):
         if i < len(summary):
             require(summary[i] == row, f"{path} conflicts with summary")
         rows.append(row)
-    return rows
+    return rows, len(summary)
 
 
 def audit_arm(directories, raw_rows, sources, base, cases, precision, algo, manifest,
@@ -352,7 +352,7 @@ def audit(run):
         repeat = compare(baseline, read_assay(arm / "no-edit.json", spec, tokenizer))
         result["no_edit"][precision] = repeat
         dirs = [arm / (algo + "-" + c["case_id"]) for algo in ("rome", "memit") for c in cases]
-        rows = load_rows(arm, dirs)
+        rows, _ = load_rows(arm, dirs)
         for offset, algo in enumerate(("rome", "memit")):
             indices = slice(offset * len(cases), (offset + 1) * len(cases))
             directories = dirs[indices]

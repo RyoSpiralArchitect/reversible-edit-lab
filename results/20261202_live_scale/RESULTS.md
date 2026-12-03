@@ -18,10 +18,10 @@ Each entry gives matches / mismatches / unmeasured out of 6 planned cells. The v
 | Direct B vs independent cyclic A | 6 / 0 / 0 | 6 / 0 / 0 | 6 / 0 / 0 |
 | Changed B matching direct B and independent cyclic A | 6 / 0 / 0 | 6 / 0 / 0 | 6 / 0 / 0 |
 
-| Precision | Median whole cell (s) | Max process RSS (GiB) | Median record (MiB) |
-|---|---:|---:|---:|
-| float32 | 85.3 | 1.62 | 0.959 |
-| bfloat16 | 58.9 | 6.23 | 0.636 |
+| Precision | Timed completed cells / planned | Median whole cell (s) | Max process RSS (GiB) | Median record (MiB) |
+|---|---:|---:|---:|---:|
+| float32 | 3/3 | 85.3 | 1.62 | 0.959 |
+| bfloat16 | 3/3 | 58.9 | 6.23 | 0.636 |
 
 The audit rederived 6 writes and their subtraction predictors from the pinned safetensors weights and the serialized factors. Every audited correction reproduced the original stored bits. Full-model and first-logit comparisons use recorded live-run digests. Whole-cell time includes editing, inference, state hashing and file I/O. Peak RSS is the cumulative per-process high water mark. The control denominator counts initially correct answers across three edits.
 
