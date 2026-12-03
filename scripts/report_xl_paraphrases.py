@@ -6,10 +6,10 @@ import math
 import statistics
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
-from tokenizers import Tokenizer
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -112,13 +112,37 @@ def verify_source(directory, workspace, precision, old):
     for name, expected in manifest["sources"].items():
         content = subprocess.check_output(["git", "show", f'{manifest["source_commit"]}:{name}'], cwd=ROOT)
         require(hashlib.sha256(content).hexdigest() == expected, "source " + name)
-    author = manifest["author"]
-    require(author["base_files"] == ref["upstream_files"], "upstream source pins")
-    require(sha(directory/"work/author_live_precision.diff") == author["adaptation_diff_sha256"],
-            "source adaptation diff")
-    for name, expected in author["adapted_files"].items():
-        require(sha(directory/"work/author_live_precision"/name) == expected, "adapter " + name)
+    verify_author(directory/"work", ref, manifest["author"], ROOT/"work/upstream-memit-cpu")
     return manifest["source_commit"]
+
+
+def verify_author(scratch, reference, expected, upstream):
+    require(expected["base_files"] == reference["upstream_files"], "upstream source pins")
+    if (scratch/"author_live_precision").exists() or (scratch/"author_live_precision.diff").exists():
+        require(sha(scratch/"author_live_precision.diff") == expected["adaptation_diff_sha256"],
+                "source adaptation diff")
+        for name, digest in expected["adapted_files"].items():
+            require(sha(scratch/"author_live_precision"/name) == digest, "adapter " + name)
+    else:
+        from live_precision_editor import prepare_author
+        with tempfile.TemporaryDirectory() as temp:
+            _, regenerated = prepare_author(upstream, Path(temp), reference)
+            require(regenerated == expected, "regenerated author source hashes or diff")
+
+
+def locate_receipt(dest, arm, case):
+    name = f"{arm}-{case}-receipt.npz"
+    public = dest/"receipts"/name
+    scratch = dest/"work"/name
+    if public.exists() and scratch.exists():
+        require(sha(public) == sha(scratch), "public and scratch records differ for " + name)
+    return public if public.exists() else scratch
+
+
+def record_comparison(cell, row, key, measured, finalized):
+    cell[key] = measured
+    if finalized or key in row:
+        require(key in row and row[key] == measured, "missing or inconsistent " + key)
 
 
 def verify_inputs(path, tok, case, arm):
@@ -232,9 +256,14 @@ def hook_summary(path, tok, case):
 
 
 def audit(run, workspace):
-    cases = read(ROOT/"experiments/novel_information_panel.json")["cases"]
+    from tokenizers import Tokenizer
     tok = Tokenizer.from_file(str(workspace/"gpt2-xl/tokenizer.json"))
     weight = snapshot(workspace/"gpt2-xl/model.safetensors", layers=(17,))[LAYER]
+    return audit_cells(run, workspace, tok, weight)
+
+
+def audit_cells(run, workspace, tok, weight):
+    cases = read(ROOT/"experiments/novel_information_panel.json")["cases"]
     records = []
     sources = {}
     for precision in DTYPES:
@@ -256,12 +285,14 @@ def audit(run, workspace):
                 cell = {"precision": precision, "arm": arm, "case": cid, "next": next_id,
                         "no_edit": no_edit, "baseline_old":baseline_old, "complete":False}
                 records.append(cell)
-                if not (d/"row.json").exists():
-                    cell["error"] = "missing row"; continue
-                row = read(d/"row.json")
-                require(row.get("case") == cid and row["next"] == next_id and row["precision"] == precision and
-                        row["arm"] == arm, "case identity " + str(d))
-                if cid in summary:
+                finalized = cid in summary
+                cell["finalized"] = finalized
+                cell["provisional"] = not finalized and (d/"A.json").is_file()
+                row = read(d/"row.json") if (d/"row.json").is_file() else {}
+                if row:
+                    require(row.get("case") == cid and row["next"] == next_id and row["precision"] == precision and
+                            row["arm"] == arm, "case identity " + str(d))
+                if finalized:
                     require(row == summary[cid], "row summary coherence")
                 if "error" in row:
                     cell["error"] = row["error"]
@@ -274,24 +305,34 @@ def audit(run, workspace):
                     cell["previous_A"] = compare(a["original"], read(old/cid/"A.json"))
                 verify_inputs(d/"A-inputs.json", tok, case, arm)
                 if "receipt" in row:
-                    receipt(dest/"work"/f"{arm}-{cid}-receipt.npz", row["receipt"], weight, precision)
+                    receipt(locate_receipt(dest, arm, cid), row["receipt"], weight, precision)
                     cell["receipt_verified"] = True
+                elif not finalized:
+                    path = locate_receipt(dest, arm, cid)
+                    if path.is_file():
+                        cell["unbound_receipt"] = {"bytes": path.stat().st_size, "sha256": sha(path)}
                 if (d/"intervention.json").exists():
                     cell["hook"] = hook_summary(d/"intervention.json",tok,case)
-                if not (d/"undo.json").exists():
-                    cell.setdefault("error","missing undo"); continue
-                cell["undo"] = eq_assess(baseline, load_assess(d/"undo.json", tok, cases))
-                require(row["undo"] == cell["undo"], "undo match")
+                if (d/"undo.json").is_file():
+                    undo = eq_assess(baseline, load_assess(d/"undo.json", tok, cases))
+                    record_comparison(cell, row, "undo", undo, finalized)
+                else:
+                    cell.setdefault("error","missing undo")
                 next_a = dest/arm/next_id/"A.json"
-                if not (d/"next-B.json").exists() or not next_a.exists():
-                    cell.setdefault("error","missing B or direct reference"); continue
+                if not (d/"next-B.json").exists():
+                    cell.setdefault("error","missing B"); continue
                 verify_inputs(d/"next-B-inputs.json", tok, next_case, arm)
+                after_b = load_assess(d/"next-B.json",tok,cases)
+                if not next_a.exists():
+                    cell["observed_next_state"] = after_b["original"]["state"]
+                    cell["observed_next_changed"] = after_b["original"]["state"] != baseline["original"]["state"]
+                    cell.setdefault("error","missing independently measured direct reference"); continue
                 ref = load_assess(next_a,tok,cases)
-                cell["next_changed"] = ref["original"]["state"] != baseline["original"]["state"]
-                cell["next_match"] = eq_assess(ref,load_assess(d/"next-B.json",tok,cases))
-                require(cell["next_match"] == row["next_match"] and cell["next_changed"] == row["next_changed"],
-                        "B comparisons")
-                cell["complete"] = bool(cid in summary and "error" not in cell and no_edit and precision in sources
+                changed = ref["original"]["state"] != baseline["original"]["state"]
+                matched = eq_assess(ref,after_b)
+                record_comparison(cell, row, "next_changed", changed, finalized)
+                record_comparison(cell, row, "next_match", matched, finalized)
+                cell["complete"] = bool(finalized and "error" not in cell and no_edit and precision in sources
                     and cell.get("receipt_verified") and cell.get("hook") and row.get("rejections")==2
                     and cell["changed"] and cell["next_changed"] and all(cell["undo"].values())
                     and all(cell["next_match"].values()))
@@ -400,6 +441,8 @@ def markdown(result):
     for c in result["cells"]:
         if "error" in c:
             lines.append(f'\nIncomplete: {c["precision"]} / {c["arm"]} / {c["case"]}. See the retained row and audit.')
+        elif c["provisional"]:
+            lines.append(f'\nProvisional: {c["precision"]} / {c["arm"]} / {c["case"]}. The audit retained the observed measurements pending the final arm summary.')
     return "\n".join(lines)+"\n"
 
 
