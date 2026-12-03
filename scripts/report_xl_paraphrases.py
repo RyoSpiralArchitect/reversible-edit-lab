@@ -40,6 +40,13 @@ def eq_assess(a, b):
                             [(p["id"], p["generated_ids"]) for p in forms[1]["probes"]]}
 
 
+def form_scores_equal(a, b):
+    """Compare the numerical wording measurements recorded alongside native logits."""
+    def scores(snapshot):
+        return [(p["id"], p["first"], p["forced"], p["target_logp"]) for p in snapshot["forms"]["probes"]]
+    return scores(a) == scores(b)
+
+
 def score_tokens(row, tok, target):
     ids = row["generated_ids"]
     eos = tok.token_to_id("<|endoftext|>")
@@ -277,7 +284,8 @@ def audit_cells(run, workspace, tok, weight):
             sources[precision] = verify_source(dest, workspace, precision, read(old/"run.json"))
         baseline = load_assess(dest/"baseline.json", tok, cases) if (dest/"baseline.json").exists() else None
         repeat = load_assess(dest/"no-edit.json", tok, cases) if (dest/"no-edit.json").exists() else None
-        no_edit = bool(baseline and repeat and all(eq_assess(baseline, repeat).values()))
+        no_edit = bool(baseline and repeat and all(eq_assess(baseline, repeat).values())
+                       and form_scores_equal(baseline, repeat))
         baseline_old = bool(baseline and all(compare(baseline["original"], read(old/"baseline.json")).values()))
         for arm in ARMS:
             summary = {r["case"]:r for r in read(dest/arm/"summary.json")} if (dest/arm/"summary.json").exists() else {}
@@ -318,7 +326,9 @@ def audit_cells(run, workspace, tok, weight):
                 if (d/"intervention.json").exists():
                     cell["hook"] = hook_summary(d/"intervention.json",tok,case)
                 if (d/"undo.json").is_file():
-                    undo = eq_assess(baseline, load_assess(d/"undo.json", tok, cases))
+                    restored = load_assess(d/"undo.json", tok, cases)
+                    undo = eq_assess(baseline, restored)
+                    cell["undo_form_scores_equal"] = form_scores_equal(baseline, restored)
                     record_comparison(cell, row, "undo", undo, finalized)
                 else:
                     cell.setdefault("error","missing undo")
@@ -334,12 +344,14 @@ def audit_cells(run, workspace, tok, weight):
                 ref = load_assess(next_a,tok,cases)
                 changed = ref["original"]["state"] != baseline["original"]["state"]
                 matched = eq_assess(ref,after_b)
+                cell["next_form_scores_equal"] = form_scores_equal(ref, after_b)
                 record_comparison(cell, row, "next_changed", changed, finalized)
                 record_comparison(cell, row, "next_match", matched, finalized)
-                cell["complete"] = bool(finalized and "error" not in cell and no_edit and precision in sources
+                cell["complete"] = bool(finalized and "error" not in cell and no_edit and baseline_old and precision in sources
                     and cell.get("receipt_verified") and cell.get("hook") and row.get("rejections")==2
                     and cell["changed"] and cell["next_changed"] and all(cell["undo"].values())
-                    and all(cell["next_match"].values()))
+                    and all(cell["next_match"].values()) and cell["undo_form_scores_equal"]
+                    and cell["next_form_scores_equal"])
     return {"sources":sources, "cells":records, "arms":summaries(records)}
 
 
@@ -392,28 +404,36 @@ def table_text(value):
     return value.strip().replace("|", "&#124;").replace("\r", "").replace("\n", "↵")
 
 
+def sibling_rates(arm, kind):
+    siblings = arm["planned"] - 1
+    rates = []
+    for forms in (CORE, FAR):
+        hits = sum(arm["leak_counts"][kind][form] for form in forms)
+        observed = arm["scored"] * siblings * len(forms)
+        rates.append(f"{hits}/{observed}" if observed else "unmeasured")
+    return " · ".join(rates)
+
+
 def markdown(result):
     lines=["# GPT-2 XL wording and reversible ROME",
-           "", "Same three associations and two storage precisions on Apple M4. Each row has three planned edits. Counts include failed or missing cells in the denominator. The crossed arm optimizes the canonical, noun-only and frame-only forms with different fixed context prefixes. Joint and both far forms are held out.",
+           "", "The study design uses the same three associations and two storage precisions on Apple M4. Each row has three planned edits. Wording success and exact-chain counts use all three planned edits. Sibling rates use observed probes, with 24 core and 12 far probes planned per arm and precision (two siblings per wording per edit). The crossed arm optimizes the canonical, noun-only and frame-only forms with different fixed context prefixes. Joint and both far forms are held out.",
            "", "|Precision|Arm|Canonical|Noun|Frame|Joint|Far 1|Far 2|New sibling leaks core / far|Kept known controls|Exact chain|Crossed criterion|",
            "|---|---|---:|---:|---:|---:|---:|---:|---|---:|---:|---|"]
     for a in result["arms"]:
-        core=sum(a["leak_counts"]["new"][f] for f in CORE)
-        far=sum(a["leak_counts"]["new"][f] for f in FAR)
         passed=", ".join(k for k,v in a["gates"].items() if not v) or "pass"
         gate=passed if a["arm"]=="crossed" else "reference"
         hits="|".join(f'{a["hits"][f]}/3' for f in FORMS)
-        lines.append(f'|{a["precision"]}|{a["arm"]}|{hits}|{core}/24 · {far}/12|{a["retained"]}/{a["known"]}|{a["complete"]}/3|{gate}|')
-    lines += ["", "|Precision / arm|Initial joint absences|Baseline core / far sibling hits|Edited core / far sibling hits|",
+        lines.append(f'|{a["precision"]}|{a["arm"]}|{hits}|{sibling_rates(a, "new")}|{a["retained"]}/{a["known"]}|{a["complete"]}/3|{gate}|')
+    lines += ["", "|Precision / arm|Observed initial joint absences|Baseline core / far sibling hits|Edited core / far sibling hits|",
               "|---|---:|---|---|"]
     for a in result["arms"]:
-        counts=a["leak_counts"]
-        def split(kind):
-            return " / ".join(str(sum(counts[kind][f] for f in group)) for group in (CORE,FAR))
-        lines.append(f'|{a["precision"]} / {a["arm"]}|{a["initially_absent"]["joint"]}/3|{split("baseline")}|{split("edited")}|')
+        absence = f'{a["initially_absent"]["joint"]}/{a["scored"]}' if a["scored"] else "unmeasured"
+        lines.append(f'|{a["precision"]} / {a["arm"]}|{absence}|{sibling_rates(a, "baseline")}|{sibling_rates(a, "edited")}|')
     previous=[c for c in result["cells"] if c["arm"]=="canonical"]
-    reproduced=sum(bool(c.get("previous_A")) and all(c["previous_A"].values()) for c in previous)
-    lines += ["", f'The fresh canonical edit reproduced the archived PR #8 edited full-state hash, original 18-probe logit hash and greedy token sequences in {reproduced}/6 cases across precisions.',
+    observed_canonical = [c["previous_A"] for c in previous if "previous_A" in c]
+    reproduced = sum(all(comparison.values()) for comparison in observed_canonical)
+    reproduction = (f'{reproduced}/{len(observed_canonical)} observed edits' if observed_canonical else 'unmeasured')
+    lines += ["", f'Canonical agreement with the archived PR #8 edited full-state hash, original 18-probe logit hash and greedy token sequences across precisions: {reproduction} ({len(previous)} planned).',
               "", "## Free generation on the held-out construction", "",
               "|Precision / arm|Case|Edited canonical completion|Edited joint completion|First target token rank on joint, baseline → edited|",
               "|---|---|---|---|---:|"]
@@ -441,7 +461,7 @@ def markdown(result):
         h=c["hook"];g=h["gains"];d=h["contrasts"]
         wins=" / ".join("yes" if d[k]["success"] else "no" for k in ("native","match","opposite"))
         lines.append(f'|{c["precision"]} / {c["arm"]}|{c["case"]}|{fmt(g["canonical"]["alpha"])}|{fmt(g["joint"]["alpha"])}|{wins}|{fmt(d["match"]["delta_logp"])} / {fmt(d["opposite"]["delta_logp"])}|')
-    lines+=["","The [audit](audit.json) includes the per-case decoded outputs, natural/forced token ranks, margins, sequence log-probability and log-odds changes, all four simple effects, source/receipt checks, original vs edited sibling leak IDs, whole-word scores and paired full-state/logit/generation comparisons. Logit hashes come from the live forward. CPU replay rederives stored writes and applies serialized corrections against the pinned original layer. The three cases reuse previously studied assignments. [Frozen design](../../experiments/xl_paraphrase_plan.md)."]
+    lines+=["","For available measurements, the [audit](audit.json) records decoded outputs, natural/forced token ranks, margins, sequence log-probability and log-odds changes, factorial contrasts, sibling leak IDs and whole-word scores. A complete chain requires the archived baseline state, original logits and original generations to match. It also requires source and receipt verification, plus equality of states, logit hashes, greedy tokens and wording scores across the no-edit, undo and next-edit comparisons. For each verified receipt, CPU replay rederives the stored write and applies serialized corrections against the pinned original layer. The three cases reuse previously studied assignments. [Frozen design](../../experiments/xl_paraphrase_plan.md)."]
     for c in result["cells"]:
         if "error" in c:
             lines.append(f'\nIncomplete: {c["precision"]} / {c["arm"]} / {c["case"]}. See the retained row and audit.')

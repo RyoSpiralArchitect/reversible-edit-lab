@@ -690,6 +690,7 @@
         "state": true,
         "logits": true,
         "generations": true,
+        "previous_original_probes": true,
         "previous_forms_logits": true,
         "previous_forms_tokens": true,
         "previous_forms_scores": true
@@ -719,6 +720,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 13.91356372833252,
       "observed_next_changed": true,
       "next_changed": true,
@@ -729,6 +731,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -1410,6 +1414,7 @@
         "state": true,
         "logits": true,
         "generations": true,
+        "previous_original_probes": true,
         "previous_forms_logits": true,
         "previous_forms_tokens": true,
         "previous_forms_scores": true
@@ -1439,6 +1444,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 11.48953628540039,
       "observed_next_changed": true,
       "next_changed": true,
@@ -1449,6 +1455,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -2010,6 +2018,7 @@
         "state": true,
         "logits": true,
         "generations": true,
+        "previous_original_probes": true,
         "previous_forms_logits": true,
         "previous_forms_tokens": true,
         "previous_forms_scores": true
@@ -2039,6 +2048,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 11.385917663574219,
       "observed_next_changed": true,
       "next_changed": true,
@@ -2049,6 +2059,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -2745,6 +2757,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 13.896615028381348,
       "observed_next_changed": true,
       "next_changed": true,
@@ -2755,6 +2768,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -3451,6 +3466,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 11.460954666137695,
       "observed_next_changed": true,
       "next_changed": true,
@@ -3461,6 +3477,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -4037,6 +4055,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 11.360250473022461,
       "observed_next_changed": true,
       "next_changed": true,
@@ -4047,6 +4066,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -4743,6 +4764,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 13.91356372833252,
       "observed_next_changed": true,
       "next_changed": true,
@@ -4753,6 +4775,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -5449,6 +5473,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 11.48953628540039,
       "observed_next_changed": true,
       "next_changed": true,
@@ -5459,6 +5484,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -6035,6 +6062,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 11.385917663574219,
       "observed_next_changed": true,
       "next_changed": true,
@@ -6045,6 +6073,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -6726,6 +6756,7 @@
         "state": true,
         "logits": true,
         "generations": true,
+        "previous_original_probes": true,
         "previous_forms_logits": true,
         "previous_forms_tokens": true,
         "previous_forms_scores": true
@@ -6755,6 +6786,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 13.896615028381348,
       "observed_next_changed": true,
       "next_changed": true,
@@ -6765,6 +6797,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -7446,6 +7480,7 @@
         "state": true,
         "logits": true,
         "generations": true,
+        "previous_original_probes": true,
         "previous_forms_logits": true,
         "previous_forms_tokens": true,
         "previous_forms_scores": true
@@ -7475,6 +7510,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 11.460954666137695,
       "observed_next_changed": true,
       "next_changed": true,
@@ -7485,6 +7521,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -8046,6 +8084,7 @@
         "state": true,
         "logits": true,
         "generations": true,
+        "previous_original_probes": true,
         "previous_forms_logits": true,
         "previous_forms_tokens": true,
         "previous_forms_scores": true
@@ -8075,6 +8114,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 11.360250473022461,
       "observed_next_changed": true,
       "next_changed": true,
@@ -8085,6 +8125,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -8766,6 +8808,7 @@
         "state": true,
         "logits": true,
         "generations": true,
+        "previous_original_probes": true,
         "previous_forms_logits": true,
         "previous_forms_tokens": true,
         "previous_forms_scores": true
@@ -8795,6 +8838,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 13.900525093078613,
       "observed_next_changed": true,
       "next_changed": true,
@@ -8805,6 +8849,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -9486,6 +9532,7 @@
         "state": true,
         "logits": true,
         "generations": true,
+        "previous_original_probes": true,
         "previous_forms_logits": true,
         "previous_forms_tokens": true,
         "previous_forms_scores": true
@@ -9515,6 +9562,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 11.514016151428223,
       "observed_next_changed": true,
       "next_changed": true,
@@ -9525,6 +9573,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -10086,6 +10136,7 @@
         "state": true,
         "logits": true,
         "generations": true,
+        "previous_original_probes": true,
         "previous_forms_logits": true,
         "previous_forms_tokens": true,
         "previous_forms_scores": true
@@ -10115,6 +10166,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 11.376489639282227,
       "observed_next_changed": true,
       "next_changed": true,
@@ -10125,6 +10177,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -10821,6 +10875,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 13.885379791259766,
       "observed_next_changed": true,
       "next_changed": true,
@@ -10831,6 +10886,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -11527,6 +11584,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 11.485098838806152,
       "observed_next_changed": true,
       "next_changed": true,
@@ -11537,6 +11595,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -12113,6 +12173,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 11.350111961364746,
       "observed_next_changed": true,
       "next_changed": true,
@@ -12123,6 +12184,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -12819,6 +12882,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 13.900525093078613,
       "observed_next_changed": true,
       "next_changed": true,
@@ -12829,6 +12893,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -13525,6 +13591,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 11.514016151428223,
       "observed_next_changed": true,
       "next_changed": true,
@@ -13535,6 +13602,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -14111,6 +14180,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 11.376489639282227,
       "observed_next_changed": true,
       "next_changed": true,
@@ -14121,6 +14191,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -14802,6 +14874,7 @@
         "state": true,
         "logits": true,
         "generations": true,
+        "previous_original_probes": true,
         "previous_forms_logits": true,
         "previous_forms_tokens": true,
         "previous_forms_scores": true
@@ -14831,6 +14904,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 13.885379791259766,
       "observed_next_changed": true,
       "next_changed": true,
@@ -14841,6 +14915,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -15522,6 +15598,7 @@
         "state": true,
         "logits": true,
         "generations": true,
+        "previous_original_probes": true,
         "previous_forms_logits": true,
         "previous_forms_tokens": true,
         "previous_forms_scores": true
@@ -15551,6 +15628,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 11.485098838806152,
       "observed_next_changed": true,
       "next_changed": true,
@@ -15561,6 +15639,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     },
     {
@@ -16122,6 +16202,7 @@
         "state": true,
         "logits": true,
         "generations": true,
+        "previous_original_probes": true,
         "previous_forms_logits": true,
         "previous_forms_tokens": true,
         "previous_forms_scores": true
@@ -16151,6 +16232,7 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "undo_probe_readouts_match": true,
       "divisor_B": 11.350111961364746,
       "observed_next_changed": true,
       "next_changed": true,
@@ -16161,6 +16243,8 @@
         "forms_logits": true,
         "forms_tokens": true
       },
+      "next_probe_readouts_match": true,
+      "direct_verified": true,
       "next_matches_direct_logged_divisor": true
     }
   ],
@@ -17571,13 +17655,23 @@
         }
       },
       "diagonals_reproduced": 6,
+      "diagonals_checked": 6,
       "diagonals_ready": true,
       "source_commit": "e5ba8d51837f084644cb57d70e7a4038fba07a4e",
       "no_edit": true,
+      "repeat_checks": {
+        "state": true,
+        "original_logits": true,
+        "original_tokens": true,
+        "forms_logits": true,
+        "forms_tokens": true,
+        "probe_readouts": true
+      },
       "previous_baseline": {
         "state": true,
         "logits": true,
         "generations": true,
+        "previous_original_probes": true,
         "previous_forms_logits": true,
         "previous_forms_tokens": true,
         "previous_forms_scores": true
@@ -19045,13 +19139,23 @@
         }
       },
       "diagonals_reproduced": 6,
+      "diagonals_checked": 6,
       "diagonals_ready": true,
       "source_commit": "99071b718099e6ef5bc6637b2bc4f052b97b82b0",
       "no_edit": true,
+      "repeat_checks": {
+        "state": true,
+        "original_logits": true,
+        "original_tokens": true,
+        "forms_logits": true,
+        "forms_tokens": true,
+        "probe_readouts": true
+      },
       "previous_baseline": {
         "state": true,
         "logits": true,
         "generations": true,
+        "previous_original_probes": true,
         "previous_forms_logits": true,
         "previous_forms_tokens": true,
         "previous_forms_scores": true

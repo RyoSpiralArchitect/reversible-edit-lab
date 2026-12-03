@@ -50,6 +50,7 @@ def previous_comparisons(data, reference):
     """PR #9 ran the same original forward and six-form batch with identical shapes."""
     rows = [p for p in data["forms"]["probes"] if p["form"] in prior.FORMS]
     result = prior.compare(data["original"], reference["original"])
+    result["previous_original_probes"] = data["original"]["probes"] == reference["original"]["probes"]
     result["previous_forms_logits"] = data["forms"]["prior_logits"] == reference["forms"]["logits"]
     result["previous_forms_tokens"] = (
         [(p["id"], p["generated_ids"]) for p in rows] ==
@@ -57,6 +58,11 @@ def previous_comparisons(data, reference):
     )
     result["previous_forms_scores"] = rows == reference["forms"]["probes"]
     return result
+
+
+def probe_readouts_match(first, second):
+    """Compare all ordered probe fields, including first and teacher-forced token scores."""
+    return all(first[panel]["probes"] == second[panel]["probes"] for panel in ("original", "forms"))
 
 
 def verify_inputs(directory, label, tok, case, arm):
@@ -93,7 +99,7 @@ def factor_digests(path):
         return {name: hashlib.sha256(fields[name].tobytes()).hexdigest() for name in ("left", "right")}
 
 
-def audit_arm(dest, precision, arm, cases, tok, base_weight, baseline, no_edit, source_verified):
+def audit_arm(dest, precision, arm, cases, tok, base_weight, baseline, no_edit, source_verified, baseline_matches):
     location = dest / arm
     planned_ids = [c["case_id"] for c in cases]
     summary_path = location / "summary.json"
@@ -146,6 +152,7 @@ def audit_arm(dest, precision, arm, cases, tok, base_weight, baseline, no_edit, 
         if undo_path.is_file():
             restored = read_assay(undo_path, tok, cases)
             prior.record_comparison(cell, row, "undo", prior.eq_assess(baseline, restored), finalized)
+            cell["undo_probe_readouts_match"] = probe_readouts_match(baseline, restored)
         else:
             cell.setdefault("error", "missing undo")
         b_path = directory / "next-B.json"
@@ -161,9 +168,17 @@ def audit_arm(dest, precision, arm, cases, tok, base_weight, baseline, no_edit, 
         ref = direct[next_id]
         prior.record_comparison(cell, row, "next_changed", ref["original"]["state"] != baseline["original"]["state"], finalized)
         prior.record_comparison(cell, row, "next_match", prior.eq_assess(ref, after_b), finalized)
-        cell["complete"] = bool(finalized and source_verified and no_edit and "error" not in cell
+        cell["next_probe_readouts_match"] = probe_readouts_match(ref, after_b)
+        cell["complete"] = bool(finalized and source_verified and no_edit and baseline_matches and "error" not in cell
                                 and "receipt" in cell and row.get("rejections") == 2 and cell["changed"]
-                                and all(cell["undo"].values()) and cell["next_changed"] and all(cell["next_match"].values()))
+                                and all(cell["undo"].values()) and cell["undo_probe_readouts_match"]
+                                and cell["next_changed"] and all(cell["next_match"].values()) and cell["next_probe_readouts_match"])
+    incoming = {c["next"]: c for c in records}
+    for cell in records:
+        before = incoming[cell["case"]]
+        cell["direct_verified"] = bool(source_verified and baseline_matches and no_edit
+                                       and before.get("next_probe_readouts_match") and all(before["next_match"].values()))
+        cell["complete"] = cell["complete"] and cell["direct_verified"]
     return records
 
 
@@ -202,7 +217,7 @@ def arm_summary(cells):
         result[k] = sum(c[k] for c in observed)
     result["form_contrasts"] = matched_effects({c["case"]: [c["forms"][f] for f in
                                                             ("canonical", "code", "front", "far2")]
-                                                for c in observed})
+                                                for c in observed if c["direct_verified"]})
     return result
 
 
@@ -210,14 +225,14 @@ def summarize(cells, baseline_prior):
     arm = {name: arm_summary([c for c in cells if c["arm"] == name]) for name in ARMS}
     by_case = {}
     for c in cells:
-        if "forms" in c:
+        if c["direct_verified"]:
             by_case.setdefault(c["case"], {})[c["arm"]] = c
     quartets = {cid: values for cid, values in by_case.items() if set(values) == set(ARMS)}
     effects = {f: matched_effects({cid: [values[a]["forms"][f] for a in ARMS]
                                    for cid, values in quartets.items()}) for f in FORMS}
     diagonals = [c for c in cells if c["arm"] in (ARMS[0], ARMS[3])]
-    reproduced = sum(all(c.get("previous_edit", {"missing": False}).values()) and
-                     all(c.get("previous_layer_bits", {"missing": False}).values()) for c in diagonals)
+    checked = [c for c in diagonals if "previous_edit" in c and "previous_layer_bits" in c]
+    reproduced = sum(all(c["previous_edit"].values()) and all(c["previous_layer_bits"].values()) for c in checked)
     diagonal_ready = bool(baseline_prior and all(baseline_prior.values()) and reproduced == 6)
     for item in arm.values():
         item["gates"] = {"diagonals": diagonal_ready, "full_joint": item["hits"]["joint"] == 3,
@@ -228,7 +243,7 @@ def summarize(cells, baseline_prior):
                          "known_controls": item["scored"] == 3 and item["retained"] == item["known"] > 0}
         item["qualified"] = all(item["gates"].values())
     return {"arms": arm, "training_contrasts": effects, "diagonals_reproduced": reproduced,
-            "diagonals_ready": diagonal_ready}
+            "diagonals_checked": len(checked), "diagonals_ready": diagonal_ready}
 
 
 def factor_checks(dest, cells):
@@ -279,14 +294,18 @@ def audit(run, workspace):
                                      expected_sources=SOURCES) if (dest / "run.json").is_file() else None
         baseline = read_assay(dest / "baseline.json", tok, cases) if (dest / "baseline.json").is_file() else None
         repeat = read_assay(dest / "no-edit.json", tok, cases) if (dest / "no-edit.json").is_file() else None
-        no_edit = bool(baseline and repeat and all(prior.eq_assess(baseline, repeat).values()))
+        repeat_checks = None
+        if baseline and repeat:
+            repeat_checks = dict(prior.eq_assess(baseline, repeat), probe_readouts=probe_readouts_match(baseline, repeat))
+        no_edit = bool(repeat_checks and all(repeat_checks.values()))
         base_prior = previous_comparisons(baseline, previous(f"{precision}/baseline.json")) if baseline else None
+        baseline_matches = bool(base_prior and all(base_prior.values()))
         cells = []
         for arm in ARMS:
-            cells.extend(audit_arm(dest, precision, arm, cases, tok, weight, baseline, no_edit, bool(source)))
+            cells.extend(audit_arm(dest, precision, arm, cases, tok, weight, baseline, no_edit, bool(source), baseline_matches))
         result["cells"].extend(cells)
         result["precisions"][precision] = dict(summarize(cells, base_prior), source_commit=source,
-                                               no_edit=no_edit, previous_baseline=base_prior,
+                                               no_edit=no_edit, repeat_checks=repeat_checks, previous_baseline=base_prior,
                                                factor_checks=factor_checks(dest, cells))
     return result
 
@@ -295,36 +314,46 @@ def show(value):
     return "–" if value is None else f"{value:+.3f}"
 
 
+def observed_count(count, measured):
+    return f"{count}/{measured}" if measured else "unmeasured"
+
+
+def match_status(checks):
+    if checks is None:
+        return "unmeasured"
+    return "matched" if all(checks.values()) else "mismatch"
+
+
 def markdown(data):
     lines = [
         "# GPT-2 XL split-context ROME results", "",
         "The key calculation and latent-target optimization independently received the canonical or "
         "crossed three-row training set. The arm name lists key first and value second. Each "
-        "precision used the same three previously studied associations. Every count below uses a "
-        "greedy completion starting with the full target phrase at a word boundary.", "",
-        "|Precision|Key / value|Scored|Canonical|Noun|Frame|Joint|Passphrase|Front code|Code|Front phrase|Exact chains|Full transfer|",
+        "precision has the same three planned associations. The wording columns count scored "
+        "greedy completions starting with the full target phrase at a word boundary.", "",
+        "|Precision|Key / value|Scored / planned|Canonical|Noun|Frame|Joint|Passphrase|Front code|Code|Front phrase|Exact chains / planned|Full transfer|",
         "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|",
     ]
     for precision, results in data["precisions"].items():
         for arm, x in results["arms"].items():
-            counts = "|".join(f"{x['hits'][form]}/3" for form in FORMS)
-            lines.append(f"|{precision}|{arm}|{x['scored']}/3|{counts}|{x['exact_chains']}/3|"
+            counts = "|".join(observed_count(x["hits"][form], x["scored"]) for form in FORMS)
+            lines.append(f"|{precision}|{arm}|{x['scored']}/{x['planned']}|{counts}|{x['exact_chains']}/{x['planned']}|"
                          f"{'pass' if x['qualified'] else 'unmet'}|")
-    lines += ["", "The diagonal controls reproduce archived PR #9 edited states, first logits of both "
-              "original panels, generation IDs, six-form probe scores and layer write/undo digests. "
-              "The CPU audit reconstructs each stored write and restores the original layer bits. "
-              "The full-state, logit and token comparisons for restoration and the next edit use "
-              "observations saved by independent live forwards.", "",
-              "|Precision|Diagonal matches|Archived baseline matched|No-edit repeat matched|",
-              "|---|---:|---|---|"]
+    lines += ["", "Each diagonal comparison checks the archived PR #9 edited state, first logits of both "
+              "original panels, generation IDs, probe scores and layer write/undo digests. The CPU audit "
+              "replays available receipts. Undo and next-edit checks compare the saved full-state and logit "
+              "hashes, token sequences and complete probe readouts from independent live forwards.", "",
+              "|Precision|Diagonals checked / planned|Matches among checked|Archived baseline|No-edit repeat|",
+              "|---|---:|---:|---|---|"]
     for precision, r in data["precisions"].items():
-        baseline = r["previous_baseline"]
-        lines.append(f"|{precision}|{r['diagonals_reproduced']}/6|"
-                     f"{bool(baseline and all(baseline.values()))}|{r['no_edit']}|")
+        checked = r["diagonals_checked"]
+        lines.append(f"|{precision}|{checked}/6|{observed_count(r['diagonals_reproduced'], checked)}|"
+                     f"{match_status(r['previous_baseline'])}|{match_status(r['repeat_checks'])}|")
     lines += ["", "## Matched effects on the held-out joint question", "",
               "Each pair below gives the mean change in whole-phrase success (0–1 scale) and "
               "in teacher-forced natural-log probability of the full sequence. The means use "
-              "cases with all four measured editors at that precision. The interaction is both "
+              "cases with all four direct editors verified against independent next edits at that precision, "
+              "with a verified source, archived baseline and no-edit repeat. The interaction is both "
               "changes minus each single change plus the original. Per-case estimates for "
               "all eight forms are in the audit.", "",
               "|Precision|Paired cases|Key at original value|Key at crossed value|Value at original key|Value at crossed key|Interaction|",
@@ -357,29 +386,35 @@ def markdown(data):
     for precision, r in data["precisions"].items():
         for arm, a in r["arms"].items():
             observed = [c for c in data["cells"] if c["precision"] == precision and c["arm"] == arm and "forms" in c]
-            values = [f"{a['hits'][f]}/3, {show(prior.avg([c['forms'][f]['delta_logp'] for c in observed]))}"
+            values = [f"{observed_count(a['hits'][f], len(observed))}, {show(prior.avg([c['forms'][f]['delta_logp'] for c in observed]))}"
                       for f in ("canonical", "code", "front", "far2")]
             lines.append(f"|{precision}|{arm}|" + "|".join(values) + "|")
     lines += ["", "## Specificity and exact restoration", "",
-              "|Precision|Key / value|Known controls retained|Identical control generations|New sibling hits core / other forms|All original outputs recovered + direct next edit matched|",
+              "|Precision|Key / value|Known controls retained|Identical control generations|New sibling hits / measured comparisons (core · other)|Exact chains / planned|",
               "|---|---|---:|---:|---|---:|"]
     for precision, r in data["precisions"].items():
         for arm, a in r["arms"].items():
             new = a["leaks"]["new"]
             core = sum(new[f] for f in prior.CORE)
             other = sum(n for f, n in new.items() if f not in prior.CORE)
-            lines.append(f"|{precision}|{arm}|{a['retained']}/{a['known']}|"
-                         f"{a['identical_controls']}/{a['controls_total']}|{core}/24 · {other}/24|{a['exact_chains']}/3|")
-    lines += ["", "Each fully observed arm has two wrong project names per wording per edited case. "
+            measured = a["scored"] * (a["planned"] - 1)
+            known = observed_count(a["retained"], a["known"]) if a["known"] or not a["scored"] else "0 eligible"
+            lines.append(f"|{precision}|{arm}|{known}|{observed_count(a['identical_controls'], a['controls_total'])}|"
+                         f"{observed_count(core, measured * len(prior.CORE))} · "
+                         f"{observed_count(other, measured * (len(FORMS) - len(prior.CORE)))}|{a['exact_chains']}/{a['planned']}|")
+    lines += ["", "Each arm has 24 planned sibling comparisons for each four-form group "
+              "(three edited cases × two wrong project names × four forms). "
               "The JSON lists baseline, edited and newly introduced wrong-project matches separately for every form. "
               "Known-control retention uses only prompts answered correctly before that edit.", "",
               "## Factor checks", "",
               "The key is held constant while varying the value training rows. For the reverse comparison, "
               "each stored right factor was multiplied by the division scalar printed by the optimizer. "
               "The last column reports the maximum relative L2 difference between those products across "
-              "same-value pairs. This uses the logged normalizer and includes FP32 rounding.", "",
-              "|Precision|Same-key factor bytes|Same-key logged normalizer|B normalizer matches next direct A|Largest relative same-value difference|",
-              "|---|---:|---:|---:|---:|"]
+              "same-value pairs with a nonzero reference norm. This uses the logged normalizer and includes FP32 rounding. "
+              "Match fractions use measured comparisons. Each precision has six planned same-key pairs, "
+              "twelve B/direct-A pairs and six same-value pairs.", "",
+              "|Precision|Same-key factor bytes|Same-key logged normalizer|B normalizer matches next direct A|Same-value relative differences measured / planned|Largest relative same-value difference|",
+              "|---|---:|---:|---:|---:|---:|"]
     for precision, r in data["precisions"].items():
         keys = [v for item in r["factor_checks"].values() for name, v in item.items() if name.endswith("_key")]
         residuals = [v["relative_to_first_l2"] for item in r["factor_checks"].values() for name, v in item.items()
@@ -387,8 +422,9 @@ def markdown(data):
         matches = [c["next_matches_direct_logged_divisor"] for c in data["cells"]
                    if c["precision"] == precision and "next_matches_direct_logged_divisor" in c]
         worst = f"{max(residuals):.3g}" if residuals else "–"
-        lines.append(f"|{precision}|{sum(v['same_left_bytes'] for v in keys)}/6|"
-                     f"{sum(v['same_logged_divisor'] for v in keys)}/6|{sum(matches)}/12|{worst}|")
+        lines.append(f"|{precision}|{observed_count(sum(v['same_left_bytes'] for v in keys), len(keys))}|"
+                     f"{observed_count(sum(v['same_logged_divisor'] for v in keys), len(keys))}|"
+                     f"{observed_count(sum(matches), len(matches))}|{len(residuals)}/6|{worst}|")
     for cell in data["cells"]:
         if not cell["complete"]:
             status = cell.get("error", "pending or failed chain evidence")
