@@ -1,0 +1,65 @@
+{
+  "script_sha256": "59f83e8bb2b3dcec5a026ca60c09eee67cda706434cd5e3c19953dd75874ae4f",
+  "gain_C": [
+    0.575,
+    0.6,
+    0.625,
+    0.65,
+    0.675,
+    0.7,
+    0.725,
+    0.75,
+    0.775,
+    0.8,
+    0.825
+  ],
+  "additional_gain_B": [
+    0.0,
+    0.025,
+    0.05,
+    0.075,
+    0.1,
+    0.125,
+    0.15,
+    0.175,
+    0.2,
+    0.225,
+    0.25,
+    0.275,
+    0.3
+  ],
+  "near": {
+    "geography": [
+      "The capital of Italy is",
+      "The capital of Portugal is",
+      "Germany's capital city is",
+      "The capital of Japan is",
+      "The capital of Australia is",
+      "The capital of Mexico is"
+    ],
+    "language": [
+      "The main language spoken in Portugal is",
+      "The main language spoken in Argentina is",
+      "The official language of Austria is",
+      "The main language spoken in Mexico is",
+      "The official language of Japan is",
+      "The main language spoken in Greece is"
+    ]
+  },
+  "far": [
+    "Monday, Tuesday, Wednesday,",
+    "1, 2, 3, 4,",
+    "The opposite of hot is",
+    "The opposite of up is",
+    "The color of a ripe banana is",
+    "The Earth revolves around the",
+    "A piano has black and white",
+    "A triangle has three",
+    "January, February, March,",
+    "The freezing point of water is",
+    "On a bicycle there are two",
+    "The largest planet is"
+  ],
+  "selection": "Minimize abs(C gain - 1) + additional B gain among joint exact direct word-prefix successes. Tie: lower B gain, then lower C gain. Search first-token rank before checking six-token prefixes. No paraphrases or controls used in selection.",
+  "scope": "Diagnostic grid with target feedback on the original six A/B fixtures and two C requests; not held-out policy performance."
+}

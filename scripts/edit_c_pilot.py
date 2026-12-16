@@ -130,7 +130,7 @@ class ArtifactStore:
             self.paths[key] = path
 
 
-def main():
+def main(followup=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model-dir", type=Path, required=True)
     parser.add_argument("--upstream", type=Path, required=True)
@@ -409,7 +409,7 @@ def main():
                     params[n].add_(torch.from_numpy(r["update"]))
             stale, stale_logits, stale_weights = evaluate(label+"-stale-B")
             set_weights(base)
-            edit(algorithm, pair["B"], label+"-recomputed-B")
+            fresh_factors, _ = edit(algorithm, pair["B"], label+"-recomputed-B")
             fresh, fresh_logits, fresh_weights = evaluate(label+"-recomputed-B")
             assert fresh["state_digest"] == ref["state_digest"]
             assert fresh["logits_digest"] == ref["logits_digest"]
@@ -419,16 +419,23 @@ def main():
             result["rows"].append(row)
             for c_name, (c_id, c_req) in C_REQUESTS.items():
                 trial = {"C_request":c_name,"branches":{}}
+                c_factors = {}
                 for key, before, bl, weights in [("stale",stale,stale_logits,stale_weights),("fresh",fresh,fresh_logits,fresh_weights)]:
                     tag = label+"-"+c_name+"-"+key
                     set_weights(weights)
                     ctl, _, _ = evaluate(tag+"-no-C")
                     assert ctl == before
-                    edit(algorithm, c_req, tag+"-edit-C")
+                    c_factors[key], _ = edit(algorithm, c_req, tag+"-edit-C")
                     after, al, _ = evaluate(tag+"-after-C")
                     trial["branches"][key] = metrics(before,bl,after,al,pair,c_id,c_req["target_new"]["str"])
                     trial["branches"][key]["post_state"] = after["state_digest"]
                     trial["branches"][key]["post_logits"] = after["logits_digest"]
+                if followup is not None:
+                    followup(torch=torch, model=model, tok=tok, params=params, out=out, set_weights=set_weights,
+                             states={"stale": stale_weights, "fresh": fresh_weights},
+                             b_factors={"stale": b_factors, "fresh": fresh_factors},
+                             c_factors=c_factors, algorithm=algorithm, pair=pair, c_name=c_name,
+                             c_req=c_req, pilot=trial)
                 for key in ("B", "B_paraphrase"):
                     trial[key+"_response_difference"] = trial["branches"]["stale"][key]["delta_margin"] - trial["branches"]["fresh"][key]["delta_margin"]
                 row["trials"].append(trial)
