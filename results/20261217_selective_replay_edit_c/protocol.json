@@ -1,0 +1,39 @@
+{
+  "C": {
+    "same_relation": [
+      "france",
+      {
+        "subject": "France",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Lisbon"
+        }
+      }
+    ],
+    "different_relation": [
+      "brazil",
+      {
+        "subject": "Brazil",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " German"
+        }
+      }
+    ]
+  },
+  "B_probes": {
+    "Canada": [
+      "canada",
+      "canada_paraphrase",
+      " Ottawa"
+    ],
+    "Spain": [
+      "spain",
+      "spain_paraphrase",
+      " Madrid"
+    ]
+  },
+  "weights": "Verified exact undo B then A; stale B replay vs fresh B and independently optimized B-only.",
+  "scores": "Fixed target minus original alternative first-token logit; difference of pre/post changes. Also actual word-prefix success, unchanged anchor probes and before/after KL.",
+  "scope": "Exploratory CPU FP32 pilot on the six previously used A/B fixtures, crossed with two C requests. No tuning or selective exclusion. Synthetic target facts."
+}
