@@ -1,0 +1,677 @@
+panel,case,AB,C,editor,path,bank,selector,g,h,status,joint,A_before,A_after,B_direct,C_direct,B_para,C_para,A_return,geo_changed,lang_changed,far_changed,geo_kl,lang_kl,far_kl,violations
+new,ds1,different_subjects,same_relation,rome,stale,development,,0.5,0.5,measured,1,0,0,1,1,2,2,0,6,6,4,1.5527197660877743,1.090229851802714,0.011789626535943173,near
+new,ds1,different_subjects,same_relation,rome,stale,matched,,0.5,0.5,measured,1,0,0,1,1,3,0,0,6,6,6,1.0068052776400644,1.1328466281244685,0.018701935929614194,C_para near far
+new,ds1,different_subjects,same_relation,rome,stale,policy,baseline,0.5,0.5,measured,1,0,0,1,1,3,2,0,6,6,6,1.7364283557712132,0.3088901414344425,0.01683555256703089,near far
+new,ds1,different_subjects,same_relation,rome,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,ds1,different_subjects,same_relation,rome,fresh,development,,0.5,0.5,measured,1,0,0,1,1,2,2,0,6,6,3,0.8145751404602037,1.0193459410343535,0.007485169660355314,near
+new,ds1,different_subjects,same_relation,rome,fresh,matched,,0.5,0.5,measured,1,0,0,1,1,3,1,0,6,6,8,0.6212817970035325,1.1019882651226784,0.0134745037629704,near far
+new,ds1,different_subjects,same_relation,rome,fresh,policy,baseline,0.5,0.25,measured,1,0,0,1,1,2,2,0,6,6,2,1.4872159454064797,0.14504365587134416,0.012174284201610553,near
+new,ds1,different_subjects,same_relation,rome,fresh,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,ds1,different_subjects,same_relation,memit,stale,development,,0.5,0.0,measured,1,0,0,1,1,1,1,0,6,5,2,1.105174295352658,0.3755054099124738,0.0067545001501719566,near
+new,ds1,different_subjects,same_relation,memit,stale,matched,,0.5,0.0,measured,1,0,0,1,1,3,1,0,5,5,5,0.21321715943206637,0.2972524520804762,0.0034929228950291036,far
+new,ds1,different_subjects,same_relation,memit,stale,policy,baseline,0.5,0.0,measured,1,0,0,1,1,2,2,0,4,6,3,0.39553212012895467,0.1619300600750605,0.006627870363649438,
+new,ds1,different_subjects,same_relation,memit,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,ds1,different_subjects,same_relation,memit,fresh,development,,0.5,0.0,measured,1,0,0,1,1,2,3,0,5,5,0,1.512386901929492,0.49122805116212614,0.002269408519647076,
+new,ds1,different_subjects,same_relation,memit,fresh,matched,,0.5,0.0,measured,1,0,0,1,1,3,3,0,5,5,2,0.39567761496172815,0.31078498545294314,0.0023656754562535478,
+new,ds1,different_subjects,same_relation,memit,fresh,policy,baseline,0.5,0.0,measured,1,0,0,1,1,2,3,0,6,6,1,0.8718583514052638,0.09420638425213963,0.004638804034974733,near
+new,ds1,different_subjects,same_relation,memit,fresh,policy,constrained,0.5,0.0,measured,1,0,0,1,1,2,3,0,6,6,1,0.8718583514052638,0.09420638425213963,0.004638804034974733,near
+new,ds2,different_subjects,same_relation,rome,stale,development,,0.5,0.25,measured,1,0,0,1,1,3,0,0,6,6,2,1.2941765002992325,0.9479748963401284,0.0060058422148487394,C_para near
+new,ds2,different_subjects,same_relation,rome,stale,matched,,0.5,0.25,measured,1,0,0,1,1,3,0,0,6,6,2,0.621893975482978,0.8146221792765855,0.008327446685740446,C_para near
+new,ds2,different_subjects,same_relation,rome,stale,policy,baseline,1.0,0.0,measured,1,0,0,1,1,2,2,0,6,6,7,2.242074395851488,0.5336490372754581,0.03174675753286877,near far geo_kl far_kl
+new,ds2,different_subjects,same_relation,rome,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,ds2,different_subjects,same_relation,rome,fresh,development,,0.5,0.25,measured,1,0,0,1,1,2,2,0,5,6,3,1.8891388811230718,0.8623396991147436,0.004769235322639317,near
+new,ds2,different_subjects,same_relation,rome,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,3,2,0,6,6,3,0.8841556421850906,0.6175681431934101,0.005460812926580048,near
+new,ds2,different_subjects,same_relation,rome,fresh,policy,baseline,0.5,0.25,measured,1,0,0,1,1,3,2,0,6,6,4,0.7261119886210556,0.33843254813022106,0.006384280730724467,near
+new,ds2,different_subjects,same_relation,rome,fresh,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,ds2,different_subjects,same_relation,memit,stale,development,,0.5,0.0,measured,1,0,0,1,1,3,1,0,6,5,2,1.1448077628588118,0.19022428889081547,0.004024651000531718,near
+new,ds2,different_subjects,same_relation,memit,stale,development,,0.75,0.5,measured,1,0,0,1,1,3,1,0,6,6,5,3.216632734088636,1.2634007102236842,0.019175767063479815,near far geo_kl
+new,ds2,different_subjects,same_relation,memit,stale,matched,,0.5,0.0,measured,1,0,0,1,1,3,0,0,6,5,7,0.14328123002971524,0.10841187380972836,0.002829591712517683,C_para near far
+new,ds2,different_subjects,same_relation,memit,stale,matched,,0.75,0.5,measured,1,0,0,1,1,3,0,0,6,6,9,3.1895497803386554,0.9829323340971614,0.012144116207917804,C_para near far geo_kl
+new,ds2,different_subjects,same_relation,memit,stale,policy,baseline,0.5,0.0,measured,1,0,0,1,1,2,0,0,6,5,3,0.4487950018746857,0.03558929197372995,0.0035334329208952017,C_para near
+new,ds2,different_subjects,same_relation,memit,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,ds2,different_subjects,same_relation,memit,fresh,development,,0.5,0.0,measured,1,0,0,1,1,3,1,0,1,5,2,0.883107064370747,0.3466445093783207,0.005225520068412563,
+new,ds2,different_subjects,same_relation,memit,fresh,development,,0.75,0.5,measured,1,0,0,1,1,3,2,0,6,6,7,1.2062321429005223,0.7084036914179942,0.024061045441900283,near far far_kl
+new,ds2,different_subjects,same_relation,memit,fresh,matched,,0.5,0.0,measured,1,0,0,1,1,3,0,0,5,6,2,0.34831066075302053,0.2131091604316489,0.005294681889139719,C_para near
+new,ds2,different_subjects,same_relation,memit,fresh,matched,,0.75,0.5,measured,1,0,0,1,1,3,1,0,6,6,5,1.812911026104373,0.716957165681406,0.014672655924338767,near far
+new,ds2,different_subjects,same_relation,memit,fresh,policy,baseline,0.75,0.125,measured,1,0,0,1,1,3,2,0,4,6,6,1.2964944455461622,0.2862600244322299,0.017850409155206564,far
+new,ds2,different_subjects,same_relation,memit,fresh,policy,constrained,0.5,0.0,measured,1,0,0,1,1,3,1,0,4,5,1,0.46274064767603357,0.10840068080876512,0.005512663812497503,
+new,dd1,different_subjects,different_relation,rome,stale,development,,0.5,0.0,measured,1,0,0,1,1,1,2,0,6,6,6,0.8726517100087656,1.988882075016377,0.010360527896093163,near far
+new,dd1,different_subjects,different_relation,rome,stale,development,,0.5,0.125,measured,1,0,0,1,1,1,2,0,5,6,6,0.7359566110489058,1.901279639775621,0.009626826258485176,near far
+new,dd1,different_subjects,different_relation,rome,stale,development,,0.5,0.25,measured,1,0,0,1,1,2,1,0,6,6,6,0.6538398727971413,1.7943415309075896,0.009940384625317187,near far
+new,dd1,different_subjects,different_relation,rome,stale,development,,0.5,0.5,measured,1,0,0,1,1,2,0,0,6,6,5,0.43764975321568,1.5273631287087646,0.013759569064085531,C_para near far
+new,dd1,different_subjects,different_relation,rome,stale,development,,0.75,1.0,measured,1,0,0,1,1,1,2,0,6,6,7,1.197230656914439,2.142999061506081,0.0506039008010859,near far lang_kl far_kl
+new,dd1,different_subjects,different_relation,rome,stale,matched,,0.5,0.0,measured,1,0,0,1,1,3,0,0,3,6,7,0.6244025151350984,2.709105737890569,0.01647156117938349,C_para far lang_kl
+new,dd1,different_subjects,different_relation,rome,stale,matched,,0.5,0.125,measured,1,0,0,1,1,3,0,0,3,6,7,0.6224360719146378,2.6748553723734934,0.01664614986412438,C_para far lang_kl
+new,dd1,different_subjects,different_relation,rome,stale,matched,,0.5,0.25,measured,1,0,0,1,1,3,0,0,3,6,7,0.6314602993297307,2.591832562545477,0.016235097539478778,C_para far lang_kl
+new,dd1,different_subjects,different_relation,rome,stale,matched,,0.5,0.5,measured,1,0,0,1,1,3,0,0,5,6,8,0.6596953315327277,2.3171444079042463,0.017247042648609635,C_para near far lang_kl
+new,dd1,different_subjects,different_relation,rome,stale,matched,,0.75,1.0,measured,1,0,0,1,1,3,0,0,6,6,8,1.2490742536410062,2.7928523039554563,0.05333043660595653,C_para near far lang_kl far_kl
+new,dd1,different_subjects,different_relation,rome,stale,policy,baseline,0.5,0.0,measured,1,0,0,1,1,3,0,0,6,5,4,0.771187888189898,0.41137650924052155,0.010775481716378887,C_para near
+new,dd1,different_subjects,different_relation,rome,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,dd1,different_subjects,different_relation,rome,fresh,development,,0.5,0.0,measured,1,0,0,1,1,3,3,0,4,6,4,0.7501824763168035,0.5902775898915411,0.007105698737098681,
+new,dd1,different_subjects,different_relation,rome,fresh,development,,0.5,0.125,measured,1,0,0,1,1,3,3,0,6,6,4,0.6777828128300369,0.5645864149168028,0.005767037738372163,near
+new,dd1,different_subjects,different_relation,rome,fresh,development,,0.5,0.25,measured,1,0,0,1,1,3,3,0,6,6,4,0.6398483610568363,0.5627786424513782,0.005661112853988234,near
+new,dd1,different_subjects,different_relation,rome,fresh,development,,0.5,0.5,measured,1,0,0,1,1,3,3,0,6,6,6,0.6900771623721054,0.6672762579951355,0.009126240266654503,near far
+new,dd1,different_subjects,different_relation,rome,fresh,development,,0.75,1.0,measured,1,0,0,1,1,2,3,0,6,6,6,1.691685756969793,2.048493906826799,0.023735537711383738,near far lang_kl far_kl
+new,dd1,different_subjects,different_relation,rome,fresh,matched,,0.5,0.0,measured,1,0,0,1,1,1,3,0,6,6,2,0.9959583318433001,2.8996127357323993,0.00740440065084016,near lang_kl
+new,dd1,different_subjects,different_relation,rome,fresh,matched,,0.5,0.125,measured,1,0,0,1,1,2,3,0,6,6,2,0.9593042983953567,2.8790259984132396,0.008316125526867706,near lang_kl
+new,dd1,different_subjects,different_relation,rome,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,3,3,0,6,6,1,0.9460039358271224,2.8097126840863105,0.0084301130802845,near lang_kl
+new,dd1,different_subjects,different_relation,rome,fresh,matched,,0.5,0.5,measured,1,0,0,1,1,3,3,0,6,5,4,0.9623304789244765,2.5209556520641856,0.009424289405568942,near lang_kl
+new,dd1,different_subjects,different_relation,rome,fresh,matched,,0.75,1.0,measured,1,0,0,1,1,2,3,0,6,6,5,1.8165830283379223,4.281733335854886,0.02517445500200437,near far lang_kl far_kl
+new,dd1,different_subjects,different_relation,rome,fresh,policy,baseline,0.5,0.0,measured,1,0,0,1,1,2,2,0,6,5,1,1.750628019518166,0.19983301835131234,0.00523265862162304,near
+new,dd1,different_subjects,different_relation,rome,fresh,policy,constrained,0.5,0.0,measured,1,0,0,1,1,2,2,0,6,5,1,1.750628019518166,0.19983301835131234,0.00523265862162304,near
+new,dd1,different_subjects,different_relation,memit,stale,development,,0.5,0.0,measured,1,0,0,1,1,1,2,0,4,6,1,0.22544445709463387,0.6877567552418091,0.0037455196372215534,
+new,dd1,different_subjects,different_relation,memit,stale,development,,0.5,0.125,measured,1,0,0,1,1,2,2,0,4,6,1,0.26856938965416416,0.48302125634283244,0.003805579592796409,
+new,dd1,different_subjects,different_relation,memit,stale,development,,0.5,0.25,measured,1,0,0,1,1,2,0,0,4,5,4,0.2785825053304987,0.37263448584325354,0.00419809844562893,C_para
+new,dd1,different_subjects,different_relation,memit,stale,development,,0.75,0.0,measured,1,0,0,1,1,1,3,0,5,6,2,0.5405613549963315,1.8251501813835636,0.009284179774419164,near
+new,dd1,different_subjects,different_relation,memit,stale,development,,0.75,0.125,measured,1,0,0,1,1,2,3,0,4,6,4,0.436408708358465,1.7027725543724017,0.009517380018166155,
+new,dd1,different_subjects,different_relation,memit,stale,development,,0.75,0.25,measured,1,0,0,1,1,2,3,0,4,6,4,0.4538226182360272,1.4321347028949725,0.009629042131637879,
+new,dd1,different_subjects,different_relation,memit,stale,development,,0.75,0.5,measured,1,0,0,1,1,2,3,0,5,6,5,0.6074313401618031,0.8137879020999621,0.014154189894019151,near far
+new,dd1,different_subjects,different_relation,memit,stale,development,,1.0,0.5,measured,1,0,0,1,1,2,3,0,6,6,5,0.7580561299310957,3.0247643215551285,0.023598562381472475,near far lang_kl far_kl
+new,dd1,different_subjects,different_relation,memit,stale,matched,,0.5,0.0,measured,1,0,0,1,1,3,1,0,2,6,3,0.19793102011443803,0.7655134665223751,0.0042452839751597115,
+new,dd1,different_subjects,different_relation,memit,stale,matched,,0.5,0.125,measured,1,0,0,1,1,3,0,0,2,6,4,0.1490042537833673,0.5561779959590714,0.00426038522928722,C_para
+new,dd1,different_subjects,different_relation,memit,stale,matched,,0.5,0.25,measured,1,0,0,1,1,3,0,0,3,6,4,0.1380627776949228,0.3905201546030113,0.004394671590871186,C_para
+new,dd1,different_subjects,different_relation,memit,stale,matched,,0.75,0.0,measured,1,0,0,1,1,3,3,0,1,6,5,0.4862938607025531,3.2118040580781626,0.010771649541453111,far lang_kl
+new,dd1,different_subjects,different_relation,memit,stale,matched,,0.75,0.125,measured,1,0,0,1,1,3,3,0,2,6,4,0.41420315967127413,2.746369725360486,0.010886195593636962,lang_kl
+new,dd1,different_subjects,different_relation,memit,stale,matched,,0.75,0.25,measured,1,0,0,1,1,3,3,0,2,6,4,0.3712905279059946,2.181917250500832,0.010701245691626867,lang_kl
+new,dd1,different_subjects,different_relation,memit,stale,matched,,0.75,0.5,measured,1,0,0,1,1,3,3,0,4,6,4,0.3921939198965963,1.085326062664246,0.011792343470298427,
+new,dd1,different_subjects,different_relation,memit,stale,matched,,1.0,0.5,measured,1,0,0,1,1,3,3,0,4,6,5,0.7661585873270207,4.759033173266285,0.02193999137449883,far lang_kl far_kl
+new,dd1,different_subjects,different_relation,memit,stale,policy,baseline,1.0,0.0,measured,1,0,0,1,1,1,3,0,6,6,5,1.4708581347325798,0.7933849696905677,0.021767994033879728,near far far_kl
+new,dd1,different_subjects,different_relation,memit,stale,policy,constrained,0.75,0.125,measured,1,0,0,1,1,3,2,0,6,6,4,0.32687726368285847,0.3847471230294362,0.011836198109939236,near
+new,dd1,different_subjects,different_relation,memit,fresh,development,,0.5,0.0,measured,1,0,0,1,1,3,3,0,2,5,3,0.6381563604897319,0.6842576063342167,0.0023011200433059155,
+new,dd1,different_subjects,different_relation,memit,fresh,development,,0.5,0.125,measured,1,0,0,1,1,3,3,0,2,5,3,0.42826528873755365,0.725508776571479,0.0032350411255520524,
+new,dd1,different_subjects,different_relation,memit,fresh,development,,0.5,0.25,measured,1,0,0,1,1,3,3,0,3,5,3,0.6455944258742672,0.794783890767597,0.005195281459276054,
+new,dd1,different_subjects,different_relation,memit,fresh,development,,0.75,0.0,measured,1,0,0,1,1,2,3,0,4,6,4,3.120013319068234,2.221932109858443,0.005543413477666128,geo_kl lang_kl
+new,dd1,different_subjects,different_relation,memit,fresh,development,,0.75,0.125,measured,1,0,0,1,1,3,3,0,4,6,4,2.445062352931725,2.144418910185971,0.006829830130567415,geo_kl lang_kl
+new,dd1,different_subjects,different_relation,memit,fresh,development,,0.75,0.25,measured,1,0,0,1,1,3,3,0,5,6,4,1.8163610984936258,2.0581431378351933,0.009172997634866849,near lang_kl
+new,dd1,different_subjects,different_relation,memit,fresh,development,,0.75,0.5,measured,1,0,0,1,1,3,3,0,6,6,4,1.162577602099306,2.2769814878661427,0.017287244738902113,near lang_kl
+new,dd1,different_subjects,different_relation,memit,fresh,development,,1.0,0.5,measured,1,0,0,1,1,2,3,0,5,6,4,3.6196226660497226,5.5243164946544905,0.02428913302773738,near geo_kl lang_kl far_kl
+new,dd1,different_subjects,different_relation,memit,fresh,matched,,0.5,0.0,measured,1,0,0,1,1,3,3,0,4,6,4,0.7702983296662298,1.5729007452433397,0.004984842360259453,
+new,dd1,different_subjects,different_relation,memit,fresh,matched,,0.5,0.125,measured,1,0,0,1,1,3,3,0,4,6,4,0.7217853624964241,1.469696317579813,0.004803509413139926,
+new,dd1,different_subjects,different_relation,memit,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,3,3,0,3,5,4,0.6442278657897522,1.3174370527362154,0.005567501431958569,
+new,dd1,different_subjects,different_relation,memit,fresh,matched,,0.75,0.0,measured,1,0,0,1,1,0,3,0,5,6,5,1.8575394324302867,5.094509092720754,0.012015487795655424,B_para near far lang_kl
+new,dd1,different_subjects,different_relation,memit,fresh,matched,,0.75,0.125,measured,1,0,0,1,1,1,3,0,4,6,6,1.8085549950458488,5.248735589909572,0.011802062545801212,far lang_kl
+new,dd1,different_subjects,different_relation,memit,fresh,matched,,0.75,0.25,measured,1,0,0,1,1,3,3,0,4,6,6,1.812832330429603,5.107737366898983,0.012326868655730846,far lang_kl
+new,dd1,different_subjects,different_relation,memit,fresh,matched,,0.75,0.5,measured,1,0,0,1,1,3,3,0,4,6,7,1.6884440895172879,3.884688732843529,0.018563064119308664,far lang_kl
+new,dd1,different_subjects,different_relation,memit,fresh,matched,,1.0,0.5,measured,1,0,0,1,1,2,3,0,5,6,9,2.965097357683836,7.831687389996883,0.027932616334532,near far geo_kl lang_kl far_kl
+new,dd1,different_subjects,different_relation,memit,fresh,policy,baseline,0.75,0.0,measured,1,0,0,1,1,1,3,0,6,6,6,3.023776166104141,0.7866471519877426,0.011187416053864887,near far geo_kl
+new,dd1,different_subjects,different_relation,memit,fresh,policy,constrained,0.5,0.0,measured,1,0,0,1,1,3,1,0,1,5,4,0.5229713046339989,0.22778146722608278,0.004766827182988027,
+new,dd2,different_subjects,different_relation,rome,stale,development,,0.25,0.0,measured,1,0,0,1,1,0,3,0,1,3,0,0.02281790397805085,0.10014124219980979,0.0012887983598245888,B_para
+new,dd2,different_subjects,different_relation,rome,stale,development,,0.25,0.125,measured,1,0,0,1,1,1,3,0,1,3,0,0.024435025826179825,0.10356530012403034,0.0013361872780204038,
+new,dd2,different_subjects,different_relation,rome,stale,development,,0.25,0.25,measured,1,0,0,1,1,2,3,0,2,5,1,0.02897555975216562,0.09590772709164158,0.0014631270044904712,
+new,dd2,different_subjects,different_relation,rome,stale,development,,0.25,0.5,measured,1,0,0,1,1,2,2,0,4,5,2,0.07366604681655889,0.10481219837309001,0.001717372607784583,
+new,dd2,different_subjects,different_relation,rome,stale,development,,0.5,0.125,measured,1,0,0,1,1,0,3,0,2,4,3,0.09555888816009103,0.4383966993047007,0.0048797750326885995,B_para
+new,dd2,different_subjects,different_relation,rome,stale,development,,0.5,0.25,measured,1,0,0,1,1,0,3,0,3,5,3,0.10455311989764085,0.4498228434280146,0.0049996054131448454,B_para
+new,dd2,different_subjects,different_relation,rome,stale,development,,0.5,0.5,measured,1,0,0,1,1,1,3,0,5,5,3,0.11819673425241609,0.47194175833823837,0.0054890068913814,
+new,dd2,different_subjects,different_relation,rome,stale,development,,0.5,1.0,measured,1,0,0,1,1,2,3,0,5,5,5,0.2577395122230382,0.5132391979036905,0.0066760867259503965,far
+new,dd2,different_subjects,different_relation,rome,stale,development,,0.75,1.0,measured,1,0,0,1,1,1,3,0,5,6,5,0.3531851085886823,1.4524172726880553,0.012958001823706187,near far
+new,dd2,different_subjects,different_relation,rome,stale,development,,0.75,2.0,measured,1,0,0,1,1,1,3,0,5,6,5,0.8281382290477772,1.435065531380539,0.017097322685879435,near far
+new,dd2,different_subjects,different_relation,rome,stale,development,,1.0,2.0,measured,1,0,0,1,1,1,3,0,5,6,5,0.9633988285097117,3.0634053414000326,0.02646547124681616,near far lang_kl far_kl
+new,dd2,different_subjects,different_relation,rome,stale,matched,,0.25,0.0,measured,1,0,0,1,1,2,1,0,3,3,1,0.03474655372737974,0.10728834005035175,0.0013629913400519133,
+new,dd2,different_subjects,different_relation,rome,stale,matched,,0.25,0.125,measured,1,0,0,1,1,2,1,0,3,3,1,0.034263311421430784,0.10499510629100828,0.0014936465783418644,
+new,dd2,different_subjects,different_relation,rome,stale,matched,,0.25,0.25,measured,1,0,0,1,1,3,1,0,3,5,2,0.048768216367516194,0.11044479220323782,0.0017729837864204944,
+new,dd2,different_subjects,different_relation,rome,stale,matched,,0.25,0.5,measured,1,0,0,1,1,3,1,0,3,6,5,0.08891546576850748,0.13833644849627885,0.002583025947763283,far
+new,dd2,different_subjects,different_relation,rome,stale,matched,,0.5,0.125,measured,1,0,0,1,1,0,2,0,2,6,6,0.15310009390076723,0.8863398113519179,0.005776937043670544,B_para far
+new,dd2,different_subjects,different_relation,rome,stale,matched,,0.5,0.25,measured,1,0,0,1,1,0,2,0,3,6,6,0.15866954602207684,0.8642214985658389,0.006141732261970042,B_para far
+new,dd2,different_subjects,different_relation,rome,stale,matched,,0.5,0.5,measured,1,0,0,1,1,2,2,0,3,6,6,0.18359847041430521,0.8280893864685501,0.007277340593605292,far
+new,dd2,different_subjects,different_relation,rome,stale,matched,,0.5,1.0,measured,1,0,0,1,1,3,2,0,5,6,7,0.3241315596568468,0.793346480459384,0.010588029880899323,near far
+new,dd2,different_subjects,different_relation,rome,stale,matched,,0.75,1.0,measured,1,0,0,1,1,1,3,0,5,6,8,0.5131053844946444,2.6170039044018867,0.01875907557506367,near far lang_kl
+new,dd2,different_subjects,different_relation,rome,stale,matched,,0.75,2.0,measured,1,0,0,1,1,3,2,0,6,6,8,0.7357036648470442,1.7845995387400924,0.034292667947858665,near far far_kl
+new,dd2,different_subjects,different_relation,rome,stale,matched,,1.0,2.0,measured,1,0,0,1,1,0,3,0,6,6,8,1.0108859383815336,3.33689890279307,0.04747598023551736,B_para near far lang_kl far_kl
+new,dd2,different_subjects,different_relation,rome,stale,policy,baseline,0.5,0.125,measured,1,0,0,1,1,2,2,0,4,4,1,0.13871015491906852,0.10556068295586875,0.004923632303951251,
+new,dd2,different_subjects,different_relation,rome,stale,policy,constrained,0.25,0.125,measured,1,0,0,1,1,3,1,0,2,3,0,0.029700099065987827,0.021514757781684764,0.0012746488211886088,
+new,dd2,different_subjects,different_relation,rome,fresh,development,,0.25,0.0,measured,1,0,0,1,1,3,2,0,3,6,0,0.11069122132691397,0.22678069904149323,0.0010844944023743661,
+new,dd2,different_subjects,different_relation,rome,fresh,development,,0.25,0.125,measured,1,0,0,1,1,3,2,0,1,5,0,0.06297838700661888,0.17926581681593245,0.0017321296056278393,
+new,dd2,different_subjects,different_relation,rome,fresh,development,,0.25,0.25,measured,1,0,0,1,1,3,2,0,1,5,0,0.10805113263201574,0.1853767050786242,0.002417407592265321,
+new,dd2,different_subjects,different_relation,rome,fresh,development,,0.25,0.5,measured,1,0,0,1,1,3,2,0,4,6,0,0.3963996326025858,0.25405924606961094,0.005350585653659901,
+new,dd2,different_subjects,different_relation,rome,fresh,development,,0.5,0.125,measured,1,0,0,1,1,3,3,0,6,6,0,0.3588789954380612,0.9151494312278374,0.004962587088993791,near
+new,dd2,different_subjects,different_relation,rome,fresh,development,,0.5,0.25,measured,1,0,0,1,1,3,3,0,4,6,0,0.2424871382568823,0.8015366418186207,0.006678576651355329,
+new,dd2,different_subjects,different_relation,rome,fresh,development,,0.5,0.5,measured,1,0,0,1,1,3,3,0,5,6,0,0.34068601291439593,0.8538656919895216,0.009454430993008961,near
+new,dd2,different_subjects,different_relation,rome,fresh,development,,0.5,1.0,measured,1,0,0,1,1,3,3,0,5,6,1,1.0489094849017897,1.0222524277663418,0.018576207941822555,near
+new,dd2,different_subjects,different_relation,rome,fresh,development,,0.75,1.0,measured,1,0,0,1,1,3,3,0,6,6,1,1.01957987460774,1.6516894140227003,0.025022650372727422,near far_kl
+new,dd2,different_subjects,different_relation,rome,fresh,development,,0.75,2.0,measured,1,0,0,1,1,3,2,0,6,6,3,2.6815880992626395,1.8942507087379756,0.05013316381485404,near geo_kl far_kl
+new,dd2,different_subjects,different_relation,rome,fresh,development,,1.0,2.0,measured,1,0,0,1,1,3,2,0,6,6,3,2.2631397538514815,2.461156891584042,0.05849646318995527,near geo_kl lang_kl far_kl
+new,dd2,different_subjects,different_relation,rome,fresh,matched,,0.25,0.0,measured,1,0,0,1,1,3,1,0,3,2,2,0.05558502120338389,0.18585708675294232,0.0020552279798330677,
+new,dd2,different_subjects,different_relation,rome,fresh,matched,,0.25,0.125,measured,1,0,0,1,1,3,1,0,2,3,2,0.09748736506245198,0.16626554697043888,0.0019747527936024123,
+new,dd2,different_subjects,different_relation,rome,fresh,matched,,0.25,0.25,measured,1,0,0,1,1,3,1,0,1,3,3,0.28151645707892375,0.16468399901641018,0.0022805159159504365,
+new,dd2,different_subjects,different_relation,rome,fresh,matched,,0.25,0.5,measured,1,0,0,1,1,3,1,0,2,5,5,0.7399469138449648,0.21449080970263307,0.004835393324777121,far
+new,dd2,different_subjects,different_relation,rome,fresh,matched,,0.5,0.125,measured,1,0,0,1,1,3,3,0,4,6,5,0.2744701067683861,0.9465000016667311,0.007793181229231805,far
+new,dd2,different_subjects,different_relation,rome,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,3,3,0,3,5,5,0.3870312057802327,0.8373607914513943,0.008009208038437226,far
+new,dd2,different_subjects,different_relation,rome,fresh,matched,,0.5,0.5,measured,1,0,0,1,1,3,3,0,3,5,6,0.7507937307195007,0.7896140737459975,0.009020174059423205,far
+new,dd2,different_subjects,different_relation,rome,fresh,matched,,0.5,1.0,measured,1,0,0,1,1,3,2,0,4,6,7,1.3079577000915128,1.001880278885127,0.01842851662872593,far
+new,dd2,different_subjects,different_relation,rome,fresh,matched,,0.75,1.0,measured,1,0,0,1,1,3,3,0,4,6,7,1.1200382356018812,1.709014419545305,0.025279969418818406,far far_kl
+new,dd2,different_subjects,different_relation,rome,fresh,matched,,0.75,2.0,measured,1,0,0,1,1,3,1,0,5,6,10,1.6574856467518146,2.020626712459862,0.06680431570507181,near far lang_kl far_kl
+new,dd2,different_subjects,different_relation,rome,fresh,matched,,1.0,2.0,measured,1,0,0,1,1,3,3,0,5,6,9,2.124821874577642,2.55550586483039,0.07583408451055615,near far geo_kl lang_kl far_kl
+new,dd2,different_subjects,different_relation,rome,fresh,policy,baseline,1.0,0.0,measured,1,0,0,1,1,0,3,0,6,6,7,2.917833326765818,0.6366722091284935,0.04405446547222462,B_para near far geo_kl far_kl
+new,dd2,different_subjects,different_relation,rome,fresh,policy,constrained,0.25,0.0,measured,1,0,0,1,1,3,0,0,4,4,1,0.06536056027142953,0.03958359525257946,0.002343968770243727,C_para
+new,dd2,different_subjects,different_relation,memit,stale,policy,baseline,,,abstain,,,,,,,,,,,,,,,
+new,dd2,different_subjects,different_relation,memit,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,dd2,different_subjects,different_relation,memit,fresh,policy,baseline,1.0,0.0,measured,1,0,0,1,1,3,2,0,4,6,2,0.5564557151958026,0.4600252300638823,0.016615689232567194,
+new,dd2,different_subjects,different_relation,memit,fresh,policy,constrained,0.75,0.0,measured,1,0,0,1,1,3,2,0,3,6,2,0.3216064033770288,0.2466744203847798,0.008672512508859333,
+new,cs1,conflicting_targets,same_relation,rome,stale,development,,0.5,0.25,measured,1,0,0,1,1,3,2,0,5,2,3,1.1259462675806007,0.2189598852854344,0.00816395050874452,
+new,cs1,conflicting_targets,same_relation,rome,stale,matched,,0.5,0.25,measured,1,0,0,1,1,3,0,0,5,0,2,0.22798976505585908,0.363032073096913,0.008793303871867827,C_para
+new,cs1,conflicting_targets,same_relation,rome,stale,policy,baseline,0.5,0.0,measured,1,0,0,1,1,3,1,0,5,5,5,0.5979404236518703,0.17689469276995945,0.01197449602811159,far
+new,cs1,conflicting_targets,same_relation,rome,stale,policy,constrained,0.5,0.125,measured,1,0,0,1,1,3,0,0,4,4,5,0.689990475322789,0.1493752815275114,0.0121486168185328,C_para far
+new,cs1,conflicting_targets,same_relation,rome,fresh,development,,0.5,0.25,measured,1,0,0,1,1,3,2,0,5,6,3,1.579811094523952,0.5952252476490405,0.007112655766852662,near
+new,cs1,conflicting_targets,same_relation,rome,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,2,3,0,6,6,6,0.43862606333192367,0.781963003316847,0.007127742222420026,near far
+new,cs1,conflicting_targets,same_relation,rome,fresh,policy,baseline,0.5,0.25,measured,1,0,0,1,1,2,2,0,6,4,5,1.2478647902673632,0.27561842335167414,0.007859890363692005,far
+new,cs1,conflicting_targets,same_relation,rome,fresh,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,cs1,conflicting_targets,same_relation,memit,stale,policy,baseline,0.75,0.0,measured,1,0,0,1,1,3,1,0,6,6,6,0.8968726004138932,0.09546519731600586,0.00960287958257165,near far
+new,cs1,conflicting_targets,same_relation,memit,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,cs1,conflicting_targets,same_relation,memit,fresh,policy,baseline,0.5,0.0,measured,1,0,0,1,1,3,2,0,4,4,3,0.5121349785950169,0.14870786768718877,0.005929421704681687,
+new,cs1,conflicting_targets,same_relation,memit,fresh,policy,constrained,0.5,0.125,measured,1,0,0,1,1,3,2,0,2,5,3,0.42310140278368014,0.12287445656246362,0.004915515014532689,
+new,cs2,conflicting_targets,same_relation,rome,stale,development,,0.5,0.0,measured,1,0,0,1,1,1,1,0,6,5,1,1.7185765287260777,0.3814416441518573,0.0050115972677812395,near
+new,cs2,conflicting_targets,same_relation,rome,stale,development,,0.5,0.125,measured,1,0,0,1,1,1,1,0,6,4,1,1.6920678234155762,0.4358404462598324,0.005688126258449477,
+new,cs2,conflicting_targets,same_relation,rome,stale,development,,0.5,0.25,measured,1,0,0,1,1,1,1,0,6,5,2,1.6421858124360695,0.46327613266611406,0.006364667048908178,near
+new,cs2,conflicting_targets,same_relation,rome,stale,development,,0.5,0.5,measured,1,0,0,1,1,1,1,0,6,5,5,1.4296281130330568,0.5159540759604571,0.010095080645783242,near far
+new,cs2,conflicting_targets,same_relation,rome,stale,development,,0.75,0.5,measured,1,0,0,1,1,1,3,0,6,6,5,2.9796752012467094,1.13663710511568,0.01635012415809489,near far geo_kl
+new,cs2,conflicting_targets,same_relation,rome,stale,development,,0.75,1.0,measured,1,0,0,1,1,1,1,0,6,6,6,1.778974650155246,0.931249883708839,0.03354919160385425,near far far_kl
+new,cs2,conflicting_targets,same_relation,rome,stale,matched,,0.5,0.0,measured,1,0,0,1,1,3,0,0,4,6,3,0.1632576707825259,0.44547838834134945,0.006066448189320061,C_para
+new,cs2,conflicting_targets,same_relation,rome,stale,matched,,0.5,0.125,measured,1,0,0,1,1,3,0,0,4,6,3,0.18875595330990028,0.4243743875772349,0.006164233478140984,C_para
+new,cs2,conflicting_targets,same_relation,rome,stale,matched,,0.5,0.25,measured,1,0,0,1,1,3,0,0,5,6,5,0.22235429144581867,0.4066727947003269,0.006863524249843101,C_para near far
+new,cs2,conflicting_targets,same_relation,rome,stale,matched,,0.5,0.5,measured,1,0,0,1,1,2,0,0,5,6,7,0.2847892871414399,0.38420830995255173,0.010375596694989758,C_para near far
+new,cs2,conflicting_targets,same_relation,rome,stale,matched,,0.75,0.5,measured,1,0,0,1,1,3,2,0,5,6,9,0.5299205968759537,0.9616370587903589,0.017706462621167714,near far
+new,cs2,conflicting_targets,same_relation,rome,stale,matched,,0.75,1.0,measured,1,0,0,1,1,2,1,0,6,6,8,0.5581610302461169,0.669306003744027,0.036440764076325946,near far far_kl
+new,cs2,conflicting_targets,same_relation,rome,stale,policy,baseline,0.5,0.0,measured,1,0,0,1,1,1,2,0,5,5,4,1.2292453771157639,0.1758533109191654,0.005878617307082994,
+new,cs2,conflicting_targets,same_relation,rome,stale,policy,constrained,0.5,0.125,measured,1,0,0,1,1,1,2,0,4,5,2,1.365618964223837,0.16751309050446148,0.006393702262179167,
+new,cs2,conflicting_targets,same_relation,rome,fresh,development,,0.5,0.0,measured,1,0,0,1,1,2,2,0,5,5,1,0.7975482162912946,0.1198396191498971,0.0013305389384941225,
+new,cs2,conflicting_targets,same_relation,rome,fresh,development,,0.5,0.125,measured,1,0,0,1,1,2,2,0,6,6,1,0.8049863588548833,0.17878248104469402,0.0013604982846878084,near
+new,cs2,conflicting_targets,same_relation,rome,fresh,development,,0.5,0.25,measured,1,0,0,1,1,2,3,0,6,5,1,0.8653546324509602,0.2730156308453442,0.0015330785757825128,near
+new,cs2,conflicting_targets,same_relation,rome,fresh,development,,0.5,0.5,measured,1,0,0,1,1,2,3,0,6,5,1,1.043120327539704,0.619172186602769,0.0026059675482454706,near
+new,cs2,conflicting_targets,same_relation,rome,fresh,development,,0.75,0.5,measured,1,0,0,1,1,2,3,0,6,6,1,1.9622314992974832,0.7819362946151114,0.003797603863585589,near
+new,cs2,conflicting_targets,same_relation,rome,fresh,development,,0.75,1.0,measured,1,0,0,1,1,2,3,0,6,6,3,2.108526913925767,1.5011514604230034,0.008183047218605634,near geo_kl
+new,cs2,conflicting_targets,same_relation,rome,fresh,matched,,0.5,0.0,measured,1,0,0,1,1,3,3,0,6,6,3,0.12547713287882267,0.1411230073088049,0.001308760612734106,near
+new,cs2,conflicting_targets,same_relation,rome,fresh,matched,,0.5,0.125,measured,1,0,0,1,1,3,3,0,6,6,2,0.21352756652051802,0.17344193616330397,0.0014848571932873074,near
+new,cs2,conflicting_targets,same_relation,rome,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,3,2,0,6,6,2,0.3536098135295228,0.21509683273438168,0.0018394304749501428,near
+new,cs2,conflicting_targets,same_relation,rome,fresh,matched,,0.5,0.5,measured,1,0,0,1,1,3,2,0,6,6,3,0.730892894717767,0.3425034585861807,0.0035041140328083502,near
+new,cs2,conflicting_targets,same_relation,rome,fresh,matched,,0.75,0.5,measured,1,0,0,1,1,3,3,0,6,6,3,1.1248256856067527,0.488366886598665,0.005018050981328799,near
+new,cs2,conflicting_targets,same_relation,rome,fresh,matched,,0.75,1.0,measured,1,0,0,1,1,2,3,0,6,6,4,1.7411268898141312,0.8051834571522738,0.012928730803718608,near
+new,cs2,conflicting_targets,same_relation,rome,fresh,policy,baseline,0.75,0.0,measured,1,0,0,1,1,2,3,0,6,4,1,1.7283507767663062,0.11008962345517752,0.0035113206134324204,
+new,cs2,conflicting_targets,same_relation,rome,fresh,policy,constrained,0.5,0.0,measured,1,0,0,1,1,2,3,0,5,4,1,0.5828068898532808,0.05315268254252674,0.0015982095465813836,
+new,cs2,conflicting_targets,same_relation,memit,stale,development,,0.5,0.0,measured,1,0,0,1,1,1,1,0,5,6,2,1.5464162196194926,0.17545581163246343,0.020866077974942936,near far_kl
+new,cs2,conflicting_targets,same_relation,memit,stale,matched,,0.5,0.0,measured,1,0,0,1,1,3,1,0,3,5,4,0.08417928420563761,0.19570002526038352,0.006895789159911511,
+new,cs2,conflicting_targets,same_relation,memit,stale,policy,baseline,0.75,0.0,measured,1,0,0,1,1,2,3,0,6,6,3,1.0238011332167962,0.49761585605972414,0.028363430560358373,near far_kl
+new,cs2,conflicting_targets,same_relation,memit,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,cs2,conflicting_targets,same_relation,memit,fresh,development,,0.5,0.0,measured,1,0,0,1,1,2,3,0,5,6,1,1.1343578996050991,0.27058377458569094,0.001833185825267009,near
+new,cs2,conflicting_targets,same_relation,memit,fresh,matched,,0.5,0.0,measured,1,0,0,1,1,3,3,0,3,5,4,0.13753806770494753,0.12301460519988311,0.0015684344991470354,
+new,cs2,conflicting_targets,same_relation,memit,fresh,policy,baseline,0.5,0.0,measured,1,0,0,1,1,2,3,0,6,3,3,0.5417059134037725,0.07058639020784917,0.0017408595587861376,
+new,cs2,conflicting_targets,same_relation,memit,fresh,policy,constrained,0.25,0.0,measured,1,0,0,1,1,2,2,0,4,2,2,0.10058355439707695,0.01936686256636496,0.0004333565026548618,
+new,cd1,conflicting_targets,different_relation,rome,stale,development,,0.5,0.25,measured,1,0,0,1,1,0,2,0,4,6,4,0.18512282308665862,0.45517123338481086,0.012009570629399533,B_para
+new,cd1,conflicting_targets,different_relation,rome,stale,development,,0.5,0.5,measured,1,0,0,1,1,0,2,0,5,6,4,0.20870632130930605,0.3936001528199766,0.010453408352869648,B_para near
+new,cd1,conflicting_targets,different_relation,rome,stale,matched,,0.5,0.25,measured,1,0,0,1,1,1,2,0,5,6,1,0.45176973945741733,0.6440987543794101,0.012097997402417337,near
+new,cd1,conflicting_targets,different_relation,rome,stale,matched,,0.5,0.5,measured,1,0,0,1,1,1,1,0,6,6,1,0.43451959078751173,0.47216980884810833,0.014436811174549915,near
+new,cd1,conflicting_targets,different_relation,rome,stale,policy,baseline,0.5,0.25,measured,1,0,0,1,1,2,1,0,5,5,6,0.15322346224161248,0.06875368674859547,0.013361842362675954,far
+new,cd1,conflicting_targets,different_relation,rome,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,cd1,conflicting_targets,different_relation,rome,fresh,development,,0.5,0.25,measured,1,0,0,1,1,1,3,0,6,6,4,0.5538384589894113,1.0108297570036748,0.006369926689057243,near
+new,cd1,conflicting_targets,different_relation,rome,fresh,development,,0.5,0.5,measured,1,0,0,1,1,2,3,0,6,6,4,0.4787449464938459,0.9045179757805535,0.006043874571020087,near
+new,cd1,conflicting_targets,different_relation,rome,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,2,3,0,5,6,4,0.7980231108893767,3.0714625142997707,0.009581970029211751,near lang_kl
+new,cd1,conflicting_targets,different_relation,rome,fresh,matched,,0.5,0.5,measured,1,0,0,1,1,3,3,0,6,6,4,0.7886090170481027,2.4738269500499994,0.011034673169562272,near lang_kl
+new,cd1,conflicting_targets,different_relation,rome,fresh,policy,baseline,0.5,0.0,measured,1,0,0,1,1,0,2,0,5,3,3,0.9189666176812163,0.15042602338683528,0.009450369099101094,B_para
+new,cd1,conflicting_targets,different_relation,rome,fresh,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,cd1,conflicting_targets,different_relation,memit,stale,development,,0.5,0.5,measured,1,0,0,1,1,1,2,0,4,6,2,0.19024881090930554,0.22614343402497755,0.007500819175931816,
+new,cd1,conflicting_targets,different_relation,memit,stale,development,,0.5,1.0,measured,1,0,0,1,1,2,0,0,6,6,3,0.6334246226713316,0.2970325483114481,0.030070150287973354,C_para near far_kl
+new,cd1,conflicting_targets,different_relation,memit,stale,matched,,0.5,0.5,measured,1,0,0,1,1,1,1,0,3,6,7,0.18629493320458762,0.31678918505021525,0.008144898281393531,far
+new,cd1,conflicting_targets,different_relation,memit,stale,matched,,0.5,1.0,measured,1,0,0,1,1,1,0,0,3,6,9,0.2785390270697456,0.319399047706649,0.01751372315775294,C_para far
+new,cd1,conflicting_targets,different_relation,memit,stale,policy,baseline,0.5,0.5,measured,1,0,0,1,1,2,1,0,6,6,4,0.21891319361980907,0.06509386553322918,0.008440418733789184,near
+new,cd1,conflicting_targets,different_relation,memit,stale,policy,constrained,0.5,0.5,measured,1,0,0,1,1,2,1,0,6,6,4,0.21891319361980907,0.06509386553322918,0.008440418733789184,near
+new,cd1,conflicting_targets,different_relation,memit,fresh,development,,0.5,0.5,measured,1,0,0,1,1,2,2,0,5,5,4,1.0915107120598353,0.8189741060913613,0.017632649489963303,
+new,cd1,conflicting_targets,different_relation,memit,fresh,development,,0.5,1.0,measured,1,0,0,1,1,1,0,0,6,6,8,1.992493959760499,0.9403072310220091,0.07344073723545269,C_para near far far_kl
+new,cd1,conflicting_targets,different_relation,memit,fresh,matched,,0.5,0.5,measured,1,0,0,1,1,3,1,0,6,6,4,0.6355516577843442,1.2130165851642145,0.013701145323553926,near
+new,cd1,conflicting_targets,different_relation,memit,fresh,matched,,0.5,1.0,measured,1,0,0,1,1,2,1,0,6,6,8,0.975153839960287,1.2951741866573188,0.049322441615700464,near far far_kl
+new,cd1,conflicting_targets,different_relation,memit,fresh,policy,baseline,0.5,0.0,measured,1,0,0,1,1,2,1,0,6,4,3,0.29986903795067543,0.12578425471721466,0.005895141270672564,
+new,cd1,conflicting_targets,different_relation,memit,fresh,policy,constrained,0.5,0.0,measured,1,0,0,1,1,2,1,0,6,4,3,0.29986903795067543,0.12578425471721466,0.005895141270672564,
+new,cd2,conflicting_targets,different_relation,rome,stale,development,,0.5,0.0,measured,1,0,0,1,1,2,3,0,6,6,2,0.3232459794294338,1.0318463232574686,0.01209647417547352,near
+new,cd2,conflicting_targets,different_relation,rome,stale,development,,0.5,0.125,measured,1,0,0,1,1,2,2,0,6,6,2,0.31710421153760576,0.9028923505582771,0.012486666493050523,near
+new,cd2,conflicting_targets,different_relation,rome,stale,development,,0.5,0.25,measured,1,0,0,1,1,2,2,0,6,6,2,0.3102575961088342,0.7969614981363393,0.015130336560893857,near
+new,cd2,conflicting_targets,different_relation,rome,stale,development,,0.75,0.25,measured,1,0,0,1,1,2,3,0,6,6,2,0.5220762328738122,1.970307976645986,0.032473902429446685,near far_kl
+new,cd2,conflicting_targets,different_relation,rome,stale,development,,0.75,0.5,measured,1,0,0,1,1,2,3,0,6,6,3,0.4871959506455553,1.5208342705972355,0.03849577751752922,near far_kl
+new,cd2,conflicting_targets,different_relation,rome,stale,matched,,0.5,0.0,measured,1,0,0,1,1,2,2,0,6,6,4,0.25050686302977077,1.1427297637539473,0.015185441773586187,near
+new,cd2,conflicting_targets,different_relation,rome,stale,matched,,0.5,0.125,measured,1,0,0,1,1,2,2,0,6,6,4,0.23076537394706653,0.938807317424442,0.013132064422699222,near
+new,cd2,conflicting_targets,different_relation,rome,stale,matched,,0.5,0.25,measured,1,0,0,1,1,2,2,0,5,6,4,0.24294903077190205,0.827454601353725,0.011929048881565617,near
+new,cd2,conflicting_targets,different_relation,rome,stale,matched,,0.75,0.25,measured,1,0,0,1,1,2,3,0,5,6,5,0.4745977068006322,2.1850928112313817,0.02883483563323149,near far lang_kl far_kl
+new,cd2,conflicting_targets,different_relation,rome,stale,matched,,0.75,0.5,measured,1,0,0,1,1,2,3,0,5,6,7,0.4278728816071812,1.5559527882579864,0.027152021774975117,near far far_kl
+new,cd2,conflicting_targets,different_relation,rome,stale,policy,baseline,0.75,0.125,measured,1,0,0,1,1,3,2,0,6,6,8,0.8743970416523035,0.8755442160671818,0.01768872098171697,near far
+new,cd2,conflicting_targets,different_relation,rome,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,cd2,conflicting_targets,different_relation,rome,fresh,development,,0.5,0.0,measured,1,0,0,1,1,1,3,0,2,5,3,0.4638892642321534,0.7662113996793133,0.006343339200378066,
+new,cd2,conflicting_targets,different_relation,rome,fresh,development,,0.5,0.125,measured,1,0,0,1,1,2,3,0,3,5,4,0.2691422789938286,0.697583223905383,0.006126450346289964,
+new,cd2,conflicting_targets,different_relation,rome,fresh,development,,0.5,0.25,measured,1,0,0,1,1,3,3,0,4,5,3,0.33122793913798465,0.6395989359621487,0.00625541429418567,
+new,cd2,conflicting_targets,different_relation,rome,fresh,development,,0.75,0.25,measured,1,0,0,1,1,0,3,0,6,6,4,0.9123102781884629,2.197674176819104,0.013535258752404142,B_para near lang_kl
+new,cd2,conflicting_targets,different_relation,rome,fresh,development,,0.75,0.5,measured,1,0,0,1,1,2,3,0,6,6,4,0.9125520880505296,1.8049925673221972,0.01393502140615845,near
+new,cd2,conflicting_targets,different_relation,rome,fresh,matched,,0.5,0.0,measured,1,0,0,1,1,0,3,0,5,5,4,0.48196873798074324,1.9056924366126304,0.01104603084333468,B_para
+new,cd2,conflicting_targets,different_relation,rome,fresh,matched,,0.5,0.125,measured,1,0,0,1,1,1,3,0,5,5,4,0.4231825329623353,1.760082958388987,0.010698770890216525,
+new,cd2,conflicting_targets,different_relation,rome,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,3,3,0,6,5,4,0.4467272492710777,1.5821371050688708,0.011590528807362957,near
+new,cd2,conflicting_targets,different_relation,rome,fresh,matched,,0.75,0.25,measured,1,0,0,1,1,0,3,0,6,6,6,1.1513800337340854,3.666463473102406,0.024351533515564284,B_para near far lang_kl far_kl
+new,cd2,conflicting_targets,different_relation,rome,fresh,matched,,0.75,0.5,measured,1,0,0,1,1,0,3,0,6,6,6,1.0717987287702586,3.1182129582422697,0.027909577266466874,B_para near far lang_kl far_kl
+new,cd2,conflicting_targets,different_relation,rome,fresh,policy,baseline,0.5,0.0,measured,1,0,0,1,1,1,1,0,3,2,4,0.7539898789506232,0.21148812815991924,0.007949521809784423,
+new,cd2,conflicting_targets,different_relation,rome,fresh,policy,constrained,0.5,0.0,measured,1,0,0,1,1,1,1,0,3,2,4,0.7539898789506232,0.21148812815991924,0.007949521809784423,
+new,cd2,conflicting_targets,different_relation,memit,stale,development,,0.5,0.125,measured,1,0,0,1,1,2,3,0,6,4,2,0.1528091487287727,0.18231151084594283,0.004300476270377669,
+new,cd2,conflicting_targets,different_relation,memit,stale,development,,0.5,0.25,measured,1,0,0,1,1,2,2,0,6,5,2,0.21414928297892913,0.19556209675911895,0.0054542766318556165,near
+new,cd2,conflicting_targets,different_relation,memit,stale,development,,0.75,0.25,measured,1,0,0,1,1,1,3,0,6,5,2,0.38197752488164616,0.446845001306603,0.010568268594545557,near
+new,cd2,conflicting_targets,different_relation,memit,stale,development,,0.75,0.5,measured,1,0,0,1,1,2,3,0,6,6,3,0.5506066725792687,0.43176404229084503,0.02031306464260571,near far_kl
+new,cd2,conflicting_targets,different_relation,memit,stale,development,,0.75,1.0,measured,1,0,0,1,1,3,2,0,6,4,5,1.228810041189761,0.5641857159760506,0.0492371591414163,far far_kl
+new,cd2,conflicting_targets,different_relation,memit,stale,development,,1.0,1.0,measured,1,0,0,1,1,3,3,0,6,5,6,0.94419090749052,0.6862751385575844,0.06268902116092774,near far far_kl
+new,cd2,conflicting_targets,different_relation,memit,stale,development,,1.25,1.0,measured,1,0,0,1,1,1,3,0,6,6,8,0.9052323801151256,1.364463486630576,0.08242433400432683,near far far_kl
+new,cd2,conflicting_targets,different_relation,memit,stale,matched,,0.5,0.125,measured,1,0,0,1,1,0,1,0,5,6,3,0.1131280893576163,0.2730695196128302,0.004718972379634111,B_para near
+new,cd2,conflicting_targets,different_relation,memit,stale,matched,,0.5,0.25,measured,1,0,0,1,1,2,1,0,5,6,3,0.11606969474295688,0.2550648255889187,0.005484763049968147,near
+new,cd2,conflicting_targets,different_relation,memit,stale,matched,,0.75,0.25,measured,1,0,0,1,1,0,3,0,5,6,3,0.24290400875496826,0.824064136055735,0.012422203647767752,B_para near
+new,cd2,conflicting_targets,different_relation,memit,stale,matched,,0.75,0.5,measured,1,0,0,1,1,2,3,0,6,6,6,0.25223126475176716,0.589399760928893,0.017841410087910584,near far
+new,cd2,conflicting_targets,different_relation,memit,stale,matched,,0.75,1.0,measured,1,0,0,1,1,3,2,0,6,6,7,0.575129309562625,0.5480033310100665,0.05166126314919695,near far far_kl
+new,cd2,conflicting_targets,different_relation,memit,stale,matched,,1.0,1.0,measured,1,0,0,1,1,2,3,0,6,6,8,0.5125130431928304,0.7832498749045166,0.06523862522462887,near far far_kl
+new,cd2,conflicting_targets,different_relation,memit,stale,matched,,1.25,1.0,measured,1,0,0,1,1,0,3,0,6,6,10,0.6037037953382614,1.4535552989546918,0.08466009277651217,B_para near far far_kl
+new,cd2,conflicting_targets,different_relation,memit,stale,policy,baseline,0.75,0.25,measured,1,0,0,1,1,0,1,0,4,3,6,0.3041127746378232,0.1855806187822474,0.016284725279775526,B_para far
+new,cd2,conflicting_targets,different_relation,memit,stale,policy,constrained,0.5,0.125,measured,1,0,0,1,1,1,0,0,2,2,5,0.11636943667195772,0.06381013139681613,0.006669996295779529,C_para far
+new,cd2,conflicting_targets,different_relation,memit,fresh,development,,0.5,0.125,measured,1,0,0,1,1,3,2,0,2,6,1,0.17223225482231672,0.3948349223155557,0.005441561958148754,
+new,cd2,conflicting_targets,different_relation,memit,fresh,development,,0.5,0.25,measured,1,0,0,1,1,3,2,0,2,5,1,0.4166071497897015,0.39598165370660576,0.008099512350869437,
+new,cd2,conflicting_targets,different_relation,memit,fresh,development,,0.75,0.25,measured,1,0,0,1,1,3,3,0,3,6,3,0.46699766923117775,0.6997585581777541,0.01355772530086112,
+new,cd2,conflicting_targets,different_relation,memit,fresh,development,,0.75,0.5,measured,1,0,0,1,1,3,3,0,2,6,4,0.8833707158170437,0.6217437599504825,0.025230436808919527,far_kl
+new,cd2,conflicting_targets,different_relation,memit,fresh,development,,0.75,1.0,measured,1,0,0,1,1,3,3,0,6,6,6,1.9330933950361129,0.8782428672463924,0.08923191731830665,near far far_kl
+new,cd2,conflicting_targets,different_relation,memit,fresh,development,,1.0,1.0,measured,1,0,0,1,1,3,3,0,6,6,7,1.5365084479578417,0.8249063856836332,0.0868424558558543,near far far_kl
+new,cd2,conflicting_targets,different_relation,memit,fresh,development,,1.25,1.0,measured,1,0,0,1,1,3,3,0,4,6,9,1.4321158924764275,1.4421883377293556,0.09458435729024314,far far_kl
+new,cd2,conflicting_targets,different_relation,memit,fresh,matched,,0.5,0.125,measured,1,0,0,1,1,3,2,0,2,6,5,0.3294504499738192,0.5581309737196719,0.004697537445914864,far
+new,cd2,conflicting_targets,different_relation,memit,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,3,2,0,2,5,5,0.6457861389126728,0.4349360800035216,0.006632249683594652,far
+new,cd2,conflicting_targets,different_relation,memit,fresh,matched,,0.75,0.25,measured,1,0,0,1,1,3,3,0,2,6,8,0.5316352201726107,1.6258438295356012,0.01265223446371752,far
+new,cd2,conflicting_targets,different_relation,memit,fresh,matched,,0.75,0.5,measured,1,0,0,1,1,3,3,0,3,6,7,0.9427354608419602,1.0551049605427274,0.022763172589504006,far far_kl
+new,cd2,conflicting_targets,different_relation,memit,fresh,matched,,0.75,1.0,measured,1,0,0,1,1,3,3,0,6,6,10,2.6110597094422623,1.1089456603338679,0.06270467980455277,near far geo_kl far_kl
+new,cd2,conflicting_targets,different_relation,memit,fresh,matched,,1.0,1.0,measured,1,0,0,1,1,3,3,0,5,6,10,1.4393491876603761,1.2767914486460517,0.07798343274025554,near far far_kl
+new,cd2,conflicting_targets,different_relation,memit,fresh,matched,,1.25,1.0,measured,1,0,0,1,1,3,3,0,4,6,10,1.398695030298226,2.5063975167535006,0.10048373135183747,far lang_kl far_kl
+new,cd2,conflicting_targets,different_relation,memit,fresh,policy,baseline,0.75,0.125,measured,1,0,0,1,1,1,2,0,5,6,7,1.3720473313017123,0.4165592232148225,0.015947557417728634,near far
+new,cd2,conflicting_targets,different_relation,memit,fresh,policy,constrained,0.75,0.125,measured,1,0,0,1,1,1,2,0,5,6,7,1.3720473313017123,0.4165592232148225,0.015947557417728634,near far
+new,rs1,different_relations,same_relation,rome,stale,development,,0.25,0.0,measured,1,0,0,1,1,3,2,0,6,6,3,1.0126641950864799,0.37043622817899985,0.004269236293051841,near
+new,rs1,different_relations,same_relation,rome,stale,development,,0.25,0.125,measured,1,0,0,1,1,3,2,0,6,6,3,0.9306147358197736,0.37121316184202147,0.00555795740816227,near
+new,rs1,different_relations,same_relation,rome,stale,development,,0.25,0.25,measured,1,0,0,1,1,2,2,0,6,6,4,0.8326691744363757,0.3904963277689789,0.006829164806281693,near
+new,rs1,different_relations,same_relation,rome,stale,matched,,0.25,0.0,measured,1,0,0,1,1,3,2,0,5,4,4,0.256879747754869,0.40729851906036507,0.006565600500466035,
+new,rs1,different_relations,same_relation,rome,stale,matched,,0.25,0.125,measured,1,0,0,1,1,3,2,0,5,4,4,0.261071867201666,0.4118638268336874,0.006418328866505932,
+new,rs1,different_relations,same_relation,rome,stale,matched,,0.25,0.25,measured,1,0,0,1,1,3,1,0,4,4,3,0.2938103768518653,0.42143200079226584,0.007902051520052196,
+new,rs1,different_relations,same_relation,rome,stale,policy,baseline,0.25,0.0,measured,1,0,0,1,1,3,2,0,4,4,2,0.43773987889752364,0.13554069215997244,0.007245922406203224,
+new,rs1,different_relations,same_relation,rome,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,rs1,different_relations,same_relation,rome,fresh,development,,0.25,0.0,measured,1,0,0,1,1,3,2,0,4,6,3,0.6037263263058921,0.1677785815448365,0.0022631381994877913,
+new,rs1,different_relations,same_relation,rome,fresh,development,,0.25,0.125,measured,1,0,0,1,1,3,2,0,4,6,3,0.6944389722059093,0.22392660373931683,0.002846473616839468,
+new,rs1,different_relations,same_relation,rome,fresh,development,,0.25,0.25,measured,1,0,0,1,1,3,2,0,3,6,3,0.7700076952642014,0.2625136542015001,0.0036692288975187642,
+new,rs1,different_relations,same_relation,rome,fresh,matched,,0.25,0.0,measured,1,0,0,1,1,3,2,0,5,3,2,0.21423503176525063,0.302101867568088,0.0022340336204741897,
+new,rs1,different_relations,same_relation,rome,fresh,matched,,0.25,0.125,measured,1,0,0,1,1,3,2,0,5,4,2,0.27392887720532155,0.362238332412154,0.0029536197780105434,
+new,rs1,different_relations,same_relation,rome,fresh,matched,,0.25,0.25,measured,1,0,0,1,1,3,2,0,5,4,4,0.3438143089225627,0.4523337886060845,0.003934866048296366,
+new,rs1,different_relations,same_relation,rome,fresh,policy,baseline,0.25,0.0,measured,1,0,0,1,1,3,2,0,5,4,2,0.48223718412871797,0.06169761032299754,0.0025237045737677996,
+new,rs1,different_relations,same_relation,rome,fresh,policy,constrained,0.25,0.0,measured,1,0,0,1,1,3,2,0,5,4,2,0.48223718412871797,0.06169761032299754,0.0025237045737677996,
+new,rs1,different_relations,same_relation,memit,stale,policy,baseline,,,abstain,,,,,,,,,,,,,,,
+new,rs1,different_relations,same_relation,memit,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,rs1,different_relations,same_relation,memit,fresh,policy,baseline,0.5,0.0,measured,1,0,0,1,1,3,2,0,4,4,3,0.35363796330535513,0.04024326286463862,0.003274609283808937,
+new,rs1,different_relations,same_relation,memit,fresh,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,rs2,different_relations,same_relation,rome,stale,development,,0.5,0.5,measured,1,0,0,1,1,3,1,0,6,5,3,0.7545386804978655,0.20475608786325122,0.00661179399037483,near
+new,rs2,different_relations,same_relation,rome,stale,matched,,0.5,0.5,measured,1,0,0,1,1,3,0,0,4,5,6,0.2318175034736482,0.21567594173847465,0.006860179742482876,C_para far
+new,rs2,different_relations,same_relation,rome,stale,policy,baseline,0.5,0.0,measured,1,0,0,1,1,3,2,0,3,4,5,0.4066498519802154,0.052569770305783546,0.0022881369048792927,far
+new,rs2,different_relations,same_relation,rome,stale,policy,constrained,0.5,0.0,measured,1,0,0,1,1,3,2,0,3,4,5,0.4066498519802154,0.052569770305783546,0.0022881369048792927,far
+new,rs2,different_relations,same_relation,rome,fresh,development,,0.5,0.5,measured,1,0,0,1,1,3,2,0,2,6,2,0.5322397963012987,0.23257927839564402,0.003958182118467323,
+new,rs2,different_relations,same_relation,rome,fresh,matched,,0.5,0.5,measured,1,0,0,1,1,3,0,0,5,5,1,0.333101220563029,0.24897367874544996,0.006861609365241111,C_para
+new,rs2,different_relations,same_relation,rome,fresh,policy,baseline,0.5,0.5,measured,1,0,0,1,1,3,2,0,5,4,4,0.6936177656684961,0.0984976808893575,0.006866880153148659,
+new,rs2,different_relations,same_relation,rome,fresh,policy,constrained,0.5,0.5,measured,1,0,0,1,1,3,2,0,5,4,4,0.6936177656684961,0.0984976808893575,0.006866880153148659,
+new,rs2,different_relations,same_relation,memit,stale,development,,0.5,0.0,measured,1,0,0,1,1,2,3,0,5,4,3,0.8064999390022207,0.17594987723016745,0.003201640538012065,
+new,rs2,different_relations,same_relation,memit,stale,development,,0.5,0.125,measured,1,0,0,1,1,2,3,0,6,5,4,0.8633888408880539,0.22860601033320643,0.004042409887970139,near
+new,rs2,different_relations,same_relation,memit,stale,development,,0.5,0.25,measured,1,0,0,1,1,3,3,0,6,5,4,1.0265714664187608,0.2843182571426199,0.00611318399468702,near
+new,rs2,different_relations,same_relation,memit,stale,development,,0.75,1.0,measured,1,0,0,1,1,2,3,0,6,6,6,3.228192859042723,1.1648411944493078,0.055694920539021656,near far geo_kl far_kl
+new,rs2,different_relations,same_relation,memit,stale,matched,,0.5,0.0,measured,1,0,0,1,1,2,3,0,5,5,4,0.2079133141197846,0.15474033346404226,0.003343965148074846,
+new,rs2,different_relations,same_relation,memit,stale,matched,,0.5,0.125,measured,1,0,0,1,1,3,3,0,5,5,3,0.27260301747133764,0.18341554066031232,0.004439704778823576,
+new,rs2,different_relations,same_relation,memit,stale,matched,,0.5,0.25,measured,1,0,0,1,1,3,3,0,4,6,3,0.3529546432125775,0.2213453648425284,0.006172824309464605,
+new,rs2,different_relations,same_relation,memit,stale,matched,,0.75,1.0,measured,1,0,0,1,1,2,2,0,6,6,8,1.354210298806821,0.7833932673674631,0.042560245190936874,near far far_kl
+new,rs2,different_relations,same_relation,memit,stale,policy,baseline,0.5,0.0,measured,1,0,0,1,1,1,3,0,6,4,1,0.4216496262216724,0.047033977463805,0.005588583847821898,
+new,rs2,different_relations,same_relation,memit,stale,policy,constrained,0.5,0.0,measured,1,0,0,1,1,1,3,0,6,4,1,0.4216496262216724,0.047033977463805,0.005588583847821898,
+new,rs2,different_relations,same_relation,memit,fresh,development,,0.5,0.0,measured,1,0,0,1,1,2,3,0,2,4,1,0.7031113306221617,0.17561730580209772,0.0033725032930861307,
+new,rs2,different_relations,same_relation,memit,fresh,development,,0.5,0.125,measured,1,0,0,1,1,2,3,0,2,4,1,0.447984759803284,0.18205675672038796,0.004481991631386524,
+new,rs2,different_relations,same_relation,memit,fresh,development,,0.5,0.25,measured,1,0,0,1,1,3,3,0,1,5,1,0.47353209697339976,0.21282501400511658,0.007393712151288965,
+new,rs2,different_relations,same_relation,memit,fresh,development,,0.75,1.0,measured,1,0,0,1,1,3,2,0,6,6,4,0.9339471472617584,0.7362469788152283,0.0656848943777266,near far_kl
+new,rs2,different_relations,same_relation,memit,fresh,matched,,0.5,0.0,measured,1,0,0,1,1,2,3,0,5,5,2,0.2590955014618467,0.15264579521284827,0.005717930677022929,
+new,rs2,different_relations,same_relation,memit,fresh,matched,,0.5,0.125,measured,1,0,0,1,1,3,3,0,4,5,2,0.24185213289949425,0.14814964808898934,0.006059293063498564,
+new,rs2,different_relations,same_relation,memit,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,3,3,0,4,5,4,0.3626435187555014,0.14915271803876104,0.006859583321699986,
+new,rs2,different_relations,same_relation,memit,fresh,matched,,0.75,1.0,measured,1,0,0,1,1,3,1,0,6,6,9,1.8720207571788765,0.5315180740713793,0.04247951579812503,near far far_kl
+new,rs2,different_relations,same_relation,memit,fresh,policy,baseline,0.5,0.0,measured,1,0,0,1,1,1,3,0,4,4,1,0.5481324391493514,0.07093981099271093,0.0037057693103485804,
+new,rs2,different_relations,same_relation,memit,fresh,policy,constrained,0.5,0.0,measured,1,0,0,1,1,1,3,0,4,4,1,0.5481324391493514,0.07093981099271093,0.0037057693103485804,
+new,rd1,different_relations,different_relation,rome,stale,development,,0.25,0.0,measured,1,0,0,1,1,2,0,0,4,5,2,0.5157216680815749,0.5777838745604252,0.0022659148961969282,C_para
+new,rd1,different_relations,different_relation,rome,stale,development,,0.25,0.125,measured,1,0,0,1,1,2,0,0,5,6,2,0.37798222789450175,0.5434006204580126,0.0026453562554397386,C_para near
+new,rd1,different_relations,different_relation,rome,stale,development,,0.25,0.25,measured,1,0,0,1,1,2,0,0,6,6,2,0.28449881958002765,0.5087824681971129,0.0033114361464312656,C_para near
+new,rd1,different_relations,different_relation,rome,stale,development,,0.25,0.5,measured,1,0,0,1,1,3,0,0,6,6,3,0.35804957228079853,0.4799756285140918,0.005830340899216826,C_para near
+new,rd1,different_relations,different_relation,rome,stale,development,,0.5,0.5,measured,1,0,0,1,1,2,3,0,6,6,5,2.4649734989271543,2.2626399515135267,0.013590231522306335,near far geo_kl lang_kl
+new,rd1,different_relations,different_relation,rome,stale,development,,0.5,1.0,measured,1,0,0,1,1,3,3,0,6,6,5,1.3995501548448281,1.7446499329775804,0.02291484038101262,near far far_kl
+new,rd1,different_relations,different_relation,rome,stale,development,,0.5,2.0,measured,1,0,0,1,1,3,2,0,6,6,6,1.6383414397032185,1.204847657689583,0.07150511894555085,near far far_kl
+new,rd1,different_relations,different_relation,rome,stale,matched,,0.25,0.0,measured,1,0,0,1,1,3,0,0,4,6,5,0.2243799228228928,0.7112667189339188,0.004444552122335139,C_para far
+new,rd1,different_relations,different_relation,rome,stale,matched,,0.25,0.125,measured,1,0,0,1,1,3,0,0,6,6,3,0.2573044779258273,0.6750573008246226,0.005300788091344568,C_para near
+new,rd1,different_relations,different_relation,rome,stale,matched,,0.25,0.25,measured,1,0,0,1,1,3,0,0,6,6,4,0.3285219921417847,0.6380380608826552,0.008510551617491672,C_para near
+new,rd1,different_relations,different_relation,rome,stale,matched,,0.25,0.5,measured,1,0,0,1,1,3,0,0,6,6,7,0.5227021327795962,0.5575884594399976,0.018931600258537018,C_para near far
+new,rd1,different_relations,different_relation,rome,stale,matched,,0.5,0.5,measured,1,0,0,1,1,3,3,0,6,6,6,1.5191975609383852,3.739001203262374,0.03731367867522957,near far lang_kl far_kl
+new,rd1,different_relations,different_relation,rome,stale,matched,,0.5,1.0,measured,1,0,0,1,1,3,3,0,6,6,7,1.3574534058048782,2.247508174108291,0.08299222282348262,near far lang_kl far_kl
+new,rd1,different_relations,different_relation,rome,stale,matched,,0.5,2.0,measured,1,0,0,1,1,2,2,0,6,6,12,1.2194334952891683,1.285776905581196,0.24368264538494736,near far far_kl
+new,rd1,different_relations,different_relation,rome,stale,policy,baseline,0.25,0.0,measured,1,0,0,1,1,3,0,0,6,2,4,0.6702239346270753,0.0730557803852731,0.0032944148321378,C_para
+new,rd1,different_relations,different_relation,rome,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,rd1,different_relations,different_relation,rome,fresh,development,,0.25,0.0,measured,1,0,0,1,1,2,2,0,4,5,2,0.18817716015810193,0.4168698798778383,0.002608511015872881,
+new,rd1,different_relations,different_relation,rome,fresh,development,,0.25,0.125,measured,1,0,0,1,1,2,2,0,4,5,2,0.18159615435789805,0.39404988315244377,0.0028890886436236485,
+new,rd1,different_relations,different_relation,rome,fresh,development,,0.25,0.25,measured,1,0,0,1,1,2,2,0,4,6,2,0.23119073988611805,0.3759078127002219,0.0033512560850521636,
+new,rd1,different_relations,different_relation,rome,fresh,development,,0.25,0.5,measured,1,0,0,1,1,2,2,0,6,6,3,0.4133499218357749,0.3758549925770379,0.004989236147119512,near
+new,rd1,different_relations,different_relation,rome,fresh,development,,0.5,0.5,measured,1,0,0,1,1,0,3,0,6,6,4,2.5112574018162217,2.47567240038927,0.013232800610741153,B_para near geo_kl lang_kl
+new,rd1,different_relations,different_relation,rome,fresh,development,,0.5,1.0,measured,1,0,0,1,1,1,3,0,6,6,4,2.5891856145128904,2.2715353873819897,0.018452386606789467,near geo_kl lang_kl
+new,rd1,different_relations,different_relation,rome,fresh,development,,0.5,2.0,measured,1,0,0,1,1,1,2,0,6,6,5,2.52680454123409,1.58017466786343,0.03374277617826474,near far geo_kl far_kl
+new,rd1,different_relations,different_relation,rome,fresh,matched,,0.25,0.0,measured,1,0,0,1,1,3,0,0,3,5,4,0.1987023564001802,0.5162203757039936,0.0037024501159208583,C_para
+new,rd1,different_relations,different_relation,rome,fresh,matched,,0.25,0.125,measured,1,0,0,1,1,3,0,0,3,5,3,0.22762613396398196,0.49581875487067983,0.003801596338012832,C_para
+new,rd1,different_relations,different_relation,rome,fresh,matched,,0.25,0.25,measured,1,0,0,1,1,3,0,0,3,5,3,0.2908418748943489,0.4786630290672306,0.005190782228456388,C_para
+new,rd1,different_relations,different_relation,rome,fresh,matched,,0.25,0.5,measured,1,0,0,1,1,3,0,0,4,4,4,0.46722395775861214,0.4536342977974968,0.00954778814988656,C_para
+new,rd1,different_relations,different_relation,rome,fresh,matched,,0.5,0.5,measured,1,0,0,1,1,3,3,0,6,6,6,1.924743141367067,4.743088705622076,0.022405527641157618,near far lang_kl far_kl
+new,rd1,different_relations,different_relation,rome,fresh,matched,,0.5,1.0,measured,1,0,0,1,1,3,2,0,6,6,6,2.1053348000095458,2.9733767427556486,0.041250703660166636,near far geo_kl lang_kl far_kl
+new,rd1,different_relations,different_relation,rome,fresh,matched,,0.5,2.0,measured,1,0,0,1,1,1,2,0,6,6,8,2.1930192161541484,1.5541730728416565,0.1054840254900278,near far geo_kl far_kl
+new,rd1,different_relations,different_relation,rome,fresh,policy,baseline,0.25,0.0,measured,1,0,0,1,1,2,0,0,4,5,4,0.4391177321323635,0.03992121655932949,0.0035661072869617276,C_para
+new,rd1,different_relations,different_relation,rome,fresh,policy,constrained,0.25,0.0,measured,1,0,0,1,1,2,0,0,4,5,4,0.4391177321323635,0.03992121655932949,0.0035661072869617276,C_para
+new,rd1,different_relations,different_relation,memit,stale,development,,0.5,0.0,measured,1,0,0,1,1,2,3,0,6,6,4,1.2647913107540516,1.0598627189899144,0.004866529260455856,near
+new,rd1,different_relations,different_relation,memit,stale,development,,0.5,0.125,measured,1,0,0,1,1,2,3,0,6,6,5,1.2708628342574835,1.1904965333864457,0.0053665609578705045,near far
+new,rd1,different_relations,different_relation,memit,stale,development,,0.5,0.25,measured,1,0,0,1,1,2,3,0,6,6,5,1.2571648249567131,1.3231722121626004,0.006137433362393662,near far
+new,rd1,different_relations,different_relation,memit,stale,development,,0.5,0.5,measured,1,0,0,1,1,3,2,0,6,6,5,1.2184327321733535,1.6015393739843549,0.01261157688785317,near far
+new,rd1,different_relations,different_relation,memit,stale,matched,,0.5,0.0,measured,1,0,0,1,1,3,3,0,5,6,6,1.0214232906744012,1.5014334614516742,0.007932496076103366,near far
+new,rd1,different_relations,different_relation,memit,stale,matched,,0.5,0.125,measured,1,0,0,1,1,3,3,0,6,6,6,1.1014774813071175,1.4769918082512583,0.007850821805994505,near far
+new,rd1,different_relations,different_relation,memit,stale,matched,,0.5,0.25,measured,1,0,0,1,1,3,3,0,6,6,7,1.3638952560861786,1.4564015155815269,0.008763046849481902,near far
+new,rd1,different_relations,different_relation,memit,stale,matched,,0.5,0.5,measured,1,0,0,1,1,3,3,0,6,6,8,1.8442728017685055,1.3655279932355817,0.017444114048796207,near far
+new,rd1,different_relations,different_relation,memit,stale,policy,baseline,0.5,0.0,measured,1,0,0,1,1,3,2,0,5,6,5,0.9961434898114255,0.17400497751313748,0.00907704436707403,near far
+new,rd1,different_relations,different_relation,memit,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,rd1,different_relations,different_relation,memit,fresh,development,,0.5,0.0,measured,1,0,0,1,1,2,2,0,5,6,4,0.6069821940713251,0.9559181884986623,0.003645397943143295,near
+new,rd1,different_relations,different_relation,memit,fresh,development,,0.5,0.125,measured,1,0,0,1,1,2,2,0,4,6,4,0.6714332309812902,1.0168432503089269,0.004225342550724067,
+new,rd1,different_relations,different_relation,memit,fresh,development,,0.5,0.25,measured,1,0,0,1,1,2,2,0,4,6,3,0.7210910454588288,1.0974051902626125,0.0067982264578027585,
+new,rd1,different_relations,different_relation,memit,fresh,development,,0.5,0.5,measured,1,0,0,1,1,3,2,0,5,6,5,0.987617843333647,1.1888038784284216,0.011133415021564242,near far
+new,rd1,different_relations,different_relation,memit,fresh,matched,,0.5,0.0,measured,1,0,0,1,1,3,2,0,6,6,5,1.0435435067919014,1.4357124331634177,0.007000379432799733,near far
+new,rd1,different_relations,different_relation,memit,fresh,matched,,0.5,0.125,measured,1,0,0,1,1,3,2,0,6,6,6,0.9053239998445082,1.3944509674913927,0.00847564561252335,near far
+new,rd1,different_relations,different_relation,memit,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,3,3,0,6,6,5,1.0273542361495251,1.3245528964153532,0.010484394804967552,near far
+new,rd1,different_relations,different_relation,memit,fresh,matched,,0.5,0.5,measured,1,0,0,1,1,3,1,0,5,6,9,1.2766161442286463,1.3566628733044392,0.019488606544654865,near far
+new,rd1,different_relations,different_relation,memit,fresh,policy,baseline,0.75,0.0,measured,1,0,0,1,1,2,2,0,6,6,5,2.504348028859224,0.35547378701426624,0.014042925091732175,near far geo_kl
+new,rd1,different_relations,different_relation,memit,fresh,policy,constrained,0.5,0.125,measured,1,0,0,1,1,2,1,0,4,6,3,0.6892891146332247,0.15485616552053838,0.006672288348637558,
+new,rd2,different_relations,different_relation,rome,stale,policy,baseline,,,abstain,,,,,,,,,,,,,,,
+new,rd2,different_relations,different_relation,rome,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,rd2,different_relations,different_relation,rome,fresh,policy,baseline,0.25,0.0,measured,1,0,0,1,1,1,0,0,6,4,2,0.29280699605245286,0.0698045188294373,0.0022752286131198706,C_para
+new,rd2,different_relations,different_relation,rome,fresh,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,rd2,different_relations,different_relation,memit,stale,development,,0.75,1.0,measured,1,0,0,1,1,2,2,0,6,6,4,0.7262300483972751,2.4850735793745513,0.061166665344924445,near lang_kl far_kl
+new,rd2,different_relations,different_relation,memit,stale,development,,1.0,1.0,measured,1,0,0,1,1,2,3,0,4,6,6,0.7161790671862223,1.9719502818181327,0.07937755232827548,far far_kl
+new,rd2,different_relations,different_relation,memit,stale,development,,1.25,1.0,measured,1,0,0,1,1,0,3,0,4,6,8,0.6286109270127894,3.0944693688340683,0.11776672988176658,B_para far lang_kl far_kl
+new,rd2,different_relations,different_relation,memit,stale,development,,1.25,2.0,measured,1,0,0,1,1,2,2,0,6,6,8,1.1093853441884471,3.936306024247198,0.540897730507632,near far lang_kl far_kl
+new,rd2,different_relations,different_relation,memit,stale,development,,1.5,2.0,measured,1,0,0,1,1,3,3,0,6,6,9,1.159376288120384,2.913838046545264,0.6399522111991991,near far lang_kl far_kl
+new,rd2,different_relations,different_relation,memit,stale,matched,,0.75,1.0,measured,1,0,0,1,1,3,2,0,6,6,10,1.5083619767154428,2.4523470638871894,0.09958042904836262,near far lang_kl far_kl
+new,rd2,different_relations,different_relation,memit,stale,matched,,1.0,1.0,measured,1,0,0,1,1,1,3,0,6,6,11,1.4132869243294457,2.3270786693862755,0.13118109186154342,near far lang_kl far_kl
+new,rd2,different_relations,different_relation,memit,stale,matched,,1.25,1.0,measured,1,0,0,1,1,0,3,0,6,6,11,0.9481408100948899,3.851648080606748,0.18979926654839907,B_para near far lang_kl far_kl
+new,rd2,different_relations,different_relation,memit,stale,matched,,1.25,2.0,measured,1,0,0,1,1,3,1,0,6,6,12,1.4940301577910646,4.275479916796574,0.8844627956248772,near far lang_kl far_kl
+new,rd2,different_relations,different_relation,memit,stale,matched,,1.5,2.0,measured,1,0,0,1,1,3,2,0,6,6,12,1.4479114416777594,2.7566128192353077,0.8625489954989782,near far lang_kl far_kl
+new,rd2,different_relations,different_relation,memit,stale,policy,baseline,0.75,0.5,measured,1,0,0,1,1,1,1,0,3,6,7,0.7716531429422195,0.4050066023532673,0.051933237468797,far far_kl
+new,rd2,different_relations,different_relation,memit,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+new,rd2,different_relations,different_relation,memit,fresh,development,,0.75,1.0,measured,1,0,0,1,1,2,3,0,5,6,7,0.41902607467505554,1.4070600559437816,0.06752348714010381,near far far_kl
+new,rd2,different_relations,different_relation,memit,fresh,development,,1.0,1.0,measured,1,0,0,1,1,1,3,0,5,6,7,0.3331192797652665,1.9734488289080538,0.09028790315773916,near far far_kl
+new,rd2,different_relations,different_relation,memit,fresh,development,,1.25,1.0,measured,1,0,0,1,1,1,3,0,5,6,6,0.7387000959711014,3.0669809180497873,0.12173569791081312,near far lang_kl far_kl
+new,rd2,different_relations,different_relation,memit,fresh,development,,1.25,2.0,measured,1,0,0,1,1,2,3,0,6,6,8,0.6042673614420212,2.6192838993997594,0.3555552400385792,near far lang_kl far_kl
+new,rd2,different_relations,different_relation,memit,fresh,development,,1.5,2.0,measured,1,0,0,1,1,2,3,0,6,6,8,0.5309771717463954,2.589699043242126,0.5231550441657298,near far lang_kl far_kl
+new,rd2,different_relations,different_relation,memit,fresh,matched,,0.75,1.0,measured,1,0,0,1,1,1,2,0,6,6,9,2.5685765748761233,1.4083258650873902,0.057929955803596375,near far geo_kl far_kl
+new,rd2,different_relations,different_relation,memit,fresh,matched,,1.0,1.0,measured,1,0,0,1,1,1,3,0,6,6,9,1.4964947565403528,2.532773556755193,0.078963810717629,near far lang_kl far_kl
+new,rd2,different_relations,different_relation,memit,fresh,matched,,1.25,1.0,measured,1,0,0,1,1,0,3,0,6,6,10,1.5184643442386772,3.5949947262704,0.10666619879097768,B_para near far lang_kl far_kl
+new,rd2,different_relations,different_relation,memit,fresh,matched,,1.25,2.0,measured,1,0,0,1,1,3,3,0,6,6,11,3.3320680075230893,2.16515481143471,0.39400818515969205,near far geo_kl lang_kl far_kl
+new,rd2,different_relations,different_relation,memit,fresh,matched,,1.5,2.0,measured,1,0,0,1,1,3,3,0,6,6,11,2.617416510642788,2.3336894482309463,0.4479763597608206,near far geo_kl lang_kl far_kl
+new,rd2,different_relations,different_relation,memit,fresh,policy,baseline,1.0,1.0,measured,1,0,0,1,1,1,1,0,4,6,11,1.1405830043754226,0.9924833349034023,0.116953622156067,far far_kl
+new,rd2,different_relations,different_relation,memit,fresh,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,stale,development,,0.5,0.0,measured,1,0,0,1,1,2,0,0,3,3,3,0.5272062199777121,0.11776935253688527,0.004611722551977365,C_para
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,stale,development,,0.5,0.125,measured,1,0,0,1,1,2,0,0,3,3,4,0.496184289806185,0.11509795925629371,0.004562973510167609,C_para
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,stale,development,,0.75,0.5,measured,1,0,0,1,1,2,2,0,5,4,6,1.3104023528850066,0.3195435370315249,0.012441539515991168,far
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,stale,development,,0.75,1.0,measured,1,0,0,1,1,2,0,0,4,5,6,1.6674710313208698,0.5519568583111238,0.02252701658709235,C_para far far_kl
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,stale,development,,1.0,1.0,measured,1,0,0,1,1,2,2,0,5,4,8,2.0496151432631717,0.6542062164559217,0.029697661384002174,far geo_kl far_kl
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,stale,development,,1.25,2.0,measured,1,0,0,1,1,2,2,0,6,6,8,2.390142824871009,1.1739030369418755,0.06898651411786383,near far geo_kl far_kl
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,stale,development,,1.5,2.0,measured,1,0,0,1,1,2,2,0,6,6,8,2.673267881933524,1.3368008857238305,0.08391469831650994,near far geo_kl far_kl
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,stale,matched,,0.5,0.0,measured,1,0,0,1,1,0,0,0,5,6,1,0.06120000903108662,0.09271531510372845,0.0056558733108804625,B_para C_para near
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,stale,matched,,0.5,0.125,measured,1,0,0,1,1,0,0,0,6,5,2,0.08946564372632869,0.10645015750911535,0.005371428625039701,B_para C_para near
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,stale,matched,,0.75,0.5,measured,1,0,0,1,1,2,0,0,6,5,5,0.5301808002234011,0.36512434054399057,0.018212738399656335,C_para near far
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,stale,matched,,0.75,1.0,measured,1,0,0,1,1,2,0,0,6,6,7,1.1065319453099882,0.6928314861137643,0.027986985681527826,C_para near far far_kl
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,stale,matched,,1.0,1.0,measured,1,0,0,1,1,2,2,0,6,6,8,1.441942851934979,0.8442039821736415,0.042076834726667504,near far far_kl
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,stale,matched,,1.25,2.0,measured,1,0,0,1,1,2,2,0,6,6,9,2.445314702225528,1.6606031923092934,0.11240938845981964,near far geo_kl far_kl
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,stale,matched,,1.5,2.0,measured,1,0,0,1,1,2,3,0,6,6,10,2.6309661506032693,1.8724829855255627,0.14181041984177262,near far geo_kl far_kl
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,stale,policy,baseline,0.75,0.0,measured,1,0,0,1,1,2,2,0,5,6,5,0.3826909141886077,0.08940188710581315,0.011140117887889461,near far
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,fresh,development,,0.5,0.0,measured,1,0,0,1,1,2,2,0,6,6,4,1.3195831651532601,0.4428908102319487,0.003974135805820287,near
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,fresh,development,,0.5,0.125,measured,1,0,0,1,1,2,2,0,6,6,4,0.9412032815799669,0.5196407686960429,0.003287200148316731,near
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,fresh,development,,0.75,0.5,measured,1,0,0,1,1,3,2,0,6,6,5,2.0474864205835783,1.5499045291073466,0.008065229567280075,near far geo_kl
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,fresh,development,,0.75,1.0,measured,1,0,0,1,1,3,2,0,6,6,5,0.855780812513646,1.8999272268887344,0.01598251053604024,near far
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,fresh,development,,1.0,1.0,measured,1,0,0,1,1,3,2,0,6,6,5,2.2578677665986477,2.497152342160514,0.020600695693548464,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,fresh,development,,1.25,2.0,measured,1,0,0,1,1,3,2,0,6,6,8,0.9119377942670035,2.6503845490693982,0.07112939048946404,near far lang_kl far_kl
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,fresh,development,,1.5,2.0,measured,1,0,0,1,1,2,2,0,6,6,8,1.6393296666552066,2.823654962877133,0.08224749057921737,near far lang_kl far_kl
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,fresh,matched,,0.5,0.0,measured,1,0,0,1,1,3,1,0,6,5,4,0.32772121348193123,0.27609623863158594,0.005552255484872946,near
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,fresh,matched,,0.5,0.125,measured,1,0,0,1,1,3,2,0,6,4,5,0.320515492839587,0.29247069067431497,0.005401579108150617,far
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,fresh,matched,,0.75,0.5,measured,1,0,0,1,1,3,3,0,6,6,8,0.7739490859140907,1.096196358503872,0.015570859464476786,near far
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,fresh,matched,,0.75,1.0,measured,1,0,0,1,1,3,2,0,6,6,9,1.2620409366035452,1.915890449627709,0.028082707523503447,near far far_kl
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,fresh,matched,,1.0,1.0,measured,1,0,0,1,1,3,3,0,6,6,9,1.328049136190745,2.5467225141982777,0.03625242607092467,near far lang_kl far_kl
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,fresh,matched,,1.25,2.0,measured,1,0,0,1,1,3,2,0,6,6,11,1.8896344330274757,3.0983675158856236,0.11757591305263207,near far lang_kl far_kl
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,fresh,matched,,1.5,2.0,measured,1,0,0,1,1,3,3,0,6,6,11,1.7680264273278048,3.337367184981363,0.15345962049719436,near far lang_kl far_kl
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,fresh,policy,baseline,0.5,0.0,measured,1,0,0,1,1,3,2,0,6,6,7,0.364194746374189,0.2208595740710302,0.008283641984614145,near far
+wording,old-different_subjects-same_relation,different_subjects,same_relation,rome,fresh,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+wording,old-different_subjects-same_relation,different_subjects,same_relation,memit,stale,policy,baseline,1.0,0.125,measured,1,0,0,1,1,2,2,0,6,6,5,1.9852432695358657,0.45800087518219657,0.03510347316882012,near far far_kl
+wording,old-different_subjects-same_relation,different_subjects,same_relation,memit,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+wording,old-different_subjects-same_relation,different_subjects,same_relation,memit,fresh,policy,baseline,0.5,0.0,measured,1,0,0,1,1,2,0,0,5,3,4,0.14862058565444414,0.02846594629419708,0.005530437787990733,C_para
+wording,old-different_subjects-same_relation,different_subjects,same_relation,memit,fresh,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,development,,0.25,0.0,measured,1,0,0,1,1,2,2,0,1,6,2,0.2548178290931338,0.5966472145533417,0.003480095761834812,
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,development,,0.5,0.0,measured,1,0,0,1,1,2,3,0,2,6,5,1.2878441643888436,5.000418058251154,0.013555848958352979,far lang_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,development,,0.5,0.125,measured,1,0,0,1,1,2,3,0,2,6,5,1.3944458278498517,4.957120878029486,0.014805062217883882,far lang_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,development,,0.5,0.25,measured,1,0,0,1,1,2,3,0,2,6,5,1.4825401317613802,4.863671806325623,0.016571589346615324,far lang_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,development,,0.5,0.5,measured,1,0,0,1,1,2,3,0,2,6,4,1.5496547497757012,4.558738460258773,0.02223330055875492,lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,development,,0.75,0.125,measured,1,0,0,1,1,2,3,0,6,6,6,5.963848809121619,11.229316027184943,0.032831665646703076,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,development,,0.75,0.25,measured,1,0,0,1,1,2,3,0,6,6,6,5.037054336393766,10.95274502679187,0.0355210438643941,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,development,,0.75,0.5,measured,1,0,0,1,1,2,3,0,6,6,6,3.15730925474125,10.371112252897769,0.04345829902219052,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,development,,0.75,1.0,measured,1,0,0,1,1,2,3,0,4,6,6,2.785346562587975,8.283357911149647,0.07739516133161459,far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,development,,1.0,0.5,measured,1,0,0,1,1,1,3,0,6,6,7,8.566990418235466,12.761665350580301,0.07714186801466019,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,development,,1.0,1.0,measured,1,0,0,1,1,2,3,0,6,6,6,4.306009083450196,12.034062995753256,0.1213153810152625,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,development,,1.0,2.0,measured,1,0,0,1,1,3,3,0,6,6,7,3.2735327909319483,8.128522603837535,0.15764063821423518,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,development,,1.25,1.0,measured,1,0,0,1,1,2,3,0,6,6,8,6.869652957062235,11.8719161216661,0.18941116560649388,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,development,,1.25,2.0,measured,1,0,0,1,1,3,3,0,6,6,8,4.11103624842779,10.347091748373405,0.2449226086877054,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,development,,1.5,1.0,measured,1,0,0,1,1,1,3,0,6,6,9,8.34057176778823,11.260479038156117,0.3000496916107006,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,development,,1.5,2.0,measured,1,0,0,1,1,3,3,0,6,6,9,4.773046395895429,10.328047531160825,0.4588575659766966,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,matched,,0.25,0.0,measured,1,0,0,1,1,0,0,0,5,6,1,0.08856606263577607,0.3343749910019731,0.003564687326694976,B_para C_para near
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,matched,,0.5,0.0,measured,1,0,0,1,1,0,3,0,6,6,5,0.7253409242521255,3.2578362139625696,0.014535481418439132,B_para near far lang_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,matched,,0.5,0.125,measured,1,0,0,1,1,1,3,0,6,6,4,0.7741707296866901,3.229849716578006,0.014856024794128446,near lang_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,matched,,0.5,0.25,measured,1,0,0,1,1,2,3,0,6,6,5,0.8588375542015871,3.2241644701939585,0.015497888746411167,near far lang_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,matched,,0.5,0.5,measured,1,0,0,1,1,2,3,0,6,6,5,1.0900558575519845,3.151999797352449,0.01776533072393915,near far lang_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,matched,,0.75,0.125,measured,1,0,0,1,1,1,3,0,6,6,10,3.405722369909663,10.88581428373302,0.034196681504321425,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,matched,,0.75,0.25,measured,1,0,0,1,1,1,3,0,6,6,10,3.5196211605022,10.64299758963973,0.03525373373511312,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,matched,,0.75,0.5,measured,1,0,0,1,1,2,3,0,6,6,10,3.703049305842517,9.953686772885355,0.038264885618146754,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,matched,,0.75,1.0,measured,1,0,0,1,1,3,3,0,6,6,11,3.9950230303038117,8.153012757155844,0.04802048351680456,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,matched,,1.0,0.5,measured,1,0,0,1,1,2,3,0,6,6,10,7.11859309301243,13.587207672925935,0.06729119490710089,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,matched,,1.0,1.0,measured,1,0,0,1,1,3,3,0,6,6,12,6.996341589265333,12.66117506619506,0.07823391877748515,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,matched,,1.0,2.0,measured,1,0,0,1,1,3,3,0,6,6,12,5.633165133392838,8.772496891980538,0.1302941831872319,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,matched,,1.25,1.0,measured,1,0,0,1,1,2,2,0,6,6,12,8.61754923137842,12.383543004949132,0.11633117289586656,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,matched,,1.25,2.0,measured,1,0,0,1,1,3,2,0,6,6,12,7.6919524503821375,11.000521508982331,0.19555995256786687,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,matched,,1.5,1.0,measured,1,0,0,1,1,1,2,0,6,6,12,9.24337614734901,11.182744650878114,0.1775474219098112,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,matched,,1.5,2.0,measured,1,0,0,1,1,3,2,0,6,6,12,8.730912413566301,10.83727154806133,0.28960368704061845,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,policy,baseline,0.75,0.125,measured,1,0,0,1,1,0,3,0,6,6,6,3.1357338323403243,1.6536126996325597,0.07706416923683532,B_para near far geo_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,stale,policy,constrained,0.25,0.0,measured,1,0,0,1,1,2,1,0,4,5,3,0.1777987390808965,0.03737849562043147,0.006810564140127487,
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,development,,0.25,0.0,measured,1,0,0,1,1,2,0,0,4,6,3,0.03505053103682681,0.5755157512583696,0.0015991290889518447,C_para
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,development,,0.5,0.0,measured,1,0,0,1,1,2,3,0,6,6,3,0.21665118593415755,2.8882132176357835,0.006147030572936807,near lang_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,development,,0.5,0.125,measured,1,0,0,1,1,2,3,0,6,6,3,0.09374741319815956,2.790460593247571,0.0061038125423881415,near lang_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,development,,0.5,0.25,measured,1,0,0,1,1,2,3,0,5,6,3,0.0871491044336322,2.648757527601656,0.006507087356139754,near lang_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,development,,0.5,0.5,measured,1,0,0,1,1,3,3,0,6,6,3,0.14022738038565286,2.351114956018458,0.008449442292877779,near lang_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,development,,0.75,0.125,measured,1,0,0,1,1,2,3,0,6,6,4,0.7252159348358971,5.5571050303735054,0.013630070670631107,near lang_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,development,,0.75,0.25,measured,1,0,0,1,1,2,3,0,6,6,4,0.464267643717242,5.58987799734018,0.013681388686666162,near lang_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,development,,0.75,0.5,measured,1,0,0,1,1,3,3,0,6,6,4,0.1910772918221952,5.531839014022985,0.01516479162311011,near lang_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,development,,0.75,1.0,measured,1,0,0,1,1,3,2,0,6,6,5,0.2272871951931907,4.935800402568962,0.022272519564906362,near far lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,development,,1.0,0.5,measured,1,0,0,1,1,2,2,0,6,6,4,1.1105175906209759,7.15353051360362,0.02564568596977368,near lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,development,,1.0,1.0,measured,1,0,0,1,1,3,2,0,6,6,5,0.28484986690602054,7.963938515850842,0.031800890835620724,near far lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,development,,1.0,2.0,measured,1,0,0,1,1,3,2,0,6,6,9,0.32915126581915366,3.9886517833340913,0.0719517631528312,near far lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,development,,1.25,1.0,measured,1,0,0,1,1,3,2,0,6,6,7,0.8961900783394663,8.34017198149645,0.04648782756146776,near far lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,development,,1.25,2.0,measured,1,0,0,1,1,3,2,0,6,6,9,0.3083811641436456,6.171690338269331,0.08617143795692178,near far lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,development,,1.5,1.0,measured,1,0,0,1,1,1,2,0,6,6,8,2.6878877367078484,8.057162011409178,0.06993103893735453,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,development,,1.5,2.0,measured,1,0,0,1,1,3,2,0,6,6,9,0.3235773984459555,7.234699365927767,0.10648504367299991,near far lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,matched,,0.25,0.0,measured,1,0,0,1,1,3,0,0,6,5,2,0.13953382338392784,0.39346131011447033,0.0034479496147965466,C_para near
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,matched,,0.5,0.0,measured,1,0,0,1,1,3,1,0,6,6,3,0.8217070831321047,1.5253473073494943,0.014331859900682194,near
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,matched,,0.5,0.125,measured,1,0,0,1,1,3,2,0,6,6,4,0.8507590626303474,1.6203083666857956,0.011630957640782001,near
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,3,2,0,6,6,5,0.9135551405975441,1.6991480266105075,0.010276667601201373,near far
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,matched,,0.5,0.5,measured,1,0,0,1,1,3,2,0,6,6,6,1.9057597149700394,1.6538101689061957,0.011560284606627745,near far
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,matched,,0.75,0.125,measured,1,0,0,1,1,3,2,0,6,6,6,1.7830685275524774,3.527616367274712,0.02962027146539847,near far lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,matched,,0.75,0.25,measured,1,0,0,1,1,3,2,0,6,6,7,1.8643115096763156,3.6294026211473462,0.026786602086629273,near far lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,matched,,0.75,0.5,measured,1,0,0,1,1,3,2,0,6,6,8,2.40316378248545,3.7519718150004655,0.025398678308590293,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,matched,,0.75,1.0,measured,1,0,0,1,1,3,1,0,6,6,12,4.410898488384349,3.3347298500844147,0.035854262563839306,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,matched,,1.0,0.5,measured,1,0,0,1,1,3,2,0,6,6,9,2.765025280928583,5.3069189732835635,0.05015899985549395,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,matched,,1.0,1.0,measured,1,0,0,1,1,3,1,0,6,6,12,3.8849397184455645,6.167011496268086,0.05654055633884367,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,matched,,1.0,2.0,measured,1,0,0,1,1,3,0,0,6,6,12,8.548357494740454,4.04180288560826,0.10723200090749985,C_para near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,matched,,1.25,1.0,measured,1,0,0,1,1,3,1,0,6,6,11,4.353205228791449,7.297876019809625,0.0900091016890194,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,matched,,1.25,2.0,measured,1,0,0,1,1,3,1,0,6,6,12,7.022300185316787,5.729936485668713,0.13111381239447154,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,matched,,1.5,1.0,measured,1,0,0,1,1,2,2,0,6,6,11,4.543839125718801,7.1577696640921395,0.13659860574799176,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,matched,,1.5,2.0,measured,1,0,0,1,1,3,1,0,6,6,12,5.73332109700727,6.76014720032793,0.16647476276615453,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,policy,baseline,0.75,0.0,measured,1,0,0,1,1,0,2,0,6,6,7,2.6459342478928303,0.9622410424080656,0.044764468720999935,B_para near far geo_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,rome,fresh,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,stale,development,,0.5,0.0,measured,1,0,0,1,1,1,2,0,4,6,3,0.2532896490539561,0.68455736060173,0.008814543300647988,
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,stale,development,,0.5,0.125,measured,1,0,0,1,1,1,2,0,5,6,4,0.6424608997571275,0.7375585373971224,0.007395860622071974,near
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,stale,development,,0.5,0.25,measured,1,0,0,1,1,1,2,0,5,6,4,1.178816726331261,0.7919798716978381,0.013056718580917538,near
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,stale,development,,0.5,0.5,measured,1,0,0,1,1,1,2,0,6,6,6,2.3220844654633233,0.9773024660611491,0.04050231168882616,near far geo_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,stale,development,,1.0,1.0,measured,1,0,0,1,1,3,3,0,6,6,9,2.0654534461315905,4.190708972487895,0.263932156275569,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,stale,matched,,0.5,0.0,measured,1,0,0,1,1,3,0,0,1,6,7,0.08235237220550773,0.4775994731413817,0.004186786336570971,C_para far
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,stale,matched,,0.5,0.125,measured,1,0,0,1,1,3,0,0,4,6,7,0.11696723099736288,0.5578344199477286,0.004640443148715937,C_para far
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,stale,matched,,0.5,0.25,measured,1,0,0,1,1,3,0,0,5,6,6,0.21711622482236692,0.6964895830567173,0.006436512784782427,C_para near far
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,stale,matched,,0.5,0.5,measured,1,0,0,1,1,3,0,0,6,6,8,0.5365474818782241,1.0267422953902778,0.015188922523781272,C_para near far
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,stale,matched,,1.0,1.0,measured,1,0,0,1,1,3,2,0,6,6,10,4.341301467525386,3.022224995026801,0.07413961086306999,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,stale,policy,baseline,1.0,0.0,measured,1,0,0,1,1,0,3,0,6,6,6,0.6193290752919158,0.3328041533118887,0.03401180932412629,B_para near far far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,stale,policy,constrained,0.5,0.0,measured,1,0,0,1,1,2,0,0,4,4,4,0.12882000653429782,0.04701023593700211,0.006802647985601699,C_para
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,fresh,development,,0.5,0.0,measured,1,0,0,1,1,1,3,0,2,6,3,0.04036046338916982,0.7677044657297885,0.004538958360775729,
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,fresh,development,,0.5,0.125,measured,1,0,0,1,1,1,3,0,2,6,2,0.04110227123335895,0.8075065521641083,0.0055078633896982095,
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,fresh,development,,0.5,0.25,measured,1,0,0,1,1,1,3,0,2,6,1,0.0447957728617906,0.8642668716398845,0.010231026179426454,
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,fresh,development,,0.5,0.5,measured,1,0,0,1,1,1,3,0,5,6,2,0.08745800085241034,1.003865345031242,0.03779088853650868,near far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,fresh,development,,1.0,1.0,measured,1,0,0,1,1,1,3,0,6,6,9,0.956683164351181,3.29441142984754,0.16966809291266505,near far lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,fresh,matched,,0.5,0.0,measured,1,0,0,1,1,1,1,0,3,6,0,0.1545264646776998,0.6051000803606523,0.003761545932726001,
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,fresh,matched,,0.5,0.125,measured,1,0,0,1,1,3,1,0,3,6,2,0.21337148571557807,0.6735395634910972,0.004453663138246859,
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,3,1,0,4,6,4,0.30740721419663253,0.747443203855795,0.006417259586552364,
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,fresh,matched,,0.5,0.5,measured,1,0,0,1,1,3,1,0,5,6,5,0.6704084292668757,0.8751026131105937,0.017117250316523926,near far
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,fresh,matched,,1.0,1.0,measured,1,0,0,1,1,3,2,0,6,6,8,2.6614245781260335,3.4870643384764417,0.0933352690913557,near far geo_kl lang_kl far_kl
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,fresh,policy,baseline,0.5,0.0,measured,1,0,0,1,1,2,1,0,4,2,6,0.2196271594094663,0.07582500289040486,0.0072353326192307315,far
+wording,old-different_subjects-different_relation,different_subjects,different_relation,memit,fresh,policy,constrained,0.5,0.0,measured,1,0,0,1,1,2,1,0,4,2,6,0.2196271594094663,0.07582500289040486,0.0072353326192307315,far
+wording,old-conflicting_targets-same_relation,conflicting_targets,same_relation,rome,stale,development,,0.5,0.25,measured,1,0,0,1,1,3,0,0,6,6,3,1.6575773092812076,0.25515424680387344,0.006364299237480404,C_para near
+wording,old-conflicting_targets-same_relation,conflicting_targets,same_relation,rome,stale,matched,,0.5,0.25,measured,1,0,0,1,1,3,0,0,6,6,2,0.23170286838275436,0.15834467488375983,0.006543496651019675,C_para near
+wording,old-conflicting_targets-same_relation,conflicting_targets,same_relation,rome,stale,policy,baseline,0.5,0.0,measured,1,0,0,1,1,3,1,0,3,5,6,0.3625353934454033,0.0732265120744318,0.007183843911675657,far
+wording,old-conflicting_targets-same_relation,conflicting_targets,same_relation,rome,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+wording,old-conflicting_targets-same_relation,conflicting_targets,same_relation,rome,fresh,development,,0.5,0.25,measured,1,0,0,1,1,3,2,0,6,6,2,1.1703776727020159,0.6568395388583685,0.0033863663927726686,near
+wording,old-conflicting_targets-same_relation,conflicting_targets,same_relation,rome,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,3,0,0,6,5,4,0.8392207245244547,0.5386946838996085,0.005006049842452981,C_para near
+wording,old-conflicting_targets-same_relation,conflicting_targets,same_relation,rome,fresh,policy,baseline,0.5,0.25,measured,1,0,0,1,1,3,1,0,3,5,7,0.37979804564672737,0.2903850804014469,0.00751867720002085,far
+wording,old-conflicting_targets-same_relation,conflicting_targets,same_relation,rome,fresh,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+wording,old-conflicting_targets-same_relation,conflicting_targets,same_relation,memit,stale,policy,baseline,,,abstain,,,,,,,,,,,,,,,
+wording,old-conflicting_targets-same_relation,conflicting_targets,same_relation,memit,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+wording,old-conflicting_targets-same_relation,conflicting_targets,same_relation,memit,fresh,policy,baseline,0.75,0.125,measured,1,0,0,1,1,3,1,0,6,4,5,0.42518714055751144,0.17081170428073228,0.01573699436073179,far
+wording,old-conflicting_targets-same_relation,conflicting_targets,same_relation,memit,fresh,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,rome,stale,development,,0.5,0.125,measured,1,0,0,1,1,0,0,0,4,6,4,0.4219052812884564,1.8702454025054283,0.01920992338048777,B_para C_para
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,rome,stale,development,,0.5,0.25,measured,1,0,0,1,1,0,0,0,4,6,4,0.3449514597913657,1.6832567766886373,0.021193297909072713,B_para C_para far_kl
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,rome,stale,matched,,0.5,0.125,measured,1,0,0,1,1,2,0,0,6,6,3,0.8354869980995296,2.106082619758366,0.009810808228812811,C_para near lang_kl
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,rome,stale,matched,,0.5,0.25,measured,1,0,0,1,1,1,0,0,6,6,3,0.7730052444003843,1.9114418949872263,0.010057466922869011,C_para near
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,rome,stale,policy,baseline,0.5,0.0,measured,1,0,0,1,1,2,0,0,4,5,4,0.5706452084092057,0.27390831520358666,0.011760791010893543,C_para
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,rome,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,rome,fresh,development,,0.5,0.125,measured,1,0,0,1,1,2,3,0,6,6,3,1.3091320835100029,3.0435315862198915,0.013053676552232014,near lang_kl
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,rome,fresh,development,,0.5,0.25,measured,1,0,0,1,1,2,3,0,6,6,3,0.9421185407930055,2.782229304955776,0.013695903258089673,near lang_kl
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,rome,fresh,matched,,0.5,0.125,measured,1,0,0,1,1,2,2,0,6,6,7,1.4492546796188552,2.386063093651513,0.007890604127200707,near far lang_kl
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,rome,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,2,2,0,6,6,7,1.4775509879912767,2.317385631873954,0.009034513265829727,near far lang_kl
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,rome,fresh,policy,baseline,0.5,0.125,measured,1,0,0,1,1,1,3,0,6,6,10,0.8456978824243838,0.4812918879512941,0.010870467979732314,near far
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,rome,fresh,policy,constrained,0.25,0.0,measured,1,0,0,1,1,3,0,0,3,6,1,0.15144487047413654,0.13191766635836644,0.002236467915497686,C_para
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,memit,stale,development,,0.5,0.0,measured,1,0,0,1,1,2,0,0,3,4,4,0.19151728073337837,0.9677967476564445,0.005488975295264728,C_para
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,memit,stale,matched,,0.5,0.0,measured,1,0,0,1,1,3,0,0,3,6,4,0.09374942765439534,0.5931247187310598,0.001907405705521988,C_para
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,memit,stale,policy,baseline,1.0,0.0,measured,1,0,0,1,1,3,1,0,6,6,6,0.7398608957755762,0.2762310403385942,0.035140455501126565,near far far_kl
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,memit,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,memit,fresh,development,,0.5,0.0,measured,1,0,0,1,1,3,1,0,4,6,2,0.06266778853705295,0.8975169156373868,0.008260842695739786,
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,memit,fresh,matched,,0.5,0.0,measured,1,0,0,1,1,2,0,0,5,6,2,0.26335997456122595,0.7187501845497041,0.0043114816018669875,C_para near
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,memit,fresh,policy,baseline,0.5,0.0,measured,1,0,0,1,1,3,0,0,4,3,2,0.10748545833869846,0.060694242526024206,0.005624635318629641,C_para
+wording,old-conflicting_targets-different_relation,conflicting_targets,different_relation,memit,fresh,policy,constrained,0.5,0.0,measured,1,0,0,1,1,3,0,0,4,3,2,0.10748545833869846,0.060694242526024206,0.005624635318629641,C_para
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,stale,development,,0.5,0.125,measured,1,0,0,1,1,2,2,0,6,6,3,1.238714781755009,0.5926454544821196,0.004896937436433349,near
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,stale,development,,0.5,0.25,measured,1,0,0,1,1,2,2,0,6,6,4,1.1041941584617496,0.654019248945542,0.005609027064844376,near
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,stale,development,,0.5,0.5,measured,1,0,0,1,1,2,2,0,6,6,4,0.8843467537270916,0.7079507285850253,0.007529283451168162,near
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,stale,development,,0.75,1.0,measured,1,0,0,1,1,2,2,0,6,6,5,1.8341807293440273,1.7074247772000677,0.018364995600827633,near far
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,stale,development,,1.25,2.0,measured,1,0,0,1,1,0,3,0,6,6,5,2.592394130977551,3.0460008265439225,0.04678668350836567,B_para near far geo_kl lang_kl far_kl
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,stale,matched,,0.5,0.125,measured,1,0,0,1,1,2,2,0,5,6,3,0.25509257583268313,0.46132461080870796,0.005958752160392075,near
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,stale,matched,,0.5,0.25,measured,1,0,0,1,1,2,2,0,5,6,4,0.33101729223364185,0.5091966380428996,0.006378496956741251,near
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,stale,matched,,0.5,0.5,measured,1,0,0,1,1,3,2,0,5,6,5,0.5461289627012673,0.6641009051740594,0.008237031430961106,near far
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,stale,matched,,0.75,1.0,measured,1,0,0,1,1,3,3,0,6,6,7,1.5579204101771276,2.140495824316001,0.025140843025883625,near far lang_kl far_kl
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,stale,matched,,1.25,2.0,measured,1,0,0,1,1,1,3,0,6,6,11,2.8485214051056817,3.890749745136487,0.08929100616303566,near far geo_kl lang_kl far_kl
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,stale,policy,baseline,0.5,0.125,measured,1,0,0,1,1,2,3,0,6,4,4,0.6354661124921166,0.18324736375970727,0.006300520011683206,
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,fresh,development,,0.5,0.125,measured,1,0,0,1,1,2,2,0,6,6,4,0.9412032815799669,0.5196407686960429,0.003287200148316731,near
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,fresh,development,,0.5,0.25,measured,1,0,0,1,1,3,2,0,6,6,4,0.7408445957221137,0.5918608176186876,0.0031576555282901582,near
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,fresh,development,,0.5,0.5,measured,1,0,0,1,1,3,2,0,6,6,5,0.4605164823010923,0.8711695644706319,0.004709748428506626,near far
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,fresh,development,,0.75,1.0,measured,1,0,0,1,1,3,2,0,6,6,5,0.855780812513646,1.8999272268887344,0.01598251053604024,near far
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,fresh,development,,1.25,2.0,measured,1,0,0,1,1,3,2,0,6,6,8,0.9119377942670035,2.6503845490693982,0.07112939048946404,near far lang_kl far_kl
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,fresh,matched,,0.5,0.125,measured,1,0,0,1,1,3,2,0,6,4,5,0.320515492839587,0.29247069067431497,0.005401579108150617,far
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,3,1,0,6,4,6,0.3391964421064402,0.3468850637888208,0.0060894976923787135,far
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,fresh,matched,,0.5,0.5,measured,1,0,0,1,1,3,1,0,6,6,7,0.4827740662027977,0.6147090528455914,0.009684958126665207,near far
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,fresh,matched,,0.75,1.0,measured,1,0,0,1,1,3,2,0,6,6,9,1.2620409366035452,1.915890449627709,0.028082707523503447,near far far_kl
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,fresh,matched,,1.25,2.0,measured,1,0,0,1,1,3,2,0,6,6,11,1.8896344330274757,3.0983675158856236,0.11757591305263207,near far lang_kl far_kl
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,fresh,policy,baseline,0.5,0.0,measured,1,0,0,1,1,3,2,0,6,6,7,0.364194746374189,0.2208595740710302,0.008283641984614145,near far
+wording,old-different_relations-same_relation,different_relations,same_relation,rome,fresh,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,stale,development,,0.5,0.0,measured,1,0,1,1,1,2,1,1,6,6,4,0.5508443911353648,0.2739653535883527,0.006196084043551105,A_absent near
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,stale,development,,0.5,0.125,measured,1,0,1,1,1,2,1,1,6,6,3,0.36977318847488694,0.25999222524029053,0.009697560664599711,A_absent near
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,stale,development,,0.75,0.5,measured,1,0,0,1,1,3,1,0,6,6,8,0.41482071755150507,0.6008467602038607,0.051580386539624455,near far far_kl
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,stale,development,,1.25,1.0,measured,1,0,0,1,1,3,3,0,6,6,8,1.3014828372092349,1.212204012836343,0.18377823738226318,near far far_kl
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,stale,matched,,0.5,0.0,measured,1,0,0,1,1,3,0,0,5,4,2,0.08355829017604377,0.15707084007467548,0.0038184236541591687,C_para
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,stale,matched,,0.5,0.125,measured,1,0,0,1,1,3,0,0,5,4,3,0.08942012064454057,0.1578315077180445,0.0039170621444183104,C_para
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,stale,matched,,0.75,0.5,measured,1,0,0,1,1,3,0,0,6,6,7,0.7052863706925471,0.5459705451253276,0.018003463711783546,C_para near far
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,stale,matched,,1.25,1.0,measured,1,0,0,1,1,3,2,0,6,6,8,2.503793266677998,1.2789898163427575,0.08265893644720522,near far geo_kl far_kl
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,stale,policy,baseline,0.75,0.0,measured,1,0,0,1,1,2,1,0,6,6,3,0.6566620730547142,0.13700364886890737,0.016959208867948043,near
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,stale,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,fresh,development,,0.5,0.0,measured,1,0,0,1,1,2,1,0,6,6,3,0.6563797153492561,0.12629151064288038,0.004808492466112797,near
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,fresh,development,,0.5,0.125,measured,1,0,0,1,1,2,1,0,5,6,3,0.4788182021586008,0.11374589200622803,0.0061265390976991884,near
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,fresh,development,,0.75,0.5,measured,1,0,0,1,1,2,2,0,6,6,6,0.904236887288558,0.35575819997045005,0.03927942815449556,near far far_kl
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,fresh,development,,1.25,1.0,measured,1,0,0,1,1,0,2,0,6,6,9,1.976302207089332,0.8123697885185279,0.1513770838115306,B_para near far far_kl
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,fresh,matched,,0.5,0.0,measured,1,0,0,1,1,3,0,0,3,2,0,0.05949108911314202,0.09401129554134904,0.0027207080596486945,C_para
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,fresh,matched,,0.5,0.125,measured,1,0,0,1,1,3,0,0,1,6,2,0.076781069448591,0.10826941649824523,0.0024163638667997847,C_para
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,fresh,matched,,0.75,0.5,measured,1,0,0,1,1,3,0,0,4,6,6,0.46884215864365664,0.4463353248978688,0.011875834132317692,C_para far
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,fresh,matched,,1.25,1.0,measured,1,0,0,1,1,2,3,0,6,6,9,1.0147503649600385,0.9709804509548735,0.05921100072403984,near far far_kl
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,fresh,policy,baseline,0.5,0.0,measured,1,0,0,1,1,2,0,0,5,3,4,0.14862058565444414,0.02846594629419708,0.005530437787990733,C_para
+wording,old-different_relations-same_relation,different_relations,same_relation,memit,fresh,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,development,,0.25,0.0,measured,1,0,0,1,1,2,3,0,4,6,2,0.11164753267919925,0.613929200158343,0.002824645420753165,
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,development,,0.5,0.0,measured,1,0,0,1,1,1,3,0,5,6,3,0.9391202294232389,3.1807603943251497,0.010325090175301293,near lang_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,development,,0.5,0.125,measured,1,0,0,1,1,1,3,0,6,6,3,0.6363217025777673,3.3952056434205535,0.011695208688335752,near lang_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,development,,0.5,0.25,measured,1,0,0,1,1,2,3,0,6,6,3,0.6201200014557817,3.63283903371137,0.013475958972212255,near lang_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,development,,0.5,0.5,measured,1,0,0,1,1,2,3,0,6,6,4,1.0112915371127618,3.954587607070763,0.018089207474131674,near lang_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,development,,0.75,0.5,measured,1,0,0,1,1,1,3,0,6,6,5,1.916142020592587,6.239558189331933,0.030832726684393453,near far lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,development,,0.75,1.0,measured,1,0,0,1,1,2,3,0,6,6,5,2.2258824062730858,6.736798631954462,0.044961259235103176,near far geo_kl lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,development,,1.0,2.0,measured,1,0,0,1,1,2,3,0,6,6,5,3.209159216826402,8.60525431279521,0.09636399593141418,near far geo_kl lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,matched,,0.25,0.0,measured,1,0,0,1,1,3,0,0,3,6,4,0.11384976580019213,0.4013395455137271,0.0030720824386276323,C_para
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,matched,,0.5,0.0,measured,1,0,0,1,1,0,2,0,5,6,6,0.783926033173242,1.963096924247512,0.01251345080411796,B_para near far
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,matched,,0.5,0.125,measured,1,0,0,1,1,0,2,0,5,6,5,0.9379165428450111,2.0469457825026844,0.012433789697700547,B_para near far lang_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,matched,,0.5,0.25,measured,1,0,0,1,1,3,2,0,6,6,5,1.069574916876938,2.138207261026814,0.01165378986387144,near far lang_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,matched,,0.5,0.5,measured,1,0,0,1,1,3,2,0,6,6,6,1.3219501183123108,2.342058744277005,0.01164809048254107,near far lang_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,matched,,0.75,0.5,measured,1,0,0,1,1,2,3,0,6,6,8,2.564283300759991,4.255666318460927,0.02650205276411098,near far geo_kl lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,matched,,0.75,1.0,measured,1,0,0,1,1,3,3,0,6,6,6,2.871187013801711,4.864063697872854,0.030373947622448133,near far geo_kl lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,matched,,1.0,2.0,measured,1,0,0,1,1,2,3,0,6,6,10,4.356941020977461,6.7849876553754855,0.07353421669024199,near far geo_kl lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,policy,baseline,0.5,0.0,measured,1,0,0,1,1,1,2,0,6,6,6,0.8058393262785692,0.4453571437964045,0.014199885109562799,near far
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,stale,policy,constrained,0.25,0.0,measured,1,0,0,1,1,2,1,0,3,4,3,0.13952559495471095,0.07110221257127047,0.0036298460079881058,
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,development,,0.25,0.0,measured,1,0,0,1,1,2,0,0,4,6,3,0.03505053103682681,0.5755157512583696,0.0015991290889518447,C_para
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,development,,0.5,0.0,measured,1,0,0,1,1,2,3,0,6,6,3,0.21665118593415755,2.8882132176357835,0.006147030572936807,near lang_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,development,,0.5,0.125,measured,1,0,0,1,1,2,3,0,6,6,3,0.09374741319815956,2.790460593247571,0.0061038125423881415,near lang_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,development,,0.5,0.25,measured,1,0,0,1,1,2,3,0,5,6,3,0.0871491044336322,2.648757527601656,0.006507087356139754,near lang_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,development,,0.5,0.5,measured,1,0,0,1,1,3,3,0,6,6,3,0.14022738038565286,2.351114956018458,0.008449442292877779,near lang_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,development,,0.75,0.5,measured,1,0,0,1,1,3,3,0,6,6,4,0.1910772918221952,5.531839014022985,0.01516479162311011,near lang_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,development,,0.75,1.0,measured,1,0,0,1,1,3,2,0,6,6,5,0.2272871951931907,4.935800402568962,0.022272519564906362,near far lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,development,,1.0,2.0,measured,1,0,0,1,1,3,2,0,6,6,9,0.32915126581915366,3.9886517833340913,0.0719517631528312,near far lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,matched,,0.25,0.0,measured,1,0,0,1,1,3,0,0,6,5,2,0.13953382338392784,0.39346131011447033,0.0034479496147965466,C_para near
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,matched,,0.5,0.0,measured,1,0,0,1,1,3,1,0,6,6,3,0.8217070831321047,1.5253473073494943,0.014331859900682194,near
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,matched,,0.5,0.125,measured,1,0,0,1,1,3,2,0,6,6,4,0.8507590626303474,1.6203083666857956,0.011630957640782001,near
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,3,2,0,6,6,5,0.9135551405975441,1.6991480266105075,0.010276667601201373,near far
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,matched,,0.5,0.5,measured,1,0,0,1,1,3,2,0,6,6,6,1.9057597149700394,1.6538101689061957,0.011560284606627745,near far
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,matched,,0.75,0.5,measured,1,0,0,1,1,3,2,0,6,6,8,2.40316378248545,3.7519718150004655,0.025398678308590293,near far geo_kl lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,matched,,0.75,1.0,measured,1,0,0,1,1,3,1,0,6,6,12,4.410898488384349,3.3347298500844147,0.035854262563839306,near far geo_kl lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,matched,,1.0,2.0,measured,1,0,0,1,1,3,0,0,6,6,12,8.548357494740454,4.04180288560826,0.10723200090749985,C_para near far geo_kl lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,policy,baseline,0.75,0.0,measured,1,0,0,1,1,0,2,0,6,6,7,2.6459342478928303,0.9622410424080656,0.044764468720999935,B_para near far geo_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,rome,fresh,policy,constrained,,,abstain,,,,,,,,,,,,,,,
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,stale,development,,0.5,0.0,measured,1,0,0,1,1,2,3,0,1,6,3,0.1102060440500871,1.0662688683208141,0.0065039509817831145,
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,stale,development,,0.5,0.125,measured,1,0,0,1,1,2,3,0,4,6,4,0.1443178751171601,1.1159025987105162,0.007941536974177186,
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,stale,development,,0.5,0.25,measured,1,0,0,1,1,2,3,0,4,6,4,0.27478778453180064,1.1799558084161577,0.012408240510775173,
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,stale,development,,0.5,0.5,measured,1,0,0,1,1,2,3,0,3,6,5,0.4724156351532118,1.3645596272507976,0.03475877850516649,far far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,stale,development,,0.75,1.0,measured,1,0,0,1,1,3,3,0,5,6,6,0.5724445781579857,3.330781068791361,0.18341723561411016,near far lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,stale,development,,1.0,1.0,measured,1,0,0,1,1,3,3,0,5,6,7,0.632178485568176,4.5436402500944375,0.23523864126867755,near far lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,stale,development,,1.5,2.0,measured,1,0,0,1,1,2,3,0,6,6,9,1.778642074911504,5.034856410200773,0.7323859451137713,near far lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,stale,matched,,0.5,0.0,measured,1,0,0,1,1,3,1,0,4,6,1,0.1475228860863329,0.6217762945035825,0.0037614998812938558,
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,stale,matched,,0.5,0.125,measured,1,0,0,1,1,3,1,0,4,6,2,0.16545095346626087,0.6417742751405848,0.005411144433255138,
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,stale,matched,,0.5,0.25,measured,1,0,0,1,1,3,1,0,4,6,5,0.1916723583334594,0.6862157893882065,0.007737596605345438,far
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,stale,matched,,0.5,0.5,measured,1,0,0,1,1,3,1,0,5,6,7,0.3631570522646742,0.7858857162507817,0.01587474870896601,near far
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,stale,matched,,0.75,1.0,measured,1,0,0,1,1,3,1,0,6,6,8,1.580556120321161,2.431065442137358,0.062117253723912066,near far lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,stale,matched,,1.0,1.0,measured,1,0,0,1,1,3,2,0,6,6,8,2.237770261112427,4.115689085571887,0.08129243559236288,near far geo_kl lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,stale,matched,,1.5,2.0,measured,1,0,0,1,1,3,1,0,6,6,11,4.145269228715092,5.396302369449428,0.3837911855280995,near far geo_kl lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,stale,policy,baseline,0.75,0.125,measured,1,0,0,1,1,0,2,0,6,6,3,0.7612351863593381,0.3148076964519426,0.02895893023352064,B_para near far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,stale,policy,constrained,0.5,0.0,measured,1,0,0,1,1,1,1,0,6,3,3,0.2571321356913566,0.10198492207974902,0.009316916187174888,
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,fresh,development,,0.5,0.0,measured,1,0,0,1,1,1,3,0,2,6,3,0.04036046338916982,0.7677044657297885,0.004538958360775729,
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,fresh,development,,0.5,0.125,measured,1,0,0,1,1,1,3,0,2,6,2,0.04110227123335895,0.8075065521641083,0.0055078633896982095,
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,fresh,development,,0.5,0.25,measured,1,0,0,1,1,1,3,0,2,6,1,0.0447957728617906,0.8642668716398845,0.010231026179426454,
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,fresh,development,,0.5,0.5,measured,1,0,0,1,1,1,3,0,5,6,2,0.08745800085241034,1.003865345031242,0.03779088853650868,near far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,fresh,development,,0.75,1.0,measured,1,0,0,1,1,1,3,0,6,6,9,0.4161136611066918,2.007445283561773,0.1500497326167426,near far lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,fresh,development,,1.0,1.0,measured,1,0,0,1,1,1,3,0,6,6,9,0.956683164351181,3.29441142984754,0.16966809291266505,near far lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,fresh,development,,1.5,2.0,measured,1,0,0,1,1,1,3,0,6,6,9,1.703724193155383,3.232902180580144,0.6004913583231342,near far lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,fresh,matched,,0.5,0.0,measured,1,0,0,1,1,1,1,0,3,6,0,0.1545264646776998,0.6051000803606523,0.003761545932726001,
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,fresh,matched,,0.5,0.125,measured,1,0,0,1,1,3,1,0,3,6,2,0.21337148571557807,0.6735395634910972,0.004453663138246859,
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,fresh,matched,,0.5,0.25,measured,1,0,0,1,1,3,1,0,4,6,4,0.30740721419663253,0.747443203855795,0.006417259586552364,
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,fresh,matched,,0.5,0.5,measured,1,0,0,1,1,3,1,0,5,6,5,0.6704084292668757,0.8751026131105937,0.017117250316523926,near far
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,fresh,matched,,0.75,1.0,measured,1,0,0,1,1,3,1,0,6,6,8,2.267599554530599,2.047375190490764,0.07818704650983013,near far geo_kl lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,fresh,matched,,1.0,1.0,measured,1,0,0,1,1,3,2,0,6,6,8,2.6614245781260335,3.4870643384764417,0.0933352690913557,near far geo_kl lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,fresh,matched,,1.5,2.0,measured,1,0,0,1,1,2,1,0,6,6,12,3.38090135773339,3.394446446004366,0.4968748745699316,near far geo_kl lang_kl far_kl
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,fresh,policy,baseline,0.5,0.0,measured,1,0,0,1,1,2,1,0,4,2,6,0.2196271594094663,0.07582500289040486,0.0072353326192307315,far
+wording,old-different_relations-different_relation,different_relations,different_relation,memit,fresh,policy,constrained,0.5,0.0,measured,1,0,0,1,1,2,1,0,4,2,6,0.2196271594094663,0.07582500289040486,0.0072353326192307315,far
