@@ -1,0 +1,20 @@
+{
+  "run": "20261218_edit_c_holdout",
+  "seed": 20261218,
+  "countries": ["España", "Kenya", "Türkiye", "Japan", "Belarus", "Bhutan", "Botswana", "Cameroon", "Cyprus", "Fiji", "Guatemala", "Haiti", "Honduras", "Kazakhstan", "Kyrgyzstan", "Liberia", "Madagascar", "Malawi", "Maldives", "Mali", "Moldova", "Montenegro", "Mozambique", "Namibia", "Nicaragua", "Oman", "Rwanda", "Slovenia", "Sudan", "Tanzania", "Yemen", "Zimbabwe"],
+  "authors": ["C. Dickens", "Virginia Woolf", "William Shakespeare", "Agatha Christie", "Victor Hugo", "Franz Kafka"],
+  "cities": ["Roma", "London", "Oslo", "Ankara", "Edinburgh", "Cardiff", "Belfast", "Dubai", "Tehran", "Riyadh", "Kabul", "Islamabad", "Delhi", "Bangkok", "Wellington", "Canberra", "Santiago", "Kingston", "Tunis", "Tripoli", "Boston", "Denver", "Atlanta", "Dover", "Sacramento", "Richmond", "Albany", "Toronto", "Sydney"],
+  "languages": ["French", "Korean", "Czech", "Irish", "Latin", "Thai", "Hebrew", "Persian", "Tamil", "Sanskrit", "Catalan", "Kurdish"],
+  "aliases": {
+    "Spain": ["España", "Espana"], "Charles Dickens": ["C. Dickens", "Dickens"],
+    "Turkey": ["Türkiye", "Turkiye"], "Rome": ["Roma"], "Germany": ["Deutschland"], "Italy": ["Italia"],
+    "France": ["République française"], "Japan": ["Nippon"], "Brazil": ["Brasil"], "Canada": ["CA"],
+    "Jane Austen": ["J. Austen"], "Mark Twain": ["Samuel Clemens", "Samuel Langhorne Clemens"],
+    "Leo Tolstoy": ["Lev Tolstoy"], "Virginia Woolf": ["V. Woolf"],
+    "William Shakespeare": ["Shakespeare"], "Agatha Christie": ["Mary Westmacott"],
+    "Myanmar": ["Burma"], "Czech": ["Czech language"], "Persian": ["Farsi"],
+    "Irish": ["Irish Gaelic"], "Fiji": ["Republic of Fiji"], "Belarus": ["Byelorussia"],
+    "Moldova": ["Republic of Moldova"], "Rwanda": ["Republic of Rwanda"]
+  },
+  "review": "Two per relationship cell. English surface forms and explicit aliases. Inspect the rendered split for paraphrase families, distinct control topics and answer leakage before fitting. Cities are synthetic destinations and need not be real capitals. No outcome-based replacement."
+}
