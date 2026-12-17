@@ -15,7 +15,7 @@ TARGETS = {k: " " + k[0] for k in obs.TARGETS}
 
 
 def output():
-    return {"ids": {key: [9, 10] for key in obs.PROBES},
+    return {"ids": {key: [9, 10, 11, 12, 13, 14] for key in obs.PROBES},
             "text": {key: " x" if key == "A" else TARGETS[key] + "." for key in obs.TARGETS}}
 
 
@@ -43,6 +43,13 @@ class ParetoTests(unittest.TestCase):
         s = analysis.select(points, LIMITS)
         self.assertEqual(s["baseline"], (.75, 0))
         self.assertEqual(s["constrained"], (1.25, 0))
+
+    def test_decimal_tie_prefers_no_boost_for_both_selectors(self):
+        points = {(.65, .05): point(), (.60, 0): point()}
+        self.assertEqual(min(points, key=obs.historical_cost), (.65, .05))
+        result = analysis.select(points, LIMITS)
+        self.assertEqual(result["baseline"], (.60, 0))
+        self.assertEqual(result["constrained"], (.60, 0))
 
     def test_dominated_cheapest_point_can_be_feasible(self):
         s = analysis.select({(1, 0): point(B_para=1), (.5, .25): point()}, LIMITS)
@@ -141,6 +148,16 @@ class ObservationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "duplicate"):
             obs.saved_points(rec, "stale", TARGETS, {(.5, 0)})
 
+    def test_continuations_must_reach_budget_or_stop_at_first_eos(self):
+        before, after = output(), output()
+        for seq in ([50256], [1, 50256], [1, 2, 3, 4, 5, 50256]):
+            after["ids"]["geo2"] = seq
+            obs.score(TARGETS, before, after, {})
+        for seq in ([], [783], [1] * 5, [50256, 1, 2, 3, 4, 5], [50256, 50256], [1] * 7):
+            with self.subTest(seq=seq), self.assertRaisesRegex(ValueError, "invalid continuation"):
+                after["ids"]["geo2"] = seq
+                obs.score(TARGETS, before, after, {})
+
     def test_device_panel_median_and_invalid_measurements(self):
         kl = dict.fromkeys(obs.PROBES, .01)
         kl.update({f"geo{i}": i for i in range(6)})
@@ -171,6 +188,23 @@ class FrozenRegression(unittest.TestCase):
         self.assertEqual(report["mps_refinement"]["same_gain"]["n"], 143)
         self.assertEqual(report["mps_refinement"]["both_joint_same_gain"]["axes"]["C_para"]["values"],
                          [0, 20])
+
+    def test_editor_specific_pairs_in_the_report(self):
+        saved, targets = obs.load_archive(obs.ARCHIVE)
+        device = obs.load_device(obs.POLICY.parent / "device", obs.ARCHIVE, saved, targets)
+        for editor, n, near, far, b_hits in (
+            ("rome", 39, [417, 462], [204, 189], [71, 98]),
+            ("memit", 17, [181, 175], [91, 75], [35, 21]),
+        ):
+            cells = {key: arms for key, arms in device.items() if key[:2] == ("primary", editor)}
+            summary, _ = analysis.analyze(cells, LIMITS)
+            pairs = summary["both_joint_same_gain"]
+            axes = pairs["axes"]
+            self.assertEqual(pairs["n"], n)
+            self.assertEqual([x + y for x, y in zip(axes["geo_changed"]["values"],
+                                                    axes["lang_changed"]["values"], strict=True)], near)
+            self.assertEqual(axes["far_changed"]["values"], far)
+            self.assertEqual(axes["B_para"]["values"], b_hits)
 
     def test_saved_panels_and_post_hoc_separation(self):
         with tempfile.TemporaryDirectory() as directory:

@@ -1,5 +1,6 @@
 """Read the PR #12 archive and independent device observations without torch."""
 from dataclasses import dataclass
+from decimal import Decimal
 import hashlib
 from itertools import product
 import json
@@ -7,7 +8,7 @@ import math
 from pathlib import Path
 from statistics import median
 
-from audit_edit_c_followup import succeeds
+from audit_edit_c_followup import read_input, succeeds
 
 ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = ROOT / "results/20261217_selective_replay_edit_c"
@@ -41,6 +42,13 @@ def gain(row):
 
 
 def cost(gh):
+    """Compare the declared decimal doses exactly before breaking ties."""
+    g, h = (Decimal(str(value)) for value in gh)
+    return abs(1 - g) + h, h, g
+
+
+def historical_cost(gh):
+    """Replay the original runner and preserve the archived listing order."""
     g, h = gh
     return abs(1 - g) + h, h, g
 
@@ -71,9 +79,12 @@ def prefixes(texts, targets):
 
 def validate_ids(ids):
     check(set(ids) == PROBES, "unexpected generation panel")
+    eos = 50256  # Pinned GPT-2 vocabulary
     for seq in ids.values():
-        check(1 <= len(seq) <= 6 and all(type(t) is int and 0 <= t < 50257 for t in seq),
-              "invalid continuation")
+        check(isinstance(seq, list) and 1 <= len(seq) <= 6
+              and all(type(t) is int and 0 <= t <= eos for t in seq)
+              and eos not in seq[:-1] and (len(seq) == 6 or seq[-1] == eos),
+              "invalid continuation (expected six tokens or terminal EOS)")
 
 
 def score(targets, before, after, medians):
@@ -116,7 +127,7 @@ def saved_points(rec, path, targets, expected):
         chosen = rec[mode]
         eligible = [gh for gh, p in grid.items() if p["joint_prefix"]
                     and (mode == "scale_and_boost" or gh[1] == 0)]
-        check((gain(chosen) if chosen else None) == min(eligible, key=cost, default=None),
+        check((gain(chosen) if chosen else None) == min(eligible, key=historical_cost, default=None),
               "archived selection mismatch")
         if chosen:
             gh = gain(chosen)
@@ -155,10 +166,14 @@ def load_archive(root):
     expected = set(product(("rome", "memit"),
                            ("different_subjects", "conflicting_targets", "different_relations"),
                            ("same_relation", "different_relation")))
+
+    def read(path):
+        return read_input(path, path.relative_to(root).as_posix())
+
     for label, folder in (("primary", root), ("refinement", root / "refinement")):
-        rules = json.loads((folder / "followup_protocol.json").read_text())
+        rules = json.loads(read(folder / "followup_protocol.json"))
         gains = set(product(rules["gain_C"], rules["additional_gain_B"]))
-        rows = read_lines(folder / "followup.jsonl")
+        rows = [json.loads(line) for line in read(folder / "followup.jsonl").splitlines()]
         required = expected if label == "primary" else {("memit", "conflicting_targets", "same_relation")}
         check(len(rows) == len(required), "unexpected case count")
         for r in rows:

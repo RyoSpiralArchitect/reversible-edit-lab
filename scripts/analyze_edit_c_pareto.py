@@ -10,7 +10,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from edit_c_observations import (ARCHIVE, AXES, MAXIMIZE, PANELS, PATHS, POLICY, ROOT,
-                                 check, cost, digest, load_archive, load_device)
+                                 check, cost, digest, historical_cost, load_archive, load_device)
 
 
 def vector(point):
@@ -69,7 +69,7 @@ def select(points, limits):
     if baseline is not None and points[baseline].complete:
         target = vector(points[baseline])
         better = sorted((gh for gh, p in points.items() if p.complete and dominates(vector(p), target)),
-                        key=cost)
+                        key=historical_cost)
     return {
         "baseline": baseline,
         "baseline_eligible": baseline in feasible if better is not None else None,
