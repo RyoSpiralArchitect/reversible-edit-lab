@@ -1,0 +1,21 @@
+{
+  "device": "Apple M4",
+  "os": "26.4.1",
+  "python": "3.12.6",
+  "torch": "2.15.0",
+  "execution": "CPU FP32 editor and update assembly, MPS FP32 greedy inference, CPU FP64 KL",
+  "source_sha256": {
+    "results/20261217_selective_replay_edit_c/results.json": "a9a211fe5dab3fc6a818e3b64f25c1aea424a7e8e38760297bf0c155f3421424",
+    "results/20261217_selective_replay_edit_c/followup.jsonl": "db8847576e37a1c5c3ebfd5fdae98acc23c0c5d151213ef03907b7b893737ec5",
+    "results/20261217_selective_replay_edit_c/refinement/followup.jsonl": "2c70cd05da1ded8fa17a6dccff8b76b924247b7b2244721ee7cd5e9fc6f5d985",
+    "results/20261217_selective_replay_edit_c/followup_protocol.json": "ee4a854d7bc31984927d78f24e49c75afd34537d739a2e188581a5dbb2925425",
+    "results/20261217_selective_replay_edit_c/refinement/followup_protocol.json": "901cc796d6c6565cd904d816c808bf5b6af9ac261222003414480b0960904b9e",
+    "results/20261217_edit_c_pareto/policy.json": "939e0e39c889a641f01a80419c404f0554ac7308bfc74c676308d7f55b4ea130",
+    "scripts/measure_edit_c_grid.py": "dc3601d99dae2a099816190c5526b8cba222a94dd34c805be6534367c5210cf7"
+  },
+  "output_sha256": {
+    "run.json": "caa1dd26b46d02003b03226c148cd48b8eba683e7624c6162e8b39c5c2b291c8",
+    "results.json": "a9a211fe5dab3fc6a818e3b64f25c1aea424a7e8e38760297bf0c155f3421424",
+    "mps.jsonl": "168738d5378ab2fd9ad87f42eebe7aeb03fa48ecd35b80b5008e6c421e49c0b0"
+  }
+}

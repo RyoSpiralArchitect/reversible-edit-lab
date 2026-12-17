@@ -1,0 +1,10 @@
+{
+  "name": "diagnostic-v1",
+  "min_B_para": 1,
+  "min_C_para": 1,
+  "max_near_changed": 10,
+  "max_far_changed": 4,
+  "max_geo_kl": 2.0,
+  "max_lang_kl": 2.0,
+  "max_far_kl": 0.02
+}
