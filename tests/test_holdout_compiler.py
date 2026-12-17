@@ -229,6 +229,38 @@ class LockedScoring(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "ledger drift"):
                     ledger.verify_lock(out, {})
 
+    def test_bad_preimage_fails_before_seal_is_opened(self):
+        # A fake worker with the wrong pre-C hash must never see a prompt or generate.
+        from unittest.mock import Mock
+        engine, vault = Mock(), Mock()
+        engine.rebuild.return_value = ({"updates": self.row["updates"]}, {}, Mock())
+        engine.sha.return_value = "0" * 64
+        with patch.object(runner, "locked", return_value=self.lock), \
+                patch.object(runner, "digest") as bank_read, self.assertRaisesRegex(ValueError, "input drift"):
+            runner.evaluate(None, engine, None, None, None, {"cases": self.cases}, "commit", vault)
+        bank_read.assert_not_called()
+        engine.Reader.return_value.measure.assert_not_called()
+
+    def test_bad_selected_state_fails_before_opening_the_bank(self):
+        from unittest.mock import Mock
+        engine = Mock()
+        engine.rebuild.return_value = ({"updates": self.row["updates"]}, {}, Mock())
+        engine.sha.side_effect = [self.row["pre"], "0" * 64]
+        with patch.object(runner, "locked", return_value=self.lock), \
+                patch.object(runner, "digest") as bank_read, self.assertRaisesRegex(ValueError, "selected state"):
+            runner.evaluate(None, engine, None, None, None, {"cases": self.cases}, "commit", None)
+        bank_read.assert_not_called()
+        engine.Reader.return_value.measure.assert_not_called()
+
+    def test_admitting_an_uncommitted_lock_stops_before_model_or_prompts(self):
+        from unittest.mock import Mock
+        engine = Mock()
+        with patch.object(runner, "original", return_value="registration"), \
+                patch.object(runner, "digest") as bank_read, self.assertRaisesRegex(ValueError, "separate ledger"):
+            runner.evaluate(None, engine, None, Path("."), None, {}, "registration", None)
+        bank_read.assert_not_called()
+        engine.Reader.assert_not_called()
+
     def test_registration_not_overwritten_and_recommit_rejected(self):
         with tempfile.TemporaryDirectory() as folder:
             filename = Path(folder) / "attempt.json"
