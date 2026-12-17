@@ -6,15 +6,21 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from holdout_plan import EDITORS, PANELS_SIZE, PATHS, PLAN, SELECTORS, check, locations, read
+from holdout_plan import EDITORS, PANELS_SIZE, PATHS, PLAN, SELECTORS, check, locations, read, read_lines
+from audit_edit_c_followup import succeeds
 from reversal_design import label, violations, LIMITS
 from score_holdout import audit
 
 
-def native_rows(cases, ledger, data):
+def native_rows(cases, ledger, data, development):
     """No alternative inference. A native point outside the selections stays unobserved."""
+    native_points = {}
+    for r in development:
+        point, = (z for z in r["points"] if z["C_gain"] == 1 and z["B_boost"] == 0)
+        native_points[tuple(r["arm"])] = r["before"]["prefix"]["B"], point, r["targets"]["C"]
     for panel, editor, path in product(PANELS_SIZE, EDITORS, PATHS):
         direct = eligible = tested = passed = total = 0
+        b_before = lost = lost_to_c = substituted = c_direct = over_near = b_after = 0
         for key, c in cases.items():
             if c["panel"] != panel:
                 continue
@@ -22,6 +28,15 @@ def native_rows(cases, ledger, data):
             arm = key, editor, path
             entry = ledger["arms"][label(arm)]
             native, = (r for r in entry["eligibility"] if tuple(r["dose"]) == (1, 0))
+            pre, post, c_target = native_points[arm]
+            b_before += pre
+            b_after += post["prefix"]["B"]
+            lost += pre and not post["prefix"]["B"]
+            c_direct += post["prefix"]["C"]
+            c_here = succeeds({"text": post["text"]["B"]}, c_target)
+            substituted += c_here
+            lost_to_c += pre and not post["prefix"]["B"] and c_here
+            over_near += not native["baseline"] and "near" in native["constrained"]
             direct += not native["baseline"]
             eligible += not native["constrained"]
             baseline = entry["choices"]["baseline"]
@@ -33,7 +48,8 @@ def native_rows(cases, ledger, data):
                 tested += 1
                 passed += not violations(point, LIMITS)
         yield dict(panel=panel, editor=editor, path=path, scheduled=total, development_joint=direct,
-                   development_eligible=eligible, selected_native=tested, observed_pass=passed,
+                   B_before=b_before, B_after=b_after, lost_B=lost, lost_B_to_C=lost_to_c, C_after=c_direct, B_starts_with_C=substituted,
+                   joint_over_near=over_near, development_eligible=eligible, selected_native=tested, observed_pass=passed,
                    native_untested=total - tested)
 
 
@@ -93,7 +109,7 @@ def main():
     args = parser.parse_args()
     ledger, data, report = audit(args.plan.resolve())
     out, _ = locations(read(args.plan))
-    rows = list(native_rows(read(out / "manifest.json")["cases"], ledger, data))
+    rows = list(native_rows(read(out / "manifest.json")["cases"], ledger, data, read_lines(out / "development.jsonl")))
     with args.csv.open("x", newline="") as stream:
         writer = csv.DictWriter(stream, list(rows[0]), lineterminator="\n")
         writer.writeheader()

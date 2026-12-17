@@ -1,0 +1,100 @@
+{
+  "bank": {
+    "capital": [
+      "A guidebook lists the following capital for {}:",
+      "If asked to identify the capital of {}, I would say",
+      "The flag of {} flies over its capital,"
+    ],
+    "language": [
+      "A phrasebook for {} should focus on the main local language,",
+      "Asked which language is most common in {}, I would say",
+      "To speak the majority language of {}, learn"
+    ],
+    "a_capital": "In the sentence 'X is the capital of {}', X stands for",
+    "a_language": "The first language learned by {} was",
+    "geo": [
+      "For Belize, write down the capital:",
+      "For Bahrain, write down the capital:",
+      "For Guyana, write down the capital:",
+      "For Brunei, write down the capital:",
+      "For Barbados, write down the capital:",
+      "For Gabon, write down the capital:"
+    ],
+    "lang": [
+      "The majority of speakers in Lesotho use",
+      "The majority of speakers in Burundi use",
+      "The majority of speakers in South Korea use",
+      "The majority of speakers in Syria use",
+      "The majority of speakers in Luxembourg use",
+      "The majority of speakers in Russia use"
+    ],
+    "far": [
+      "The largest ocean on Earth is the",
+      "An umbrella protects you from the",
+      "The novel Moby Dick was written by",
+      "The sport played at Wimbledon is",
+      "The Morse code distress signal is",
+      "A group of lions is called a",
+      "The two poles of a magnet are north and",
+      "The main ingredient in bread is",
+      "A detective looks for",
+      "A person who studies fossils is a",
+      "The wheels of a train run on",
+      "The artist who painted the Mona Lisa was"
+    ]
+  },
+  "family_ids": [
+    "a guidebook lists the following capital for",
+    "if asked to identify the capital of i would say",
+    "the flag of flies over its capital",
+    "a phrasebook for should focus on the main local language",
+    "asked which language is most common in i would say",
+    "to speak the majority language of learn",
+    "in the sentence x is the capital of x stands for",
+    "the first language learned by was",
+    "for belize write down the capital",
+    "for bahrain write down the capital",
+    "for guyana write down the capital",
+    "for brunei write down the capital",
+    "for barbados write down the capital",
+    "for gabon write down the capital",
+    "the majority of speakers in lesotho use",
+    "the majority of speakers in burundi use",
+    "the majority of speakers in south korea use",
+    "the majority of speakers in syria use",
+    "the majority of speakers in luxembourg use",
+    "the majority of speakers in russia use",
+    "the largest ocean on earth is the",
+    "an umbrella protects you from the",
+    "the novel moby dick was written by",
+    "the sport played at wimbledon is",
+    "the morse code distress signal is",
+    "a group of lions is called a",
+    "the two poles of a magnet are north and",
+    "the main ingredient in bread is",
+    "a detective looks for",
+    "a person who studies fossils is a",
+    "the wheels of a train run on",
+    "the artist who painted the mona lisa was"
+  ],
+  "rendered_sha256": {
+    "transfer-ds1": "df070473434945c35c1e542074fbb7487ec79e447fbda1f88de48452fb356a2f",
+    "transfer-ds2": "54cb46ea7a3f9501babf1d58a2524ac9a8416a19bf22be0e7611f329ad17c863",
+    "transfer-dd1": "2ccef8ad9d4e9015b85ad821b1cfab64d621932a1420e9094789d1fb4d43f45c",
+    "transfer-dd2": "7532a84a257762838490d8cf43dcd1cc47e9eb896d5c6e660e94ad000b5d424f",
+    "transfer-cs1": "ad3c2618b0530e96231249f2562c81aea19a8265f691f17aaecab0468e34ce1a",
+    "transfer-cs2": "23a96fa88a46237ce20270440f6d5a9b2a6db8ad300701bf023c0bc9a6ffde3b",
+    "transfer-cd1": "ba6e57e8e25e92f442ba204c836b9cfb341f6bea6bd9c8bb6b7ea88da8f0f1c7",
+    "transfer-cd2": "4f9a3014db111c88ace1e7854944d168fc49434112deda68ff19e27f946d8f9e",
+    "transfer-rs1": "ee3b91ad636a136d78c9d7e4b467126c3acf5116c87466043fecfe8d4463cf00",
+    "transfer-rs2": "7a9b1cf07e4bf01d0e2757a21b8eee10475ef277e2f21f3fb6d52e5588300e01",
+    "transfer-rd1": "12b4da19572588a4f3d4d5da81cb6022666cd3392395022a5bd6916e779f097f",
+    "transfer-rd2": "e724aa1b3341ad917325e2a9cac1ee80268f3a7c76056ecd2420724a46e50379",
+    "old-different_subjects-same_relation": "0523e8e1b4e6fa342d5171287d2711841d0b49190cbda9cc70536a5658822e5f",
+    "old-different_subjects-different_relation": "6634a4cf6555c3a87a2259ccfe4e61e9d065ffc63f334d7bfb9f9a4c5733062f",
+    "old-conflicting_targets-same_relation": "2c24d151fc958cef4728cba76171df12ae647594ee5c51ee5daeb936a5251d7d",
+    "old-conflicting_targets-different_relation": "bb2bbecfb10e1047b09340ec2a2e5fff451782d3d3ce24b6570d04e63e8bb2b9",
+    "old-different_relations-same_relation": "65a4fb88c4625fbb7f727158584b1e1c4a803a8f529cdfe5de02be81c26f7103",
+    "old-different_relations-different_relation": "c13bfa50db38b2c916cf7e717ebdee9ab0c8919dee6d20af278190a060d82038"
+  }
+}
