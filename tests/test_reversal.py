@@ -1,6 +1,8 @@
 """Synthetic invariants for the predeclared reversal and two distinct prompt banks."""
 from copy import deepcopy
+import io
 from itertools import product
+import json
 from pathlib import Path
 import sys
 import unittest
@@ -127,6 +129,47 @@ class ScheduleTests(unittest.TestCase):
             self.assertNotEqual(targets["B"], targets["C"])
             self.assertEqual(prompts["A"] == prompts["B"], case["pair"] == "conflicting_targets")
         self.assertEqual(len(list(design.arms())), 72)
+
+
+class FrozenReportTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.frozen, cls.data = audit.audit()
+        cls.report = analysis.summarize(cls.frozen, cls.data)
+
+    def test_rebuild_held_out_files(self):
+        folder = design.OUT / "analysis"
+        # Normalize tuple-valued fields through the JSON representation.
+        self.assertEqual(json.loads(design.encode(self.report)), design.read(folder / "summary.json"))
+        for name, write, args in [("points", analysis.points_csv, (self.frozen, self.data)),
+                                  ("contrasts", analysis.contrasts_csv, (self.report,))]:
+            out = io.StringIO()
+            write(out, *args)
+            self.assertEqual(out.getvalue(), (folder / (name + ".csv")).read_text())
+
+    def test_original_table_and_new_support(self):
+        old = self.report["wording"]["development"]["all"]
+        for editor, n, changes, paraphrases in [("rome", 39, [417, 462], [71, 98]),
+                                                ("memit", 17, [181, 175], [35, 21])]:
+            self.assertEqual(old[editor]["n"], n)
+            self.assertEqual(old[editor]["axes"]["near"]["values"], changes)
+            self.assertEqual(old[editor]["axes"]["B_para"]["values"], paraphrases)
+        new = self.report["new"]
+        for e, n in zip(design.EDITORS, [43, 34], strict=True):
+            self.assertEqual(new["matched"]["all"][e]["n"], n)
+            self.assertEqual(new["matched"]["common"][e]["n"], 10)
+            self.assertEqual(new["matched"]["common"][e]["supported"], 5)
+
+    def test_every_decision_counted_once(self):
+        for panel, n in [("new", 12), ("wording", 6)]:
+            for e in design.EDITORS:
+                stats = self.report[panel]["policy"][e]
+                for p, s in product(design.PATHS, design.SELECTORS):
+                    row = stats["counts"][p][s]
+                    self.assertEqual(row["selected"] + row["abstained"], n)
+                    self.assertLessEqual(row["pass"], row["both_direct"])
+                    self.assertEqual(sum(stats["paths"][s]["selection"].values()), n)
+                    self.assertEqual(sum(stats["selectors"][p]["selection"].values()), n)
 
 
 if __name__ == "__main__":

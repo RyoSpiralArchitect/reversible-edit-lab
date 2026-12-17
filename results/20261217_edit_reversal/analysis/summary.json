@@ -1,0 +1,7497 @@
+{
+  "wording": {
+    "triples": 6,
+    "development": {
+      "all": {
+        "rome": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 39,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                39,
+                0
+              ],
+              "values": [
+                39,
+                39
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                39,
+                0
+              ],
+              "values": [
+                39,
+                39
+              ]
+            },
+            "B_para": {
+              "wins": [
+                0,
+                17,
+                22
+              ],
+              "values": [
+                71,
+                98
+              ]
+            },
+            "C_para": {
+              "wins": [
+                13,
+                20,
+                6
+              ],
+              "values": [
+                90,
+                88
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                39,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                14,
+                24,
+                1
+              ],
+              "values": [
+                194,
+                228
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                5,
+                34,
+                0
+              ],
+              "values": [
+                223,
+                234
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                9,
+                10,
+                20
+              ],
+              "values": [
+                204,
+                189
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                6,
+                0,
+                33
+              ],
+              "values": [
+                1.6674710313208698,
+                0.4605164823010923
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                12,
+                0,
+                27
+              ],
+              "values": [
+                3.63283903371137,
+                2.790460593247571
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                2,
+                0,
+                37
+              ],
+              "values": [
+                0.02223330055875492,
+                0.013681388686666162
+              ]
+            },
+            "near": {
+              "values": [
+                417,
+                462
+              ],
+              "wins": [
+                14,
+                24,
+                1
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 3,
+              "01": 37,
+              "10": 3,
+              "11": 191
+            },
+            "lang": {
+              "00": 0,
+              "01": 11,
+              "10": 0,
+              "11": 223
+            },
+            "far": {
+              "00": 223,
+              "01": 41,
+              "10": 56,
+              "11": 148
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 0,
+            "11": 39
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          },
+          "supported": 6,
+          "both_direct": 39,
+          "by_triple": {
+            "old-different_subjects-same_relation": {
+              "n": 7,
+              "near": -21,
+              "B_para": -4,
+              "far_changed": 4,
+              "C_para": -6
+            },
+            "old-different_subjects-different_relation": {
+              "n": 16,
+              "near": -20,
+              "B_para": -6,
+              "far_changed": 16,
+              "C_para": 10
+            },
+            "old-conflicting_targets-same_relation": {
+              "n": 1,
+              "near": 0,
+              "B_para": 0,
+              "far_changed": 1,
+              "C_para": -2
+            },
+            "old-conflicting_targets-different_relation": {
+              "n": 2,
+              "near": -4,
+              "B_para": -4,
+              "far_changed": 2,
+              "C_para": -6
+            },
+            "old-different_relations-same_relation": {
+              "n": 5,
+              "near": 0,
+              "B_para": -6,
+              "far_changed": -5,
+              "C_para": 1
+            },
+            "old-different_relations-different_relation": {
+              "n": 8,
+              "near": 0,
+              "B_para": -7,
+              "far_changed": -3,
+              "C_para": 5
+            }
+          },
+          "pooled_delta": {
+            "near": -45,
+            "B_para": -27,
+            "far_changed": 15,
+            "C_para": 2
+          },
+          "equal_triple_rate_delta": {
+            "near": -0.08680555555555555,
+            "B_para": -0.278968253968254,
+            "far_changed": 0.03050595238095238,
+            "C_para": -0.24484126984126983
+          }
+        },
+        "memit": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 17,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                17,
+                0
+              ],
+              "values": [
+                17,
+                17
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                17,
+                0
+              ],
+              "values": [
+                17,
+                17
+              ]
+            },
+            "B_para": {
+              "wins": [
+                10,
+                6,
+                1
+              ],
+              "values": [
+                35,
+                21
+              ]
+            },
+            "C_para": {
+              "wins": [
+                1,
+                10,
+                6
+              ],
+              "values": [
+                38,
+                43
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                15,
+                2
+              ],
+              "values": [
+                2,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                5,
+                5,
+                7
+              ],
+              "values": [
+                81,
+                73
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                1,
+                16,
+                0
+              ],
+              "values": [
+                100,
+                102
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                3,
+                5,
+                9
+              ],
+              "values": [
+                91,
+                75
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                5,
+                0,
+                12
+              ],
+              "values": [
+                0.5508443911353648,
+                0.08745800085241034
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                4,
+                0,
+                13
+              ],
+              "values": [
+                1.0662688683208141,
+                0.8642668716398845
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                2,
+                0,
+                15
+              ],
+              "values": [
+                0.013056718580917538,
+                0.010231026179426454
+              ]
+            },
+            "near": {
+              "values": [
+                181,
+                175
+              ],
+              "wins": [
+                5,
+                5,
+                7
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 13,
+              "01": 8,
+              "10": 16,
+              "11": 65
+            },
+            "lang": {
+              "00": 0,
+              "01": 2,
+              "10": 0,
+              "11": 100
+            },
+            "far": {
+              "00": 94,
+              "01": 19,
+              "10": 35,
+              "11": 56
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 0,
+            "11": 17
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              2,
+              0
+            ]
+          },
+          "supported": 4,
+          "both_direct": 17,
+          "by_triple": {
+            "old-different_subjects-same_relation": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "old-different_subjects-different_relation": {
+              "n": 5,
+              "near": 9,
+              "B_para": 2,
+              "far_changed": 9,
+              "C_para": -4
+            },
+            "old-conflicting_targets-same_relation": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "old-conflicting_targets-different_relation": {
+              "n": 1,
+              "near": -3,
+              "B_para": -1,
+              "far_changed": 2,
+              "C_para": -1
+            },
+            "old-different_relations-same_relation": {
+              "n": 4,
+              "near": 1,
+              "B_para": 4,
+              "far_changed": 2,
+              "C_para": 0
+            },
+            "old-different_relations-different_relation": {
+              "n": 7,
+              "near": -1,
+              "B_para": 9,
+              "far_changed": 3,
+              "C_para": 0
+            }
+          },
+          "pooled_delta": {
+            "near": 6,
+            "B_para": 14,
+            "far_changed": 16,
+            "C_para": -5
+          },
+          "equal_triple_rate_delta": {
+            "near": -0.022767857142857142,
+            "B_para": 0.14047619047619048,
+            "far_changed": 0.09851190476190476,
+            "C_para": -0.15
+          }
+        },
+        "pooled_delta": {
+          "near": "replicated",
+          "B_para": "replicated",
+          "both": true
+        },
+        "equal_triple_rate_delta": {
+          "near": "same_sign",
+          "B_para": "replicated",
+          "both": false
+        }
+      },
+      "common": {
+        "rome": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 11,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                11,
+                0
+              ],
+              "values": [
+                11,
+                11
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                11,
+                0
+              ],
+              "values": [
+                11,
+                11
+              ]
+            },
+            "B_para": {
+              "wins": [
+                0,
+                5,
+                6
+              ],
+              "values": [
+                20,
+                26
+              ]
+            },
+            "C_para": {
+              "wins": [
+                2,
+                9,
+                0
+              ],
+              "values": [
+                32,
+                30
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                11,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                5,
+                5,
+                1
+              ],
+              "values": [
+                49,
+                64
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                0,
+                11,
+                0
+              ],
+              "values": [
+                66,
+                66
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                1,
+                4,
+                6
+              ],
+              "values": [
+                46,
+                38
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                0,
+                0,
+                11
+              ],
+              "values": [
+                1.2878441643888436,
+                0.14022738038565286
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                0,
+                0,
+                11
+              ],
+              "values": [
+                4.558738460258773,
+                2.790460593247571
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                0,
+                0,
+                11
+              ],
+              "values": [
+                0.014805062217883882,
+                0.006507087356139754
+              ]
+            },
+            "near": {
+              "values": [
+                115,
+                130
+              ],
+              "wins": [
+                5,
+                5,
+                1
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 0,
+              "01": 17,
+              "10": 2,
+              "11": 47
+            },
+            "lang": {
+              "00": 0,
+              "01": 0,
+              "10": 0,
+              "11": 66
+            },
+            "far": {
+              "00": 78,
+              "01": 8,
+              "10": 16,
+              "11": 30
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 0,
+            "11": 11
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          },
+          "supported": 3,
+          "both_direct": 11,
+          "by_triple": {
+            "old-different_subjects-same_relation": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "old-different_subjects-different_relation": {
+              "n": 5,
+              "near": -15,
+              "B_para": -2,
+              "far_changed": 8,
+              "C_para": 1
+            },
+            "old-conflicting_targets-same_relation": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "old-conflicting_targets-different_relation": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "old-different_relations-same_relation": {
+              "n": 1,
+              "near": 0,
+              "B_para": 0,
+              "far_changed": -1,
+              "C_para": 0
+            },
+            "old-different_relations-different_relation": {
+              "n": 5,
+              "near": 0,
+              "B_para": -4,
+              "far_changed": 1,
+              "C_para": 1
+            }
+          },
+          "pooled_delta": {
+            "near": -15,
+            "B_para": -6,
+            "far_changed": 8,
+            "C_para": 2
+          },
+          "equal_triple_rate_delta": {
+            "near": -0.08333333333333333,
+            "B_para": -0.13333333333333333,
+            "far_changed": 0.022222222222222223,
+            "C_para": 0.044444444444444446
+          }
+        },
+        "memit": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 11,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                11,
+                0
+              ],
+              "values": [
+                11,
+                11
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                11,
+                0
+              ],
+              "values": [
+                11,
+                11
+              ]
+            },
+            "B_para": {
+              "wins": [
+                6,
+                5,
+                0
+              ],
+              "values": [
+                20,
+                12
+              ]
+            },
+            "C_para": {
+              "wins": [
+                0,
+                7,
+                4
+              ],
+              "values": [
+                27,
+                31
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                10,
+                1
+              ],
+              "values": [
+                1,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                3,
+                1,
+                7
+              ],
+              "values": [
+                49,
+                39
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                0,
+                11,
+                0
+              ],
+              "values": [
+                66,
+                66
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                1,
+                4,
+                6
+              ],
+              "values": [
+                51,
+                37
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                1,
+                0,
+                10
+              ],
+              "values": [
+                0.4724156351532118,
+                0.0447957728617906
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                4,
+                0,
+                7
+              ],
+              "values": [
+                1.0662688683208141,
+                0.8642668716398845
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                1,
+                0,
+                10
+              ],
+              "values": [
+                0.012408240510775173,
+                0.010231026179426454
+              ]
+            },
+            "near": {
+              "values": [
+                115,
+                105
+              ],
+              "wins": [
+                3,
+                1,
+                7
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 11,
+              "01": 6,
+              "10": 16,
+              "11": 33
+            },
+            "lang": {
+              "00": 0,
+              "01": 0,
+              "10": 0,
+              "11": 66
+            },
+            "far": {
+              "00": 67,
+              "01": 14,
+              "10": 28,
+              "11": 23
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 0,
+            "11": 11
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              1,
+              0
+            ]
+          },
+          "supported": 3,
+          "both_direct": 11,
+          "by_triple": {
+            "old-different_subjects-same_relation": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "old-different_subjects-different_relation": {
+              "n": 5,
+              "near": 9,
+              "B_para": 2,
+              "far_changed": 9,
+              "C_para": -4
+            },
+            "old-conflicting_targets-same_relation": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "old-conflicting_targets-different_relation": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "old-different_relations-same_relation": {
+              "n": 1,
+              "near": 1,
+              "B_para": 0,
+              "far_changed": 0,
+              "C_para": 0
+            },
+            "old-different_relations-different_relation": {
+              "n": 5,
+              "near": 0,
+              "B_para": 6,
+              "far_changed": 5,
+              "C_para": 0
+            }
+          },
+          "pooled_delta": {
+            "near": 10,
+            "B_para": 8,
+            "far_changed": 14,
+            "C_para": -4
+          },
+          "equal_triple_rate_delta": {
+            "near": 0.07777777777777778,
+            "B_para": 0.17777777777777778,
+            "far_changed": 0.07777777777777778,
+            "C_para": -0.08888888888888889
+          }
+        },
+        "pooled_delta": {
+          "near": "replicated",
+          "B_para": "replicated",
+          "both": true
+        },
+        "equal_triple_rate_delta": {
+          "near": "replicated",
+          "B_para": "replicated",
+          "both": true
+        }
+      }
+    },
+    "matched": {
+      "all": {
+        "rome": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 39,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                39,
+                0
+              ],
+              "values": [
+                39,
+                39
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                39,
+                0
+              ],
+              "values": [
+                39,
+                39
+              ]
+            },
+            "B_para": {
+              "wins": [
+                0,
+                13,
+                26
+              ],
+              "values": [
+                72,
+                114
+              ]
+            },
+            "C_para": {
+              "wins": [
+                22,
+                10,
+                7
+              ],
+              "values": [
+                77,
+                60
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                39,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                8,
+                31,
+                0
+              ],
+              "values": [
+                224,
+                234
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                1,
+                31,
+                7
+              ],
+              "values": [
+                232,
+                224
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                19,
+                10,
+                10
+              ],
+              "values": [
+                273,
+                297
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                21,
+                0,
+                18
+              ],
+              "values": [
+                1.3219501183123108,
+                1.4775509879912767
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                11,
+                0,
+                28
+              ],
+              "values": [
+                2.342058744277005,
+                2.317385631873954
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                11,
+                0,
+                28
+              ],
+              "values": [
+                0.025140843025883625,
+                0.025398678308590293
+              ]
+            },
+            "near": {
+              "values": [
+                456,
+                458
+              ],
+              "wins": [
+                5,
+                30,
+                4
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 0,
+              "01": 10,
+              "10": 0,
+              "11": 224
+            },
+            "lang": {
+              "00": 0,
+              "01": 2,
+              "10": 10,
+              "11": 222
+            },
+            "far": {
+              "00": 113,
+              "01": 82,
+              "10": 58,
+              "11": 215
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 0,
+            "11": 39
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          },
+          "supported": 6,
+          "both_direct": 39,
+          "by_triple": {
+            "old-different_subjects-same_relation": {
+              "n": 7,
+              "near": 0,
+              "B_para": -11,
+              "far_changed": -15,
+              "C_para": -9
+            },
+            "old-different_subjects-different_relation": {
+              "n": 16,
+              "near": 0,
+              "B_para": -18,
+              "far_changed": 11,
+              "C_para": 19
+            },
+            "old-conflicting_targets-same_relation": {
+              "n": 1,
+              "near": 1,
+              "B_para": 0,
+              "far_changed": -2,
+              "C_para": 0
+            },
+            "old-conflicting_targets-different_relation": {
+              "n": 2,
+              "near": 0,
+              "B_para": -1,
+              "far_changed": -8,
+              "C_para": -4
+            },
+            "old-different_relations-same_relation": {
+              "n": 5,
+              "near": 1,
+              "B_para": -4,
+              "far_changed": -8,
+              "C_para": 4
+            },
+            "old-different_relations-different_relation": {
+              "n": 8,
+              "near": -4,
+              "B_para": -8,
+              "far_changed": -2,
+              "C_para": 7
+            }
+          },
+          "pooled_delta": {
+            "near": -2,
+            "B_para": -42,
+            "far_changed": -24,
+            "C_para": 17
+          },
+          "equal_triple_rate_delta": {
+            "near": 0.009722222222222222,
+            "B_para": -0.2775793650793651,
+            "far_changed": -0.12924107142857144,
+            "C_para": -0.02351190476190476
+          }
+        },
+        "memit": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 17,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                17,
+                0
+              ],
+              "values": [
+                17,
+                17
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                17,
+                0
+              ],
+              "values": [
+                17,
+                17
+              ]
+            },
+            "B_para": {
+              "wins": [
+                5,
+                12,
+                0
+              ],
+              "values": [
+                51,
+                44
+              ]
+            },
+            "C_para": {
+              "wins": [
+                0,
+                12,
+                5
+              ],
+              "values": [
+                12,
+                17
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                17,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                2,
+                7,
+                8
+              ],
+              "values": [
+                82,
+                73
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                1,
+                15,
+                1
+              ],
+              "values": [
+                98,
+                98
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                2,
+                3,
+                12
+              ],
+              "values": [
+                104,
+                77
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                11,
+                0,
+                6
+              ],
+              "values": [
+                0.21711622482236692,
+                0.30740721419663253
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                8,
+                0,
+                9
+              ],
+              "values": [
+                0.6862157893882065,
+                0.747443203855795
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                8,
+                0,
+                9
+              ],
+              "values": [
+                0.007737596605345438,
+                0.006417259586552364
+              ]
+            },
+            "near": {
+              "values": [
+                180,
+                171
+              ],
+              "wins": [
+                2,
+                7,
+                8
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 11,
+              "01": 9,
+              "10": 18,
+              "11": 64
+            },
+            "lang": {
+              "00": 2,
+              "01": 2,
+              "10": 2,
+              "11": 96
+            },
+            "far": {
+              "00": 86,
+              "01": 14,
+              "10": 41,
+              "11": 63
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 0,
+            "11": 17
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          },
+          "supported": 4,
+          "both_direct": 17,
+          "by_triple": {
+            "old-different_subjects-same_relation": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "old-different_subjects-different_relation": {
+              "n": 5,
+              "near": 1,
+              "B_para": 2,
+              "far_changed": 19,
+              "C_para": -4
+            },
+            "old-conflicting_targets-same_relation": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "old-conflicting_targets-different_relation": {
+              "n": 1,
+              "near": -2,
+              "B_para": 1,
+              "far_changed": 2,
+              "C_para": 0
+            },
+            "old-different_relations-same_relation": {
+              "n": 4,
+              "near": 8,
+              "B_para": 1,
+              "far_changed": 3,
+              "C_para": -1
+            },
+            "old-different_relations-different_relation": {
+              "n": 7,
+              "near": 2,
+              "B_para": 3,
+              "far_changed": 3,
+              "C_para": 0
+            }
+          },
+          "pooled_delta": {
+            "near": 9,
+            "B_para": 7,
+            "far_changed": 27,
+            "C_para": -5
+          },
+          "equal_triple_rate_delta": {
+            "near": 0.01011904761904762,
+            "B_para": 0.1732142857142857,
+            "far_changed": 0.14538690476190477,
+            "C_para": -0.0875
+          }
+        },
+        "pooled_delta": {
+          "near": "replicated",
+          "B_para": "replicated",
+          "both": true
+        },
+        "equal_triple_rate_delta": {
+          "near": "same_sign",
+          "B_para": "replicated",
+          "both": false
+        }
+      },
+      "common": {
+        "rome": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 11,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                11,
+                0
+              ],
+              "values": [
+                11,
+                11
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                11,
+                0
+              ],
+              "values": [
+                11,
+                11
+              ]
+            },
+            "B_para": {
+              "wins": [
+                0,
+                4,
+                7
+              ],
+              "values": [
+                19,
+                33
+              ]
+            },
+            "C_para": {
+              "wins": [
+                7,
+                4,
+                0
+              ],
+              "values": [
+                28,
+                18
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                11,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                3,
+                8,
+                0
+              ],
+              "values": [
+                63,
+                66
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                0,
+                10,
+                1
+              ],
+              "values": [
+                66,
+                64
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                3,
+                5,
+                3
+              ],
+              "values": [
+                62,
+                65
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                8,
+                0,
+                3
+              ],
+              "values": [
+                0.9379165428450111,
+                0.9135551405975441
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                0,
+                0,
+                11
+              ],
+              "values": [
+                3.151999797352449,
+                1.6538101689061957
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                2,
+                0,
+                9
+              ],
+              "values": [
+                0.014535481418439132,
+                0.011630957640782001
+              ]
+            },
+            "near": {
+              "values": [
+                129,
+                130
+              ],
+              "wins": [
+                2,
+                8,
+                1
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 0,
+              "01": 3,
+              "10": 0,
+              "11": 63
+            },
+            "lang": {
+              "00": 0,
+              "01": 0,
+              "10": 2,
+              "11": 64
+            },
+            "far": {
+              "00": 39,
+              "01": 31,
+              "10": 28,
+              "11": 34
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 0,
+            "11": 11
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          },
+          "supported": 3,
+          "both_direct": 11,
+          "by_triple": {
+            "old-different_subjects-same_relation": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "old-different_subjects-different_relation": {
+              "n": 5,
+              "near": 0,
+              "B_para": -7,
+              "far_changed": 1,
+              "C_para": 7
+            },
+            "old-conflicting_targets-same_relation": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "old-conflicting_targets-different_relation": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "old-different_relations-same_relation": {
+              "n": 1,
+              "near": 1,
+              "B_para": -1,
+              "far_changed": -2,
+              "C_para": 0
+            },
+            "old-different_relations-different_relation": {
+              "n": 5,
+              "near": -2,
+              "B_para": -6,
+              "far_changed": -2,
+              "C_para": 3
+            }
+          },
+          "pooled_delta": {
+            "near": -1,
+            "B_para": -14,
+            "far_changed": -3,
+            "C_para": 10
+          },
+          "equal_triple_rate_delta": {
+            "near": 0.016666666666666666,
+            "B_para": -0.4,
+            "far_changed": -0.06111111111111111,
+            "C_para": 0.2222222222222222
+          }
+        },
+        "memit": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 11,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                11,
+                0
+              ],
+              "values": [
+                11,
+                11
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                11,
+                0
+              ],
+              "values": [
+                11,
+                11
+              ]
+            },
+            "B_para": {
+              "wins": [
+                2,
+                9,
+                0
+              ],
+              "values": [
+                33,
+                29
+              ]
+            },
+            "C_para": {
+              "wins": [
+                0,
+                7,
+                4
+              ],
+              "values": [
+                7,
+                11
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                11,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                1,
+                4,
+                6
+              ],
+              "values": [
+                50,
+                43
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                1,
+                10,
+                0
+              ],
+              "values": [
+                64,
+                66
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                0,
+                2,
+                9
+              ],
+              "values": [
+                64,
+                40
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                9,
+                0,
+                2
+              ],
+              "values": [
+                0.1916723583334594,
+                0.30740721419663253
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                7,
+                0,
+                4
+              ],
+              "values": [
+                0.6862157893882065,
+                0.747443203855795
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                5,
+                0,
+                6
+              ],
+              "values": [
+                0.006436512784782427,
+                0.006417259586552364
+              ]
+            },
+            "near": {
+              "values": [
+                114,
+                109
+              ],
+              "wins": [
+                1,
+                4,
+                6
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 10,
+              "01": 6,
+              "10": 13,
+              "11": 37
+            },
+            "lang": {
+              "00": 0,
+              "01": 2,
+              "10": 0,
+              "11": 64
+            },
+            "far": {
+              "00": 60,
+              "01": 8,
+              "10": 32,
+              "11": 32
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 0,
+            "11": 11
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          },
+          "supported": 3,
+          "both_direct": 11,
+          "by_triple": {
+            "old-different_subjects-same_relation": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "old-different_subjects-different_relation": {
+              "n": 5,
+              "near": 1,
+              "B_para": 2,
+              "far_changed": 19,
+              "C_para": -4
+            },
+            "old-conflicting_targets-same_relation": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "old-conflicting_targets-different_relation": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "old-different_relations-same_relation": {
+              "n": 1,
+              "near": 2,
+              "B_para": 0,
+              "far_changed": 1,
+              "C_para": 0
+            },
+            "old-different_relations-different_relation": {
+              "n": 5,
+              "near": 2,
+              "B_para": 2,
+              "far_changed": 4,
+              "C_para": 0
+            }
+          },
+          "pooled_delta": {
+            "near": 5,
+            "B_para": 4,
+            "far_changed": 24,
+            "C_para": -4
+          },
+          "equal_triple_rate_delta": {
+            "near": 0.07222222222222222,
+            "B_para": 0.08888888888888889,
+            "far_changed": 0.15555555555555556,
+            "C_para": -0.08888888888888889
+          }
+        },
+        "pooled_delta": {
+          "near": "replicated",
+          "B_para": "replicated",
+          "both": true
+        },
+        "equal_triple_rate_delta": {
+          "near": "same_sign",
+          "B_para": "replicated",
+          "both": false
+        }
+      }
+    },
+    "policy": {
+      "rome": {
+        "counts": {
+          "stale": {
+            "baseline": {
+              "scheduled": 6,
+              "decisions_measured": 6,
+              "technical_missing": 0,
+              "selected": 6,
+              "abstained": 0,
+              "B_direct": 6,
+              "C_direct": 6,
+              "both_direct": 6,
+              "pass": 1,
+              "failures": {
+                "near": 3,
+                "far": 4,
+                "B_para": 1,
+                "geo_kl": 1,
+                "far_kl": 1,
+                "C_para": 1
+              }
+            },
+            "constrained": {
+              "scheduled": 6,
+              "decisions_measured": 6,
+              "technical_missing": 0,
+              "selected": 2,
+              "abstained": 4,
+              "B_direct": 2,
+              "C_direct": 2,
+              "both_direct": 2,
+              "pass": 2,
+              "failures": {}
+            }
+          },
+          "fresh": {
+            "baseline": {
+              "scheduled": 6,
+              "decisions_measured": 6,
+              "technical_missing": 0,
+              "selected": 6,
+              "abstained": 0,
+              "B_direct": 6,
+              "C_direct": 6,
+              "both_direct": 6,
+              "pass": 0,
+              "failures": {
+                "near": 5,
+                "far": 6,
+                "B_para": 2,
+                "geo_kl": 2,
+                "far_kl": 2
+              }
+            },
+            "constrained": {
+              "scheduled": 6,
+              "decisions_measured": 6,
+              "technical_missing": 0,
+              "selected": 1,
+              "abstained": 5,
+              "B_direct": 1,
+              "C_direct": 1,
+              "both_direct": 1,
+              "pass": 0,
+              "failures": {
+                "C_para": 1
+              }
+            }
+          }
+        },
+        "paths": {
+          "baseline": {
+            "order": [
+              "stale",
+              "fresh"
+            ],
+            "n": 6,
+            "axes": {
+              "B_direct": {
+                "wins": [
+                  0,
+                  6,
+                  0
+                ],
+                "values": [
+                  6,
+                  6
+                ]
+              },
+              "C_direct": {
+                "wins": [
+                  0,
+                  6,
+                  0
+                ],
+                "values": [
+                  6,
+                  6
+                ]
+              },
+              "B_para": {
+                "wins": [
+                  2,
+                  2,
+                  2
+                ],
+                "values": [
+                  10,
+                  10
+                ]
+              },
+              "C_para": {
+                "wins": [
+                  2,
+                  3,
+                  1
+                ],
+                "values": [
+                  11,
+                  12
+                ]
+              },
+              "A_return": {
+                "wins": [
+                  0,
+                  6,
+                  0
+                ],
+                "values": [
+                  0,
+                  0
+                ]
+              },
+              "geo_changed": {
+                "wins": [
+                  2,
+                  4,
+                  0
+                ],
+                "values": [
+                  30,
+                  33
+                ]
+              },
+              "lang_changed": {
+                "wins": [
+                  2,
+                  4,
+                  0
+                ],
+                "values": [
+                  32,
+                  35
+                ]
+              },
+              "far_changed": {
+                "wins": [
+                  6,
+                  0,
+                  0
+                ],
+                "values": [
+                  31,
+                  45
+                ]
+              },
+              "geo_kl": {
+                "wins": [
+                  3,
+                  0,
+                  3
+                ],
+                "values": [
+                  0.6030556604506612,
+                  0.6127479640355555
+                ]
+              },
+              "lang_kl": {
+                "wins": [
+                  5,
+                  0,
+                  1
+                ],
+                "values": [
+                  0.22857783948164695,
+                  0.38583848417637046
+                ]
+              },
+              "far_kl": {
+                "wins": [
+                  3,
+                  0,
+                  3
+                ],
+                "values": [
+                  0.011450454449391502,
+                  0.00957705498217323
+                ]
+              },
+              "near": {
+                "values": [
+                  62,
+                  68
+                ],
+                "wins": [
+                  3,
+                  3,
+                  0
+                ]
+              }
+            },
+            "change_masks": {
+              "geo": {
+                "00": 2,
+                "01": 4,
+                "10": 1,
+                "11": 29
+              },
+              "lang": {
+                "00": 0,
+                "01": 4,
+                "10": 1,
+                "11": 31
+              },
+              "far": {
+                "00": 17,
+                "01": 24,
+                "10": 10,
+                "11": 21
+              }
+            },
+            "selection": {
+              "00": 0,
+              "01": 0,
+              "10": 0,
+              "11": 6
+            },
+            "old_a": {
+              "a_before": [
+                0,
+                0
+              ],
+              "a_after": [
+                0,
+                0
+              ]
+            }
+          },
+          "constrained": {
+            "order": [
+              "stale",
+              "fresh"
+            ],
+            "n": 0,
+            "axes": {
+              "B_direct": {
+                "wins": [
+                  0,
+                  0,
+                  0
+                ],
+                "values": [
+                  null,
+                  null
+                ]
+              },
+              "C_direct": {
+                "wins": [
+                  0,
+                  0,
+                  0
+                ],
+                "values": [
+                  null,
+                  null
+                ]
+              },
+              "B_para": {
+                "wins": [
+                  0,
+                  0,
+                  0
+                ],
+                "values": [
+                  null,
+                  null
+                ]
+              },
+              "C_para": {
+                "wins": [
+                  0,
+                  0,
+                  0
+                ],
+                "values": [
+                  null,
+                  null
+                ]
+              },
+              "A_return": {
+                "wins": [
+                  0,
+                  0,
+                  0
+                ],
+                "values": [
+                  null,
+                  null
+                ]
+              },
+              "geo_changed": {
+                "wins": [
+                  0,
+                  0,
+                  0
+                ],
+                "values": [
+                  null,
+                  null
+                ]
+              },
+              "lang_changed": {
+                "wins": [
+                  0,
+                  0,
+                  0
+                ],
+                "values": [
+                  null,
+                  null
+                ]
+              },
+              "far_changed": {
+                "wins": [
+                  0,
+                  0,
+                  0
+                ],
+                "values": [
+                  null,
+                  null
+                ]
+              },
+              "geo_kl": {
+                "wins": [
+                  0,
+                  0,
+                  0
+                ],
+                "values": [
+                  null,
+                  null
+                ]
+              },
+              "lang_kl": {
+                "wins": [
+                  0,
+                  0,
+                  0
+                ],
+                "values": [
+                  null,
+                  null
+                ]
+              },
+              "far_kl": {
+                "wins": [
+                  0,
+                  0,
+                  0
+                ],
+                "values": [
+                  null,
+                  null
+                ]
+              },
+              "near": {
+                "values": [
+                  null,
+                  null
+                ],
+                "wins": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "change_masks": {
+              "geo": {
+                "00": 0,
+                "01": 0,
+                "10": 0,
+                "11": 0
+              },
+              "lang": {
+                "00": 0,
+                "01": 0,
+                "10": 0,
+                "11": 0
+              },
+              "far": {
+                "00": 0,
+                "01": 0,
+                "10": 0,
+                "11": 0
+              }
+            },
+            "selection": {
+              "00": 3,
+              "01": 1,
+              "10": 2,
+              "11": 0
+            },
+            "old_a": {
+              "a_before": [],
+              "a_after": []
+            }
+          }
+        },
+        "selectors": {
+          "stale": {
+            "order": [
+              "baseline",
+              "constrained"
+            ],
+            "n": 2,
+            "axes": {
+              "B_direct": {
+                "wins": [
+                  0,
+                  2,
+                  0
+                ],
+                "values": [
+                  2,
+                  2
+                ]
+              },
+              "C_direct": {
+                "wins": [
+                  0,
+                  2,
+                  0
+                ],
+                "values": [
+                  2,
+                  2
+                ]
+              },
+              "B_para": {
+                "wins": [
+                  0,
+                  0,
+                  2
+                ],
+                "values": [
+                  1,
+                  4
+                ]
+              },
+              "C_para": {
+                "wins": [
+                  2,
+                  0,
+                  0
+                ],
+                "values": [
+                  5,
+                  2
+                ]
+              },
+              "A_return": {
+                "wins": [
+                  0,
+                  2,
+                  0
+                ],
+                "values": [
+                  0,
+                  0
+                ]
+              },
+              "geo_changed": {
+                "wins": [
+                  0,
+                  0,
+                  2
+                ],
+                "values": [
+                  12,
+                  7
+                ]
+              },
+              "lang_changed": {
+                "wins": [
+                  0,
+                  0,
+                  2
+                ],
+                "values": [
+                  12,
+                  9
+                ]
+              },
+              "far_changed": {
+                "wins": [
+                  0,
+                  0,
+                  2
+                ],
+                "values": [
+                  12,
+                  6
+                ]
+              },
+              "geo_kl": {
+                "wins": [
+                  0,
+                  0,
+                  2
+                ],
+                "values": [
+                  1.9707865793094468,
+                  0.15866216701780372
+                ]
+              },
+              "lang_kl": {
+                "wins": [
+                  0,
+                  0,
+                  2
+                ],
+                "values": [
+                  1.0494849217144822,
+                  0.05424035409585097
+                ]
+              },
+              "far_kl": {
+                "wins": [
+                  0,
+                  0,
+                  2
+                ],
+                "values": [
+                  0.04563202717319906,
+                  0.005220205074057797
+                ]
+              },
+              "near": {
+                "values": [
+                  24,
+                  16
+                ],
+                "wins": [
+                  0,
+                  0,
+                  2
+                ]
+              }
+            },
+            "change_masks": {
+              "geo": {
+                "00": 0,
+                "01": 0,
+                "10": 5,
+                "11": 7
+              },
+              "lang": {
+                "00": 0,
+                "01": 0,
+                "10": 3,
+                "11": 9
+              },
+              "far": {
+                "00": 12,
+                "01": 0,
+                "10": 6,
+                "11": 6
+              }
+            },
+            "selection": {
+              "00": 0,
+              "01": 0,
+              "10": 4,
+              "11": 2
+            },
+            "old_a": {
+              "a_before": [
+                0,
+                0
+              ],
+              "a_after": [
+                0,
+                0
+              ]
+            }
+          },
+          "fresh": {
+            "order": [
+              "baseline",
+              "constrained"
+            ],
+            "n": 1,
+            "axes": {
+              "B_direct": {
+                "wins": [
+                  0,
+                  1,
+                  0
+                ],
+                "values": [
+                  1,
+                  1
+                ]
+              },
+              "C_direct": {
+                "wins": [
+                  0,
+                  1,
+                  0
+                ],
+                "values": [
+                  1,
+                  1
+                ]
+              },
+              "B_para": {
+                "wins": [
+                  0,
+                  0,
+                  1
+                ],
+                "values": [
+                  1,
+                  3
+                ]
+              },
+              "C_para": {
+                "wins": [
+                  1,
+                  0,
+                  0
+                ],
+                "values": [
+                  3,
+                  0
+                ]
+              },
+              "A_return": {
+                "wins": [
+                  0,
+                  1,
+                  0
+                ],
+                "values": [
+                  0,
+                  0
+                ]
+              },
+              "geo_changed": {
+                "wins": [
+                  0,
+                  0,
+                  1
+                ],
+                "values": [
+                  6,
+                  3
+                ]
+              },
+              "lang_changed": {
+                "wins": [
+                  0,
+                  1,
+                  0
+                ],
+                "values": [
+                  6,
+                  6
+                ]
+              },
+              "far_changed": {
+                "wins": [
+                  0,
+                  0,
+                  1
+                ],
+                "values": [
+                  10,
+                  1
+                ]
+              },
+              "geo_kl": {
+                "wins": [
+                  0,
+                  0,
+                  1
+                ],
+                "values": [
+                  0.8456978824243838,
+                  0.15144487047413654
+                ]
+              },
+              "lang_kl": {
+                "wins": [
+                  0,
+                  0,
+                  1
+                ],
+                "values": [
+                  0.4812918879512941,
+                  0.13191766635836644
+                ]
+              },
+              "far_kl": {
+                "wins": [
+                  0,
+                  0,
+                  1
+                ],
+                "values": [
+                  0.010870467979732314,
+                  0.002236467915497686
+                ]
+              },
+              "near": {
+                "values": [
+                  12,
+                  9
+                ],
+                "wins": [
+                  0,
+                  0,
+                  1
+                ]
+              }
+            },
+            "change_masks": {
+              "geo": {
+                "00": 0,
+                "01": 0,
+                "10": 3,
+                "11": 3
+              },
+              "lang": {
+                "00": 0,
+                "01": 0,
+                "10": 0,
+                "11": 6
+              },
+              "far": {
+                "00": 2,
+                "01": 0,
+                "10": 9,
+                "11": 1
+              }
+            },
+            "selection": {
+              "00": 0,
+              "01": 0,
+              "10": 5,
+              "11": 1
+            },
+            "old_a": {
+              "a_before": [
+                0,
+                0
+              ],
+              "a_after": [
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "memit": {
+        "counts": {
+          "stale": {
+            "baseline": {
+              "scheduled": 6,
+              "decisions_measured": 6,
+              "technical_missing": 0,
+              "selected": 5,
+              "abstained": 1,
+              "B_direct": 5,
+              "C_direct": 5,
+              "both_direct": 5,
+              "pass": 0,
+              "failures": {
+                "near": 5,
+                "far": 3,
+                "far_kl": 4,
+                "B_para": 2
+              }
+            },
+            "constrained": {
+              "scheduled": 6,
+              "decisions_measured": 6,
+              "technical_missing": 0,
+              "selected": 2,
+              "abstained": 4,
+              "B_direct": 2,
+              "C_direct": 2,
+              "both_direct": 2,
+              "pass": 1,
+              "failures": {
+                "C_para": 1
+              }
+            }
+          },
+          "fresh": {
+            "baseline": {
+              "scheduled": 6,
+              "decisions_measured": 6,
+              "technical_missing": 0,
+              "selected": 6,
+              "abstained": 0,
+              "B_direct": 6,
+              "C_direct": 6,
+              "both_direct": 6,
+              "pass": 0,
+              "failures": {
+                "C_para": 3,
+                "far": 3
+              }
+            },
+            "constrained": {
+              "scheduled": 6,
+              "decisions_measured": 6,
+              "technical_missing": 0,
+              "selected": 3,
+              "abstained": 3,
+              "B_direct": 3,
+              "C_direct": 3,
+              "both_direct": 3,
+              "pass": 0,
+              "failures": {
+                "far": 2,
+                "C_para": 1
+              }
+            }
+          }
+        },
+        "paths": {
+          "baseline": {
+            "order": [
+              "stale",
+              "fresh"
+            ],
+            "n": 5,
+            "axes": {
+              "B_direct": {
+                "wins": [
+                  0,
+                  5,
+                  0
+                ],
+                "values": [
+                  5,
+                  5
+                ]
+              },
+              "C_direct": {
+                "wins": [
+                  0,
+                  5,
+                  0
+                ],
+                "values": [
+                  5,
+                  5
+                ]
+              },
+              "B_para": {
+                "wins": [
+                  0,
+                  3,
+                  2
+                ],
+                "values": [
+                  7,
+                  11
+                ]
+              },
+              "C_para": {
+                "wins": [
+                  5,
+                  0,
+                  0
+                ],
+                "values": [
+                  9,
+                  2
+                ]
+              },
+              "A_return": {
+                "wins": [
+                  0,
+                  5,
+                  0
+                ],
+                "values": [
+                  0,
+                  0
+                ]
+              },
+              "geo_changed": {
+                "wins": [
+                  0,
+                  0,
+                  5
+                ],
+                "values": [
+                  30,
+                  22
+                ]
+              },
+              "lang_changed": {
+                "wins": [
+                  0,
+                  0,
+                  5
+                ],
+                "values": [
+                  30,
+                  13
+                ]
+              },
+              "far_changed": {
+                "wins": [
+                  2,
+                  1,
+                  2
+                ],
+                "values": [
+                  23,
+                  22
+                ]
+              },
+              "geo_kl": {
+                "wins": [
+                  0,
+                  0,
+                  5
+                ],
+                "values": [
+                  0.7398608957755762,
+                  0.14862058565444414
+                ]
+              },
+              "lang_kl": {
+                "wins": [
+                  0,
+                  0,
+                  5
+                ],
+                "values": [
+                  0.3148076964519426,
+                  0.060694242526024206
+                ]
+              },
+              "far_kl": {
+                "wins": [
+                  0,
+                  0,
+                  5
+                ],
+                "values": [
+                  0.03401180932412629,
+                  0.005624635318629641
+                ]
+              },
+              "near": {
+                "values": [
+                  60,
+                  35
+                ],
+                "wins": [
+                  0,
+                  0,
+                  5
+                ]
+              }
+            },
+            "change_masks": {
+              "geo": {
+                "00": 0,
+                "01": 0,
+                "10": 8,
+                "11": 22
+              },
+              "lang": {
+                "00": 0,
+                "01": 0,
+                "10": 17,
+                "11": 13
+              },
+              "far": {
+                "00": 24,
+                "01": 13,
+                "10": 14,
+                "11": 9
+              }
+            },
+            "selection": {
+              "00": 0,
+              "01": 1,
+              "10": 0,
+              "11": 5
+            },
+            "old_a": {
+              "a_before": [
+                0,
+                0
+              ],
+              "a_after": [
+                0,
+                0
+              ]
+            }
+          },
+          "constrained": {
+            "order": [
+              "stale",
+              "fresh"
+            ],
+            "n": 2,
+            "axes": {
+              "B_direct": {
+                "wins": [
+                  0,
+                  2,
+                  0
+                ],
+                "values": [
+                  2,
+                  2
+                ]
+              },
+              "C_direct": {
+                "wins": [
+                  0,
+                  2,
+                  0
+                ],
+                "values": [
+                  2,
+                  2
+                ]
+              },
+              "B_para": {
+                "wins": [
+                  0,
+                  1,
+                  1
+                ],
+                "values": [
+                  3,
+                  4
+                ]
+              },
+              "C_para": {
+                "wins": [
+                  0,
+                  1,
+                  1
+                ],
+                "values": [
+                  1,
+                  2
+                ]
+              },
+              "A_return": {
+                "wins": [
+                  0,
+                  2,
+                  0
+                ],
+                "values": [
+                  0,
+                  0
+                ]
+              },
+              "geo_changed": {
+                "wins": [
+                  0,
+                  1,
+                  1
+                ],
+                "values": [
+                  10,
+                  8
+                ]
+              },
+              "lang_changed": {
+                "wins": [
+                  0,
+                  0,
+                  2
+                ],
+                "values": [
+                  7,
+                  4
+                ]
+              },
+              "far_changed": {
+                "wins": [
+                  2,
+                  0,
+                  0
+                ],
+                "values": [
+                  7,
+                  12
+                ]
+              },
+              "geo_kl": {
+                "wins": [
+                  1,
+                  0,
+                  1
+                ],
+                "values": [
+                  0.19297607111282722,
+                  0.2196271594094663
+                ]
+              },
+              "lang_kl": {
+                "wins": [
+                  1,
+                  0,
+                  1
+                ],
+                "values": [
+                  0.07449757900837556,
+                  0.07582500289040486
+                ]
+              },
+              "far_kl": {
+                "wins": [
+                  1,
+                  0,
+                  1
+                ],
+                "values": [
+                  0.008059782086388294,
+                  0.0072353326192307315
+                ]
+              },
+              "near": {
+                "values": [
+                  17,
+                  12
+                ],
+                "wins": [
+                  0,
+                  0,
+                  2
+                ]
+              }
+            },
+            "change_masks": {
+              "geo": {
+                "00": 1,
+                "01": 1,
+                "10": 3,
+                "11": 7
+              },
+              "lang": {
+                "00": 5,
+                "01": 0,
+                "10": 3,
+                "11": 4
+              },
+              "far": {
+                "00": 7,
+                "01": 10,
+                "10": 5,
+                "11": 2
+              }
+            },
+            "selection": {
+              "00": 3,
+              "01": 1,
+              "10": 0,
+              "11": 2
+            },
+            "old_a": {
+              "a_before": [
+                0,
+                0
+              ],
+              "a_after": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "selectors": {
+          "stale": {
+            "order": [
+              "baseline",
+              "constrained"
+            ],
+            "n": 2,
+            "axes": {
+              "B_direct": {
+                "wins": [
+                  0,
+                  2,
+                  0
+                ],
+                "values": [
+                  2,
+                  2
+                ]
+              },
+              "C_direct": {
+                "wins": [
+                  0,
+                  2,
+                  0
+                ],
+                "values": [
+                  2,
+                  2
+                ]
+              },
+              "B_para": {
+                "wins": [
+                  0,
+                  0,
+                  2
+                ],
+                "values": [
+                  0,
+                  3
+                ]
+              },
+              "C_para": {
+                "wins": [
+                  2,
+                  0,
+                  0
+                ],
+                "values": [
+                  5,
+                  1
+                ]
+              },
+              "A_return": {
+                "wins": [
+                  0,
+                  2,
+                  0
+                ],
+                "values": [
+                  0,
+                  0
+                ]
+              },
+              "geo_changed": {
+                "wins": [
+                  0,
+                  1,
+                  1
+                ],
+                "values": [
+                  12,
+                  10
+                ]
+              },
+              "lang_changed": {
+                "wins": [
+                  0,
+                  0,
+                  2
+                ],
+                "values": [
+                  12,
+                  7
+                ]
+              },
+              "far_changed": {
+                "wins": [
+                  0,
+                  1,
+                  1
+                ],
+                "values": [
+                  9,
+                  7
+                ]
+              },
+              "geo_kl": {
+                "wins": [
+                  0,
+                  0,
+                  2
+                ],
+                "values": [
+                  0.690282130825627,
+                  0.19297607111282722
+                ]
+              },
+              "lang_kl": {
+                "wins": [
+                  0,
+                  0,
+                  2
+                ],
+                "values": [
+                  0.3238059248819156,
+                  0.07449757900837556
+                ]
+              },
+              "far_kl": {
+                "wins": [
+                  0,
+                  0,
+                  2
+                ],
+                "values": [
+                  0.03148536977882346,
+                  0.008059782086388294
+                ]
+              },
+              "near": {
+                "values": [
+                  24,
+                  17
+                ],
+                "wins": [
+                  0,
+                  0,
+                  2
+                ]
+              }
+            },
+            "change_masks": {
+              "geo": {
+                "00": 0,
+                "01": 0,
+                "10": 2,
+                "11": 10
+              },
+              "lang": {
+                "00": 0,
+                "01": 0,
+                "10": 5,
+                "11": 7
+              },
+              "far": {
+                "00": 14,
+                "01": 1,
+                "10": 3,
+                "11": 6
+              }
+            },
+            "selection": {
+              "00": 1,
+              "01": 0,
+              "10": 3,
+              "11": 2
+            },
+            "old_a": {
+              "a_before": [
+                0,
+                0
+              ],
+              "a_after": [
+                0,
+                0
+              ]
+            }
+          },
+          "fresh": {
+            "order": [
+              "baseline",
+              "constrained"
+            ],
+            "n": 3,
+            "axes": {
+              "B_direct": {
+                "wins": [
+                  0,
+                  3,
+                  0
+                ],
+                "values": [
+                  3,
+                  3
+                ]
+              },
+              "C_direct": {
+                "wins": [
+                  0,
+                  3,
+                  0
+                ],
+                "values": [
+                  3,
+                  3
+                ]
+              },
+              "B_para": {
+                "wins": [
+                  0,
+                  3,
+                  0
+                ],
+                "values": [
+                  7,
+                  7
+                ]
+              },
+              "C_para": {
+                "wins": [
+                  0,
+                  3,
+                  0
+                ],
+                "values": [
+                  2,
+                  2
+                ]
+              },
+              "A_return": {
+                "wins": [
+                  0,
+                  3,
+                  0
+                ],
+                "values": [
+                  0,
+                  0
+                ]
+              },
+              "geo_changed": {
+                "wins": [
+                  0,
+                  3,
+                  0
+                ],
+                "values": [
+                  12,
+                  12
+                ]
+              },
+              "lang_changed": {
+                "wins": [
+                  0,
+                  3,
+                  0
+                ],
+                "values": [
+                  7,
+                  7
+                ]
+              },
+              "far_changed": {
+                "wins": [
+                  0,
+                  3,
+                  0
+                ],
+                "values": [
+                  14,
+                  14
+                ]
+              },
+              "geo_kl": {
+                "wins": [
+                  0,
+                  3,
+                  0
+                ],
+                "values": [
+                  0.2196271594094663,
+                  0.2196271594094663
+                ]
+              },
+              "lang_kl": {
+                "wins": [
+                  0,
+                  3,
+                  0
+                ],
+                "values": [
+                  0.07582500289040486,
+                  0.07582500289040486
+                ]
+              },
+              "far_kl": {
+                "wins": [
+                  0,
+                  3,
+                  0
+                ],
+                "values": [
+                  0.0072353326192307315,
+                  0.0072353326192307315
+                ]
+              },
+              "near": {
+                "values": [
+                  19,
+                  19
+                ],
+                "wins": [
+                  0,
+                  3,
+                  0
+                ]
+              }
+            },
+            "change_masks": {
+              "geo": {
+                "00": 6,
+                "01": 0,
+                "10": 0,
+                "11": 12
+              },
+              "lang": {
+                "00": 11,
+                "01": 0,
+                "10": 0,
+                "11": 7
+              },
+              "far": {
+                "00": 22,
+                "01": 0,
+                "10": 0,
+                "11": 14
+              }
+            },
+            "selection": {
+              "00": 0,
+              "01": 0,
+              "10": 3,
+              "11": 3
+            },
+            "old_a": {
+              "a_before": [
+                0,
+                0
+              ],
+              "a_after": [
+                0,
+                0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "search": {
+      "rome": {
+        "stale": {
+          "scheduled": 6,
+          "decisions_measured": 6,
+          "technical_missing": 0,
+          "selected": 6,
+          "abstained": 0,
+          "B_direct": 6,
+          "C_direct": 6,
+          "both_direct": 6,
+          "pass": 0,
+          "failures": {
+            "far": 2,
+            "near": 4,
+            "geo_kl": 1,
+            "lang_kl": 3,
+            "far_kl": 1,
+            "B_para": 1
+          }
+        },
+        "fresh": {
+          "scheduled": 6,
+          "decisions_measured": 6,
+          "technical_missing": 0,
+          "selected": 6,
+          "abstained": 0,
+          "B_direct": 6,
+          "C_direct": 6,
+          "both_direct": 6,
+          "pass": 0,
+          "failures": {
+            "near": 6,
+            "lang_kl": 3
+          }
+        }
+      },
+      "memit": {
+        "stale": {
+          "scheduled": 6,
+          "decisions_measured": 6,
+          "technical_missing": 0,
+          "selected": 5,
+          "abstained": 1,
+          "B_direct": 5,
+          "C_direct": 5,
+          "both_direct": 5,
+          "pass": 0,
+          "failures": {
+            "near": 5,
+            "far": 5,
+            "geo_kl": 1,
+            "far_kl": 3,
+            "B_para": 1,
+            "lang_kl": 3,
+            "A_absent": 1
+          }
+        },
+        "fresh": {
+          "scheduled": 6,
+          "decisions_measured": 6,
+          "technical_missing": 0,
+          "selected": 6,
+          "abstained": 0,
+          "B_direct": 6,
+          "C_direct": 6,
+          "both_direct": 6,
+          "pass": 3,
+          "failures": {
+            "near": 3
+          }
+        }
+      }
+    }
+  },
+  "new": {
+    "triples": 12,
+    "development": {
+      "all": {
+        "rome": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 43,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                43,
+                0
+              ],
+              "values": [
+                43,
+                43
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                43,
+                0
+              ],
+              "values": [
+                43,
+                43
+              ]
+            },
+            "B_para": {
+              "wins": [
+                7,
+                10,
+                26
+              ],
+              "values": [
+                70,
+                99
+              ]
+            },
+            "C_para": {
+              "wins": [
+                5,
+                18,
+                20
+              ],
+              "values": [
+                83,
+                109
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                43,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                9,
+                21,
+                13
+              ],
+              "values": [
+                222,
+                208
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                10,
+                29,
+                4
+              ],
+              "values": [
+                234,
+                248
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                7,
+                13,
+                23
+              ],
+              "values": [
+                148,
+                108
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                26,
+                0,
+                17
+              ],
+              "values": [
+                0.6538398727971413,
+                0.6944389722059093
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                21,
+                0,
+                22
+              ],
+              "values": [
+                0.5434006204580126,
+                0.6672762579951355
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                13,
+                0,
+                30
+              ],
+              "values": [
+                0.009626826258485176,
+                0.006043874571020087
+              ]
+            },
+            "near": {
+              "values": [
+                456,
+                456
+              ],
+              "wins": [
+                15,
+                15,
+                13
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 13,
+              "01": 23,
+              "10": 37,
+              "11": 185
+            },
+            "lang": {
+              "00": 1,
+              "01": 23,
+              "10": 9,
+              "11": 225
+            },
+            "far": {
+              "00": 331,
+              "01": 37,
+              "10": 77,
+              "11": 71
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 0,
+            "11": 43
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          },
+          "supported": 11,
+          "both_direct": 43,
+          "by_triple": {
+            "ds1": {
+              "n": 1,
+              "near": 0,
+              "B_para": 0,
+              "far_changed": 1,
+              "C_para": 0
+            },
+            "ds2": {
+              "n": 1,
+              "near": 1,
+              "B_para": 1,
+              "far_changed": -1,
+              "C_para": -2
+            },
+            "dd1": {
+              "n": 5,
+              "near": 1,
+              "B_para": -7,
+              "far_changed": 6,
+              "C_para": -8
+            },
+            "dd2": {
+              "n": 11,
+              "near": -20,
+              "B_para": -22,
+              "far_changed": 24,
+              "C_para": 5
+            },
+            "cs1": {
+              "n": 1,
+              "near": -4,
+              "B_para": 0,
+              "far_changed": 0,
+              "C_para": 0
+            },
+            "cs2": {
+              "n": 6,
+              "near": -1,
+              "B_para": -6,
+              "far_changed": 12,
+              "C_para": -8
+            },
+            "cd1": {
+              "n": 2,
+              "near": -3,
+              "B_para": -3,
+              "far_changed": 0,
+              "C_para": -2
+            },
+            "cd2": {
+              "n": 5,
+              "near": 12,
+              "B_para": 2,
+              "far_changed": -7,
+              "C_para": -2
+            },
+            "rs1": {
+              "n": 3,
+              "near": 7,
+              "B_para": -1,
+              "far_changed": 1,
+              "C_para": 0
+            },
+            "rs2": {
+              "n": 1,
+              "near": 3,
+              "B_para": 0,
+              "far_changed": 1,
+              "C_para": -1
+            },
+            "rd1": {
+              "n": 7,
+              "near": 4,
+              "B_para": 7,
+              "far_changed": 3,
+              "C_para": -8
+            },
+            "rd2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            }
+          },
+          "pooled_delta": {
+            "near": 0,
+            "B_para": -29,
+            "far_changed": 40,
+            "C_para": -26
+          },
+          "equal_triple_rate_delta": {
+            "near": 0.015302374393283484,
+            "B_para": -0.11616161616161616,
+            "far_changed": 0.0435130526039617,
+            "C_para": -0.24308015217106127
+          }
+        },
+        "memit": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 34,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                34,
+                0
+              ],
+              "values": [
+                34,
+                34
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                34,
+                0
+              ],
+              "values": [
+                34,
+                34
+              ]
+            },
+            "B_para": {
+              "wins": [
+                3,
+                14,
+                17
+              ],
+              "values": [
+                66,
+                83
+              ]
+            },
+            "C_para": {
+              "wins": [
+                5,
+                20,
+                9
+              ],
+              "values": [
+                80,
+                88
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                34,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                5,
+                9,
+                20
+              ],
+              "values": [
+                184,
+                140
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                4,
+                26,
+                4
+              ],
+              "values": [
+                190,
+                192
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                13,
+                6,
+                15
+              ],
+              "values": [
+                141,
+                141
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                19,
+                0,
+                15
+              ],
+              "values": [
+                0.7822780344666582,
+                0.8109035801709242
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                20,
+                0,
+                14
+              ],
+              "values": [
+                0.7507723286708856,
+                0.8515746264650128
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                22,
+                0,
+                12
+              ],
+              "values": [
+                0.010098655363091718,
+                0.010153206328215546
+              ]
+            },
+            "near": {
+              "values": [
+                374,
+                332
+              ],
+              "wins": [
+                6,
+                8,
+                20
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 12,
+              "01": 8,
+              "10": 52,
+              "11": 132
+            },
+            "lang": {
+              "00": 1,
+              "01": 13,
+              "10": 11,
+              "11": 179
+            },
+            "far": {
+              "00": 222,
+              "01": 45,
+              "10": 45,
+              "11": 96
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 0,
+            "11": 34
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          },
+          "supported": 9,
+          "both_direct": 34,
+          "by_triple": {
+            "ds1": {
+              "n": 1,
+              "near": 1,
+              "B_para": -1,
+              "far_changed": 2,
+              "C_para": -2
+            },
+            "ds2": {
+              "n": 2,
+              "near": 5,
+              "B_para": 0,
+              "far_changed": -2,
+              "C_para": -1
+            },
+            "dd1": {
+              "n": 8,
+              "near": 7,
+              "B_para": -8,
+              "far_changed": -3,
+              "C_para": -5
+            },
+            "dd2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "cs1": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "cs2": {
+              "n": 1,
+              "near": 0,
+              "B_para": -1,
+              "far_changed": 1,
+              "C_para": -2
+            },
+            "cd1": {
+              "n": 2,
+              "near": 0,
+              "B_para": 0,
+              "far_changed": -7,
+              "C_para": 0
+            },
+            "cd2": {
+              "n": 7,
+              "near": 11,
+              "B_para": -7,
+              "far_changed": -3,
+              "C_para": 0
+            },
+            "rs1": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "rs2": {
+              "n": 4,
+              "near": 13,
+              "B_para": -1,
+              "far_changed": 10,
+              "C_para": 1
+            },
+            "rd1": {
+              "n": 4,
+              "near": 6,
+              "B_para": 0,
+              "far_changed": 3,
+              "C_para": 3
+            },
+            "rd2": {
+              "n": 5,
+              "near": -1,
+              "B_para": 1,
+              "far_changed": -1,
+              "C_para": -2
+            }
+          },
+          "pooled_delta": {
+            "near": 42,
+            "B_para": -17,
+            "far_changed": 0,
+            "C_para": -8
+          },
+          "equal_triple_rate_delta": {
+            "near": 0.09718915343915344,
+            "B_para": -0.15,
+            "far_changed": 0.006911375661375662,
+            "C_para": -0.1675925925925926
+          }
+        },
+        "pooled_delta": {
+          "near": "tie",
+          "B_para": "same_sign",
+          "both": false
+        },
+        "equal_triple_rate_delta": {
+          "near": "same_sign",
+          "B_para": "same_sign",
+          "both": false
+        }
+      },
+      "common": {
+        "rome": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 10,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                10,
+                10
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                10,
+                10
+              ]
+            },
+            "B_para": {
+              "wins": [
+                2,
+                2,
+                6
+              ],
+              "values": [
+                15,
+                20
+              ]
+            },
+            "C_para": {
+              "wins": [
+                0,
+                3,
+                7
+              ],
+              "values": [
+                21,
+                29
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                2,
+                4,
+                4
+              ],
+              "values": [
+                58,
+                52
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                0,
+                8,
+                2
+              ],
+              "values": [
+                59,
+                57
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                4,
+                2,
+                4
+              ],
+              "values": [
+                37,
+                36
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                5,
+                0,
+                5
+              ],
+              "values": [
+                0.5879580528354768,
+                0.7139826445734202
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                4,
+                0,
+                6
+              ],
+              "values": [
+                1.6575879007524126,
+                0.6685910799337658
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                0,
+                0,
+                10
+              ],
+              "values": [
+                0.011470037422960086,
+                0.006190932320237817
+              ]
+            },
+            "near": {
+              "values": [
+                117,
+                109
+              ],
+              "wins": [
+                2,
+                4,
+                4
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 0,
+              "01": 2,
+              "10": 8,
+              "11": 50
+            },
+            "lang": {
+              "00": 0,
+              "01": 1,
+              "10": 3,
+              "11": 56
+            },
+            "far": {
+              "00": 67,
+              "01": 16,
+              "10": 17,
+              "11": 20
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 0,
+            "11": 10
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          },
+          "supported": 5,
+          "both_direct": 10,
+          "by_triple": {
+            "ds1": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "ds2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "dd1": {
+              "n": 3,
+              "near": 1,
+              "B_para": -5,
+              "far_changed": 6,
+              "C_para": -4
+            },
+            "dd2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "cs1": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "cs2": {
+              "n": 1,
+              "near": 1,
+              "B_para": -1,
+              "far_changed": 0,
+              "C_para": -1
+            },
+            "cd1": {
+              "n": 1,
+              "near": -1,
+              "B_para": -2,
+              "far_changed": 0,
+              "C_para": -1
+            },
+            "cd2": {
+              "n": 4,
+              "near": 7,
+              "B_para": 1,
+              "far_changed": -6,
+              "C_para": -2
+            },
+            "rs1": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "rs2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "rd1": {
+              "n": 1,
+              "near": 0,
+              "B_para": 2,
+              "far_changed": 1,
+              "C_para": 0
+            },
+            "rd2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            }
+          },
+          "pooled_delta": {
+            "near": 8,
+            "B_para": -5,
+            "far_changed": 1,
+            "C_para": -8
+          },
+          "equal_triple_rate_delta": {
+            "near": 0.034722222222222224,
+            "B_para": -0.16111111111111112,
+            "far_changed": 0.025,
+            "C_para": -0.25555555555555554
+          }
+        },
+        "memit": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 10,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                10,
+                10
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                10,
+                10
+              ]
+            },
+            "B_para": {
+              "wins": [
+                0,
+                1,
+                9
+              ],
+              "values": [
+                17,
+                28
+              ]
+            },
+            "C_para": {
+              "wins": [
+                1,
+                5,
+                4
+              ],
+              "values": [
+                20,
+                26
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                1,
+                1,
+                8
+              ],
+              "values": [
+                51,
+                31
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                2,
+                5,
+                3
+              ],
+              "values": [
+                55,
+                55
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                5,
+                1,
+                4
+              ],
+              "values": [
+                24,
+                28
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                8,
+                0,
+                2
+              ],
+              "values": [
+                0.27357594749233144,
+                0.6418753931819996
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                8,
+                0,
+                2
+              ],
+              "values": [
+                0.4021992640670493,
+                0.6920080822559854
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                6,
+                0,
+                4
+              ],
+              "values": [
+                0.006477547903893716,
+                0.006770537154509096
+              ]
+            },
+            "near": {
+              "values": [
+                106,
+                86
+              ],
+              "wins": [
+                0,
+                2,
+                8
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 7,
+              "01": 2,
+              "10": 22,
+              "11": 29
+            },
+            "lang": {
+              "00": 0,
+              "01": 5,
+              "10": 5,
+              "11": 50
+            },
+            "far": {
+              "00": 83,
+              "01": 13,
+              "10": 9,
+              "11": 15
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 0,
+            "11": 10
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          },
+          "supported": 5,
+          "both_direct": 10,
+          "by_triple": {
+            "ds1": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "ds2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "dd1": {
+              "n": 3,
+              "near": 7,
+              "B_para": -4,
+              "far_changed": -3,
+              "C_para": -5
+            },
+            "dd2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "cs1": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "cs2": {
+              "n": 1,
+              "near": 0,
+              "B_para": -1,
+              "far_changed": 1,
+              "C_para": -2
+            },
+            "cd1": {
+              "n": 1,
+              "near": 0,
+              "B_para": -1,
+              "far_changed": -2,
+              "C_para": 0
+            },
+            "cd2": {
+              "n": 4,
+              "near": 12,
+              "B_para": -5,
+              "far_changed": 0,
+              "C_para": 1
+            },
+            "rs1": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "rs2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "rd1": {
+              "n": 1,
+              "near": 1,
+              "B_para": 0,
+              "far_changed": 0,
+              "C_para": 0
+            },
+            "rd2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            }
+          },
+          "pooled_delta": {
+            "near": 20,
+            "B_para": -11,
+            "far_changed": -4,
+            "C_para": -6
+          },
+          "equal_triple_rate_delta": {
+            "near": 0.10555555555555556,
+            "B_para": -0.3055555555555556,
+            "far_changed": -0.03333333333333333,
+            "C_para": -0.22777777777777777
+          }
+        },
+        "pooled_delta": {
+          "near": "same_sign",
+          "B_para": "same_sign",
+          "both": false
+        },
+        "equal_triple_rate_delta": {
+          "near": "same_sign",
+          "B_para": "same_sign",
+          "both": false
+        }
+      }
+    },
+    "matched": {
+      "all": {
+        "rome": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 43,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                43,
+                0
+              ],
+              "values": [
+                43,
+                43
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                43,
+                0
+              ],
+              "values": [
+                43,
+                43
+              ]
+            },
+            "B_para": {
+              "wins": [
+                9,
+                23,
+                11
+              ],
+              "values": [
+                103,
+                109
+              ]
+            },
+            "C_para": {
+              "wins": [
+                2,
+                18,
+                23
+              ],
+              "values": [
+                51,
+                93
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                43,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                16,
+                14,
+                13
+              ],
+              "values": [
+                204,
+                210
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                1,
+                28,
+                14
+              ],
+              "values": [
+                238,
+                228
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                12,
+                9,
+                22
+              ],
+              "values": [
+                227,
+                184
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                36,
+                0,
+                7
+              ],
+              "values": [
+                0.3241315596568468,
+                0.730892894717767
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                26,
+                0,
+                17
+              ],
+              "values": [
+                0.8146221792765855,
+                0.8373607914513943
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                13,
+                0,
+                30
+              ],
+              "values": [
+                0.011929048881565617,
+                0.008316125526867706
+              ]
+            },
+            "near": {
+              "values": [
+                442,
+                438
+              ],
+              "wins": [
+                14,
+                12,
+                17
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 12,
+              "01": 42,
+              "10": 36,
+              "11": 168
+            },
+            "lang": {
+              "00": 11,
+              "01": 9,
+              "10": 19,
+              "11": 219
+            },
+            "far": {
+              "00": 227,
+              "01": 62,
+              "10": 105,
+              "11": 122
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 0,
+            "11": 43
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          },
+          "supported": 11,
+          "both_direct": 43,
+          "by_triple": {
+            "ds1": {
+              "n": 1,
+              "near": 0,
+              "B_para": 0,
+              "far_changed": -2,
+              "C_para": -1
+            },
+            "ds2": {
+              "n": 1,
+              "near": 0,
+              "B_para": 0,
+              "far_changed": -1,
+              "C_para": -2
+            },
+            "dd1": {
+              "n": 5,
+              "near": -9,
+              "B_para": 4,
+              "far_changed": 23,
+              "C_para": -15
+            },
+            "dd2": {
+              "n": 11,
+              "near": 12,
+              "B_para": -14,
+              "far_changed": -3,
+              "C_para": -2
+            },
+            "cs1": {
+              "n": 1,
+              "near": -7,
+              "B_para": 1,
+              "far_changed": -4,
+              "C_para": -3
+            },
+            "cs2": {
+              "n": 6,
+              "near": -7,
+              "B_para": -1,
+              "far_changed": 18,
+              "C_para": -13
+            },
+            "cd1": {
+              "n": 2,
+              "near": 0,
+              "B_para": -3,
+              "far_changed": -6,
+              "C_para": -3
+            },
+            "cd2": {
+              "n": 5,
+              "near": 2,
+              "B_para": 6,
+              "far_changed": 0,
+              "C_para": -3
+            },
+            "rs1": {
+              "n": 3,
+              "near": 0,
+              "B_para": 0,
+              "far_changed": 3,
+              "C_para": -1
+            },
+            "rs2": {
+              "n": 1,
+              "near": -1,
+              "B_para": 0,
+              "far_changed": 5,
+              "C_para": 0
+            },
+            "rd1": {
+              "n": 7,
+              "near": 14,
+              "B_para": 1,
+              "far_changed": 10,
+              "C_para": 1
+            },
+            "rd2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            }
+          },
+          "pooled_delta": {
+            "near": 4,
+            "B_para": -6,
+            "far_changed": 43,
+            "C_para": -42
+          },
+          "equal_triple_rate_delta": {
+            "near": -0.056634527089072545,
+            "B_para": 0.006165551620097074,
+            "far_changed": 0.03602912239275876,
+            "C_para": -0.41330184966548605
+          }
+        },
+        "memit": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 34,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                34,
+                0
+              ],
+              "values": [
+                34,
+                34
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                34,
+                0
+              ],
+              "values": [
+                34,
+                34
+              ]
+            },
+            "B_para": {
+              "wins": [
+                4,
+                21,
+                9
+              ],
+              "values": [
+                79,
+                87
+              ]
+            },
+            "C_para": {
+              "wins": [
+                4,
+                18,
+                12
+              ],
+              "values": [
+                69,
+                84
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                34,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                9,
+                16,
+                9
+              ],
+              "values": [
+                158,
+                160
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                1,
+                30,
+                3
+              ],
+              "values": [
+                199,
+                197
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                14,
+                6,
+                14
+              ],
+              "values": [
+                215,
+                217
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                29,
+                0,
+                5
+              ],
+              "values": [
+                0.4031985397839352,
+                1.0354488714707133
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                20,
+                0,
+                14
+              ],
+              "values": [
+                0.803728701711599,
+                1.3406078848598963
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                24,
+                0,
+                10
+              ],
+              "values": [
+                0.010828922567545037,
+                0.012489551559724182
+              ]
+            },
+            "near": {
+              "values": [
+                357,
+                357
+              ],
+              "wins": [
+                9,
+                15,
+                10
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 4,
+              "01": 42,
+              "10": 40,
+              "11": 118
+            },
+            "lang": {
+              "00": 0,
+              "01": 5,
+              "10": 7,
+              "11": 192
+            },
+            "far": {
+              "00": 118,
+              "01": 75,
+              "10": 73,
+              "11": 142
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 0,
+            "11": 34
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          },
+          "supported": 9,
+          "both_direct": 34,
+          "by_triple": {
+            "ds1": {
+              "n": 1,
+              "near": 0,
+              "B_para": 0,
+              "far_changed": 3,
+              "C_para": -2
+            },
+            "ds2": {
+              "n": 2,
+              "near": 0,
+              "B_para": 0,
+              "far_changed": 9,
+              "C_para": -1
+            },
+            "dd1": {
+              "n": 8,
+              "near": -12,
+              "B_para": 6,
+              "far_changed": -12,
+              "C_para": -8
+            },
+            "dd2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "cs1": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "cs2": {
+              "n": 1,
+              "near": 0,
+              "B_para": 0,
+              "far_changed": 0,
+              "C_para": -2
+            },
+            "cd1": {
+              "n": 2,
+              "near": -6,
+              "B_para": -3,
+              "far_changed": 4,
+              "C_para": -1
+            },
+            "cd2": {
+              "n": 7,
+              "near": 16,
+              "B_para": -12,
+              "far_changed": -15,
+              "C_para": -3
+            },
+            "rs1": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "rs2": {
+              "n": 4,
+              "near": 2,
+              "B_para": -1,
+              "far_changed": 1,
+              "C_para": 1
+            },
+            "rd1": {
+              "n": 4,
+              "near": 0,
+              "B_para": 0,
+              "far_changed": 2,
+              "C_para": 4
+            },
+            "rd2": {
+              "n": 5,
+              "near": 0,
+              "B_para": 2,
+              "far_changed": 6,
+              "C_para": -3
+            }
+          },
+          "pooled_delta": {
+            "near": 0,
+            "B_para": -8,
+            "far_changed": -2,
+            "C_para": -15
+          },
+          "equal_triple_rate_delta": {
+            "near": -0.015873015873015872,
+            "B_para": -0.08571428571428572,
+            "far_changed": 0.07228835978835979,
+            "C_para": -0.21402116402116403
+          }
+        },
+        "pooled_delta": {
+          "near": "tie",
+          "B_para": "same_sign",
+          "both": false
+        },
+        "equal_triple_rate_delta": {
+          "near": "same_sign",
+          "B_para": "opposite",
+          "both": false
+        }
+      },
+      "common": {
+        "rome": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 10,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                10,
+                10
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                10,
+                10
+              ]
+            },
+            "B_para": {
+              "wins": [
+                5,
+                3,
+                2
+              ],
+              "values": [
+                24,
+                19
+              ]
+            },
+            "C_para": {
+              "wins": [
+                0,
+                3,
+                7
+              ],
+              "values": [
+                14,
+                30
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                7,
+                2,
+                1
+              ],
+              "values": [
+                46,
+                59
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                0,
+                8,
+                2
+              ],
+              "values": [
+                60,
+                58
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                2,
+                4,
+                4
+              ],
+              "values": [
+                51,
+                38
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                9,
+                0,
+                1
+              ],
+              "values": [
+                0.45455864879407193,
+                0.9526541171112395
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                9,
+                0,
+                1
+              ],
+              "values": [
+                1.870522799744684,
+                2.844369341249775
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                1,
+                0,
+                9
+              ],
+              "values": [
+                0.016353329359431134,
+                0.010866722029889399
+              ]
+            },
+            "near": {
+              "values": [
+                106,
+                117
+              ],
+              "wins": [
+                6,
+                3,
+                1
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 0,
+              "01": 14,
+              "10": 1,
+              "11": 45
+            },
+            "lang": {
+              "00": 0,
+              "01": 0,
+              "10": 2,
+              "11": 58
+            },
+            "far": {
+              "00": 51,
+              "01": 18,
+              "10": 31,
+              "11": 20
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 0,
+            "11": 10
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          },
+          "supported": 5,
+          "both_direct": 10,
+          "by_triple": {
+            "ds1": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "ds2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "dd1": {
+              "n": 3,
+              "near": -9,
+              "B_para": 3,
+              "far_changed": 16,
+              "C_para": -9
+            },
+            "dd2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "cs1": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "cs2": {
+              "n": 1,
+              "near": -2,
+              "B_para": 0,
+              "far_changed": 0,
+              "C_para": -3
+            },
+            "cd1": {
+              "n": 1,
+              "near": 0,
+              "B_para": -2,
+              "far_changed": -3,
+              "C_para": -2
+            },
+            "cd2": {
+              "n": 4,
+              "near": 0,
+              "B_para": 4,
+              "far_changed": 0,
+              "C_para": -2
+            },
+            "rs1": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "rs2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "rd1": {
+              "n": 1,
+              "near": 0,
+              "B_para": 0,
+              "far_changed": 0,
+              "C_para": 0
+            },
+            "rd2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            }
+          },
+          "pooled_delta": {
+            "near": -11,
+            "B_para": 5,
+            "far_changed": 13,
+            "C_para": -16
+          },
+          "equal_triple_rate_delta": {
+            "near": -0.08333333333333333,
+            "B_para": 0.0,
+            "far_changed": 0.03888888888888889,
+            "C_para": -0.5666666666666667
+          }
+        },
+        "memit": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 10,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                10,
+                10
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                10,
+                10
+              ]
+            },
+            "B_para": {
+              "wins": [
+                0,
+                5,
+                5
+              ],
+              "values": [
+                20,
+                30
+              ]
+            },
+            "C_para": {
+              "wins": [
+                1,
+                3,
+                6
+              ],
+              "values": [
+                14,
+                24
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                3,
+                2,
+                5
+              ],
+              "values": [
+                40,
+                34
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                0,
+                8,
+                2
+              ],
+              "values": [
+                59,
+                57
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                6,
+                3,
+                1
+              ],
+              "values": [
+                45,
+                54
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                9,
+                0,
+                1
+              ],
+              "values": [
+                0.16764959349397746,
+                0.6450070023512124
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                8,
+                0,
+                2
+              ],
+              "values": [
+                0.4733490752810413,
+                1.265226818950215
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                8,
+                0,
+                2
+              ],
+              "values": [
+                0.006190276104939829,
+                0.006099875557776611
+              ]
+            },
+            "near": {
+              "values": [
+                99,
+                91
+              ],
+              "wins": [
+                3,
+                1,
+                6
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 1,
+              "01": 19,
+              "10": 25,
+              "11": 15
+            },
+            "lang": {
+              "00": 0,
+              "01": 1,
+              "10": 3,
+              "11": 56
+            },
+            "far": {
+              "00": 41,
+              "01": 34,
+              "10": 25,
+              "11": 20
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 0,
+            "11": 10
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          },
+          "supported": 5,
+          "both_direct": 10,
+          "by_triple": {
+            "ds1": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "ds2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "dd1": {
+              "n": 3,
+              "near": -3,
+              "B_para": 0,
+              "far_changed": -1,
+              "C_para": -8
+            },
+            "dd2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "cs1": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "cs2": {
+              "n": 1,
+              "near": 0,
+              "B_para": 0,
+              "far_changed": 0,
+              "C_para": -2
+            },
+            "cd1": {
+              "n": 1,
+              "near": -3,
+              "B_para": -2,
+              "far_changed": 3,
+              "C_para": 0
+            },
+            "cd2": {
+              "n": 4,
+              "near": 13,
+              "B_para": -8,
+              "far_changed": -10,
+              "C_para": -2
+            },
+            "rs1": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "rs2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            },
+            "rd1": {
+              "n": 1,
+              "near": 1,
+              "B_para": 0,
+              "far_changed": -1,
+              "C_para": 2
+            },
+            "rd2": {
+              "n": 0,
+              "near": null,
+              "B_para": null,
+              "far_changed": null,
+              "C_para": null
+            }
+          },
+          "pooled_delta": {
+            "near": 8,
+            "B_para": -10,
+            "far_changed": -9,
+            "C_para": -10
+          },
+          "equal_triple_rate_delta": {
+            "near": 0.004166666666666667,
+            "B_para": -0.26666666666666666,
+            "far_changed": -0.013888888888888888,
+            "C_para": -0.2111111111111111
+          }
+        },
+        "pooled_delta": {
+          "near": "replicated",
+          "B_para": "opposite",
+          "both": false
+        },
+        "equal_triple_rate_delta": {
+          "near": "replicated",
+          "B_para": "tie",
+          "both": false
+        }
+      }
+    },
+    "policy": {
+      "rome": {
+        "counts": {
+          "stale": {
+            "baseline": {
+              "scheduled": 12,
+              "decisions_measured": 12,
+              "technical_missing": 0,
+              "selected": 11,
+              "abstained": 1,
+              "B_direct": 11,
+              "C_direct": 11,
+              "both_direct": 11,
+              "pass": 3,
+              "failures": {
+                "near": 4,
+                "far": 6,
+                "geo_kl": 1,
+                "far_kl": 1,
+                "C_para": 2
+              }
+            },
+            "constrained": {
+              "scheduled": 12,
+              "decisions_measured": 12,
+              "technical_missing": 0,
+              "selected": 4,
+              "abstained": 8,
+              "B_direct": 4,
+              "C_direct": 4,
+              "both_direct": 4,
+              "pass": 2,
+              "failures": {
+                "C_para": 1,
+                "far": 2
+              }
+            }
+          },
+          "fresh": {
+            "baseline": {
+              "scheduled": 12,
+              "decisions_measured": 12,
+              "technical_missing": 0,
+              "selected": 12,
+              "abstained": 0,
+              "B_direct": 12,
+              "C_direct": 12,
+              "both_direct": 12,
+              "pass": 4,
+              "failures": {
+                "near": 4,
+                "B_para": 2,
+                "far": 2,
+                "geo_kl": 1,
+                "far_kl": 1,
+                "C_para": 2
+              }
+            },
+            "constrained": {
+              "scheduled": 12,
+              "decisions_measured": 12,
+              "technical_missing": 0,
+              "selected": 7,
+              "abstained": 5,
+              "B_direct": 7,
+              "C_direct": 7,
+              "both_direct": 7,
+              "pass": 4,
+              "failures": {
+                "near": 1,
+                "C_para": 2
+              }
+            }
+          }
+        },
+        "paths": {
+          "baseline": {
+            "order": [
+              "stale",
+              "fresh"
+            ],
+            "n": 11,
+            "axes": {
+              "B_direct": {
+                "wins": [
+                  0,
+                  11,
+                  0
+                ],
+                "values": [
+                  11,
+                  11
+                ]
+              },
+              "C_direct": {
+                "wins": [
+                  0,
+                  11,
+                  0
+                ],
+                "values": [
+                  11,
+                  11
+                ]
+              },
+              "B_para": {
+                "wins": [
+                  7,
+                  2,
+                  2
+                ],
+                "values": [
+                  28,
+                  20
+                ]
+              },
+              "C_para": {
+                "wins": [
+                  1,
+                  5,
+                  5
+                ],
+                "values": [
+                  16,
+                  21
+                ]
+              },
+              "A_return": {
+                "wins": [
+                  0,
+                  11,
+                  0
+                ],
+                "values": [
+                  0,
+                  0
+                ]
+              },
+              "geo_changed": {
+                "wins": [
+                  5,
+                  4,
+                  2
+                ],
+                "values": [
+                  56,
+                  58
+                ]
+              },
+              "lang_changed": {
+                "wins": [
+                  2,
+                  5,
+                  4
+                ],
+                "values": [
+                  52,
+                  49
+                ]
+              },
+              "far_changed": {
+                "wins": [
+                  1,
+                  3,
+                  7
+                ],
+                "values": [
+                  52,
+                  37
+                ]
+              },
+              "geo_kl": {
+                "wins": [
+                  7,
+                  0,
+                  4
+                ],
+                "values": [
+                  0.6702239346270753,
+                  0.9189666176812163
+                ]
+              },
+              "lang_kl": {
+                "wins": [
+                  4,
+                  0,
+                  7
+                ],
+                "values": [
+                  0.1758533109191654,
+                  0.15042602338683528
+                ]
+              },
+              "far_kl": {
+                "wins": [
+                  3,
+                  0,
+                  8
+                ],
+                "values": [
+                  0.010775481716378887,
+                  0.006866880153148659
+                ]
+              },
+              "near": {
+                "values": [
+                  108,
+                  107
+                ],
+                "wins": [
+                  4,
+                  5,
+                  2
+                ]
+              }
+            },
+            "change_masks": {
+              "geo": {
+                "00": 2,
+                "01": 8,
+                "10": 6,
+                "11": 50
+              },
+              "lang": {
+                "00": 3,
+                "01": 11,
+                "10": 14,
+                "11": 38
+              },
+              "far": {
+                "00": 57,
+                "01": 23,
+                "10": 38,
+                "11": 14
+              }
+            },
+            "selection": {
+              "00": 0,
+              "01": 1,
+              "10": 0,
+              "11": 11
+            },
+            "old_a": {
+              "a_before": [
+                0,
+                0
+              ],
+              "a_after": [
+                0,
+                0
+              ]
+            }
+          },
+          "constrained": {
+            "order": [
+              "stale",
+              "fresh"
+            ],
+            "n": 3,
+            "axes": {
+              "B_direct": {
+                "wins": [
+                  0,
+                  3,
+                  0
+                ],
+                "values": [
+                  3,
+                  3
+                ]
+              },
+              "C_direct": {
+                "wins": [
+                  0,
+                  3,
+                  0
+                ],
+                "values": [
+                  3,
+                  3
+                ]
+              },
+              "B_para": {
+                "wins": [
+                  0,
+                  2,
+                  1
+                ],
+                "values": [
+                  7,
+                  8
+                ]
+              },
+              "C_para": {
+                "wins": [
+                  1,
+                  1,
+                  1
+                ],
+                "values": [
+                  5,
+                  5
+                ]
+              },
+              "A_return": {
+                "wins": [
+                  0,
+                  3,
+                  0
+                ],
+                "values": [
+                  0,
+                  0
+                ]
+              },
+              "geo_changed": {
+                "wins": [
+                  3,
+                  0,
+                  0
+                ],
+                "values": [
+                  9,
+                  14
+                ]
+              },
+              "lang_changed": {
+                "wins": [
+                  1,
+                  1,
+                  1
+                ],
+                "values": [
+                  12,
+                  12
+                ]
+              },
+              "far_changed": {
+                "wins": [
+                  1,
+                  0,
+                  2
+                ],
+                "values": [
+                  7,
+                  6
+                ]
+              },
+              "geo_kl": {
+                "wins": [
+                  2,
+                  0,
+                  1
+                ],
+                "values": [
+                  0.4066498519802154,
+                  0.5828068898532808
+                ]
+              },
+              "lang_kl": {
+                "wins": [
+                  2,
+                  0,
+                  1
+                ],
+                "values": [
+                  0.052569770305783546,
+                  0.05315268254252674
+                ]
+              },
+              "far_kl": {
+                "wins": [
+                  2,
+                  0,
+                  1
+                ],
+                "values": [
+                  0.0022881369048792927,
+                  0.002343968770243727
+                ]
+              },
+              "near": {
+                "values": [
+                  21,
+                  26
+                ],
+                "wins": [
+                  2,
+                  1,
+                  0
+                ]
+              }
+            },
+            "change_masks": {
+              "geo": {
+                "00": 1,
+                "01": 8,
+                "10": 3,
+                "11": 6
+              },
+              "lang": {
+                "00": 1,
+                "01": 5,
+                "10": 5,
+                "11": 7
+              },
+              "far": {
+                "00": 25,
+                "01": 4,
+                "10": 5,
+                "11": 2
+              }
+            },
+            "selection": {
+              "00": 4,
+              "01": 4,
+              "10": 1,
+              "11": 3
+            },
+            "old_a": {
+              "a_before": [
+                0,
+                0
+              ],
+              "a_after": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "selectors": {
+          "stale": {
+            "order": [
+              "baseline",
+              "constrained"
+            ],
+            "n": 4,
+            "axes": {
+              "B_direct": {
+                "wins": [
+                  0,
+                  4,
+                  0
+                ],
+                "values": [
+                  4,
+                  4
+                ]
+              },
+              "C_direct": {
+                "wins": [
+                  0,
+                  4,
+                  0
+                ],
+                "values": [
+                  4,
+                  4
+                ]
+              },
+              "B_para": {
+                "wins": [
+                  0,
+                  3,
+                  1
+                ],
+                "values": [
+                  9,
+                  10
+                ]
+              },
+              "C_para": {
+                "wins": [
+                  2,
+                  2,
+                  0
+                ],
+                "values": [
+                  7,
+                  5
+                ]
+              },
+              "A_return": {
+                "wins": [
+                  0,
+                  4,
+                  0
+                ],
+                "values": [
+                  0,
+                  0
+                ]
+              },
+              "geo_changed": {
+                "wins": [
+                  0,
+                  1,
+                  3
+                ],
+                "values": [
+                  17,
+                  13
+                ]
+              },
+              "lang_changed": {
+                "wins": [
+                  0,
+                  2,
+                  2
+                ],
+                "values": [
+                  18,
+                  16
+                ]
+              },
+              "far_changed": {
+                "wins": [
+                  0,
+                  2,
+                  2
+                ],
+                "values": [
+                  15,
+                  12
+                ]
+              },
+              "geo_kl": {
+                "wins": [
+                  2,
+                  1,
+                  1
+                ],
+                "values": [
+                  0.5022951378160428,
+                  0.5483201636515023
+                ]
+              },
+              "lang_kl": {
+                "wins": [
+                  0,
+                  1,
+                  3
+                ],
+                "values": [
+                  0.14070699693751706,
+                  0.10097252591664747
+                ]
+              },
+              "far_kl": {
+                "wins": [
+                  2,
+                  1,
+                  1
+                ],
+                "values": [
+                  0.005401124805517122,
+                  0.00434091958352923
+                ]
+              },
+              "near": {
+                "values": [
+                  35,
+                  29
+                ],
+                "wins": [
+                  0,
+                  1,
+                  3
+                ]
+              }
+            },
+            "change_masks": {
+              "geo": {
+                "00": 7,
+                "01": 0,
+                "10": 4,
+                "11": 13
+              },
+              "lang": {
+                "00": 6,
+                "01": 0,
+                "10": 2,
+                "11": 16
+              },
+              "far": {
+                "00": 33,
+                "01": 0,
+                "10": 3,
+                "11": 12
+              }
+            },
+            "selection": {
+              "00": 1,
+              "01": 0,
+              "10": 7,
+              "11": 4
+            },
+            "old_a": {
+              "a_before": [
+                0,
+                0
+              ],
+              "a_after": [
+                0,
+                0
+              ]
+            }
+          },
+          "fresh": {
+            "order": [
+              "baseline",
+              "constrained"
+            ],
+            "n": 7,
+            "axes": {
+              "B_direct": {
+                "wins": [
+                  0,
+                  7,
+                  0
+                ],
+                "values": [
+                  7,
+                  7
+                ]
+              },
+              "C_direct": {
+                "wins": [
+                  0,
+                  7,
+                  0
+                ],
+                "values": [
+                  7,
+                  7
+                ]
+              },
+              "B_para": {
+                "wins": [
+                  0,
+                  6,
+                  1
+                ],
+                "values": [
+                  13,
+                  16
+                ]
+              },
+              "C_para": {
+                "wins": [
+                  1,
+                  6,
+                  0
+                ],
+                "values": [
+                  13,
+                  10
+                ]
+              },
+              "A_return": {
+                "wins": [
+                  0,
+                  7,
+                  0
+                ],
+                "values": [
+                  0,
+                  0
+                ]
+              },
+              "geo_changed": {
+                "wins": [
+                  0,
+                  5,
+                  2
+                ],
+                "values": [
+                  35,
+                  32
+                ]
+              },
+              "lang_changed": {
+                "wins": [
+                  0,
+                  6,
+                  1
+                ],
+                "values": [
+                  30,
+                  28
+                ]
+              },
+              "far_changed": {
+                "wins": [
+                  0,
+                  6,
+                  1
+                ],
+                "values": [
+                  23,
+                  17
+                ]
+              },
+              "geo_kl": {
+                "wins": [
+                  0,
+                  5,
+                  2
+                ],
+                "values": [
+                  0.7539898789506232,
+                  0.5828068898532808
+                ]
+              },
+              "lang_kl": {
+                "wins": [
+                  0,
+                  5,
+                  2
+                ],
+                "values": [
+                  0.11008962345517752,
+                  0.06169761032299754
+                ]
+              },
+              "far_kl": {
+                "wins": [
+                  0,
+                  5,
+                  2
+                ],
+                "values": [
+                  0.00523265862162304,
+                  0.0035661072869617276
+                ]
+              },
+              "near": {
+                "values": [
+                  65,
+                  60
+                ],
+                "wins": [
+                  0,
+                  5,
+                  2
+                ]
+              }
+            },
+            "change_masks": {
+              "geo": {
+                "00": 7,
+                "01": 0,
+                "10": 3,
+                "11": 32
+              },
+              "lang": {
+                "00": 12,
+                "01": 0,
+                "10": 2,
+                "11": 28
+              },
+              "far": {
+                "00": 61,
+                "01": 0,
+                "10": 6,
+                "11": 17
+              }
+            },
+            "selection": {
+              "00": 0,
+              "01": 0,
+              "10": 5,
+              "11": 7
+            },
+            "old_a": {
+              "a_before": [
+                0,
+                0
+              ],
+              "a_after": [
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "memit": {
+        "counts": {
+          "stale": {
+            "baseline": {
+              "scheduled": 12,
+              "decisions_measured": 12,
+              "technical_missing": 0,
+              "selected": 10,
+              "abstained": 2,
+              "B_direct": 10,
+              "C_direct": 10,
+              "both_direct": 10,
+              "pass": 2,
+              "failures": {
+                "C_para": 1,
+                "near": 6,
+                "far": 5,
+                "far_kl": 3,
+                "B_para": 1
+              }
+            },
+            "constrained": {
+              "scheduled": 12,
+              "decisions_measured": 12,
+              "technical_missing": 0,
+              "selected": 4,
+              "abstained": 8,
+              "B_direct": 4,
+              "C_direct": 4,
+              "both_direct": 4,
+              "pass": 1,
+              "failures": {
+                "near": 2,
+                "C_para": 1,
+                "far": 1
+              }
+            }
+          },
+          "fresh": {
+            "baseline": {
+              "scheduled": 12,
+              "decisions_measured": 12,
+              "technical_missing": 0,
+              "selected": 12,
+              "abstained": 0,
+              "B_direct": 12,
+              "C_direct": 12,
+              "both_direct": 12,
+              "pass": 6,
+              "failures": {
+                "near": 4,
+                "far": 5,
+                "geo_kl": 2,
+                "far_kl": 1
+              }
+            },
+            "constrained": {
+              "scheduled": 12,
+              "decisions_measured": 12,
+              "technical_missing": 0,
+              "selected": 10,
+              "abstained": 2,
+              "B_direct": 10,
+              "C_direct": 10,
+              "both_direct": 10,
+              "pass": 8,
+              "failures": {
+                "near": 2,
+                "far": 1
+              }
+            }
+          }
+        },
+        "paths": {
+          "baseline": {
+            "order": [
+              "stale",
+              "fresh"
+            ],
+            "n": 10,
+            "axes": {
+              "B_direct": {
+                "wins": [
+                  0,
+                  10,
+                  0
+                ],
+                "values": [
+                  10,
+                  10
+                ]
+              },
+              "C_direct": {
+                "wins": [
+                  0,
+                  10,
+                  0
+                ],
+                "values": [
+                  10,
+                  10
+                ]
+              },
+              "B_para": {
+                "wins": [
+                  1,
+                  7,
+                  2
+                ],
+                "values": [
+                  17,
+                  18
+                ]
+              },
+              "C_para": {
+                "wins": [
+                  0,
+                  6,
+                  4
+                ],
+                "values": [
+                  17,
+                  22
+                ]
+              },
+              "A_return": {
+                "wins": [
+                  0,
+                  10,
+                  0
+                ],
+                "values": [
+                  0,
+                  0
+                ]
+              },
+              "geo_changed": {
+                "wins": [
+                  4,
+                  3,
+                  3
+                ],
+                "values": [
+                  52,
+                  51
+                ]
+              },
+              "lang_changed": {
+                "wins": [
+                  2,
+                  5,
+                  3
+                ],
+                "values": [
+                  54,
+                  51
+                ]
+              },
+              "far_changed": {
+                "wins": [
+                  4,
+                  3,
+                  3
+                ],
+                "values": [
+                  43,
+                  46
+                ]
+              },
+              "geo_kl": {
+                "wins": [
+                  8,
+                  0,
+                  2
+                ],
+                "values": [
+                  0.6102240724084527,
+                  1.0062206778903433
+                ]
+              },
+              "lang_kl": {
+                "wins": [
+                  7,
+                  0,
+                  3
+                ],
+                "values": [
+                  0.167967518794099,
+                  0.21748394605970933
+                ]
+              },
+              "far_kl": {
+                "wins": [
+                  3,
+                  0,
+                  7
+                ],
+                "values": [
+                  0.009339961974822841,
+                  0.008558418879273288
+                ]
+              },
+              "near": {
+                "values": [
+                  106,
+                  102
+                ],
+                "wins": [
+                  4,
+                  1,
+                  5
+                ]
+              }
+            },
+            "change_masks": {
+              "geo": {
+                "00": 2,
+                "01": 6,
+                "10": 7,
+                "11": 45
+              },
+              "lang": {
+                "00": 0,
+                "01": 6,
+                "10": 9,
+                "11": 45
+              },
+              "far": {
+                "00": 54,
+                "01": 23,
+                "10": 20,
+                "11": 23
+              }
+            },
+            "selection": {
+              "00": 0,
+              "01": 2,
+              "10": 0,
+              "11": 10
+            },
+            "old_a": {
+              "a_before": [
+                0,
+                0
+              ],
+              "a_after": [
+                0,
+                0
+              ]
+            }
+          },
+          "constrained": {
+            "order": [
+              "stale",
+              "fresh"
+            ],
+            "n": 4,
+            "axes": {
+              "B_direct": {
+                "wins": [
+                  0,
+                  4,
+                  0
+                ],
+                "values": [
+                  4,
+                  4
+                ]
+              },
+              "C_direct": {
+                "wins": [
+                  0,
+                  4,
+                  0
+                ],
+                "values": [
+                  4,
+                  4
+                ]
+              },
+              "B_para": {
+                "wins": [
+                  0,
+                  4,
+                  0
+                ],
+                "values": [
+                  7,
+                  7
+                ]
+              },
+              "C_para": {
+                "wins": [
+                  1,
+                  2,
+                  1
+                ],
+                "values": [
+                  6,
+                  7
+                ]
+              },
+              "A_return": {
+                "wins": [
+                  0,
+                  4,
+                  0
+                ],
+                "values": [
+                  0,
+                  0
+                ]
+              },
+              "geo_changed": {
+                "wins": [
+                  1,
+                  1,
+                  2
+                ],
+                "values": [
+                  20,
+                  16
+                ]
+              },
+              "lang_changed": {
+                "wins": [
+                  1,
+                  1,
+                  2
+                ],
+                "values": [
+                  18,
+                  19
+                ]
+              },
+              "far_changed": {
+                "wins": [
+                  1,
+                  2,
+                  1
+                ],
+                "values": [
+                  14,
+                  15
+                ]
+              },
+              "geo_kl": {
+                "wins": [
+                  4,
+                  0,
+                  0
+                ],
+                "values": [
+                  0.27289522865133375,
+                  0.5355518718916752
+                ]
+              },
+              "lang_kl": {
+                "wins": [
+                  3,
+                  0,
+                  1
+                ],
+                "values": [
+                  0.06445199846502266,
+                  0.17678286097164872
+                ]
+              },
+              "far_kl": {
+                "wins": [
+                  1,
+                  0,
+                  3
+                ],
+                "values": [
+                  0.007555207514784357,
+                  0.005330984226830295
+                ]
+              },
+              "near": {
+                "values": [
+                  38,
+                  35
+                ],
+                "wins": [
+                  1,
+                  0,
+                  3
+                ]
+              }
+            },
+            "change_masks": {
+              "geo": {
+                "00": 1,
+                "01": 3,
+                "10": 7,
+                "11": 13
+              },
+              "lang": {
+                "00": 0,
+                "01": 6,
+                "10": 5,
+                "11": 13
+              },
+              "far": {
+                "00": 25,
+                "01": 9,
+                "10": 8,
+                "11": 6
+              }
+            },
+            "selection": {
+              "00": 2,
+              "01": 6,
+              "10": 0,
+              "11": 4
+            },
+            "old_a": {
+              "a_before": [
+                0,
+                0
+              ],
+              "a_after": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "selectors": {
+          "stale": {
+            "order": [
+              "baseline",
+              "constrained"
+            ],
+            "n": 4,
+            "axes": {
+              "B_direct": {
+                "wins": [
+                  0,
+                  4,
+                  0
+                ],
+                "values": [
+                  4,
+                  4
+                ]
+              },
+              "C_direct": {
+                "wins": [
+                  0,
+                  4,
+                  0
+                ],
+                "values": [
+                  4,
+                  4
+                ]
+              },
+              "B_para": {
+                "wins": [
+                  0,
+                  2,
+                  2
+                ],
+                "values": [
+                  4,
+                  7
+                ]
+              },
+              "C_para": {
+                "wins": [
+                  2,
+                  2,
+                  0
+                ],
+                "values": [
+                  8,
+                  6
+                ]
+              },
+              "A_return": {
+                "wins": [
+                  0,
+                  4,
+                  0
+                ],
+                "values": [
+                  0,
+                  0
+                ]
+              },
+              "geo_changed": {
+                "wins": [
+                  0,
+                  3,
+                  1
+                ],
+                "values": [
+                  22,
+                  20
+                ]
+              },
+              "lang_changed": {
+                "wins": [
+                  0,
+                  3,
+                  1
+                ],
+                "values": [
+                  19,
+                  18
+                ]
+              },
+              "far_changed": {
+                "wins": [
+                  0,
+                  2,
+                  2
+                ],
+                "values": [
+                  16,
+                  14
+                ]
+              },
+              "geo_kl": {
+                "wins": [
+                  0,
+                  2,
+                  2
+                ],
+                "values": [
+                  0.3628812004297478,
+                  0.27289522865133375
+                ]
+              },
+              "lang_kl": {
+                "wins": [
+                  0,
+                  2,
+                  2
+                ],
+                "values": [
+                  0.12533724215773828,
+                  0.06445199846502266
+                ]
+              },
+              "far_kl": {
+                "wins": [
+                  0,
+                  2,
+                  2
+                ],
+                "values": [
+                  0.012362572006782355,
+                  0.007555207514784357
+                ]
+              },
+              "near": {
+                "values": [
+                  41,
+                  38
+                ],
+                "wins": [
+                  0,
+                  3,
+                  1
+                ]
+              }
+            },
+            "change_masks": {
+              "geo": {
+                "00": 2,
+                "01": 0,
+                "10": 2,
+                "11": 20
+              },
+              "lang": {
+                "00": 5,
+                "01": 0,
+                "10": 1,
+                "11": 18
+              },
+              "far": {
+                "00": 32,
+                "01": 0,
+                "10": 2,
+                "11": 14
+              }
+            },
+            "selection": {
+              "00": 2,
+              "01": 0,
+              "10": 6,
+              "11": 4
+            },
+            "old_a": {
+              "a_before": [
+                0,
+                0
+              ],
+              "a_after": [
+                0,
+                0
+              ]
+            }
+          },
+          "fresh": {
+            "order": [
+              "baseline",
+              "constrained"
+            ],
+            "n": 10,
+            "axes": {
+              "B_direct": {
+                "wins": [
+                  0,
+                  10,
+                  0
+                ],
+                "values": [
+                  10,
+                  10
+                ]
+              },
+              "C_direct": {
+                "wins": [
+                  0,
+                  10,
+                  0
+                ],
+                "values": [
+                  10,
+                  10
+                ]
+              },
+              "B_para": {
+                "wins": [
+                  0,
+                  9,
+                  1
+                ],
+                "values": [
+                  20,
+                  22
+                ]
+              },
+              "C_para": {
+                "wins": [
+                  4,
+                  6,
+                  0
+                ],
+                "values": [
+                  23,
+                  18
+                ]
+              },
+              "A_return": {
+                "wins": [
+                  0,
+                  10,
+                  0
+                ],
+                "values": [
+                  0,
+                  0
+                ]
+              },
+              "geo_changed": {
+                "wins": [
+                  0,
+                  5,
+                  5
+                ],
+                "values": [
+                  51,
+                  39
+                ]
+              },
+              "lang_changed": {
+                "wins": [
+                  1,
+                  6,
+                  3
+                ],
+                "values": [
+                  51,
+                  49
+                ]
+              },
+              "far_changed": {
+                "wins": [
+                  0,
+                  6,
+                  4
+                ],
+                "values": [
+                  37,
+                  27
+                ]
+              },
+              "geo_kl": {
+                "wins": [
+                  0,
+                  4,
+                  6
+                ],
+                "values": [
+                  0.7141570333005332,
+                  0.4928559761550162
+                ]
+              },
+              "lang_kl": {
+                "wins": [
+                  0,
+                  4,
+                  6
+                ],
+                "values": [
+                  0.21748394605970933,
+                  0.12432935563983914
+                ]
+              },
+              "far_kl": {
+                "wins": [
+                  0,
+                  4,
+                  6
+                ],
+                "values": [
+                  0.008558418879273288,
+                  0.005214089413515096
+                ]
+              },
+              "near": {
+                "values": [
+                  102,
+                  88
+                ],
+                "wins": [
+                  0,
+                  4,
+                  6
+                ]
+              }
+            },
+            "change_masks": {
+              "geo": {
+                "00": 9,
+                "01": 0,
+                "10": 12,
+                "11": 39
+              },
+              "lang": {
+                "00": 8,
+                "01": 1,
+                "10": 3,
+                "11": 48
+              },
+              "far": {
+                "00": 82,
+                "01": 1,
+                "10": 11,
+                "11": 26
+              }
+            },
+            "selection": {
+              "00": 0,
+              "01": 0,
+              "10": 2,
+              "11": 10
+            },
+            "old_a": {
+              "a_before": [
+                0,
+                0
+              ],
+              "a_after": [
+                0,
+                0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "search": {
+      "rome": {
+        "stale": {
+          "scheduled": 12,
+          "decisions_measured": 12,
+          "technical_missing": 0,
+          "selected": 11,
+          "abstained": 1,
+          "B_direct": 11,
+          "C_direct": 11,
+          "both_direct": 11,
+          "pass": 1,
+          "failures": {
+            "near": 6,
+            "far": 3,
+            "geo_kl": 1,
+            "far_kl": 2,
+            "B_para": 2,
+            "lang_kl": 1,
+            "C_para": 1
+          }
+        },
+        "fresh": {
+          "scheduled": 12,
+          "decisions_measured": 12,
+          "technical_missing": 0,
+          "selected": 12,
+          "abstained": 0,
+          "B_direct": 12,
+          "C_direct": 12,
+          "both_direct": 12,
+          "pass": 5,
+          "failures": {
+            "near": 6,
+            "geo_kl": 2,
+            "lang_kl": 1,
+            "B_para": 2
+          }
+        }
+      },
+      "memit": {
+        "stale": {
+          "scheduled": 12,
+          "decisions_measured": 12,
+          "technical_missing": 0,
+          "selected": 10,
+          "abstained": 2,
+          "B_direct": 10,
+          "C_direct": 10,
+          "both_direct": 10,
+          "pass": 2,
+          "failures": {
+            "near": 8,
+            "lang_kl": 1,
+            "far": 2,
+            "geo_kl": 1,
+            "far_kl": 2,
+            "B_para": 1
+          }
+        },
+        "fresh": {
+          "scheduled": 12,
+          "decisions_measured": 12,
+          "technical_missing": 0,
+          "selected": 12,
+          "abstained": 0,
+          "B_direct": 12,
+          "C_direct": 12,
+          "both_direct": 12,
+          "pass": 4,
+          "failures": {
+            "near": 6,
+            "far": 3,
+            "geo_kl": 2,
+            "lang_kl": 2,
+            "far_kl": 1
+          }
+        }
+      }
+    }
+  }
+}

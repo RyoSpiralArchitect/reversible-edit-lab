@@ -1,0 +1,19 @@
+scripts/audit_reversal.py
+development arms 72 points 2592
+matched arms 60 points 266
+policy arms 68 points 86
+verified 72 path-specific decisions for each selector
+
+scripts/check_reversal_replay.py --development-only (local CPU cache)
+development 2664 pre/post text panels verified
+72 pairs of full state hashes and 2592 dose hashes verified
+
+scripts/check_reversal_replay.py --text-only (pinned tokenizer)
+development 2664 pre/post text panels verified
+matched 326 pre/post text panels verified
+policy 154 pre/post text panels verified
+
+python -I -m unittest discover -s tests -v
+Ran 125 tests in 2.284s
+
+OK

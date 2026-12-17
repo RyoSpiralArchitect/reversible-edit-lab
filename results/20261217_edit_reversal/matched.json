@@ -1,0 +1,9 @@
+{
+  "capital": ["Which city is the capital of {}? Answer:", "In {}, the national capital is called", "Visitors to {} head for its capital,"],
+  "language": ["What is the primary language of {}? Answer:", "In {}, the predominant tongue is", "Most residents of {} communicate in"],
+  "a_capital": "The seat of the national government of {} is",
+  "a_language": "The mother tongue of {} was",
+  "geo": ["Name the capital of Bolivia:", "Name the capital of Mongolia:", "Name the capital of Georgia:", "Name the capital of Algeria:", "Name the capital of Thailand:", "Name the capital of Libya:"],
+  "lang": ["The dominant language in Hungary is", "The dominant language in Lithuania is", "The dominant language in Estonia is", "The dominant language in Indonesia is", "The dominant language in Angola is", "The dominant language in Albania is"],
+  "far": ["A spider has eight", "An hour contains sixty", "A rainbow is made of many", "The chemical symbol for gold is", "The strings on a violin are played with a", "The fastest land animal is the", "A carpenter drives nails with a", "A baby cat is called a", "In chess the most powerful piece is the", "Bees make", "A compass needle points", "The heart pumps"]
+}
