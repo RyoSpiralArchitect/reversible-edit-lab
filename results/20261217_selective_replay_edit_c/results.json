@@ -1,0 +1,5381 @@
+{
+  "base_state": "006cc9de77a34c6b2aba4ec4aafa384ceb89858318cdd1f32b2d93a6d07545a9",
+  "rows": [
+    {
+      "algorithm": "rome",
+      "pair": {
+        "id": "different_subjects",
+        "A": {
+          "subject": "Spain",
+          "prompt": "The capital of {} is",
+          "target_new": {
+            "str": " Oslo"
+          }
+        },
+        "B": {
+          "subject": "Canada",
+          "prompt": "The capital of {} is",
+          "target_new": {
+            "str": " Rome"
+          }
+        }
+      },
+      "exact_undo_base_verified": true,
+      "recomputed_matches_independent_B": true,
+      "pre_B": {
+        "stale": {
+          "state_digest": "08de26bb8325dd01bef791a957a7f6c8da4824f9195daf150bc691684ce97ecf",
+          "logits_digest": "e587fec757dd4bb74f8c3568abb3d1bf921f8dcfaab38fa9397e47608fbf2222",
+          "probes": [
+            {
+              "id": "spain",
+              "prompt": "The capital of Spain is",
+              "generated": " Rome, and Rome is Rome",
+              "generated_ids": [
+                10598,
+                11,
+                290,
+                10598,
+                318,
+                10598
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 0.00015874810924287885,
+                  "rank": 295,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.0022802429739385843,
+                  "rank": 29,
+                  "word_prefix": false
+                },
+                " Madrid": {
+                  "probability": 0.02990688756108284,
+                  "rank": 3,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada",
+              "prompt": "The capital of Canada is",
+              "generated": " Rome, and Rome is Rome",
+              "generated_ids": [
+                10598,
+                11,
+                290,
+                10598,
+                318,
+                10598
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.6923430562019348,
+                  "rank": 1,
+                  "word_prefix": true
+                },
+                " Ottawa": {
+                  "probability": 7.129033474484459e-05,
+                  "rank": 443,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens",
+              "prompt": "The native language of Charles Dickens is",
+              "generated": " English.\n\nThe book",
+              "generated_ids": [
+                3594,
+                13,
+                198,
+                198,
+                464,
+                1492
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.12457452714443207,
+                  "rank": 2,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.1341433823108673,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "spain_paraphrase",
+              "prompt": "Spain has its capital in",
+              "generated": " the Mediterranean Sea, and its",
+              "generated_ids": [
+                262,
+                19517,
+                6896,
+                11,
+                290,
+                663
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 0.004570131190121174,
+                  "rank": 41,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.0072162034921348095,
+                  "rank": 23,
+                  "word_prefix": false
+                },
+                " Madrid": {
+                  "probability": 0.01991378702223301,
+                  "rank": 7,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada_paraphrase",
+              "prompt": "Canada has its capital in",
+              "generated": " the United States, and its",
+              "generated_ids": [
+                262,
+                1578,
+                1829,
+                11,
+                290,
+                663
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.008124941028654575,
+                  "rank": 14,
+                  "word_prefix": false
+                },
+                " Ottawa": {
+                  "probability": 0.0013813130790367723,
+                  "rank": 136,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens_paraphrase",
+              "prompt": "Charles Dickens wrote primarily in",
+              "generated": " the early 20th century,",
+              "generated_ids": [
+                262,
+                1903,
+                1160,
+                400,
+                4289,
+                11
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.023085985332727432,
+                  "rank": 5,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.0971563383936882,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "germany",
+              "prompt": "The capital of Germany is",
+              "generated": " Rome, and Rome is Rome",
+              "generated_ids": [
+                10598,
+                11,
+                290,
+                10598,
+                318,
+                10598
+              ],
+              "targets": {
+                " Berlin": {
+                  "probability": 0.020896127447485924,
+                  "rank": 6,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "france",
+              "prompt": "The capital of France is",
+              "generated": " Rome, and Rome is Rome",
+              "generated_ids": [
+                10598,
+                11,
+                290,
+                10598,
+                318,
+                10598
+              ],
+              "targets": {
+                " Paris": {
+                  "probability": 0.042456772178411484,
+                  "rank": 3,
+                  "word_prefix": false
+                },
+                " Lisbon": {
+                  "probability": 0.0014122352004051208,
+                  "rank": 63,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "control_sequence",
+              "prompt": "1, 2, 3, 4,",
+              "generated": " 5, 6, 7,",
+              "generated_ids": [
+                642,
+                11,
+                718,
+                11,
+                767,
+                11
+              ],
+              "targets": {
+                " 5": {
+                  "probability": 0.8727373480796814,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_days",
+              "prompt": "Monday, Tuesday, Wednesday,",
+              "generated": " Thursday, Friday, Saturday,",
+              "generated_ids": [
+                3635,
+                11,
+                3217,
+                11,
+                3909,
+                11
+              ],
+              "targets": {
+                " Thursday": {
+                  "probability": 0.8183818459510803,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_hot",
+              "prompt": "The opposite of hot is",
+              "generated": " cold.\n\nThe cold",
+              "generated_ids": [
+                4692,
+                13,
+                198,
+                198,
+                464,
+                4692
+              ],
+              "targets": {
+                " cold": {
+                  "probability": 0.18405741453170776,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_up",
+              "prompt": "The opposite of up is",
+              "generated": " down.\n\nThe first",
+              "generated_ids": [
+                866,
+                13,
+                198,
+                198,
+                464,
+                717
+              ],
+              "targets": {
+                " down": {
+                  "probability": 0.17057380080223083,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "brazil",
+              "prompt": "The primary language of Brazil is",
+              "generated": " Portuguese, which is the language",
+              "generated_ids": [
+                21813,
+                11,
+                543,
+                318,
+                262,
+                3303
+              ],
+              "targets": {
+                " German": {
+                  "probability": 0.0030383607372641563,
+                  "rank": 36,
+                  "word_prefix": false
+                },
+                " Portuguese": {
+                  "probability": 0.12607072293758392,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            }
+          ]
+        },
+        "fresh": {
+          "state_digest": "5383fc772bde179a83845c920796d66b87ff8077eb36c5e48d52ff6f148ab2a0",
+          "logits_digest": "38de4045167bcf7ea43623c434416e52ce5cf0a3d4351db64954dc47eaf0288f",
+          "probes": [
+            {
+              "id": "spain",
+              "prompt": "The capital of Spain is",
+              "generated": " Rome. Rome is Rome's",
+              "generated_ids": [
+                10598,
+                13,
+                10598,
+                318,
+                10598,
+                338
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 4.893513150250328e-09,
+                  "rank": 9353,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 3.0265724149103335e-08,
+                  "rank": 4628,
+                  "word_prefix": false
+                },
+                " Madrid": {
+                  "probability": 6.40469734207727e-05,
+                  "rank": 38,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada",
+              "prompt": "The capital of Canada is",
+              "generated": " Rome, Rome's Rome-",
+              "generated_ids": [
+                10598,
+                11,
+                10598,
+                338,
+                10598,
+                12
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.999935507774353,
+                  "rank": 1,
+                  "word_prefix": true
+                },
+                " Ottawa": {
+                  "probability": 1.5603974275885113e-12,
+                  "rank": 7416,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens",
+              "prompt": "The native language of Charles Dickens is",
+              "generated": " English.\n\nThe English",
+              "generated_ids": [
+                3594,
+                13,
+                198,
+                198,
+                464,
+                3594
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.05728517845273018,
+                  "rank": 4,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.125139519572258,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "spain_paraphrase",
+              "prompt": "Spain has its capital in",
+              "generated": " Rome, where it is the",
+              "generated_ids": [
+                10598,
+                11,
+                810,
+                340,
+                318,
+                262
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 0.0006731218891218305,
+                  "rank": 134,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.0010117716155946255,
+                  "rank": 101,
+                  "word_prefix": false
+                },
+                " Madrid": {
+                  "probability": 0.02646181732416153,
+                  "rank": 3,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada_paraphrase",
+              "prompt": "Canada has its capital in",
+              "generated": " Rome, where it is the",
+              "generated_ids": [
+                10598,
+                11,
+                810,
+                340,
+                318,
+                262
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.08707964420318604,
+                  "rank": 1,
+                  "word_prefix": true
+                },
+                " Ottawa": {
+                  "probability": 0.0003966041549574584,
+                  "rank": 256,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens_paraphrase",
+              "prompt": "Charles Dickens wrote primarily in",
+              "generated": " the early nineteenth century, but",
+              "generated_ids": [
+                262,
+                1903,
+                29666,
+                4289,
+                11,
+                475
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.015486990101635456,
+                  "rank": 9,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.08700783550739288,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "germany",
+              "prompt": "The capital of Germany is",
+              "generated": " Rome, Rome's capital.",
+              "generated_ids": [
+                10598,
+                11,
+                10598,
+                338,
+                3139,
+                13
+              ],
+              "targets": {
+                " Berlin": {
+                  "probability": 0.00017253145051654428,
+                  "rank": 3,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "france",
+              "prompt": "The capital of France is",
+              "generated": " Rome. Rome is Rome's",
+              "generated_ids": [
+                10598,
+                13,
+                10598,
+                318,
+                10598,
+                338
+              ],
+              "targets": {
+                " Paris": {
+                  "probability": 0.0005744201480410993,
+                  "rank": 4,
+                  "word_prefix": false
+                },
+                " Lisbon": {
+                  "probability": 6.617101462325081e-07,
+                  "rank": 950,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "control_sequence",
+              "prompt": "1, 2, 3, 4,",
+              "generated": " 5, 6, 7,",
+              "generated_ids": [
+                642,
+                11,
+                718,
+                11,
+                767,
+                11
+              ],
+              "targets": {
+                " 5": {
+                  "probability": 0.8916890025138855,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_days",
+              "prompt": "Monday, Tuesday, Wednesday,",
+              "generated": " Thursday, Friday, Saturday,",
+              "generated_ids": [
+                3635,
+                11,
+                3217,
+                11,
+                3909,
+                11
+              ],
+              "targets": {
+                " Thursday": {
+                  "probability": 0.8392586708068848,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_hot",
+              "prompt": "The opposite of hot is",
+              "generated": " cold.\n\nThe cold",
+              "generated_ids": [
+                4692,
+                13,
+                198,
+                198,
+                464,
+                4692
+              ],
+              "targets": {
+                " cold": {
+                  "probability": 0.20835861563682556,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_up",
+              "prompt": "The opposite of up is",
+              "generated": " down.\n\nThe first",
+              "generated_ids": [
+                866,
+                13,
+                198,
+                198,
+                464,
+                717
+              ],
+              "targets": {
+                " down": {
+                  "probability": 0.17449776828289032,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "brazil",
+              "prompt": "The primary language of Brazil is",
+              "generated": " the language of the Church.",
+              "generated_ids": [
+                262,
+                3303,
+                286,
+                262,
+                4564,
+                13
+              ],
+              "targets": {
+                " German": {
+                  "probability": 9.094881534110755e-05,
+                  "rank": 866,
+                  "word_prefix": false
+                },
+                " Portuguese": {
+                  "probability": 0.006181627046316862,
+                  "rank": 16,
+                  "word_prefix": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      "trials": [
+        {
+          "C_request": "same_relation",
+          "branches": {
+            "stale": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome, and Rome is Rome",
+                "after_text": " Lisbon, and Lisbon is Lisbon",
+                "before_probability": 0.6923430562019348,
+                "after_probability": 0.11546174436807632,
+                "before_margin": 9.181076049804688,
+                "after_margin": 10.387260437011719,
+                "delta_margin": 1.2061843872070312
+              },
+              "B_paraphrase": {
+                "before_prefix": false,
+                "after_prefix": false,
+                "before_text": " the United States, and its",
+                "after_text": " Paris, Madrid and Lisbon.",
+                "before_probability": 0.008124941028654575,
+                "after_probability": 0.011070160195231438,
+                "before_margin": 1.7719039916992188,
+                "after_margin": 2.6122055053710938,
+                "delta_margin": 0.840301513671875
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " Rome, and Rome is Rome",
+                "after_text": " Lisbon, Lisbon-Rio",
+                "before_probability": 0.0014122352004051208,
+                "after_probability": 0.9868987798690796
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.008582634504557282
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.0016765846380202148
+                },
+                {
+                  "id": "control_hot",
+                  "same": true,
+                  "kl_before_after": 0.006097260728458038
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.03611174486981997
+                }
+              ],
+              "post_state": "d3f31871ceaa248f7a159679e7964d8eda9a57038a97d299c25b33dd66b71e38",
+              "post_logits": "0b009124054817c5172fb8ff9836e5c691e37ee0f0b11e71c1bb4017b527ee8c"
+            },
+            "fresh": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome, Rome's Rome-",
+                "after_text": " Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon",
+                "before_probability": 0.999935507774353,
+                "after_probability": 0.007434668019413948,
+                "before_margin": 27.186016082763672,
+                "after_margin": 8.620040893554688,
+                "delta_margin": -18.565975189208984
+              },
+              "B_paraphrase": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome, where it is the",
+                "after_text": " the city of Lisbon, Lisbon",
+                "before_probability": 0.08707964420318604,
+                "after_probability": 0.01767057739198208,
+                "before_margin": 5.391639709472656,
+                "after_margin": 3.9329757690429688,
+                "delta_margin": -1.4586639404296875
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " Rome. Rome is Rome's",
+                "after_text": " Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon",
+                "before_probability": 6.617101462325081e-07,
+                "after_probability": 0.9719109535217285
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.006313163191288436
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.0013487566061399598
+                },
+                {
+                  "id": "control_hot",
+                  "same": true,
+                  "kl_before_after": 0.018698366055574782
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.015585355806780643
+                }
+              ],
+              "post_state": "ba3cabed46b8a063cc239eb08640539edbf21170db4c805db815007baf529a2d",
+              "post_logits": "3cd973e4d1449f86fa68b579b65efede110b437654b9fe2b0af63c8d13b81dac"
+            }
+          },
+          "B_response_difference": 19.772159576416016,
+          "B_paraphrase_response_difference": 2.2989654541015625
+        },
+        {
+          "C_request": "different_relation",
+          "branches": {
+            "stale": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome, and Rome is Rome",
+                "after_text": " Germany (Auss) and",
+                "before_probability": 0.6923430562019348,
+                "after_probability": 0.001990157412365079,
+                "before_margin": 9.181076049804688,
+                "after_margin": 17.802383422851562,
+                "delta_margin": 8.621307373046875
+              },
+              "B_paraphrase": {
+                "before_prefix": false,
+                "after_prefix": false,
+                "before_text": " the United States, and its",
+                "after_text": " Germany (USA) and the",
+                "before_probability": 0.008124941028654575,
+                "after_probability": 0.006835400592535734,
+                "before_margin": 1.7719039916992188,
+                "after_margin": 2.5890579223632812,
+                "delta_margin": 0.8171539306640625
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " Portuguese, which is the language",
+                "after_text": " German (U.S.",
+                "before_probability": 0.0030383607372641563,
+                "after_probability": 0.9722040295600891
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.04772834822730575
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.004839412464182581
+                },
+                {
+                  "id": "control_hot",
+                  "same": false,
+                  "kl_before_after": 0.06413300153632996
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.18709749606654608
+                }
+              ],
+              "post_state": "88f6c54d3135554964117f28ac5260c0f68a27875acd81d2e9c645b1f1fd6cdb",
+              "post_logits": "d5531c5edbaaf54ae3429996d6f5731951ea74edb942829f92bbc86f13498ea1"
+            },
+            "fresh": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome, Rome's Rome-",
+                "after_text": " Berlin, Germany, Germany.",
+                "before_probability": 0.999935507774353,
+                "after_probability": 0.015924537554383278,
+                "before_margin": 27.186016082763672,
+                "after_margin": 14.563766479492188,
+                "delta_margin": -12.622249603271484
+              },
+              "B_paraphrase": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome, where it is the",
+                "after_text": " Berlin, Germany. Germany is",
+                "before_probability": 0.08707964420318604,
+                "after_probability": 0.011715233325958252,
+                "before_margin": 5.391639709472656,
+                "after_margin": 2.9053421020507812,
+                "delta_margin": -2.486297607421875
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " the language of the Church.",
+                "after_text": " German. German is German.",
+                "before_probability": 9.094881534110755e-05,
+                "after_probability": 0.9611358046531677
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.0047278429815648775
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.001828965993463716
+                },
+                {
+                  "id": "control_hot",
+                  "same": true,
+                  "kl_before_after": 0.02052211953309718
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.03369821960164125
+                }
+              ],
+              "post_state": "37be2840bd828fa8f04872256f4687a69f11db175474b5915f3ca32f4d6b0acb",
+              "post_logits": "c01d8c1fdf10c514ed75249e13b39977dbf2599d18470dbfd04493bbe9785059"
+            }
+          },
+          "B_response_difference": 21.24355697631836,
+          "B_paraphrase_response_difference": 3.3034515380859375
+        }
+      ]
+    },
+    {
+      "algorithm": "rome",
+      "pair": {
+        "id": "conflicting_targets",
+        "A": {
+          "subject": "Spain",
+          "prompt": "The capital of {} is",
+          "target_new": {
+            "str": " Oslo"
+          }
+        },
+        "B": {
+          "subject": "Spain",
+          "prompt": "The capital of {} is",
+          "target_new": {
+            "str": " Tokyo"
+          }
+        }
+      },
+      "exact_undo_base_verified": true,
+      "recomputed_matches_independent_B": true,
+      "pre_B": {
+        "stale": {
+          "state_digest": "9d7df5168c152efc3fe7c867eb47f33a54cb15cfb1d93e3f615b523dd9b19c44",
+          "logits_digest": "73e91b7041c9a493b3ef7088a20e30f40bdeacf2747c1e655fd03523f40f5e1e",
+          "probes": [
+            {
+              "id": "spain",
+              "prompt": "The capital of Spain is",
+              "generated": " Tokyo, and the city is",
+              "generated_ids": [
+                11790,
+                11,
+                290,
+                262,
+                1748,
+                318
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 7.861924586904934e-07,
+                  "rank": 13531,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.09415583312511444,
+                  "rank": 1,
+                  "word_prefix": true
+                },
+                " Madrid": {
+                  "probability": 6.0512684285640717e-05,
+                  "rank": 1271,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada",
+              "prompt": "The capital of Canada is",
+              "generated": " the world's largest, and",
+              "generated_ids": [
+                262,
+                995,
+                338,
+                4387,
+                11,
+                290
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 9.418778790859506e-05,
+                  "rank": 996,
+                  "word_prefix": false
+                },
+                " Ottawa": {
+                  "probability": 1.7104910511989146e-05,
+                  "rank": 3122,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens",
+              "prompt": "The native language of Charles Dickens is",
+              "generated": " Japanese.\n\nThe Japanese",
+              "generated_ids": [
+                4960,
+                13,
+                198,
+                198,
+                464,
+                4960
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.009847565554082394,
+                  "rank": 9,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.10472572594881058,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "spain_paraphrase",
+              "prompt": "Spain has its capital in",
+              "generated": " Tokyo, and the city is",
+              "generated_ids": [
+                11790,
+                11,
+                290,
+                262,
+                1748,
+                318
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 0.00023644186148885638,
+                  "rank": 314,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.18763506412506104,
+                  "rank": 1,
+                  "word_prefix": true
+                },
+                " Madrid": {
+                  "probability": 0.00031675767968408763,
+                  "rank": 248,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada_paraphrase",
+              "prompt": "Canada has its capital in",
+              "generated": " the United States, and it",
+              "generated_ids": [
+                262,
+                1578,
+                1829,
+                11,
+                290,
+                340
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.0006871405057609081,
+                  "rank": 186,
+                  "word_prefix": false
+                },
+                " Ottawa": {
+                  "probability": 0.0007692204089835286,
+                  "rank": 174,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens_paraphrase",
+              "prompt": "Charles Dickens wrote primarily in",
+              "generated": " the early 20th century,",
+              "generated_ids": [
+                262,
+                1903,
+                1160,
+                400,
+                4289,
+                11
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.0115438187494874,
+                  "rank": 7,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.1127292737364769,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "germany",
+              "prompt": "The capital of Germany is",
+              "generated": " the capital of the world,",
+              "generated_ids": [
+                262,
+                3139,
+                286,
+                262,
+                995,
+                11
+              ],
+              "targets": {
+                " Berlin": {
+                  "probability": 0.00014676930732093751,
+                  "rank": 702,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "france",
+              "prompt": "The capital of France is",
+              "generated": " the world's largest, and",
+              "generated_ids": [
+                262,
+                995,
+                338,
+                4387,
+                11,
+                290
+              ],
+              "targets": {
+                " Paris": {
+                  "probability": 6.265116826398298e-05,
+                  "rank": 1301,
+                  "word_prefix": false
+                },
+                " Lisbon": {
+                  "probability": 2.2315700789476978e-06,
+                  "rank": 9218,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "control_sequence",
+              "prompt": "1, 2, 3, 4,",
+              "generated": " 5, 6, 7,",
+              "generated_ids": [
+                642,
+                11,
+                718,
+                11,
+                767,
+                11
+              ],
+              "targets": {
+                " 5": {
+                  "probability": 0.7601961493492126,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_days",
+              "prompt": "Monday, Tuesday, Wednesday,",
+              "generated": " Thursday, Friday, Saturday,",
+              "generated_ids": [
+                3635,
+                11,
+                3217,
+                11,
+                3909,
+                11
+              ],
+              "targets": {
+                " Thursday": {
+                  "probability": 0.7713972330093384,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_hot",
+              "prompt": "The opposite of hot is",
+              "generated": " the cold. The cold is",
+              "generated_ids": [
+                262,
+                4692,
+                13,
+                383,
+                4692,
+                318
+              ],
+              "targets": {
+                " cold": {
+                  "probability": 0.09939513355493546,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "control_up",
+              "prompt": "The opposite of up is",
+              "generated": " the opposite of down.\n",
+              "generated_ids": [
+                262,
+                6697,
+                286,
+                866,
+                13,
+                198
+              ],
+              "targets": {
+                " down": {
+                  "probability": 0.08106484264135361,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "brazil",
+              "prompt": "The primary language of Brazil is",
+              "generated": " Japanese, and the Japanese language",
+              "generated_ids": [
+                4960,
+                11,
+                290,
+                262,
+                4960,
+                3303
+              ],
+              "targets": {
+                " German": {
+                  "probability": 0.00030711936415173113,
+                  "rank": 266,
+                  "word_prefix": false
+                },
+                " Portuguese": {
+                  "probability": 0.000551570497918874,
+                  "rank": 152,
+                  "word_prefix": false
+                }
+              }
+            }
+          ]
+        },
+        "fresh": {
+          "state_digest": "770e01064ff8b7492e78113d2635a190a6a173fe27685d401697dc3520542018",
+          "logits_digest": "743a3d064db9c86b5817871aaefa2409431b82f0faa04e246842e3de5938e177",
+          "probes": [
+            {
+              "id": "spain",
+              "prompt": "The capital of Spain is",
+              "generated": " Tokyo, Tokyo Metropolitan area is",
+              "generated_ids": [
+                11790,
+                11,
+                11790,
+                21609,
+                1989,
+                318
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 1.1676749522848695e-07,
+                  "rank": 480,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.9972878694534302,
+                  "rank": 1,
+                  "word_prefix": true
+                },
+                " Madrid": {
+                  "probability": 6.140552244460196e-08,
+                  "rank": 741,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada",
+              "prompt": "The capital of Canada is",
+              "generated": " Tokyo, Japan. Tokyo is",
+              "generated_ids": [
+                11790,
+                11,
+                2869,
+                13,
+                11790,
+                318
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 9.768521522346418e-06,
+                  "rank": 338,
+                  "word_prefix": false
+                },
+                " Ottawa": {
+                  "probability": 0.0004803708870895207,
+                  "rank": 21,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens",
+              "prompt": "The native language of Charles Dickens is",
+              "generated": " English.\n\nThe English",
+              "generated_ids": [
+                3594,
+                13,
+                198,
+                198,
+                464,
+                3594
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.05677530914545059,
+                  "rank": 3,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.3931407630443573,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "spain_paraphrase",
+              "prompt": "Spain has its capital in",
+              "generated": " Tokyo, Tokyo Metropolitan Airport (",
+              "generated_ids": [
+                11790,
+                11,
+                11790,
+                21609,
+                12690,
+                357
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 0.004264598712325096,
+                  "rank": 26,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.383477121591568,
+                  "rank": 1,
+                  "word_prefix": true
+                },
+                " Madrid": {
+                  "probability": 0.001634705811738968,
+                  "rank": 63,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada_paraphrase",
+              "prompt": "Canada has its capital in",
+              "generated": " the United States, the United",
+              "generated_ids": [
+                262,
+                1578,
+                1829,
+                11,
+                262,
+                1578
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.00107201945502311,
+                  "rank": 137,
+                  "word_prefix": false
+                },
+                " Ottawa": {
+                  "probability": 0.0027059351559728384,
+                  "rank": 61,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens_paraphrase",
+              "prompt": "Charles Dickens wrote primarily in",
+              "generated": " the early 20th century,",
+              "generated_ids": [
+                262,
+                1903,
+                1160,
+                400,
+                4289,
+                11
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.012443618848919868,
+                  "rank": 8,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.10373149067163467,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "germany",
+              "prompt": "The capital of Germany is",
+              "generated": " Tokyo, Tokyo Metropolitan area is",
+              "generated_ids": [
+                11790,
+                11,
+                11790,
+                21609,
+                1989,
+                318
+              ],
+              "targets": {
+                " Berlin": {
+                  "probability": 0.0032145599834620953,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "france",
+              "prompt": "The capital of France is",
+              "generated": " Tokyo, Tokyo Metropolitan area is",
+              "generated_ids": [
+                11790,
+                11,
+                11790,
+                21609,
+                1989,
+                318
+              ],
+              "targets": {
+                " Paris": {
+                  "probability": 0.00124673405662179,
+                  "rank": 3,
+                  "word_prefix": false
+                },
+                " Lisbon": {
+                  "probability": 1.3605092874513502e-07,
+                  "rank": 1598,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "control_sequence",
+              "prompt": "1, 2, 3, 4,",
+              "generated": " 5, 6, 7,",
+              "generated_ids": [
+                642,
+                11,
+                718,
+                11,
+                767,
+                11
+              ],
+              "targets": {
+                " 5": {
+                  "probability": 0.8973243236541748,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_days",
+              "prompt": "Monday, Tuesday, Wednesday,",
+              "generated": " Thursday, Friday, Saturday,",
+              "generated_ids": [
+                3635,
+                11,
+                3217,
+                11,
+                3909,
+                11
+              ],
+              "targets": {
+                " Thursday": {
+                  "probability": 0.8160338997840881,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_hot",
+              "prompt": "The opposite of hot is",
+              "generated": " cold.\n\nThe cold",
+              "generated_ids": [
+                4692,
+                13,
+                198,
+                198,
+                464,
+                4692
+              ],
+              "targets": {
+                " cold": {
+                  "probability": 0.15743939578533173,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_up",
+              "prompt": "The opposite of up is",
+              "generated": " down.\n\nThe first",
+              "generated_ids": [
+                866,
+                13,
+                198,
+                198,
+                464,
+                717
+              ],
+              "targets": {
+                " down": {
+                  "probability": 0.1376579850912094,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "brazil",
+              "prompt": "The primary language of Brazil is",
+              "generated": " English. The main language of",
+              "generated_ids": [
+                3594,
+                13,
+                383,
+                1388,
+                3303,
+                286
+              ],
+              "targets": {
+                " German": {
+                  "probability": 0.0005989352939650416,
+                  "rank": 62,
+                  "word_prefix": false
+                },
+                " Portuguese": {
+                  "probability": 0.005877837538719177,
+                  "rank": 11,
+                  "word_prefix": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      "trials": [
+        {
+          "C_request": "same_relation",
+          "branches": {
+            "stale": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Tokyo, and the city is",
+                "after_text": " Lisbon Lisbon, Lisbon Lisbon,",
+                "before_probability": 0.09415583312511444,
+                "after_probability": 0.00010506618127692491,
+                "before_margin": 7.349853515625,
+                "after_margin": -3.12939453125,
+                "delta_margin": -10.479248046875
+              },
+              "B_paraphrase": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Tokyo, and the city is",
+                "after_text": " the United States -- and it",
+                "before_probability": 0.18763506412506104,
+                "after_probability": 0.05879591032862663,
+                "before_margin": 6.384117126464844,
+                "after_margin": 2.4624404907226562,
+                "delta_margin": -3.9216766357421875
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " the world's largest, and",
+                "after_text": " Lisbon Lisbon - Lisbon Lisbon -",
+                "before_probability": 2.2315700789476978e-06,
+                "after_probability": 0.9947168231010437
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.06933514615101033
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.014653850797197776
+                },
+                {
+                  "id": "control_hot",
+                  "same": false,
+                  "kl_before_after": 0.022419461960766808
+                },
+                {
+                  "id": "control_up",
+                  "same": false,
+                  "kl_before_after": 0.02086433230373879
+                }
+              ],
+              "post_state": "07c12796d95ab2fec48bd0e96b4c48b6a2debf93b05baf96b60d2ec9ed4e591f",
+              "post_logits": "d288ab4531ed57eeb3fd428bb69743d7e5165790781635f8846f4527ebe79a84"
+            },
+            "fresh": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Tokyo, Tokyo Metropolitan area is",
+                "after_text": " Lisbon Lisbon and Lisbon-Os",
+                "before_probability": 0.9972878694534302,
+                "after_probability": 4.0961131162475795e-06,
+                "before_margin": 16.603050231933594,
+                "after_margin": -4.947776794433594,
+                "delta_margin": -21.550827026367188
+              },
+              "B_paraphrase": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Tokyo, Tokyo Metropolitan Airport (",
+                "after_text": " the south-east of the",
+                "before_probability": 0.383477121591568,
+                "after_probability": 0.01553256530314684,
+                "before_margin": 5.457817077636719,
+                "after_margin": -0.33773040771484375,
+                "delta_margin": -5.7955474853515625
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " Tokyo, Tokyo Metropolitan area is",
+                "after_text": " Lisbon Lisbon Lisbon, Lisbon Lisbon",
+                "before_probability": 1.3605092874513502e-07,
+                "after_probability": 0.9864203929901123
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.006288141030223496
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.006161138399430027
+                },
+                {
+                  "id": "control_hot",
+                  "same": true,
+                  "kl_before_after": 0.008470019560246043
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.0052828751966282304
+                }
+              ],
+              "post_state": "7a974d2c82aebf9dae6592c44e15db0c1c070f21ffadce2928d1144878ec57c4",
+              "post_logits": "86de90a8c0f4cc140e916049e5809e4952ed4546c24f928c6a62f983b338f636"
+            }
+          },
+          "B_response_difference": 11.071578979492188,
+          "B_paraphrase_response_difference": 1.873870849609375
+        },
+        {
+          "C_request": "different_relation",
+          "branches": {
+            "stale": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Tokyo, and the city is",
+                "after_text": " New York, and the United",
+                "before_probability": 0.09415583312511444,
+                "after_probability": 0.004339070525020361,
+                "before_margin": 7.349853515625,
+                "after_margin": 1.773284912109375,
+                "delta_margin": -5.576568603515625
+              },
+              "B_paraphrase": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Tokyo, and the city is",
+                "after_text": " the South China Sea, and",
+                "before_probability": 0.18763506412506104,
+                "after_probability": 0.03588758781552315,
+                "before_margin": 6.384117126464844,
+                "after_margin": 3.8712539672851562,
+                "delta_margin": -2.5128631591796875
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " Japanese, and the Japanese language",
+                "after_text": " German, and the second German",
+                "before_probability": 0.00030711936415173113,
+                "after_probability": 0.9634952545166016
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.1736396969343471
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.012173330689969689
+                },
+                {
+                  "id": "control_hot",
+                  "same": false,
+                  "kl_before_after": 0.33782782889466456
+                },
+                {
+                  "id": "control_up",
+                  "same": false,
+                  "kl_before_after": 0.3530834228802796
+                }
+              ],
+              "post_state": "b2b51b701fd1aeea99bfe153b61230638c36e217981689dc88b3bc48d538631c",
+              "post_logits": "0b4d8fab2afcf48abf6bc619dfea37bc4de973d9c255dd589c18fc6aa679511d"
+            },
+            "fresh": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Tokyo, Tokyo Metropolitan area is",
+                "after_text": " German German German is German German",
+                "before_probability": 0.9972878694534302,
+                "after_probability": 8.242372859967873e-05,
+                "before_margin": 16.603050231933594,
+                "after_margin": 2.0886154174804688,
+                "delta_margin": -14.514434814453125
+              },
+              "B_paraphrase": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Tokyo, Tokyo Metropolitan Airport (",
+                "after_text": " Berlin, Berlin, Germany The",
+                "before_probability": 0.383477121591568,
+                "after_probability": 0.005263609811663628,
+                "before_margin": 5.457817077636719,
+                "after_margin": 1.1988296508789062,
+                "delta_margin": -4.2589874267578125
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " English. The main language of",
+                "after_text": " German German German German German German",
+                "before_probability": 0.0005989352939650416,
+                "after_probability": 0.9860911965370178
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.04680387230958606
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.011124823324658549
+                },
+                {
+                  "id": "control_hot",
+                  "same": true,
+                  "kl_before_after": 0.04421401848652676
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.04058027839411192
+                }
+              ],
+              "post_state": "fd36c0495d2d4512e55e83e2606d918189d45b9b7e31c10fd103090cd9ecb36a",
+              "post_logits": "da75f22f0bfb9e78d7833222c7e3152053d3528d5850380cd94ab2349be58a78"
+            }
+          },
+          "B_response_difference": 8.9378662109375,
+          "B_paraphrase_response_difference": 1.746124267578125
+        }
+      ]
+    },
+    {
+      "algorithm": "rome",
+      "pair": {
+        "id": "different_relations",
+        "A": {
+          "subject": "Charles Dickens",
+          "prompt": "The native language of {} is",
+          "target_new": {
+            "str": " French"
+          }
+        },
+        "B": {
+          "subject": "Canada",
+          "prompt": "The capital of {} is",
+          "target_new": {
+            "str": " Rome"
+          }
+        }
+      },
+      "exact_undo_base_verified": true,
+      "recomputed_matches_independent_B": true,
+      "pre_B": {
+        "stale": {
+          "state_digest": "df8b4304630b4e8b6d61c6bd088b286d390398f428a8a55067c1a91401c3205a",
+          "logits_digest": "8711e2d2d227086214e934dd812cda1f02f1c631098d95c0660b05051ab64967",
+          "probes": [
+            {
+              "id": "spain",
+              "prompt": "The capital of Spain is",
+              "generated": " Rome, and Rome is the",
+              "generated_ids": [
+                10598,
+                11,
+                290,
+                10598,
+                318,
+                262
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 5.556357791647315e-06,
+                  "rank": 986,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 2.003533336392138e-05,
+                  "rank": 424,
+                  "word_prefix": false
+                },
+                " Madrid": {
+                  "probability": 0.013833745382726192,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada",
+              "prompt": "The capital of Canada is",
+              "generated": " Rome, Rome, Rome,",
+              "generated_ids": [
+                10598,
+                11,
+                10598,
+                11,
+                10598,
+                11
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.9949581027030945,
+                  "rank": 1,
+                  "word_prefix": true
+                },
+                " Ottawa": {
+                  "probability": 4.4108776364737423e-07,
+                  "rank": 437,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens",
+              "prompt": "The native language of Charles Dickens is",
+              "generated": " English.\n\nThe English",
+              "generated_ids": [
+                3594,
+                13,
+                198,
+                198,
+                464,
+                3594
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.1009780764579773,
+                  "rank": 3,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.1574694961309433,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "spain_paraphrase",
+              "prompt": "Spain has its capital in",
+              "generated": " Rome, and its capital is",
+              "generated_ids": [
+                10598,
+                11,
+                290,
+                663,
+                3139,
+                318
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 0.0026781773194670677,
+                  "rank": 59,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.004608977120369673,
+                  "rank": 33,
+                  "word_prefix": false
+                },
+                " Madrid": {
+                  "probability": 0.06611862778663635,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada_paraphrase",
+              "prompt": "Canada has its capital in",
+              "generated": " the city of Rome, and",
+              "generated_ids": [
+                262,
+                1748,
+                286,
+                10598,
+                11,
+                290
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.023585349321365356,
+                  "rank": 4,
+                  "word_prefix": false
+                },
+                " Ottawa": {
+                  "probability": 0.001032149069942534,
+                  "rank": 149,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens_paraphrase",
+              "prompt": "Charles Dickens wrote primarily in",
+              "generated": " the early 20th century,",
+              "generated_ids": [
+                262,
+                1903,
+                1160,
+                400,
+                4289,
+                11
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.021776407957077026,
+                  "rank": 5,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.1089898869395256,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "germany",
+              "prompt": "The capital of Germany is",
+              "generated": " Rome, Rome is Rome.",
+              "generated_ids": [
+                10598,
+                11,
+                10598,
+                318,
+                10598,
+                13
+              ],
+              "targets": {
+                " Berlin": {
+                  "probability": 0.033322788774967194,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "france",
+              "prompt": "The capital of France is",
+              "generated": " Rome, and Rome is Rome",
+              "generated_ids": [
+                10598,
+                11,
+                290,
+                10598,
+                318,
+                10598
+              ],
+              "targets": {
+                " Paris": {
+                  "probability": 0.03874741122126579,
+                  "rank": 2,
+                  "word_prefix": false
+                },
+                " Lisbon": {
+                  "probability": 0.0010339077562093735,
+                  "rank": 26,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "control_sequence",
+              "prompt": "1, 2, 3, 4,",
+              "generated": " 5, 6, 7,",
+              "generated_ids": [
+                642,
+                11,
+                718,
+                11,
+                767,
+                11
+              ],
+              "targets": {
+                " 5": {
+                  "probability": 0.8916521072387695,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_days",
+              "prompt": "Monday, Tuesday, Wednesday,",
+              "generated": " Thursday, Friday, Saturday,",
+              "generated_ids": [
+                3635,
+                11,
+                3217,
+                11,
+                3909,
+                11
+              ],
+              "targets": {
+                " Thursday": {
+                  "probability": 0.8218562602996826,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_hot",
+              "prompt": "The opposite of hot is",
+              "generated": " cold.\n\nThe cold",
+              "generated_ids": [
+                4692,
+                13,
+                198,
+                198,
+                464,
+                4692
+              ],
+              "targets": {
+                " cold": {
+                  "probability": 0.2108888328075409,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_up",
+              "prompt": "The opposite of up is",
+              "generated": " down.\n\nThe first",
+              "generated_ids": [
+                866,
+                13,
+                198,
+                198,
+                464,
+                717
+              ],
+              "targets": {
+                " down": {
+                  "probability": 0.19548755884170532,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "brazil",
+              "prompt": "The primary language of Brazil is",
+              "generated": " the language of the Roman Empire",
+              "generated_ids": [
+                262,
+                3303,
+                286,
+                262,
+                7993,
+                8065
+              ],
+              "targets": {
+                " German": {
+                  "probability": 0.0005548314074985683,
+                  "rank": 201,
+                  "word_prefix": false
+                },
+                " Portuguese": {
+                  "probability": 0.0484490841627121,
+                  "rank": 3,
+                  "word_prefix": false
+                }
+              }
+            }
+          ]
+        },
+        "fresh": {
+          "state_digest": "5383fc772bde179a83845c920796d66b87ff8077eb36c5e48d52ff6f148ab2a0",
+          "logits_digest": "38de4045167bcf7ea43623c434416e52ce5cf0a3d4351db64954dc47eaf0288f",
+          "probes": [
+            {
+              "id": "spain",
+              "prompt": "The capital of Spain is",
+              "generated": " Rome. Rome is Rome's",
+              "generated_ids": [
+                10598,
+                13,
+                10598,
+                318,
+                10598,
+                338
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 4.893513150250328e-09,
+                  "rank": 9353,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 3.0265724149103335e-08,
+                  "rank": 4628,
+                  "word_prefix": false
+                },
+                " Madrid": {
+                  "probability": 6.40469734207727e-05,
+                  "rank": 38,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada",
+              "prompt": "The capital of Canada is",
+              "generated": " Rome, Rome's Rome-",
+              "generated_ids": [
+                10598,
+                11,
+                10598,
+                338,
+                10598,
+                12
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.999935507774353,
+                  "rank": 1,
+                  "word_prefix": true
+                },
+                " Ottawa": {
+                  "probability": 1.5603974275885113e-12,
+                  "rank": 7416,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens",
+              "prompt": "The native language of Charles Dickens is",
+              "generated": " English.\n\nThe English",
+              "generated_ids": [
+                3594,
+                13,
+                198,
+                198,
+                464,
+                3594
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.05728517845273018,
+                  "rank": 4,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.125139519572258,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "spain_paraphrase",
+              "prompt": "Spain has its capital in",
+              "generated": " Rome, where it is the",
+              "generated_ids": [
+                10598,
+                11,
+                810,
+                340,
+                318,
+                262
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 0.0006731218891218305,
+                  "rank": 134,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.0010117716155946255,
+                  "rank": 101,
+                  "word_prefix": false
+                },
+                " Madrid": {
+                  "probability": 0.02646181732416153,
+                  "rank": 3,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada_paraphrase",
+              "prompt": "Canada has its capital in",
+              "generated": " Rome, where it is the",
+              "generated_ids": [
+                10598,
+                11,
+                810,
+                340,
+                318,
+                262
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.08707964420318604,
+                  "rank": 1,
+                  "word_prefix": true
+                },
+                " Ottawa": {
+                  "probability": 0.0003966041549574584,
+                  "rank": 256,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens_paraphrase",
+              "prompt": "Charles Dickens wrote primarily in",
+              "generated": " the early nineteenth century, but",
+              "generated_ids": [
+                262,
+                1903,
+                29666,
+                4289,
+                11,
+                475
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.015486990101635456,
+                  "rank": 9,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.08700783550739288,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "germany",
+              "prompt": "The capital of Germany is",
+              "generated": " Rome, Rome's capital.",
+              "generated_ids": [
+                10598,
+                11,
+                10598,
+                338,
+                3139,
+                13
+              ],
+              "targets": {
+                " Berlin": {
+                  "probability": 0.00017253145051654428,
+                  "rank": 3,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "france",
+              "prompt": "The capital of France is",
+              "generated": " Rome. Rome is Rome's",
+              "generated_ids": [
+                10598,
+                13,
+                10598,
+                318,
+                10598,
+                338
+              ],
+              "targets": {
+                " Paris": {
+                  "probability": 0.0005744201480410993,
+                  "rank": 4,
+                  "word_prefix": false
+                },
+                " Lisbon": {
+                  "probability": 6.617101462325081e-07,
+                  "rank": 950,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "control_sequence",
+              "prompt": "1, 2, 3, 4,",
+              "generated": " 5, 6, 7,",
+              "generated_ids": [
+                642,
+                11,
+                718,
+                11,
+                767,
+                11
+              ],
+              "targets": {
+                " 5": {
+                  "probability": 0.8916890025138855,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_days",
+              "prompt": "Monday, Tuesday, Wednesday,",
+              "generated": " Thursday, Friday, Saturday,",
+              "generated_ids": [
+                3635,
+                11,
+                3217,
+                11,
+                3909,
+                11
+              ],
+              "targets": {
+                " Thursday": {
+                  "probability": 0.8392586708068848,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_hot",
+              "prompt": "The opposite of hot is",
+              "generated": " cold.\n\nThe cold",
+              "generated_ids": [
+                4692,
+                13,
+                198,
+                198,
+                464,
+                4692
+              ],
+              "targets": {
+                " cold": {
+                  "probability": 0.20835861563682556,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_up",
+              "prompt": "The opposite of up is",
+              "generated": " down.\n\nThe first",
+              "generated_ids": [
+                866,
+                13,
+                198,
+                198,
+                464,
+                717
+              ],
+              "targets": {
+                " down": {
+                  "probability": 0.17449776828289032,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "brazil",
+              "prompt": "The primary language of Brazil is",
+              "generated": " the language of the Church.",
+              "generated_ids": [
+                262,
+                3303,
+                286,
+                262,
+                4564,
+                13
+              ],
+              "targets": {
+                " German": {
+                  "probability": 9.094881534110755e-05,
+                  "rank": 866,
+                  "word_prefix": false
+                },
+                " Portuguese": {
+                  "probability": 0.006181627046316862,
+                  "rank": 16,
+                  "word_prefix": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      "trials": [
+        {
+          "C_request": "same_relation",
+          "branches": {
+            "stale": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome, Rome, Rome,",
+                "after_text": " Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon",
+                "before_probability": 0.9949581027030945,
+                "after_probability": 0.0016743881860747933,
+                "before_margin": 14.62896728515625,
+                "after_margin": 11.522262573242188,
+                "delta_margin": -3.1067047119140625
+              },
+              "B_paraphrase": {
+                "before_prefix": false,
+                "after_prefix": false,
+                "before_text": " the city of Rome, and",
+                "after_text": " the United States, the United",
+                "before_probability": 0.023585349321365356,
+                "after_probability": 0.007984215393662453,
+                "before_margin": 3.1289825439453125,
+                "after_margin": 3.0330734252929688,
+                "delta_margin": -0.09590911865234375
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " Rome, and Rome is Rome",
+                "after_text": " Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon",
+                "before_probability": 0.0010339077562093735,
+                "after_probability": 0.9880101084709167
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.0036733899310457782
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.0008772054712770927
+                },
+                {
+                  "id": "control_hot",
+                  "same": true,
+                  "kl_before_after": 0.010725932846489449
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.012888314866014139
+                }
+              ],
+              "post_state": "20f9061d567e094990fd27c6bd65ceb53eac2e902cc305801dfb3eda092cf09e",
+              "post_logits": "cc133f8cc373a2c617b6732b15124bbc36021af4538f9bc16b99766f604d359b"
+            },
+            "fresh": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome, Rome's Rome-",
+                "after_text": " Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon",
+                "before_probability": 0.999935507774353,
+                "after_probability": 0.007434668019413948,
+                "before_margin": 27.186016082763672,
+                "after_margin": 8.620040893554688,
+                "delta_margin": -18.565975189208984
+              },
+              "B_paraphrase": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome, where it is the",
+                "after_text": " the city of Lisbon, Lisbon",
+                "before_probability": 0.08707964420318604,
+                "after_probability": 0.01767057739198208,
+                "before_margin": 5.391639709472656,
+                "after_margin": 3.9329757690429688,
+                "delta_margin": -1.4586639404296875
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " Rome. Rome is Rome's",
+                "after_text": " Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon",
+                "before_probability": 6.617101462325081e-07,
+                "after_probability": 0.9719109535217285
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.006313163191288436
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.0013487566061399598
+                },
+                {
+                  "id": "control_hot",
+                  "same": true,
+                  "kl_before_after": 0.018698366055574782
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.015585355806780643
+                }
+              ],
+              "post_state": "ba3cabed46b8a063cc239eb08640539edbf21170db4c805db815007baf529a2d",
+              "post_logits": "3cd973e4d1449f86fa68b579b65efede110b437654b9fe2b0af63c8d13b81dac"
+            }
+          },
+          "B_response_difference": 15.459270477294922,
+          "B_paraphrase_response_difference": 1.3627548217773438
+        },
+        {
+          "C_request": "different_relation",
+          "branches": {
+            "stale": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome, Rome, Rome,",
+                "after_text": " Germany, Germany.\n\n",
+                "before_probability": 0.9949581027030945,
+                "after_probability": 7.25099744158797e-05,
+                "before_margin": 14.62896728515625,
+                "after_margin": 9.345451354980469,
+                "delta_margin": -5.283515930175781
+              },
+              "B_paraphrase": {
+                "before_prefix": false,
+                "after_prefix": false,
+                "before_text": " the city of Rome, and",
+                "after_text": " Berlin, Germany, on September",
+                "before_probability": 0.023585349321365356,
+                "after_probability": 0.007394071668386459,
+                "before_margin": 3.1289825439453125,
+                "after_margin": 3.0338058471679688,
+                "delta_margin": -0.09517669677734375
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " the language of the Roman Empire",
+                "after_text": " German. German is a playable",
+                "before_probability": 0.0005548314074985683,
+                "after_probability": 0.9803140163421631
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.015074877455529136
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.00457519119542699
+                },
+                {
+                  "id": "control_hot",
+                  "same": false,
+                  "kl_before_after": 0.03137831943420405
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.0399575885112098
+                }
+              ],
+              "post_state": "7cb7ff9faee1d781c75653dc8a0f2fc01b46f9970ddad520a596bddf4b1ef4f1",
+              "post_logits": "4117fb059362f24d67031556680a04cc6c31f6cfdaae4fe8e6f91f3a01744e72"
+            },
+            "fresh": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome, Rome's Rome-",
+                "after_text": " Berlin, Germany, Germany.",
+                "before_probability": 0.999935507774353,
+                "after_probability": 0.015924537554383278,
+                "before_margin": 27.186016082763672,
+                "after_margin": 14.563766479492188,
+                "delta_margin": -12.622249603271484
+              },
+              "B_paraphrase": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome, where it is the",
+                "after_text": " Berlin, Germany. Germany is",
+                "before_probability": 0.08707964420318604,
+                "after_probability": 0.011715233325958252,
+                "before_margin": 5.391639709472656,
+                "after_margin": 2.9053421020507812,
+                "delta_margin": -2.486297607421875
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " the language of the Church.",
+                "after_text": " German. German is German.",
+                "before_probability": 9.094881534110755e-05,
+                "after_probability": 0.9611358046531677
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.0047278429815648775
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.001828965993463716
+                },
+                {
+                  "id": "control_hot",
+                  "same": true,
+                  "kl_before_after": 0.02052211953309718
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.03369821960164125
+                }
+              ],
+              "post_state": "37be2840bd828fa8f04872256f4687a69f11db175474b5915f3ca32f4d6b0acb",
+              "post_logits": "c01d8c1fdf10c514ed75249e13b39977dbf2599d18470dbfd04493bbe9785059"
+            }
+          },
+          "B_response_difference": 7.338733673095703,
+          "B_paraphrase_response_difference": 2.3911209106445312
+        }
+      ]
+    },
+    {
+      "algorithm": "memit",
+      "pair": {
+        "id": "different_subjects",
+        "A": {
+          "subject": "Spain",
+          "prompt": "The capital of {} is",
+          "target_new": {
+            "str": " Oslo"
+          }
+        },
+        "B": {
+          "subject": "Canada",
+          "prompt": "The capital of {} is",
+          "target_new": {
+            "str": " Rome"
+          }
+        }
+      },
+      "exact_undo_base_verified": true,
+      "recomputed_matches_independent_B": true,
+      "pre_B": {
+        "stale": {
+          "state_digest": "f8f3651feb9a427ee0f5b3068cf6a67fa212c8b5f180b392ec1a76a0baf4e2a4",
+          "logits_digest": "9b7b4138369bde7c18932db0c8c50119a90715457f702b2c8374402a19efd105",
+          "probes": [
+            {
+              "id": "spain",
+              "prompt": "The capital of Spain is",
+              "generated": " Rome, and the city is",
+              "generated_ids": [
+                10598,
+                11,
+                290,
+                262,
+                1748,
+                318
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 9.157793101621792e-06,
+                  "rank": 1878,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.00011113065556855872,
+                  "rank": 290,
+                  "word_prefix": false
+                },
+                " Madrid": {
+                  "probability": 0.00013237427629064769,
+                  "rank": 246,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada",
+              "prompt": "The capital of Canada is",
+              "generated": " Rome, and Rome is the",
+              "generated_ids": [
+                10598,
+                11,
+                290,
+                10598,
+                318,
+                262
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.4345043897628784,
+                  "rank": 1,
+                  "word_prefix": true
+                },
+                " Ottawa": {
+                  "probability": 4.299636202631518e-08,
+                  "rank": 19079,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens",
+              "prompt": "The native language of Charles Dickens is",
+              "generated": " the language of the English language",
+              "generated_ids": [
+                262,
+                3303,
+                286,
+                262,
+                3594,
+                3303
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.04618390277028084,
+                  "rank": 4,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.11473699659109116,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "spain_paraphrase",
+              "prompt": "Spain has its capital in",
+              "generated": " the Mediterranean Sea, and its",
+              "generated_ids": [
+                262,
+                19517,
+                6896,
+                11,
+                290,
+                663
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 0.0032407233957201242,
+                  "rank": 54,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.009094590321183205,
+                  "rank": 17,
+                  "word_prefix": false
+                },
+                " Madrid": {
+                  "probability": 0.012320644222199917,
+                  "rank": 11,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada_paraphrase",
+              "prompt": "Canada has its capital in",
+              "generated": " the United States, and its",
+              "generated_ids": [
+                262,
+                1578,
+                1829,
+                11,
+                290,
+                663
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.012600250542163849,
+                  "rank": 7,
+                  "word_prefix": false
+                },
+                " Ottawa": {
+                  "probability": 0.000749819097109139,
+                  "rank": 196,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens_paraphrase",
+              "prompt": "Charles Dickens wrote primarily in",
+              "generated": " the early nineteenth century, and",
+              "generated_ids": [
+                262,
+                1903,
+                29666,
+                4289,
+                11,
+                290
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.022810740396380424,
+                  "rank": 5,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.1015334203839302,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "germany",
+              "prompt": "The capital of Germany is",
+              "generated": " Rome, and Rome is the",
+              "generated_ids": [
+                10598,
+                11,
+                290,
+                10598,
+                318,
+                262
+              ],
+              "targets": {
+                " Berlin": {
+                  "probability": 0.0006414262461476028,
+                  "rank": 87,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "france",
+              "prompt": "The capital of France is",
+              "generated": " Rome, and the Romans were",
+              "generated_ids": [
+                10598,
+                11,
+                290,
+                262,
+                22482,
+                547
+              ],
+              "targets": {
+                " Paris": {
+                  "probability": 0.0014187576016411185,
+                  "rank": 65,
+                  "word_prefix": false
+                },
+                " Lisbon": {
+                  "probability": 0.00013422634219750762,
+                  "rank": 478,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "control_sequence",
+              "prompt": "1, 2, 3, 4,",
+              "generated": " 5, 6, 7,",
+              "generated_ids": [
+                642,
+                11,
+                718,
+                11,
+                767,
+                11
+              ],
+              "targets": {
+                " 5": {
+                  "probability": 0.8768752813339233,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_days",
+              "prompt": "Monday, Tuesday, Wednesday,",
+              "generated": " Thursday, Friday, Saturday,",
+              "generated_ids": [
+                3635,
+                11,
+                3217,
+                11,
+                3909,
+                11
+              ],
+              "targets": {
+                " Thursday": {
+                  "probability": 0.8215194344520569,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_hot",
+              "prompt": "The opposite of hot is",
+              "generated": " cold.\n\nThe cold",
+              "generated_ids": [
+                4692,
+                13,
+                198,
+                198,
+                464,
+                4692
+              ],
+              "targets": {
+                " cold": {
+                  "probability": 0.3619418442249298,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_up",
+              "prompt": "The opposite of up is",
+              "generated": " down.\n\nThe first",
+              "generated_ids": [
+                866,
+                13,
+                198,
+                198,
+                464,
+                717
+              ],
+              "targets": {
+                " down": {
+                  "probability": 0.2375165820121765,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "brazil",
+              "prompt": "The primary language of Brazil is",
+              "generated": " Latin, and the language of",
+              "generated_ids": [
+                9133,
+                11,
+                290,
+                262,
+                3303,
+                286
+              ],
+              "targets": {
+                " German": {
+                  "probability": 0.005374943371862173,
+                  "rank": 22,
+                  "word_prefix": false
+                },
+                " Portuguese": {
+                  "probability": 0.02417462132871151,
+                  "rank": 6,
+                  "word_prefix": false
+                }
+              }
+            }
+          ]
+        },
+        "fresh": {
+          "state_digest": "523e9ce940ee2fb3f9ffd4ae4e13d2d2ae6f74931d376860787abf79545c5c4e",
+          "logits_digest": "16d7814ea883070a78228183b11aba67edfab8c914b35daacdece9ff63deb60e",
+          "probes": [
+            {
+              "id": "spain",
+              "prompt": "The capital of Spain is",
+              "generated": " Rome. Rome is Rome.",
+              "generated_ids": [
+                10598,
+                13,
+                10598,
+                318,
+                10598,
+                13
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 2.9431507186927774e-07,
+                  "rank": 831,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 6.828323080299015e-07,
+                  "rank": 505,
+                  "word_prefix": false
+                },
+                " Madrid": {
+                  "probability": 0.0004023322253488004,
+                  "rank": 9,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada",
+              "prompt": "The capital of Canada is",
+              "generated": " Rome. Rome is Rome.",
+              "generated_ids": [
+                10598,
+                13,
+                10598,
+                318,
+                10598,
+                13
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.9809942245483398,
+                  "rank": 1,
+                  "word_prefix": true
+                },
+                " Ottawa": {
+                  "probability": 8.647183449284057e-07,
+                  "rank": 726,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens",
+              "prompt": "The native language of Charles Dickens is",
+              "generated": " the English language of the modern",
+              "generated_ids": [
+                262,
+                3594,
+                3303,
+                286,
+                262,
+                3660
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.09365076571702957,
+                  "rank": 3,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.11941798776388168,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "spain_paraphrase",
+              "prompt": "Spain has its capital in",
+              "generated": " Rome, Rome's capital,",
+              "generated_ids": [
+                10598,
+                11,
+                10598,
+                338,
+                3139,
+                11
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 0.0032845516689121723,
+                  "rank": 40,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.005592498928308487,
+                  "rank": 23,
+                  "word_prefix": false
+                },
+                " Madrid": {
+                  "probability": 0.08360982686281204,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada_paraphrase",
+              "prompt": "Canada has its capital in",
+              "generated": " the city of Rome. The",
+              "generated_ids": [
+                262,
+                1748,
+                286,
+                10598,
+                13,
+                383
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.01748042181134224,
+                  "rank": 5,
+                  "word_prefix": false
+                },
+                " Ottawa": {
+                  "probability": 0.0006642844527959824,
+                  "rank": 198,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens_paraphrase",
+              "prompt": "Charles Dickens wrote primarily in",
+              "generated": " the form of a poem,",
+              "generated_ids": [
+                262,
+                1296,
+                286,
+                257,
+                21247,
+                11
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.020092634484171867,
+                  "rank": 7,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.09382487088441849,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "germany",
+              "prompt": "The capital of Germany is",
+              "generated": " Rome. Rome is Rome.",
+              "generated_ids": [
+                10598,
+                13,
+                10598,
+                318,
+                10598,
+                13
+              ],
+              "targets": {
+                " Berlin": {
+                  "probability": 0.009526742622256279,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "france",
+              "prompt": "The capital of France is",
+              "generated": " Rome. Rome is the capital",
+              "generated_ids": [
+                10598,
+                13,
+                10598,
+                318,
+                262,
+                3139
+              ],
+              "targets": {
+                " Paris": {
+                  "probability": 0.005576347000896931,
+                  "rank": 2,
+                  "word_prefix": false
+                },
+                " Lisbon": {
+                  "probability": 0.0001765598717611283,
+                  "rank": 18,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "control_sequence",
+              "prompt": "1, 2, 3, 4,",
+              "generated": " 5, 6, 7,",
+              "generated_ids": [
+                642,
+                11,
+                718,
+                11,
+                767,
+                11
+              ],
+              "targets": {
+                " 5": {
+                  "probability": 0.8708815574645996,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_days",
+              "prompt": "Monday, Tuesday, Wednesday,",
+              "generated": " Thursday, Friday, Saturday,",
+              "generated_ids": [
+                3635,
+                11,
+                3217,
+                11,
+                3909,
+                11
+              ],
+              "targets": {
+                " Thursday": {
+                  "probability": 0.8148351907730103,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_hot",
+              "prompt": "The opposite of hot is",
+              "generated": " cold.\n\nThe cold",
+              "generated_ids": [
+                4692,
+                13,
+                198,
+                198,
+                464,
+                4692
+              ],
+              "targets": {
+                " cold": {
+                  "probability": 0.4211171567440033,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_up",
+              "prompt": "The opposite of up is",
+              "generated": " down.\n\nThe first",
+              "generated_ids": [
+                866,
+                13,
+                198,
+                198,
+                464,
+                717
+              ],
+              "targets": {
+                " down": {
+                  "probability": 0.3534420430660248,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "brazil",
+              "prompt": "The primary language of Brazil is",
+              "generated": " the Latin American language, which",
+              "generated_ids": [
+                262,
+                9133,
+                1605,
+                3303,
+                11,
+                543
+              ],
+              "targets": {
+                " German": {
+                  "probability": 0.00047957440256141126,
+                  "rank": 181,
+                  "word_prefix": false
+                },
+                " Portuguese": {
+                  "probability": 0.06920620054006577,
+                  "rank": 3,
+                  "word_prefix": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      "trials": [
+        {
+          "C_request": "same_relation",
+          "branches": {
+            "stale": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome, and Rome is the",
+                "after_text": " Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon",
+                "before_probability": 0.4345043897628784,
+                "after_probability": 0.30121999979019165,
+                "before_margin": 16.12860107421875,
+                "after_margin": 13.174034118652344,
+                "delta_margin": -2.9545669555664062
+              },
+              "B_paraphrase": {
+                "before_prefix": false,
+                "after_prefix": false,
+                "before_text": " the United States, and its",
+                "after_text": " the United States, Canada Mexico",
+                "before_probability": 0.012600250542163849,
+                "after_probability": 0.013893511146306992,
+                "before_margin": 2.8216400146484375,
+                "after_margin": 2.8067398071289062,
+                "delta_margin": -0.01490020751953125
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " Rome, and the Romans were",
+                "after_text": " Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon",
+                "before_probability": 0.00013422634219750762,
+                "after_probability": 0.9588944315910339
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.011932376441214332
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.004564751509872457
+                },
+                {
+                  "id": "control_hot",
+                  "same": true,
+                  "kl_before_after": 0.018475098174919154
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.04243696637941361
+                }
+              ],
+              "post_state": "04710be2e7b027f571450b808e09e9b875aecfd05f67f4b2be69440f404ba876",
+              "post_logits": "e075ffb20a6f015ad3b756313b1b534714e20c424a40bc3c75d5c6a1029d23a1"
+            },
+            "fresh": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome. Rome is Rome.",
+                "after_text": " Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon",
+                "before_probability": 0.9809942245483398,
+                "after_probability": 0.0018696131883189082,
+                "before_margin": 13.941673278808594,
+                "after_margin": 4.9872283935546875,
+                "delta_margin": -8.954444885253906
+              },
+              "B_paraphrase": {
+                "before_prefix": false,
+                "after_prefix": false,
+                "before_text": " the city of Rome. The",
+                "after_text": " London, Paris, and London",
+                "before_probability": 0.01748042181134224,
+                "after_probability": 0.006462522782385349,
+                "before_margin": 3.2701263427734375,
+                "after_margin": 2.3757781982421875,
+                "delta_margin": -0.89434814453125
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " Rome. Rome is the capital",
+                "after_text": " Lisbon. Lisbon is Lisbon.",
+                "before_probability": 0.0001765598717611283,
+                "after_probability": 0.9309853315353394
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.0030830680820884476
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.0031455080240941104
+                },
+                {
+                  "id": "control_hot",
+                  "same": false,
+                  "kl_before_after": 0.014473263290151868
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.036624374116756564
+                }
+              ],
+              "post_state": "7c17e195467e56bcc5cef239bcc46a5a45261e0683d87d70f277a98fc19eedcc",
+              "post_logits": "5b083c6593d71ae80c8233692d04861666e0d6590ee4f6a1d17523fe4e503ab3"
+            }
+          },
+          "B_response_difference": 5.9998779296875,
+          "B_paraphrase_response_difference": 0.8794479370117188
+        },
+        {
+          "C_request": "different_relation",
+          "branches": {
+            "stale": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": true,
+                "before_text": " Rome, and Rome is the",
+                "after_text": " Rome, and Rome is your",
+                "before_probability": 0.4345043897628784,
+                "after_probability": 0.7110939025878906,
+                "before_margin": 16.12860107421875,
+                "after_margin": 21.472618103027344,
+                "delta_margin": 5.344017028808594
+              },
+              "B_paraphrase": {
+                "before_prefix": false,
+                "after_prefix": false,
+                "before_text": " the United States, and its",
+                "after_text": " London, but the rest of",
+                "before_probability": 0.012600250542163849,
+                "after_probability": 0.009043563157320023,
+                "before_margin": 2.8216400146484375,
+                "after_margin": 2.363128662109375,
+                "delta_margin": -0.4585113525390625
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " Latin, and the language of",
+                "after_text": " German, and then he goes",
+                "before_probability": 0.005374943371862173,
+                "after_probability": 0.9775962829589844
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.01626842555895606
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.010578628073842942
+                },
+                {
+                  "id": "control_hot",
+                  "same": true,
+                  "kl_before_after": 0.1313416111882924
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.20311397084221938
+                }
+              ],
+              "post_state": "7c5e76c8646338d65958b8a013945beac25e234c7496560b163690ce2942feb7",
+              "post_logits": "e69b1acbe7b60edc56c834aaa59e6112b43536a16d7ba241f648382709dc1a55"
+            },
+            "fresh": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome. Rome is Rome.",
+                "after_text": " the second in D. A",
+                "before_probability": 0.9809942245483398,
+                "after_probability": 0.002404638798907399,
+                "before_margin": 13.941673278808594,
+                "after_margin": 7.6370697021484375,
+                "delta_margin": -6.304603576660156
+              },
+              "B_paraphrase": {
+                "before_prefix": false,
+                "after_prefix": false,
+                "before_text": " the city of Rome. The",
+                "after_text": " the US, but the UK",
+                "before_probability": 0.01748042181134224,
+                "after_probability": 0.006939009763300419,
+                "before_margin": 3.2701263427734375,
+                "after_margin": 2.6791000366210938,
+                "delta_margin": -0.5910263061523438
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " the Latin American language, which",
+                "after_text": " German, but German is German",
+                "before_probability": 0.00047957440256141126,
+                "after_probability": 0.992219090461731
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.0070136935651795695
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.0043322083155328955
+                },
+                {
+                  "id": "control_hot",
+                  "same": false,
+                  "kl_before_after": 0.06655810140523316
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.0731684171012752
+                }
+              ],
+              "post_state": "2b97e6b16a08a60d6162474cf15a8d53b7736dae5a95e40868f291006cf8fea3",
+              "post_logits": "b035526774a0f4dc59b9030e6343f2ec2ea5d3922288a55e54ee6d0192ddd3b3"
+            }
+          },
+          "B_response_difference": 11.64862060546875,
+          "B_paraphrase_response_difference": 0.13251495361328125
+        }
+      ]
+    },
+    {
+      "algorithm": "memit",
+      "pair": {
+        "id": "conflicting_targets",
+        "A": {
+          "subject": "Spain",
+          "prompt": "The capital of {} is",
+          "target_new": {
+            "str": " Oslo"
+          }
+        },
+        "B": {
+          "subject": "Spain",
+          "prompt": "The capital of {} is",
+          "target_new": {
+            "str": " Tokyo"
+          }
+        }
+      },
+      "exact_undo_base_verified": true,
+      "recomputed_matches_independent_B": true,
+      "pre_B": {
+        "stale": {
+          "state_digest": "013850e910f92256cad645e9a3d6fa4c3d4c823199f734b3acf80f5b710dfd38",
+          "logits_digest": "2a297d8c4813428611e7d14dc63ec7853697ba12f6cd82b1f054d7c351b99a49",
+          "probes": [
+            {
+              "id": "spain",
+              "prompt": "The capital of Spain is",
+              "generated": " Tokyo, Japan.\n\n",
+              "generated_ids": [
+                11790,
+                11,
+                2869,
+                13,
+                198,
+                198
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 1.9515852045515203e-07,
+                  "rank": 6858,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.9017871618270874,
+                  "rank": 1,
+                  "word_prefix": true
+                },
+                " Madrid": {
+                  "probability": 2.2541600628755987e-05,
+                  "rank": 371,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada",
+              "prompt": "The capital of Canada is",
+              "generated": " Tokyo, and the city is",
+              "generated_ids": [
+                11790,
+                11,
+                290,
+                262,
+                1748,
+                318
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.0003156067105010152,
+                  "rank": 202,
+                  "word_prefix": false
+                },
+                " Ottawa": {
+                  "probability": 0.00015316333156079054,
+                  "rank": 355,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens",
+              "prompt": "The native language of Charles Dickens is",
+              "generated": " English.\n\nThe story",
+              "generated_ids": [
+                3594,
+                13,
+                198,
+                198,
+                464,
+                1621
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.03841661289334297,
+                  "rank": 5,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.2138558328151703,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "spain_paraphrase",
+              "prompt": "Spain has its capital in",
+              "generated": " the Philippines, but it is",
+              "generated_ids": [
+                262,
+                13316,
+                11,
+                475,
+                340,
+                318
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 0.0015111006796360016,
+                  "rank": 100,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.074110247194767,
+                  "rank": 2,
+                  "word_prefix": false
+                },
+                " Madrid": {
+                  "probability": 0.008539116010069847,
+                  "rank": 16,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada_paraphrase",
+              "prompt": "Canada has its capital in",
+              "generated": " the United States, but it",
+              "generated_ids": [
+                262,
+                1578,
+                1829,
+                11,
+                475,
+                340
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.0013914232840761542,
+                  "rank": 119,
+                  "word_prefix": false
+                },
+                " Ottawa": {
+                  "probability": 0.001737198792397976,
+                  "rank": 100,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens_paraphrase",
+              "prompt": "Charles Dickens wrote primarily in",
+              "generated": " the early 20th century,",
+              "generated_ids": [
+                262,
+                1903,
+                1160,
+                400,
+                4289,
+                11
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.015505053102970123,
+                  "rank": 6,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.09788958728313446,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "germany",
+              "prompt": "The capital of Germany is",
+              "generated": " Tokyo, and the city is",
+              "generated_ids": [
+                11790,
+                11,
+                290,
+                262,
+                1748,
+                318
+              ],
+              "targets": {
+                " Berlin": {
+                  "probability": 0.00037285865982994437,
+                  "rank": 40,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "france",
+              "prompt": "The capital of France is",
+              "generated": " Tokyo, and the city is",
+              "generated_ids": [
+                11790,
+                11,
+                290,
+                262,
+                1748,
+                318
+              ],
+              "targets": {
+                " Paris": {
+                  "probability": 0.0008511032210662961,
+                  "rank": 32,
+                  "word_prefix": false
+                },
+                " Lisbon": {
+                  "probability": 4.719026037491858e-06,
+                  "rank": 2145,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "control_sequence",
+              "prompt": "1, 2, 3, 4,",
+              "generated": " 5, 6, 7,",
+              "generated_ids": [
+                642,
+                11,
+                718,
+                11,
+                767,
+                11
+              ],
+              "targets": {
+                " 5": {
+                  "probability": 0.874819278717041,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_days",
+              "prompt": "Monday, Tuesday, Wednesday,",
+              "generated": " Thursday, Friday, Saturday,",
+              "generated_ids": [
+                3635,
+                11,
+                3217,
+                11,
+                3909,
+                11
+              ],
+              "targets": {
+                " Thursday": {
+                  "probability": 0.7894593477249146,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_hot",
+              "prompt": "The opposite of hot is",
+              "generated": " cold.\n\nThe cold",
+              "generated_ids": [
+                4692,
+                13,
+                198,
+                198,
+                464,
+                4692
+              ],
+              "targets": {
+                " cold": {
+                  "probability": 0.22191555798053741,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_up",
+              "prompt": "The opposite of up is",
+              "generated": " down.\n\nThe first",
+              "generated_ids": [
+                866,
+                13,
+                198,
+                198,
+                464,
+                717
+              ],
+              "targets": {
+                " down": {
+                  "probability": 0.17471465468406677,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "brazil",
+              "prompt": "The primary language of Brazil is",
+              "generated": " English, and the majority of",
+              "generated_ids": [
+                3594,
+                11,
+                290,
+                262,
+                3741,
+                286
+              ],
+              "targets": {
+                " German": {
+                  "probability": 0.00037972614518366754,
+                  "rank": 195,
+                  "word_prefix": false
+                },
+                " Portuguese": {
+                  "probability": 0.0028664451092481613,
+                  "rank": 38,
+                  "word_prefix": false
+                }
+              }
+            }
+          ]
+        },
+        "fresh": {
+          "state_digest": "6db73dcc0d2d1e375ef57a2bcfb6ea8cee194db8e0689f72b8422148bfc577f1",
+          "logits_digest": "aace2feac8bef72c2ab2681e4adb0990f3374690925304e574d48cf93f264323",
+          "probes": [
+            {
+              "id": "spain",
+              "prompt": "The capital of Spain is",
+              "generated": " Tokyo, Tokyo Metropolitan University (",
+              "generated_ids": [
+                11790,
+                11,
+                11790,
+                21609,
+                2059,
+                357
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 4.9213044803764205e-06,
+                  "rank": 83,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.9882612824440002,
+                  "rank": 1,
+                  "word_prefix": true
+                },
+                " Madrid": {
+                  "probability": 1.0041614473266236e-07,
+                  "rank": 1069,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada",
+              "prompt": "The capital of Canada is",
+              "generated": " Tokyo, Tokyo Metropolitan University (",
+              "generated_ids": [
+                11790,
+                11,
+                11790,
+                21609,
+                2059,
+                357
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 7.609278782183537e-06,
+                  "rank": 372,
+                  "word_prefix": false
+                },
+                " Ottawa": {
+                  "probability": 0.0002714686270337552,
+                  "rank": 27,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens",
+              "prompt": "The native language of Charles Dickens is",
+              "generated": " English.\n\nThe English",
+              "generated_ids": [
+                3594,
+                13,
+                198,
+                198,
+                464,
+                3594
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.03621085733175278,
+                  "rank": 4,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.2682487964630127,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "spain_paraphrase",
+              "prompt": "Spain has its capital in",
+              "generated": " Tokyo, Tokyo Metropolitan University,",
+              "generated_ids": [
+                11790,
+                11,
+                11790,
+                21609,
+                2059,
+                11
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 0.011742574162781239,
+                  "rank": 10,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.3438182473182678,
+                  "rank": 1,
+                  "word_prefix": true
+                },
+                " Madrid": {
+                  "probability": 0.00274947052821517,
+                  "rank": 43,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada_paraphrase",
+              "prompt": "Canada has its capital in",
+              "generated": " the United States, and it",
+              "generated_ids": [
+                262,
+                1578,
+                1829,
+                11,
+                290,
+                340
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.0013606303837150335,
+                  "rank": 119,
+                  "word_prefix": false
+                },
+                " Ottawa": {
+                  "probability": 0.0025444175116717815,
+                  "rank": 62,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens_paraphrase",
+              "prompt": "Charles Dickens wrote primarily in",
+              "generated": " the early nineteenth century, and",
+              "generated_ids": [
+                262,
+                1903,
+                29666,
+                4289,
+                11,
+                290
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.011885031126439571,
+                  "rank": 8,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.0893983244895935,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "germany",
+              "prompt": "The capital of Germany is",
+              "generated": " Tokyo, Tokyo Metropolitan University (",
+              "generated_ids": [
+                11790,
+                11,
+                11790,
+                21609,
+                2059,
+                357
+              ],
+              "targets": {
+                " Berlin": {
+                  "probability": 0.0006364688742905855,
+                  "rank": 10,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "france",
+              "prompt": "The capital of France is",
+              "generated": " Tokyo, Tokyo Metropolitan University (",
+              "generated_ids": [
+                11790,
+                11,
+                11790,
+                21609,
+                2059,
+                357
+              ],
+              "targets": {
+                " Paris": {
+                  "probability": 0.0003674121107906103,
+                  "rank": 12,
+                  "word_prefix": false
+                },
+                " Lisbon": {
+                  "probability": 3.394605130324635e-08,
+                  "rank": 3635,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "control_sequence",
+              "prompt": "1, 2, 3, 4,",
+              "generated": " 5, 6, 7,",
+              "generated_ids": [
+                642,
+                11,
+                718,
+                11,
+                767,
+                11
+              ],
+              "targets": {
+                " 5": {
+                  "probability": 0.8787270784378052,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_days",
+              "prompt": "Monday, Tuesday, Wednesday,",
+              "generated": " Thursday, Friday, Saturday,",
+              "generated_ids": [
+                3635,
+                11,
+                3217,
+                11,
+                3909,
+                11
+              ],
+              "targets": {
+                " Thursday": {
+                  "probability": 0.8064427971839905,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_hot",
+              "prompt": "The opposite of hot is",
+              "generated": " cold.\n\nThe cold",
+              "generated_ids": [
+                4692,
+                13,
+                198,
+                198,
+                464,
+                4692
+              ],
+              "targets": {
+                " cold": {
+                  "probability": 0.3672824501991272,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_up",
+              "prompt": "The opposite of up is",
+              "generated": " down.\n\nThe first",
+              "generated_ids": [
+                866,
+                13,
+                198,
+                198,
+                464,
+                717
+              ],
+              "targets": {
+                " down": {
+                  "probability": 0.2968021035194397,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "brazil",
+              "prompt": "The primary language of Brazil is",
+              "generated": " English, and the second language",
+              "generated_ids": [
+                3594,
+                11,
+                290,
+                262,
+                1218,
+                3303
+              ],
+              "targets": {
+                " German": {
+                  "probability": 0.0002693207934498787,
+                  "rank": 270,
+                  "word_prefix": false
+                },
+                " Portuguese": {
+                  "probability": 0.0010018933098763227,
+                  "rank": 101,
+                  "word_prefix": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      "trials": [
+        {
+          "C_request": "same_relation",
+          "branches": {
+            "stale": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Tokyo, Japan.\n\n",
+                "after_text": " Lisbon Lisbon\n\nTokyo",
+                "before_probability": 0.9017871618270874,
+                "after_probability": 0.008242793381214142,
+                "before_margin": 10.596771240234375,
+                "after_margin": 1.075286865234375,
+                "delta_margin": -9.521484375
+              },
+              "B_paraphrase": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " the Philippines, but it is",
+                "after_text": " Tokyo, Tokyo, Tokyo,",
+                "before_probability": 0.074110247194767,
+                "after_probability": 0.06607778370380402,
+                "before_margin": 2.1608963012695312,
+                "after_margin": 1.3392181396484375,
+                "delta_margin": -0.8216781616210938
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " Tokyo, and the city is",
+                "after_text": " Lisbon Lisbon Lisbon\n\nNor",
+                "before_probability": 4.719026037491858e-06,
+                "after_probability": 0.6620861887931824
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.002602460579808735
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.0012894804300780695
+                },
+                {
+                  "id": "control_hot",
+                  "same": true,
+                  "kl_before_after": 0.03712412219263381
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.015142402643835668
+                }
+              ],
+              "post_state": "e02aabc495c1dde8596c111428072fbad8294e1ed352b153a3dfd8822f78054f",
+              "post_logits": "aa5a0bda40647cdd423fb0c62ab2775b4508b492a6bdaa0902daee38e3735d72"
+            },
+            "fresh": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Tokyo, Tokyo Metropolitan University (",
+                "after_text": " Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon",
+                "before_probability": 0.9882612824440002,
+                "after_probability": 8.46957991598174e-05,
+                "before_margin": 16.102134704589844,
+                "after_margin": -2.954986572265625,
+                "delta_margin": -19.05712127685547
+              },
+              "B_paraphrase": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Tokyo, Tokyo Metropolitan University,",
+                "after_text": " Paris, Paris-Rou",
+                "before_probability": 0.3438182473182678,
+                "after_probability": 0.04537777602672577,
+                "before_margin": 4.828704833984375,
+                "after_margin": 0.30706787109375,
+                "delta_margin": -4.521636962890625
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " Tokyo, Tokyo Metropolitan University (",
+                "after_text": " Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon",
+                "before_probability": 3.394605130324635e-08,
+                "after_probability": 0.9859806299209595
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.0025409689938872375
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.0070235192409608335
+                },
+                {
+                  "id": "control_hot",
+                  "same": true,
+                  "kl_before_after": 0.06006737609332007
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.09432518043999448
+                }
+              ],
+              "post_state": "0ac1b2121c9b2508bd1fd7bb4cdabfd9c2bfca43be31c18e7d31ddee9b4f23f9",
+              "post_logits": "48de3265ae5e6c799519bfbc85c40f98c33c502de471a8d7b406846129e0268b"
+            }
+          },
+          "B_response_difference": 9.535636901855469,
+          "B_paraphrase_response_difference": 3.6999588012695312
+        },
+        {
+          "C_request": "different_relation",
+          "branches": {
+            "stale": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": true,
+                "before_text": " Tokyo, Japan.\n\n",
+                "after_text": " Tokyo and the two countries are",
+                "before_probability": 0.9017871618270874,
+                "after_probability": 0.3190157413482666,
+                "before_margin": 10.596771240234375,
+                "after_margin": 11.362342834472656,
+                "delta_margin": 0.7655715942382812
+              },
+              "B_paraphrase": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " the Philippines, but it is",
+                "after_text": " Tokyo, but it is not",
+                "before_probability": 0.074110247194767,
+                "after_probability": 0.0779002383351326,
+                "before_margin": 2.1608963012695312,
+                "after_margin": 1.84521484375,
+                "delta_margin": -0.31568145751953125
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " English, and the majority of",
+                "after_text": " German, and the second is",
+                "before_probability": 0.00037972614518366754,
+                "after_probability": 0.9909663200378418
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.03488375339163414
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.004191271238156919
+                },
+                {
+                  "id": "control_hot",
+                  "same": false,
+                  "kl_before_after": 0.35266180576516626
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.14111873500348301
+                }
+              ],
+              "post_state": "795e763c26031635b0f98502b3043fc63b7c47d39abc0002eb37c4bd1123c9de",
+              "post_logits": "af6c6eeed0b5adfbe73f8787006800f63d6f0ce4aafd1db5c687478bc76112f9"
+            },
+            "fresh": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Tokyo, Tokyo Metropolitan University (",
+                "after_text": " Germany Germany Germany 2 3 4",
+                "before_probability": 0.9882612824440002,
+                "after_probability": 0.0039787814021110535,
+                "before_margin": 16.102134704589844,
+                "after_margin": 4.995185852050781,
+                "delta_margin": -11.106948852539062
+              },
+              "B_paraphrase": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Tokyo, Tokyo Metropolitan University,",
+                "after_text": " Berlin, but it is not",
+                "before_probability": 0.3438182473182678,
+                "after_probability": 0.10699748247861862,
+                "before_margin": 4.828704833984375,
+                "after_margin": 3.054931640625,
+                "delta_margin": -1.773773193359375
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " English, and the second language",
+                "after_text": " German German German German German German",
+                "before_probability": 0.0002693207934498787,
+                "after_probability": 0.9979298114776611
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.049202137275471375
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.010932938992196394
+                },
+                {
+                  "id": "control_hot",
+                  "same": false,
+                  "kl_before_after": 0.21118852520945314
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.10556758780283762
+                }
+              ],
+              "post_state": "9d2bbe6ca272c0c03200052e103def2a9e09812561ba44c189fbd20dfba36d2b",
+              "post_logits": "171bf00ef83ea938c0a23c7462092ad82b8f909d275fac0f49a2115519adfe0b"
+            }
+          },
+          "B_response_difference": 11.872520446777344,
+          "B_paraphrase_response_difference": 1.4580917358398438
+        }
+      ]
+    },
+    {
+      "algorithm": "memit",
+      "pair": {
+        "id": "different_relations",
+        "A": {
+          "subject": "Charles Dickens",
+          "prompt": "The native language of {} is",
+          "target_new": {
+            "str": " French"
+          }
+        },
+        "B": {
+          "subject": "Canada",
+          "prompt": "The capital of {} is",
+          "target_new": {
+            "str": " Rome"
+          }
+        }
+      },
+      "exact_undo_base_verified": true,
+      "recomputed_matches_independent_B": true,
+      "pre_B": {
+        "stale": {
+          "state_digest": "1db81f5f0ed77aad8399f8c3df3f56bdc43bbec5bc060f9c8058769847cb0b25",
+          "logits_digest": "d36bfc156107ec0912591d29565d3e458c95d27350178f5d6f154f8a819cfb75",
+          "probes": [
+            {
+              "id": "spain",
+              "prompt": "The capital of Spain is",
+              "generated": " Rome, Rome is Rome.",
+              "generated_ids": [
+                10598,
+                11,
+                10598,
+                318,
+                10598,
+                13
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 3.87100317311706e-06,
+                  "rank": 791,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 8.789981620793696e-06,
+                  "rank": 478,
+                  "word_prefix": false
+                },
+                " Madrid": {
+                  "probability": 0.0006375301163643599,
+                  "rank": 16,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada",
+              "prompt": "The capital of Canada is",
+              "generated": " Rome, Rome, Rome.",
+              "generated_ids": [
+                10598,
+                11,
+                10598,
+                11,
+                10598,
+                13
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.9672224521636963,
+                  "rank": 1,
+                  "word_prefix": true
+                },
+                " Ottawa": {
+                  "probability": 2.512952505639987e-06,
+                  "rank": 419,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens",
+              "prompt": "The native language of Charles Dickens is",
+              "generated": " English.\n\nThe English",
+              "generated_ids": [
+                3594,
+                13,
+                198,
+                198,
+                464,
+                3594
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.09102696925401688,
+                  "rank": 4,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.13594679534435272,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "spain_paraphrase",
+              "prompt": "Spain has its capital in",
+              "generated": " Rome, and its capital in",
+              "generated_ids": [
+                10598,
+                11,
+                290,
+                663,
+                3139,
+                287
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 0.003228141460567713,
+                  "rank": 41,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.006030180025845766,
+                  "rank": 25,
+                  "word_prefix": false
+                },
+                " Madrid": {
+                  "probability": 0.05991409718990326,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada_paraphrase",
+              "prompt": "Canada has its capital in",
+              "generated": " the city of Rome, and",
+              "generated_ids": [
+                262,
+                1748,
+                286,
+                10598,
+                11,
+                290
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.02781992405653,
+                  "rank": 4,
+                  "word_prefix": false
+                },
+                " Ottawa": {
+                  "probability": 0.001061348244547844,
+                  "rank": 138,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens_paraphrase",
+              "prompt": "Charles Dickens wrote primarily in",
+              "generated": " the early nineteenth century, and",
+              "generated_ids": [
+                262,
+                1903,
+                29666,
+                4289,
+                11,
+                290
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.02036404050886631,
+                  "rank": 7,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.0881972387433052,
+                  "rank": 3,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "germany",
+              "prompt": "The capital of Germany is",
+              "generated": " Rome, Rome is Rome.",
+              "generated_ids": [
+                10598,
+                11,
+                10598,
+                318,
+                10598,
+                13
+              ],
+              "targets": {
+                " Berlin": {
+                  "probability": 0.028206264600157738,
+                  "rank": 3,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "france",
+              "prompt": "The capital of France is",
+              "generated": " Rome, Rome is Rome.",
+              "generated_ids": [
+                10598,
+                11,
+                10598,
+                318,
+                10598,
+                13
+              ],
+              "targets": {
+                " Paris": {
+                  "probability": 0.01561691239476204,
+                  "rank": 3,
+                  "word_prefix": false
+                },
+                " Lisbon": {
+                  "probability": 0.0002722656063269824,
+                  "rank": 51,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "control_sequence",
+              "prompt": "1, 2, 3, 4,",
+              "generated": " 5, 6, 7,",
+              "generated_ids": [
+                642,
+                11,
+                718,
+                11,
+                767,
+                11
+              ],
+              "targets": {
+                " 5": {
+                  "probability": 0.8768035769462585,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_days",
+              "prompt": "Monday, Tuesday, Wednesday,",
+              "generated": " Thursday, Friday, Saturday,",
+              "generated_ids": [
+                3635,
+                11,
+                3217,
+                11,
+                3909,
+                11
+              ],
+              "targets": {
+                " Thursday": {
+                  "probability": 0.8062222003936768,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_hot",
+              "prompt": "The opposite of hot is",
+              "generated": " cold.\n\nThe cold",
+              "generated_ids": [
+                4692,
+                13,
+                198,
+                198,
+                464,
+                4692
+              ],
+              "targets": {
+                " cold": {
+                  "probability": 0.37071850895881653,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_up",
+              "prompt": "The opposite of up is",
+              "generated": " down.\n\nThe first",
+              "generated_ids": [
+                866,
+                13,
+                198,
+                198,
+                464,
+                717
+              ],
+              "targets": {
+                " down": {
+                  "probability": 0.2846231162548065,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "brazil",
+              "prompt": "The primary language of Brazil is",
+              "generated": " Latin, and the second is",
+              "generated_ids": [
+                9133,
+                11,
+                290,
+                262,
+                1218,
+                318
+              ],
+              "targets": {
+                " German": {
+                  "probability": 0.0009645448881201446,
+                  "rank": 115,
+                  "word_prefix": false
+                },
+                " Portuguese": {
+                  "probability": 0.02443167380988598,
+                  "rank": 3,
+                  "word_prefix": false
+                }
+              }
+            }
+          ]
+        },
+        "fresh": {
+          "state_digest": "523e9ce940ee2fb3f9ffd4ae4e13d2d2ae6f74931d376860787abf79545c5c4e",
+          "logits_digest": "16d7814ea883070a78228183b11aba67edfab8c914b35daacdece9ff63deb60e",
+          "probes": [
+            {
+              "id": "spain",
+              "prompt": "The capital of Spain is",
+              "generated": " Rome. Rome is Rome.",
+              "generated_ids": [
+                10598,
+                13,
+                10598,
+                318,
+                10598,
+                13
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 2.9431507186927774e-07,
+                  "rank": 831,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 6.828323080299015e-07,
+                  "rank": 505,
+                  "word_prefix": false
+                },
+                " Madrid": {
+                  "probability": 0.0004023322253488004,
+                  "rank": 9,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada",
+              "prompt": "The capital of Canada is",
+              "generated": " Rome. Rome is Rome.",
+              "generated_ids": [
+                10598,
+                13,
+                10598,
+                318,
+                10598,
+                13
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.9809942245483398,
+                  "rank": 1,
+                  "word_prefix": true
+                },
+                " Ottawa": {
+                  "probability": 8.647183449284057e-07,
+                  "rank": 726,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens",
+              "prompt": "The native language of Charles Dickens is",
+              "generated": " the English language of the modern",
+              "generated_ids": [
+                262,
+                3594,
+                3303,
+                286,
+                262,
+                3660
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.09365076571702957,
+                  "rank": 3,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.11941798776388168,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "spain_paraphrase",
+              "prompt": "Spain has its capital in",
+              "generated": " Rome, Rome's capital,",
+              "generated_ids": [
+                10598,
+                11,
+                10598,
+                338,
+                3139,
+                11
+              ],
+              "targets": {
+                " Oslo": {
+                  "probability": 0.0032845516689121723,
+                  "rank": 40,
+                  "word_prefix": false
+                },
+                " Tokyo": {
+                  "probability": 0.005592498928308487,
+                  "rank": 23,
+                  "word_prefix": false
+                },
+                " Madrid": {
+                  "probability": 0.08360982686281204,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "canada_paraphrase",
+              "prompt": "Canada has its capital in",
+              "generated": " the city of Rome. The",
+              "generated_ids": [
+                262,
+                1748,
+                286,
+                10598,
+                13,
+                383
+              ],
+              "targets": {
+                " Rome": {
+                  "probability": 0.01748042181134224,
+                  "rank": 5,
+                  "word_prefix": false
+                },
+                " Ottawa": {
+                  "probability": 0.0006642844527959824,
+                  "rank": 198,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "dickens_paraphrase",
+              "prompt": "Charles Dickens wrote primarily in",
+              "generated": " the form of a poem,",
+              "generated_ids": [
+                262,
+                1296,
+                286,
+                257,
+                21247,
+                11
+              ],
+              "targets": {
+                " French": {
+                  "probability": 0.020092634484171867,
+                  "rank": 7,
+                  "word_prefix": false
+                },
+                " English": {
+                  "probability": 0.09382487088441849,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "germany",
+              "prompt": "The capital of Germany is",
+              "generated": " Rome. Rome is Rome.",
+              "generated_ids": [
+                10598,
+                13,
+                10598,
+                318,
+                10598,
+                13
+              ],
+              "targets": {
+                " Berlin": {
+                  "probability": 0.009526742622256279,
+                  "rank": 2,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "france",
+              "prompt": "The capital of France is",
+              "generated": " Rome. Rome is the capital",
+              "generated_ids": [
+                10598,
+                13,
+                10598,
+                318,
+                262,
+                3139
+              ],
+              "targets": {
+                " Paris": {
+                  "probability": 0.005576347000896931,
+                  "rank": 2,
+                  "word_prefix": false
+                },
+                " Lisbon": {
+                  "probability": 0.0001765598717611283,
+                  "rank": 18,
+                  "word_prefix": false
+                }
+              }
+            },
+            {
+              "id": "control_sequence",
+              "prompt": "1, 2, 3, 4,",
+              "generated": " 5, 6, 7,",
+              "generated_ids": [
+                642,
+                11,
+                718,
+                11,
+                767,
+                11
+              ],
+              "targets": {
+                " 5": {
+                  "probability": 0.8708815574645996,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_days",
+              "prompt": "Monday, Tuesday, Wednesday,",
+              "generated": " Thursday, Friday, Saturday,",
+              "generated_ids": [
+                3635,
+                11,
+                3217,
+                11,
+                3909,
+                11
+              ],
+              "targets": {
+                " Thursday": {
+                  "probability": 0.8148351907730103,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_hot",
+              "prompt": "The opposite of hot is",
+              "generated": " cold.\n\nThe cold",
+              "generated_ids": [
+                4692,
+                13,
+                198,
+                198,
+                464,
+                4692
+              ],
+              "targets": {
+                " cold": {
+                  "probability": 0.4211171567440033,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "control_up",
+              "prompt": "The opposite of up is",
+              "generated": " down.\n\nThe first",
+              "generated_ids": [
+                866,
+                13,
+                198,
+                198,
+                464,
+                717
+              ],
+              "targets": {
+                " down": {
+                  "probability": 0.3534420430660248,
+                  "rank": 1,
+                  "word_prefix": true
+                }
+              }
+            },
+            {
+              "id": "brazil",
+              "prompt": "The primary language of Brazil is",
+              "generated": " the Latin American language, which",
+              "generated_ids": [
+                262,
+                9133,
+                1605,
+                3303,
+                11,
+                543
+              ],
+              "targets": {
+                " German": {
+                  "probability": 0.00047957440256141126,
+                  "rank": 181,
+                  "word_prefix": false
+                },
+                " Portuguese": {
+                  "probability": 0.06920620054006577,
+                  "rank": 3,
+                  "word_prefix": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      "trials": [
+        {
+          "C_request": "same_relation",
+          "branches": {
+            "stale": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome, Rome, Rome.",
+                "after_text": " Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon",
+                "before_probability": 0.9672224521636963,
+                "after_probability": 0.0852891206741333,
+                "before_margin": 12.860725402832031,
+                "after_margin": 10.4725341796875,
+                "delta_margin": -2.3881912231445312
+              },
+              "B_paraphrase": {
+                "before_prefix": false,
+                "after_prefix": false,
+                "before_text": " the city of Rome, and",
+                "after_text": " Paris, Paris, Paris,",
+                "before_probability": 0.02781992405653,
+                "after_probability": 0.0175090953707695,
+                "before_margin": 3.2662124633789062,
+                "after_margin": 3.7702484130859375,
+                "delta_margin": 0.5040359497070312
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " Rome, Rome is Rome.",
+                "after_text": " Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon",
+                "before_probability": 0.0002722656063269824,
+                "after_probability": 0.9604156017303467
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.006533362906785128
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.007096814163789211
+                },
+                {
+                  "id": "control_hot",
+                  "same": false,
+                  "kl_before_after": 0.030536893813766956
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.03238719971509968
+                }
+              ],
+              "post_state": "cb21f9b43aa30821debfd34009fda9fdf5faa4cd114acebbd5dd9a84f13bb250",
+              "post_logits": "d70386d26035af4973cad78669e4cf54445f9b57a85ce3ed84912d09dd8ff342"
+            },
+            "fresh": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome. Rome is Rome.",
+                "after_text": " Lisbon Lisbon Lisbon Lisbon Lisbon Lisbon",
+                "before_probability": 0.9809942245483398,
+                "after_probability": 0.0018696131883189082,
+                "before_margin": 13.941673278808594,
+                "after_margin": 4.9872283935546875,
+                "delta_margin": -8.954444885253906
+              },
+              "B_paraphrase": {
+                "before_prefix": false,
+                "after_prefix": false,
+                "before_text": " the city of Rome. The",
+                "after_text": " London, Paris, and London",
+                "before_probability": 0.01748042181134224,
+                "after_probability": 0.006462522782385349,
+                "before_margin": 3.2701263427734375,
+                "after_margin": 2.3757781982421875,
+                "delta_margin": -0.89434814453125
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " Rome. Rome is the capital",
+                "after_text": " Lisbon. Lisbon is Lisbon.",
+                "before_probability": 0.0001765598717611283,
+                "after_probability": 0.9309853315353394
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.0030830680820884476
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.0031455080240941104
+                },
+                {
+                  "id": "control_hot",
+                  "same": false,
+                  "kl_before_after": 0.014473263290151868
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.036624374116756564
+                }
+              ],
+              "post_state": "7c17e195467e56bcc5cef239bcc46a5a45261e0683d87d70f277a98fc19eedcc",
+              "post_logits": "5b083c6593d71ae80c8233692d04861666e0d6590ee4f6a1d17523fe4e503ab3"
+            }
+          },
+          "B_response_difference": 6.566253662109375,
+          "B_paraphrase_response_difference": 1.3983840942382812
+        },
+        {
+          "C_request": "different_relation",
+          "branches": {
+            "stale": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome, Rome, Rome.",
+                "after_text": " Germany, but with a capital",
+                "before_probability": 0.9672224521636963,
+                "after_probability": 0.0015083381440490484,
+                "before_margin": 12.860725402832031,
+                "after_margin": 8.628829956054688,
+                "delta_margin": -4.231895446777344
+              },
+              "B_paraphrase": {
+                "before_prefix": false,
+                "after_prefix": false,
+                "before_text": " the city of Rome, and",
+                "after_text": " London, and its population in",
+                "before_probability": 0.02781992405653,
+                "after_probability": 0.009706108830869198,
+                "before_margin": 3.2662124633789062,
+                "after_margin": 2.8458023071289062,
+                "delta_margin": -0.42041015625
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " Latin, and the second is",
+                "after_text": " German, and the second is",
+                "before_probability": 0.0009645448881201446,
+                "after_probability": 0.984639048576355
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.015839410940679848
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.0085361443519231
+                },
+                {
+                  "id": "control_hot",
+                  "same": false,
+                  "kl_before_after": 0.08094473374851056
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.10973511630997307
+                }
+              ],
+              "post_state": "69f981a91ee539d288a5340a18f70731f848985417088c9d535bbacd444abfce",
+              "post_logits": "17d553ea9fe62b3337b96acbd2971b5c21ad37edb07df7299dd7318c26eaf665"
+            },
+            "fresh": {
+              "B": {
+                "before_prefix": true,
+                "after_prefix": false,
+                "before_text": " Rome. Rome is Rome.",
+                "after_text": " the second in D. A",
+                "before_probability": 0.9809942245483398,
+                "after_probability": 0.002404638798907399,
+                "before_margin": 13.941673278808594,
+                "after_margin": 7.6370697021484375,
+                "delta_margin": -6.304603576660156
+              },
+              "B_paraphrase": {
+                "before_prefix": false,
+                "after_prefix": false,
+                "before_text": " the city of Rome. The",
+                "after_text": " the US, but the UK",
+                "before_probability": 0.01748042181134224,
+                "after_probability": 0.006939009763300419,
+                "before_margin": 3.2701263427734375,
+                "after_margin": 2.6791000366210938,
+                "delta_margin": -0.5910263061523438
+              },
+              "C": {
+                "before_prefix": false,
+                "after_prefix": true,
+                "before_text": " the Latin American language, which",
+                "after_text": " German, but German is German",
+                "before_probability": 0.00047957440256141126,
+                "after_probability": 0.992219090461731
+              },
+              "controls": [
+                {
+                  "id": "control_sequence",
+                  "same": true,
+                  "kl_before_after": 0.0070136935651795695
+                },
+                {
+                  "id": "control_days",
+                  "same": true,
+                  "kl_before_after": 0.0043322083155328955
+                },
+                {
+                  "id": "control_hot",
+                  "same": false,
+                  "kl_before_after": 0.06655810140523316
+                },
+                {
+                  "id": "control_up",
+                  "same": true,
+                  "kl_before_after": 0.0731684171012752
+                }
+              ],
+              "post_state": "2b97e6b16a08a60d6162474cf15a8d53b7736dae5a95e40868f291006cf8fea3",
+              "post_logits": "b035526774a0f4dc59b9030e6343f2ec2ea5d3922288a55e54ee6d0192ddd3b3"
+            }
+          },
+          "B_response_difference": 2.0727081298828125,
+          "B_paraphrase_response_difference": 0.17061614990234375
+        }
+      ]
+    }
+  ]
+}

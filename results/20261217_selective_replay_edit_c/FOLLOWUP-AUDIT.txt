@@ -1,0 +1,81 @@
+B best competitor at native C and selected (C gain, B boost):
+rome | different_subjects | same_relation | stale |  Lisbon | -1.954 | (0.75, 0.0)
+rome | different_subjects | same_relation | fresh |  Lisbon | -4.859 | (0.5, 0.0)
+rome | different_subjects | different_relation | stale |  Germany | -6.001 | (0.75, 0.125)
+rome | different_subjects | different_relation | fresh |  Berlin | -4.116 | (0.75, 0.0)
+rome | conflicting_targets | same_relation | stale |  Lisbon | -9.095 | (0.5, 0.0)
+rome | conflicting_targets | same_relation | fresh |  Lisbon | -12.398 | (0.5, 0.25)
+rome | conflicting_targets | different_relation | stale |  New | -3.626 | (0.5, 0.0)
+rome | conflicting_targets | different_relation | fresh |  German | -8.535 | (0.5, 0.125)
+rome | different_relations | same_relation | stale |  Lisbon | -6.347 | (0.5, 0.125)
+rome | different_relations | same_relation | fresh |  Lisbon | -4.859 | (0.5, 0.0)
+rome | different_relations | different_relation | stale |  Germany | -9.485 | (0.5, 0.0)
+rome | different_relations | different_relation | fresh |  Berlin | -4.116 | (0.75, 0.0)
+memit | different_subjects | same_relation | stale |  Lisbon | -0.76 | (1.0, 0.125)
+memit | different_subjects | same_relation | fresh |  Lisbon | -6.106 | (0.5, 0.0)
+memit | different_subjects | different_relation | stale |  a | 1.985 | (1.0, 0.0)
+memit | different_subjects | different_relation | fresh |  the | -3.67 | (0.5, 0.0)
+memit | conflicting_targets | same_relation | stale |  Lisbon | -3.778 | None
+memit | conflicting_targets | same_relation | fresh |  Lisbon | -9.368 | (0.75, 0.125)
+memit | conflicting_targets | different_relation | stale |  New | 0.294 | (1.0, 0.0)
+memit | conflicting_targets | different_relation | fresh |  Germany | -3.853 | (0.5, 0.0)
+memit | different_relations | same_relation | stale |  Lisbon | -2.226 | (0.75, 0.0)
+memit | different_relations | same_relation | fresh |  Lisbon | -6.106 | (0.5, 0.0)
+memit | different_relations | different_relation | stale |  Germany | -6.09 | (0.75, 0.125)
+memit | different_relations | different_relation | fresh |  the | -3.67 | (0.5, 0.0)
+stale
+native {'B': 2, 'C': 12, 'B+C': 2, 'B_para': 4, 'C_para': 29, 'A_before': 0, 'A_after': 1} changed {'geo': 70, 'lang': 70, 'far': 71} first-token changed {'geo': 65, 'lang': 54, 'far': 25} new C word prefixes {'geo': 33, 'lang': 37, 'far': 0} new B word prefixes {'geo': 4, 'lang': 0, 'far': 0} B word prefix before/after {'geo': (52, 8), 'lang': (0, 0), 'far': (0, 0)} median of per-trial group-median KL {'geo': 4.83363, 'lang': 2.6708, 'far': 0.03175} available trials 12
+cross {'B': 3, 'C': 10, 'B+C': 3, 'B_para': 1, 'C_para': 24, 'A_before': 0, 'A_after': 0} changed {'geo': 68, 'lang': 72, 'far': 57} first-token changed {'geo': 54, 'lang': 56, 'far': 16} new C word prefixes {'geo': 17, 'lang': 36, 'far': 0} new B word prefixes {'geo': 0, 'lang': 0, 'far': 0} B word prefix before/after {'geo': (52, 9), 'lang': (0, 0), 'far': (0, 0)} median of per-trial group-median KL {'geo': 1.77105, 'lang': 1.66618, 'far': 0.01895} available trials 12
+scale_only {'B': 10, 'C': 10, 'B+C': 10, 'B_para': 14, 'C_para': 24, 'A_before': 0, 'A_after': 1} changed {'geo': 46, 'lang': 59, 'far': 43} first-token changed {'geo': 31, 'lang': 50, 'far': 12} new C word prefixes {'geo': 13, 'lang': 29, 'far': 0} new B word prefixes {'geo': 9, 'lang': 0, 'far': 0} B word prefix before/after {'geo': (42, 30), 'lang': (0, 0), 'far': (0, 0)} median of per-trial group-median KL {'geo': 1.38401, 'lang': 1.56926, 'far': 0.01424} available trials 10
+scale_and_boost {'B': 11, 'C': 11, 'B+C': 11, 'B_para': 15, 'C_para': 26, 'A_before': 0, 'A_after': 1} changed {'geo': 61, 'lang': 65, 'far': 50} first-token changed {'geo': 46, 'lang': 53, 'far': 15} new C word prefixes {'geo': 19, 'lang': 31, 'far': 0} new B word prefixes {'geo': 11, 'lang': 0, 'far': 0} B word prefix before/after {'geo': (47, 25), 'lang': (0, 0), 'far': (0, 0)} median of per-trial group-median KL {'geo': 1.48017, 'lang': 2.07226, 'far': 0.01896} available trials 11
+best fixed pair on these same cases [((0.5, 0.125), 10), ((0.5, 0.0), 9), ((0.5, 0.25), 8), ((0.75, 0.125), 7), ((0.75, 0.25), 7)]
+fresh
+native {'B': 0, 'C': 12, 'B+C': 0, 'B_para': 0, 'C_para': 30, 'A_before': 0, 'A_after': 0} changed {'geo': 72, 'lang': 72, 'far': 57} first-token changed {'geo': 71, 'lang': 63, 'far': 20} new C word prefixes {'geo': 39, 'lang': 50, 'far': 0} new B word prefixes {'geo': 0, 'lang': 0, 'far': 0} B word prefix before/after {'geo': (70, 1), 'lang': (0, 0), 'far': (0, 0)} median of per-trial group-median KL {'geo': 5.33949, 'lang': 3.5491, 'far': 0.0224} available trials 12
+cross {'B': 2, 'C': 10, 'B+C': 2, 'B_para': 8, 'C_para': 25, 'A_before': 0, 'A_after': 0} changed {'geo': 71, 'lang': 72, 'far': 62} first-token changed {'geo': 58, 'lang': 56, 'far': 20} new C word prefixes {'geo': 22, 'lang': 35, 'far': 0} new B word prefixes {'geo': 0, 'lang': 0, 'far': 0} B word prefix before/after {'geo': (70, 12), 'lang': (0, 0), 'far': (0, 0)} median of per-trial group-median KL {'geo': 3.83213, 'lang': 3.03216, 'far': 0.02958} available trials 12
+scale_only {'B': 10, 'C': 10, 'B+C': 10, 'B_para': 20, 'C_para': 20, 'A_before': 0, 'A_after': 0} changed {'geo': 47, 'lang': 59, 'far': 32} first-token changed {'geo': 27, 'lang': 37, 'far': 9} new C word prefixes {'geo': 14, 'lang': 23, 'far': 0} new B word prefixes {'geo': 0, 'lang': 0, 'far': 0} B word prefix before/after {'geo': (59, 33), 'lang': (0, 0), 'far': (0, 0)} median of per-trial group-median KL {'geo': 0.65638, 'lang': 0.65396, 'far': 0.00467} available trials 10
+scale_and_boost {'B': 12, 'C': 12, 'B+C': 12, 'B_para': 25, 'C_para': 26, 'A_before': 0, 'A_after': 0} changed {'geo': 62, 'lang': 72, 'far': 39} first-token changed {'geo': 36, 'lang': 46, 'far': 11} new C word prefixes {'geo': 18, 'lang': 27, 'far': 0} new B word prefixes {'geo': 0, 'lang': 0, 'far': 0} B word prefix before/after {'geo': (70, 36), 'lang': (0, 0), 'far': (0, 0)} median of per-trial group-median KL {'geo': 1.11043, 'lang': 0.75046, 'far': 0.00481} available trials 12
+best fixed pair on these same cases [((0.5, 0.25), 10), ((0.5, 0.0), 9), ((0.5, 0.125), 9), ((0.75, 1.0), 9), ((0.5, 0.5), 8)]
+B+C by C relation: [(('different_relation', 'fresh', 'native'), 0), (('different_relation', 'fresh', 'scale_and_boost'), 6), (('different_relation', 'fresh', 'scale_only'), 6), (('different_relation', 'stale', 'native'), 2), (('different_relation', 'stale', 'scale_and_boost'), 6), (('different_relation', 'stale', 'scale_only'), 6), (('same_relation', 'fresh', 'native'), 0), (('same_relation', 'fresh', 'scale_and_boost'), 6), (('same_relation', 'fresh', 'scale_only'), 4), (('same_relation', 'stale', 'native'), 0), (('same_relation', 'stale', 'scale_and_boost'), 5), (('same_relation', 'stale', 'scale_only'), 4)]
+Generation changes (reuse, recompute) on jointly available trials:
+('native', 'geo') {(0, 1): 2, (1, 1): 70}
+('native', 'lang') {(0, 1): 2, (1, 1): 70}
+('native', 'far') {(0, 0): 65, (0, 1): 8, (1, 0): 22, (1, 1): 49}
+('scale_only', 'geo') {(0, 0): 5, (0, 1): 9, (1, 0): 8, (1, 1): 32}
+('scale_only', 'lang') {(0, 1): 1, (1, 0): 1, (1, 1): 52}
+('scale_only', 'far') {(0, 0): 62, (0, 1): 7, (1, 0): 18, (1, 1): 21}
+('scale_and_boost', 'geo') {(0, 0): 1, (0, 1): 4, (1, 0): 9, (1, 1): 52}
+('scale_and_boost', 'lang') {(0, 1): 1, (1, 1): 65}
+('scale_and_boost', 'far') {(0, 0): 72, (0, 1): 10, (1, 0): 25, (1, 1): 25}
+fixed C source stale reuse > recompute: 8 / 12 min/median/max -3.741 0.78 10.723
+fixed C source fresh reuse > recompute: 12 / 12 min/median/max 0.428 8.951 16.055
+
+Post hoc refinement of the MEMIT reuse miss only:
+B best competitor at native C and selected (C gain, B boost):
+memit | conflicting_targets | same_relation | stale |  Lisbon | -3.778 | (0.7, 0.0)
+memit | conflicting_targets | same_relation | fresh |  Lisbon | -9.368 | (0.7, 0.0)
+stale
+native {'B': 0, 'C': 1, 'B+C': 0, 'B_para': 1, 'C_para': 1, 'A_before': 0, 'A_after': 0} changed {'geo': 5, 'lang': 5, 'far': 4} first-token changed {'geo': 5, 'lang': 1, 'far': 0} new C word prefixes {'geo': 3, 'lang': 0, 'far': 0} new B word prefixes {'geo': 0, 'lang': 0, 'far': 0} B word prefix before/after {'geo': (5, 0), 'lang': (0, 0), 'far': (0, 0)} median of per-trial group-median KL {'geo': 5.2396, 'lang': 1.21246, 'far': 0.00725} available trials 1
+cross {'B': 0, 'C': 1, 'B+C': 0, 'B_para': 0, 'C_para': 2, 'A_before': 0, 'A_after': 0} changed {'geo': 6, 'lang': 6, 'far': 2} first-token changed {'geo': 5, 'lang': 2, 'far': 0} new C word prefixes {'geo': 3, 'lang': 0, 'far': 0} new B word prefixes {'geo': 0, 'lang': 0, 'far': 0} B word prefix before/after {'geo': (5, 1), 'lang': (0, 0), 'far': (0, 0)} median of per-trial group-median KL {'geo': 1.83074, 'lang': 1.20388, 'far': 0.01893} available trials 1
+scale_only {'B': 1, 'C': 1, 'B+C': 1, 'B_para': 1, 'C_para': 0, 'A_before': 0, 'A_after': 0} changed {'geo': 5, 'lang': 3, 'far': 4} first-token changed {'geo': 1, 'lang': 1, 'far': 0} new C word prefixes {'geo': 0, 'lang': 0, 'far': 0} new B word prefixes {'geo': 0, 'lang': 0, 'far': 0} B word prefix before/after {'geo': (5, 4), 'lang': (0, 0), 'far': (0, 0)} median of per-trial group-median KL {'geo': 1.65823, 'lang': 0.55287, 'far': 0.00294} available trials 1
+scale_and_boost {'B': 1, 'C': 1, 'B+C': 1, 'B_para': 1, 'C_para': 0, 'A_before': 0, 'A_after': 0} changed {'geo': 5, 'lang': 3, 'far': 4} first-token changed {'geo': 1, 'lang': 1, 'far': 0} new C word prefixes {'geo': 0, 'lang': 0, 'far': 0} new B word prefixes {'geo': 0, 'lang': 0, 'far': 0} B word prefix before/after {'geo': (5, 4), 'lang': (0, 0), 'far': (0, 0)} median of per-trial group-median KL {'geo': 1.65823, 'lang': 0.55287, 'far': 0.00294} available trials 1
+best fixed pair on these same cases [((0.6, 0.0), 1), ((0.625, 0.0), 1), ((0.625, 0.025), 1), ((0.625, 0.05), 1), ((0.65, 0.0), 1)]
+fresh
+native {'B': 0, 'C': 1, 'B+C': 0, 'B_para': 0, 'C_para': 2, 'A_before': 0, 'A_after': 0} changed {'geo': 6, 'lang': 6, 'far': 4} first-token changed {'geo': 6, 'lang': 5, 'far': 1} new C word prefixes {'geo': 5, 'lang': 0, 'far': 0} new B word prefixes {'geo': 0, 'lang': 0, 'far': 0} B word prefix before/after {'geo': (6, 0), 'lang': (0, 0), 'far': (0, 0)} median of per-trial group-median KL {'geo': 6.19564, 'lang': 1.68236, 'far': 0.02585} available trials 1
+cross {'B': 0, 'C': 0, 'B+C': 0, 'B_para': 1, 'C_para': 0, 'A_before': 0, 'A_after': 0} changed {'geo': 5, 'lang': 6, 'far': 3} first-token changed {'geo': 5, 'lang': 2, 'far': 0} new C word prefixes {'geo': 1, 'lang': 0, 'far': 0} new B word prefixes {'geo': 0, 'lang': 0, 'far': 0} B word prefix before/after {'geo': (6, 1), 'lang': (0, 0), 'far': (0, 0)} median of per-trial group-median KL {'geo': 2.3072, 'lang': 0.38177, 'far': 0.00629} available trials 1
+scale_only {'B': 1, 'C': 1, 'B+C': 1, 'B_para': 3, 'C_para': 1, 'A_before': 0, 'A_after': 0} changed {'geo': 6, 'lang': 6, 'far': 4} first-token changed {'geo': 3, 'lang': 5, 'far': 1} new C word prefixes {'geo': 2, 'lang': 0, 'far': 0} new B word prefixes {'geo': 0, 'lang': 0, 'far': 0} B word prefix before/after {'geo': (6, 3), 'lang': (0, 0), 'far': (0, 0)} median of per-trial group-median KL {'geo': 1.04455, 'lang': 0.68632, 'far': 0.01047} available trials 1
+scale_and_boost {'B': 1, 'C': 1, 'B+C': 1, 'B_para': 3, 'C_para': 1, 'A_before': 0, 'A_after': 0} changed {'geo': 6, 'lang': 6, 'far': 4} first-token changed {'geo': 3, 'lang': 5, 'far': 1} new C word prefixes {'geo': 2, 'lang': 0, 'far': 0} new B word prefixes {'geo': 0, 'lang': 0, 'far': 0} B word prefix before/after {'geo': (6, 3), 'lang': (0, 0), 'far': (0, 0)} median of per-trial group-median KL {'geo': 1.04455, 'lang': 0.68632, 'far': 0.01047} available trials 1
+best fixed pair on these same cases [((0.6, 0.0), 1), ((0.625, 0.0), 1), ((0.625, 0.025), 1), ((0.625, 0.05), 1), ((0.625, 0.075), 1)]
+B+C by C relation: [(('same_relation', 'fresh', 'native'), 0), (('same_relation', 'fresh', 'scale_and_boost'), 1), (('same_relation', 'fresh', 'scale_only'), 1), (('same_relation', 'stale', 'native'), 0), (('same_relation', 'stale', 'scale_and_boost'), 1), (('same_relation', 'stale', 'scale_only'), 1)]
+Generation changes (reuse, recompute) on jointly available trials:
+('native', 'geo') {(0, 1): 1, (1, 1): 5}
+('native', 'lang') {(0, 1): 1, (1, 1): 5}
+('native', 'far') {(0, 0): 7, (0, 1): 1, (1, 0): 1, (1, 1): 3}
+('scale_only', 'geo') {(0, 1): 1, (1, 1): 5}
+('scale_only', 'lang') {(0, 1): 3, (1, 1): 3}
+('scale_only', 'far') {(0, 0): 7, (0, 1): 1, (1, 0): 1, (1, 1): 3}
+('scale_and_boost', 'geo') {(0, 1): 1, (1, 1): 5}
+('scale_and_boost', 'lang') {(0, 1): 3, (1, 1): 3}
+('scale_and_boost', 'far') {(0, 0): 7, (0, 1): 1, (1, 0): 1, (1, 1): 3}
+fixed C source stale reuse > recompute: 0 / 1 min/median/max -1.029 -1.029 -1.029
+fixed C source fresh reuse > recompute: 1 / 1 min/median/max 9.675 9.675 9.675
+Additional direct B+C passes for reuse after post hoc refinement: 1

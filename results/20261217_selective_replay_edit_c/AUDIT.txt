@@ -1,0 +1,23 @@
+algorithm/pair/C | C stale/fresh | B before->after stale/fresh | delta change stale/fresh (diff) | B paraphrase diff | control generation changes
+rome/different_subjects/same_relation True True YN YN +1.206/-18.566 (+19.772) +2.299 [0, 0] 0.0131/0.0105
+rome/different_subjects/different_relation True True YN YN +8.621/-12.622 (+21.244) +3.303 [1, 0] 0.0759/0.0152
+rome/conflicting_targets/same_relation True True YN YN -10.479/-21.551 (+11.072) +1.874 [2, 0] 0.0318/0.0066
+rome/conflicting_targets/different_relation True True YN YN -5.577/-14.514 (+8.938) +1.746 [2, 0] 0.2192/0.0357
+rome/different_relations/same_relation True True YN YN -3.107/-18.566 (+15.459) +1.363 [0, 0] 0.0070/0.0105
+rome/different_relations/different_relation True True YN YN -5.284/-12.622 (+7.339) +2.391 [1, 0] 0.0227/0.0152
+memit/different_subjects/same_relation True True YN YN -2.955/-8.954 (+6.000) +0.879 [0, 1] 0.0194/0.0143
+memit/different_subjects/different_relation True True YY YN +5.344/-6.305 (+11.649) +0.133 [0, 1] 0.0903/0.0378
+memit/conflicting_targets/same_relation True True YN YN -9.521/-19.057 (+9.536) +3.700 [0, 0] 0.0140/0.0410
+memit/conflicting_targets/different_relation True True YY YN +0.766/-11.107 (+11.873) +1.458 [1, 1] 0.1332/0.0942
+memit/different_relations/same_relation True True YN YN -2.388/-8.954 (+6.566) +1.398 [1, 1] 0.0191/0.0143
+memit/different_relations/different_relation True True YN YN -4.232/-6.305 (+2.073) +0.171 [1, 1] 0.0538/0.0378
+C succeeds both: 12
+Pre-B prefix both: 12
+Rows with post-B disagreement: 2
+Historical first 12 probe generation agreement (stale/fresh):
+rome different_subjects [12, 12]
+rome conflicting_targets [12, 12]
+rome different_relations [12, 12]
+memit different_subjects [12, 12]
+memit conflicting_targets [12, 12]
+memit different_relations [12, 12]
