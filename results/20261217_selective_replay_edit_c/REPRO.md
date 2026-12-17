@@ -12,11 +12,19 @@ This rechecks the pairing and recomputes margin changes from the saved scores wi
 
 ## Rerun
 
-1. Check out Reversible Edit Lab at the base commit shown in `run.json` and put `edit_c_pilot.py` in its `scripts/` directory. Use the recorded Python package versions (Python 3.12.6 on the Mac; also see `requirements.lock`).
-2. Check out kmeng01/memit at `80426fd9316cf9a50c5ba15e0912f2c2c5bfe84b`, and run the lab's `scripts/prepare_factual_upstream.py` with the clean checkout and a fresh destination. The script verifies that the compatibility copy and the GPT-2 snapshot files match the lab's pinned hashes. See `run.json` for the exact inputs.
-3. Run from the lab root with an unused output directory:
+1. For the original pilot use commit `04eb85aa6c2a6c5ebfe051cd2ec619d6b449de57`. Its `scripts/edit_c_pilot.py` matches the SHA-256 in `run.json`. The manifest's `source_commit` identifies the base before adding that script. For the follow-up and refinement use the runner files from `cc1a7d6a840cb84b3ce8c809eba4d7fe87a22fcf`. The pilot callback in that revision has the checksum in `followup-run.json`.
+2. From the corresponding lab checkout, in a clean Python 3.12.6 environment on the Mac, install the locked dependencies and the local package. The isolated interpreter needs the package installed even when launched from the repository root.
 
 ```bash
+python -m pip install -r results/20261217_selective_replay_edit_c/requirements.lock
+python -m pip install --no-deps -e .
+python -I -c "import reversible_edit"
+```
+
+3. Use a clean checkout of kmeng01/memit at `80426fd9316cf9a50c5ba15e0912f2c2c5bfe84b` and the GPT-2 snapshot pinned in `run.json`. The preparation script verifies the upstream checkout and creates a fresh compatibility copy. The pilot checks the resulting files and the model files against the pinned hashes. Use fresh output paths.
+
+```bash
+python -I scripts/prepare_factual_upstream.py /path/to/clean-memit /path/to/compatibility-copy
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MKL_NUM_THREADS=1 \
 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 \
 python -I scripts/edit_c_pilot.py --model-dir /path/to/pinned-gpt2 \
@@ -25,6 +33,4 @@ python -I scripts/edit_c_pilot.py --model-dir /path/to/pinned-gpt2 \
 
 The before/after margin compares B's synthetic target with its fixed real-world alternative. It does not compare B to every other vocabulary token: read the actual greedy word-prefix and text too. No-C controls verify the repeated evaluation of an unchanged branch. Both branches optimize C anew using the same request, editor, settings and frozen covariance; this is not a fixed C tensor perturbation. Control generation and KL compare each branch with itself before C.
 
-Payload: run manifest, protocol, compact scores and outputs, optimizer logs, runner and audit. No model weights, personal files, or credentials.
-
-The committed pilot runner is `scripts/edit_c_pilot.py`. The source commit in the manifest identifies the unchanged lab base before the runner was added. The pilot run recorded scores and short generations only, not weights.
+The repository includes the run manifest, protocol, scores, short generations, runner and audit. The runner writes optimizer logs locally. Those logs and model weights are absent from this archive.
