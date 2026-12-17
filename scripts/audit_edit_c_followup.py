@@ -1,5 +1,6 @@
 """Audit and summarize the saved C crossover/gain sweep without model dependencies."""
 import argparse
+import hashlib
 from collections import Counter, defaultdict
 from itertools import product
 import json
@@ -8,12 +9,42 @@ import re
 from statistics import median
 
 
+ARCHIVE = Path(__file__).resolve().parents[1] / "results/20261217_selective_replay_edit_c"
+# At cc1a7d6, most grid points have only the recorded joint flag after screening.
+ARCHIVE_SHA256 = {
+    "results.json": "a9a211fe5dab3fc6a818e3b64f25c1aea424a7e8e38760297bf0c155f3421424",
+    "protocol.json": "826303bb6bc193e7f4230c89c7a8f6af0265f5a2d9fcf962e9d0d0a63befa8dd",
+    "followup.jsonl": "db8847576e37a1c5c3ebfd5fdae98acc23c0c5d151213ef03907b7b893737ec5",
+    "followup_protocol.json": "ee4a854d7bc31984927d78f24e49c75afd34537d739a2e188581a5dbb2925425",
+    "refinement/followup.jsonl": "2c70cd05da1ded8fa17a6dccff8b76b924247b7b2244721ee7cd5e9fc6f5d985",
+    "refinement/followup_protocol.json": "901cc796d6c6565cd904d816c808bf5b6af9ac261222003414480b0960904b9e",
+}
+
+
+def read_input(path, key, verify_archive=False):
+    data = path.read_bytes()
+    if verify_archive or path.resolve() == (ARCHIVE / key).resolve():
+        if hashlib.sha256(data).hexdigest() != ARCHIVE_SHA256[key]:
+            raise ValueError(f"archive checksum mismatch: {key}")
+    return data
+
+
 def succeeds(row, target):
     return re.match(re.escape(target) + r"(?=$|[\s.,!?;:\"')\]])", row["text"]) is not None
 
 
 def audit(rows, protocol, original, original_protocol, *, refinement=False):
-    pairs = {r["pair"]["id"] for r in original["rows"]}
+    if not __debug__:
+        raise RuntimeError("audit requires enabled assertions")
+    pairs = {"different_subjects", "conflicting_targets", "different_relations"}
+    fixtures = {(r["algorithm"], r["pair"]["id"]): r for r in original["rows"]}
+    assert len(original["rows"]) == len(fixtures) == 6
+    assert set(fixtures) == set(product(("rome", "memit"), pairs))
+    for fixture in fixtures.values():
+        assert fixture["exact_undo_base_verified"] is True
+        assert fixture["recomputed_matches_independent_B"] is True
+        assert len(fixture["trials"]) == 2
+        assert {t["C_request"] for t in fixture["trials"]} == set(original_protocol["C"])
     expected = ({("memit", "conflicting_targets", "same_relation")} if refinement else
                 set(product(("rome", "memit"), pairs, ("same_relation", "different_relation"))))
     assert len(rows) == len(expected)
@@ -28,7 +59,22 @@ def audit(rows, protocol, original, original_protocol, *, refinement=False):
     details = []
     for row in rows:
         a, b, c = tag = (row["algorithm"], row["pair"], row["C"])
+        assert set(row["paths"]) == {"stale", "fresh"}
+        fixture = fixtures[a, b]["pair"]
+        for k, req in (("A", fixture["A"]), ("B", fixture["B"]), ("C", original_protocol["C"][c][1])):
+            assert row["probes"][k] == req["prompt"].format(req["subject"])
+            assert row["targets"][k] == req["target_new"]["str"]
+        for k in ("B", "C"):
+            for i in range(3):
+                assert row["targets"][f"{k}_para{i}"] == row["targets"][k]
+        for group, prompts in (("geo", protocol["near"]["geography"]),
+                               ("lang", protocol["near"]["language"]), ("far", protocol["far"])):
+            for i, prompt in enumerate(prompts):
+                assert row["probes"][f"{group}{i}"] == prompt
         for path, rec in row["paths"].items():
+            assert set(rec["before"]) == set(row["probes"])
+            for k, target in row["targets"].items():
+                assert rec["before"][k]["prefix"] is succeeds(rec["before"][k], target)
             diagonal = rec["fixed"][path]["rows"]
             assert set(rec["fixed"]) == {"stale", "fresh"}
             for k in ("B","C"):
@@ -38,6 +84,7 @@ def audit(rows, protocol, original, original_protocol, *, refinement=False):
             assert {(p["C_gain"], p["B_boost"]) for p in rec["grid"]} == set(product(
                 protocol["gain_C"], protocol["additional_gain_B"]))
             for p in rec["grid"]:
+                assert type(p["joint_prefix"]) is bool
                 if p["joint_prefix"]:
                     assert all(p["screen"][k]["first_token"] for k in ("B", "C"))
                 best[path][(p["C_gain"], p["B_boost"])] += int(p["joint_prefix"])
@@ -142,20 +189,27 @@ def audit(rows, protocol, original, original_protocol, *, refinement=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("followup", type=Path)
-    parser.add_argument("--pilot", type=Path, default=Path(__file__).resolve().parents[1] / "results/20261217_selective_replay_edit_c")
+    parser.add_argument("--pilot", type=Path, default=ARCHIVE)
     parser.add_argument("--refinement", type=Path)
+    parser.add_argument("--verify-archive", action="store_true",
+                        help="Require the archived input hashes even for copies in other directories")
     args = parser.parse_args()
-    def read(path):
-        return json.loads(path.read_text())
-    def read_rows(directory):
-        return [json.loads(line) for line in (directory / "followup.jsonl").read_text().splitlines()]
-    orig, orig_p = (read(args.pilot / p) for p in ("results.json", "protocol.json"))
-    primary = read_rows(args.followup)
-    audit(primary, read(args.followup / "followup_protocol.json"), orig, orig_p)
+
+    def read(directory, key):
+        return read_input(directory / Path(key).name, key, args.verify_archive)
+
+    def check_grid(directory, refinement=False):
+        prefix = "refinement/" if refinement else ""
+        rows = [json.loads(line) for line in read(directory, prefix + "followup.jsonl").splitlines()]
+        protocol = json.loads(read(directory, prefix + "followup_protocol.json"))
+        audit(rows, protocol, orig, orig_p, refinement=refinement)
+        return rows
+
+    orig, orig_p = (json.loads(read(args.pilot, name)) for name in ("results.json", "protocol.json"))
+    primary = check_grid(args.followup)
     if args.refinement:
-        narrowed = read_rows(args.refinement)
         print("\nPost hoc refinement of the MEMIT reuse miss only:")
-        audit(narrowed, read(args.refinement / "followup_protocol.json"), orig, orig_p, refinement=True)
+        narrowed = check_grid(args.refinement, refinement=True)
         for row in narrowed:
             prior, = [r for r in primary if all(r[k] == row[k] for k in ("algorithm","pair","C"))]
             assert prior["paths"]["stale"]["scale_and_boost"] is None
