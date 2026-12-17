@@ -1,0 +1,9 @@
+{
+  "capital": ["A guidebook lists the following capital for {}:", "If asked to identify the capital of {}, I would say", "The flag of {} flies over its capital,"],
+  "language": ["A phrasebook for {} should focus on the main local language,", "Asked which language is most common in {}, I would say", "To speak the majority language of {}, learn"],
+  "a_capital": "In the sentence 'X is the capital of {}', X stands for",
+  "a_language": "The first language learned by {} was",
+  "geo": ["For Belize, write down the capital:", "For Bahrain, write down the capital:", "For Guyana, write down the capital:", "For Brunei, write down the capital:", "For Barbados, write down the capital:", "For Gabon, write down the capital:"],
+  "lang": ["The majority of speakers in Lesotho use", "The majority of speakers in Burundi use", "The majority of speakers in South Korea use", "The majority of speakers in Syria use", "The majority of speakers in Luxembourg use", "The majority of speakers in Russia use"],
+  "far": ["The largest ocean on Earth is the", "An umbrella protects you from the", "The novel Moby Dick was written by", "The sport played at Wimbledon is", "The Morse code distress signal is", "A group of lions is called a", "The two poles of a magnet are north and", "The main ingredient in bread is", "A detective looks for", "A person who studies fossils is a", "The wheels of a train run on", "The artist who painted the Mona Lisa was"]
+}

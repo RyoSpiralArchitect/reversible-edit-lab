@@ -1,0 +1,3209 @@
+{
+  "new": {
+    "rome": {
+      "counts": {
+        "stale": {
+          "baseline": {
+            "scheduled": 12,
+            "decisions_measured": 12,
+            "technically_missing": 0,
+            "selected": 10,
+            "abstained": 2,
+            "measured": 10,
+            "B_direct": 10,
+            "C_direct": 10,
+            "both_direct": 10,
+            "passed": 0,
+            "denominator": 12,
+            "known_lower": 0.0,
+            "possible_upper": 0.0,
+            "failures": {
+              "C_para": 3,
+              "far": 9,
+              "near": 5,
+              "far_kl": 6,
+              "B_para": 1,
+              "geo_kl": 1
+            }
+          },
+          "constrained": {
+            "scheduled": 12,
+            "decisions_measured": 12,
+            "technically_missing": 0,
+            "selected": 5,
+            "abstained": 7,
+            "measured": 5,
+            "B_direct": 5,
+            "C_direct": 5,
+            "both_direct": 5,
+            "passed": 0,
+            "denominator": 12,
+            "known_lower": 0.0,
+            "possible_upper": 0.0,
+            "failures": {
+              "near": 2,
+              "far_kl": 2,
+              "C_para": 2,
+              "far": 2
+            }
+          }
+        },
+        "fresh": {
+          "baseline": {
+            "scheduled": 12,
+            "decisions_measured": 12,
+            "technically_missing": 0,
+            "selected": 12,
+            "abstained": 0,
+            "measured": 12,
+            "B_direct": 12,
+            "C_direct": 12,
+            "both_direct": 12,
+            "passed": 0,
+            "denominator": 12,
+            "known_lower": 0.0,
+            "possible_upper": 0.0,
+            "failures": {
+              "far": 10,
+              "C_para": 1,
+              "near": 5,
+              "far_kl": 5,
+              "B_para": 2,
+              "geo_kl": 5
+            }
+          },
+          "constrained": {
+            "scheduled": 12,
+            "decisions_measured": 12,
+            "technically_missing": 0,
+            "selected": 10,
+            "abstained": 2,
+            "measured": 10,
+            "B_direct": 10,
+            "C_direct": 10,
+            "both_direct": 10,
+            "passed": 2,
+            "denominator": 12,
+            "known_lower": 0.16666666666666666,
+            "possible_upper": 0.16666666666666666,
+            "failures": {
+              "far": 6,
+              "C_para": 3,
+              "near": 1
+            }
+          }
+        }
+      },
+      "paths": {
+        "baseline": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 10,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                10,
+                10
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                10,
+                10
+              ]
+            },
+            "B_para": {
+              "wins": [
+                3,
+                2,
+                5
+              ],
+              "values": [
+                14,
+                18
+              ]
+            },
+            "C_para": {
+              "wins": [
+                1,
+                5,
+                4
+              ],
+              "values": [
+                17,
+                24
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                2,
+                3,
+                5
+              ],
+              "values": [
+                49,
+                45
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                0,
+                5,
+                5
+              ],
+              "values": [
+                55,
+                47
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                4,
+                0,
+                6
+              ],
+              "values": [
+                70,
+                64
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                5,
+                0,
+                5
+              ],
+              "values": [
+                0.8455227158456845,
+                1.13478010290177
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                2,
+                0,
+                8
+              ],
+              "values": [
+                0.33025409974493747,
+                0.19362542868692706
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                1,
+                0,
+                9
+              ],
+              "values": [
+                0.032185609247494765,
+                0.017105626173843945
+              ]
+            },
+            "near": {
+              "values": [
+                104,
+                92
+              ],
+              "wins": [
+                1,
+                2,
+                7
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 6,
+              "01": 5,
+              "10": 9,
+              "11": 40
+            },
+            "lang": {
+              "00": 3,
+              "01": 2,
+              "10": 10,
+              "11": 45
+            },
+            "far": {
+              "00": 32,
+              "01": 18,
+              "10": 24,
+              "11": 46
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 2,
+            "10": 0,
+            "11": 10
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          }
+        },
+        "constrained": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 4,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                4,
+                0
+              ],
+              "values": [
+                4,
+                4
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                4,
+                0
+              ],
+              "values": [
+                4,
+                4
+              ]
+            },
+            "B_para": {
+              "wins": [
+                0,
+                3,
+                1
+              ],
+              "values": [
+                10,
+                11
+              ]
+            },
+            "C_para": {
+              "wins": [
+                1,
+                1,
+                2
+              ],
+              "values": [
+                7,
+                8
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                4,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                0,
+                0,
+                4
+              ],
+              "values": [
+                17,
+                8
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                0,
+                1,
+                3
+              ],
+              "values": [
+                21,
+                18
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                3,
+                0,
+                1
+              ],
+              "values": [
+                17,
+                16
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                3,
+                0,
+                1
+              ],
+              "values": [
+                0.472282873134543,
+                0.4844863406922686
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                3,
+                0,
+                1
+              ],
+              "values": [
+                0.13776661948427035,
+                0.11223128577833359
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                2,
+                0,
+                2
+              ],
+              "values": [
+                0.02020357251892688,
+                0.008954505217973347
+              ]
+            },
+            "near": {
+              "values": [
+                38,
+                26
+              ],
+              "wins": [
+                0,
+                0,
+                4
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 7,
+              "01": 0,
+              "10": 9,
+              "11": 8
+            },
+            "lang": {
+              "00": 1,
+              "01": 2,
+              "10": 5,
+              "11": 16
+            },
+            "far": {
+              "00": 22,
+              "01": 9,
+              "10": 10,
+              "11": 7
+            }
+          },
+          "selection": {
+            "00": 1,
+            "01": 6,
+            "10": 1,
+            "11": 4
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "selectors": {
+        "stale": {
+          "order": [
+            "baseline",
+            "constrained"
+          ],
+          "n": 5,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                5,
+                0
+              ],
+              "values": [
+                5,
+                5
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                5,
+                0
+              ],
+              "values": [
+                5,
+                5
+              ]
+            },
+            "B_para": {
+              "wins": [
+                0,
+                2,
+                3
+              ],
+              "values": [
+                6,
+                11
+              ]
+            },
+            "C_para": {
+              "wins": [
+                3,
+                2,
+                0
+              ],
+              "values": [
+                12,
+                7
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                5,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                0,
+                3,
+                2
+              ],
+              "values": [
+                26,
+                21
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                0,
+                4,
+                1
+              ],
+              "values": [
+                28,
+                27
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                0,
+                1,
+                4
+              ],
+              "values": [
+                41,
+                23
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                0,
+                1,
+                4
+              ],
+              "values": [
+                1.5517305353279671,
+                0.38951419302662366
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                0,
+                1,
+                4
+              ],
+              "values": [
+                0.6045985315837936,
+                0.13485232729997312
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                0,
+                1,
+                4
+              ],
+              "values": [
+                0.048389302304198994,
+                0.016763710432746853
+              ]
+            },
+            "near": {
+              "values": [
+                54,
+                48
+              ],
+              "wins": [
+                0,
+                2,
+                3
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 4,
+              "01": 0,
+              "10": 5,
+              "11": 21
+            },
+            "lang": {
+              "00": 2,
+              "01": 0,
+              "10": 1,
+              "11": 27
+            },
+            "far": {
+              "00": 18,
+              "01": 1,
+              "10": 19,
+              "11": 22
+            }
+          },
+          "selection": {
+            "00": 2,
+            "01": 0,
+            "10": 5,
+            "11": 5
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          }
+        },
+        "fresh": {
+          "order": [
+            "baseline",
+            "constrained"
+          ],
+          "n": 10,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                10,
+                10
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                10,
+                10
+              ]
+            },
+            "B_para": {
+              "wins": [
+                1,
+                3,
+                6
+              ],
+              "values": [
+                16,
+                26
+              ]
+            },
+            "C_para": {
+              "wins": [
+                6,
+                3,
+                1
+              ],
+              "values": [
+                24,
+                15
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                1,
+                3,
+                6
+              ],
+              "values": [
+                45,
+                34
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                1,
+                3,
+                6
+              ],
+              "values": [
+                48,
+                41
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                2,
+                2,
+                6
+              ],
+              "values": [
+                62,
+                43
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                1,
+                1,
+                8
+              ],
+              "values": [
+                1.504322082395088,
+                0.5458936580649902
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                1,
+                1,
+                8
+              ],
+              "values": [
+                0.23027933324157232,
+                0.09657354235652993
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                2,
+                1,
+                7
+              ],
+              "values": [
+                0.02208451455204911,
+                0.008542714563740932
+              ]
+            },
+            "near": {
+              "values": [
+                93,
+                75
+              ],
+              "wins": [
+                2,
+                1,
+                7
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 9,
+              "01": 6,
+              "10": 17,
+              "11": 28
+            },
+            "lang": {
+              "00": 11,
+              "01": 1,
+              "10": 8,
+              "11": 40
+            },
+            "far": {
+              "00": 56,
+              "01": 2,
+              "10": 21,
+              "11": 41
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 2,
+            "11": 10
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "memit": {
+      "counts": {
+        "stale": {
+          "baseline": {
+            "scheduled": 12,
+            "decisions_measured": 12,
+            "technically_missing": 0,
+            "selected": 11,
+            "abstained": 1,
+            "measured": 11,
+            "B_direct": 11,
+            "C_direct": 11,
+            "both_direct": 11,
+            "passed": 1,
+            "denominator": 12,
+            "known_lower": 0.08333333333333333,
+            "possible_upper": 0.08333333333333333,
+            "failures": {
+              "far": 10,
+              "far_kl": 8,
+              "near": 6,
+              "C_para": 1,
+              "B_para": 1,
+              "geo_kl": 3
+            }
+          },
+          "constrained": {
+            "scheduled": 12,
+            "decisions_measured": 12,
+            "technically_missing": 0,
+            "selected": 3,
+            "abstained": 9,
+            "measured": 3,
+            "B_direct": 3,
+            "C_direct": 3,
+            "both_direct": 3,
+            "passed": 1,
+            "denominator": 12,
+            "known_lower": 0.08333333333333333,
+            "possible_upper": 0.08333333333333333,
+            "failures": {
+              "far": 2
+            }
+          }
+        },
+        "fresh": {
+          "baseline": {
+            "scheduled": 12,
+            "decisions_measured": 12,
+            "technically_missing": 0,
+            "selected": 11,
+            "abstained": 1,
+            "measured": 11,
+            "B_direct": 11,
+            "C_direct": 11,
+            "both_direct": 11,
+            "passed": 1,
+            "denominator": 12,
+            "known_lower": 0.08333333333333333,
+            "possible_upper": 0.08333333333333333,
+            "failures": {
+              "near": 5,
+              "C_para": 2,
+              "far": 7,
+              "far_kl": 4,
+              "B_para": 1,
+              "geo_kl": 3
+            }
+          },
+          "constrained": {
+            "scheduled": 12,
+            "decisions_measured": 12,
+            "technically_missing": 0,
+            "selected": 7,
+            "abstained": 5,
+            "measured": 7,
+            "B_direct": 7,
+            "C_direct": 7,
+            "both_direct": 7,
+            "passed": 1,
+            "denominator": 12,
+            "known_lower": 0.08333333333333333,
+            "possible_upper": 0.08333333333333333,
+            "failures": {
+              "near": 2,
+              "far": 4,
+              "far_kl": 1,
+              "C_para": 1
+            }
+          }
+        }
+      },
+      "paths": {
+        "baseline": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 10,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                10,
+                10
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                10,
+                10
+              ]
+            },
+            "B_para": {
+              "wins": [
+                1,
+                3,
+                6
+              ],
+              "values": [
+                17,
+                22
+              ]
+            },
+            "C_para": {
+              "wins": [
+                3,
+                5,
+                2
+              ],
+              "values": [
+                23,
+                20
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                10,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                2,
+                4,
+                4
+              ],
+              "values": [
+                50,
+                50
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                4,
+                1,
+                5
+              ],
+              "values": [
+                51,
+                48
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                1,
+                2,
+                7
+              ],
+              "values": [
+                70,
+                52
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                5,
+                0,
+                5
+              ],
+              "values": [
+                1.1086815823527925,
+                0.5928985969034863
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                6,
+                0,
+                4
+              ],
+              "values": [
+                0.19589805410600095,
+                0.21156681780337064
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                3,
+                0,
+                7
+              ],
+              "values": [
+                0.02891360959983061,
+                0.013902517298323175
+              ]
+            },
+            "near": {
+              "values": [
+                101,
+                98
+              ],
+              "wins": [
+                4,
+                1,
+                5
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 2,
+              "01": 8,
+              "10": 8,
+              "11": 42
+            },
+            "lang": {
+              "00": 2,
+              "01": 7,
+              "10": 10,
+              "11": 41
+            },
+            "far": {
+              "00": 36,
+              "01": 14,
+              "10": 32,
+              "11": 38
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 1,
+            "10": 1,
+            "11": 10
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          }
+        },
+        "constrained": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 1,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                1,
+                1
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                1,
+                1
+              ]
+            },
+            "B_para": {
+              "wins": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                3,
+                3
+              ]
+            },
+            "C_para": {
+              "wins": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                1,
+                2
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                3,
+                3
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                4,
+                4
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                2,
+                3
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                1.2788820676358201,
+                1.5202103998380525
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0.1081734320033485,
+                0.08185315918964381
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                0.005092036248136809,
+                0.00521039717770633
+              ]
+            },
+            "near": {
+              "values": [
+                7,
+                7
+              ],
+              "wins": [
+                0,
+                1,
+                0
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 3,
+              "01": 0,
+              "10": 0,
+              "11": 3
+            },
+            "lang": {
+              "00": 1,
+              "01": 1,
+              "10": 1,
+              "11": 3
+            },
+            "far": {
+              "00": 9,
+              "01": 1,
+              "10": 0,
+              "11": 2
+            }
+          },
+          "selection": {
+            "00": 3,
+            "01": 6,
+            "10": 2,
+            "11": 1
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "selectors": {
+        "stale": {
+          "order": [
+            "baseline",
+            "constrained"
+          ],
+          "n": 3,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                3,
+                0
+              ],
+              "values": [
+                3,
+                3
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                3,
+                0
+              ],
+              "values": [
+                3,
+                3
+              ]
+            },
+            "B_para": {
+              "wins": [
+                0,
+                1,
+                2
+              ],
+              "values": [
+                6,
+                8
+              ]
+            },
+            "C_para": {
+              "wins": [
+                1,
+                2,
+                0
+              ],
+              "values": [
+                6,
+                5
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                3,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                0,
+                2,
+                1
+              ],
+              "values": [
+                13,
+                10
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                0,
+                1,
+                2
+              ],
+              "values": [
+                15,
+                11
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                0,
+                1,
+                2
+              ],
+              "values": [
+                16,
+                13
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                0,
+                1,
+                2
+              ],
+              "values": [
+                1.2788820676358201,
+                1.1477053570534688
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                0,
+                1,
+                2
+              ],
+              "values": [
+                0.1810377795481255,
+                0.1081734320033485
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                0,
+                1,
+                2
+              ],
+              "values": [
+                0.022073857585287203,
+                0.005092036248136809
+              ]
+            },
+            "near": {
+              "values": [
+                28,
+                21
+              ],
+              "wins": [
+                0,
+                1,
+                2
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 5,
+              "01": 0,
+              "10": 3,
+              "11": 10
+            },
+            "lang": {
+              "00": 3,
+              "01": 0,
+              "10": 4,
+              "11": 11
+            },
+            "far": {
+              "00": 20,
+              "01": 0,
+              "10": 3,
+              "11": 13
+            }
+          },
+          "selection": {
+            "00": 1,
+            "01": 0,
+            "10": 8,
+            "11": 3
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          }
+        },
+        "fresh": {
+          "order": [
+            "baseline",
+            "constrained"
+          ],
+          "n": 7,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                7,
+                0
+              ],
+              "values": [
+                7,
+                7
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                7,
+                0
+              ],
+              "values": [
+                7,
+                7
+              ]
+            },
+            "B_para": {
+              "wins": [
+                1,
+                2,
+                4
+              ],
+              "values": [
+                14,
+                19
+              ]
+            },
+            "C_para": {
+              "wins": [
+                3,
+                3,
+                1
+              ],
+              "values": [
+                14,
+                14
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                7,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                1,
+                3,
+                3
+              ],
+              "values": [
+                38,
+                31
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                1,
+                3,
+                3
+              ],
+              "values": [
+                35,
+                33
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                1,
+                1,
+                5
+              ],
+              "values": [
+                35,
+                28
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                1,
+                0,
+                6
+              ],
+              "values": [
+                1.6805499720829542,
+                0.49548181297119714
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                2,
+                0,
+                5
+              ],
+              "values": [
+                0.1962619928564465,
+                0.1435000518024491
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                3,
+                0,
+                4
+              ],
+              "values": [
+                0.012302653414007263,
+                0.007741110737894678
+              ]
+            },
+            "near": {
+              "values": [
+                73,
+                64
+              ],
+              "wins": [
+                1,
+                1,
+                5
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 3,
+              "01": 1,
+              "10": 8,
+              "11": 30
+            },
+            "lang": {
+              "00": 5,
+              "01": 2,
+              "10": 4,
+              "11": 31
+            },
+            "far": {
+              "00": 47,
+              "01": 2,
+              "10": 9,
+              "11": 26
+            }
+          },
+          "selection": {
+            "00": 1,
+            "01": 0,
+            "10": 4,
+            "11": 7
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "wording": {
+    "rome": {
+      "counts": {
+        "stale": {
+          "baseline": {
+            "scheduled": 6,
+            "decisions_measured": 6,
+            "technically_missing": 0,
+            "selected": 6,
+            "abstained": 0,
+            "measured": 6,
+            "B_direct": 6,
+            "C_direct": 6,
+            "both_direct": 6,
+            "passed": 0,
+            "denominator": 6,
+            "known_lower": 0.0,
+            "possible_upper": 0.0,
+            "failures": {
+              "C_para": 3,
+              "near": 5,
+              "far": 5,
+              "lang_kl": 1,
+              "far_kl": 1
+            }
+          },
+          "constrained": {
+            "scheduled": 6,
+            "decisions_measured": 6,
+            "technically_missing": 0,
+            "selected": 2,
+            "abstained": 4,
+            "measured": 2,
+            "B_direct": 2,
+            "C_direct": 2,
+            "both_direct": 2,
+            "passed": 0,
+            "denominator": 6,
+            "known_lower": 0.0,
+            "possible_upper": 0.0,
+            "failures": {
+              "C_para": 2,
+              "far": 1
+            }
+          }
+        },
+        "fresh": {
+          "baseline": {
+            "scheduled": 6,
+            "decisions_measured": 6,
+            "technically_missing": 0,
+            "selected": 6,
+            "abstained": 0,
+            "measured": 6,
+            "B_direct": 6,
+            "C_direct": 6,
+            "both_direct": 6,
+            "passed": 0,
+            "denominator": 6,
+            "known_lower": 0.0,
+            "possible_upper": 0.0,
+            "failures": {
+              "C_para": 3,
+              "near": 5,
+              "far": 6,
+              "geo_kl": 2,
+              "far_kl": 2
+            }
+          },
+          "constrained": {
+            "scheduled": 6,
+            "decisions_measured": 6,
+            "technically_missing": 0,
+            "selected": 1,
+            "abstained": 5,
+            "measured": 1,
+            "B_direct": 1,
+            "C_direct": 1,
+            "both_direct": 1,
+            "passed": 0,
+            "denominator": 6,
+            "known_lower": 0.0,
+            "possible_upper": 0.0,
+            "failures": {
+              "C_para": 1,
+              "far": 1
+            }
+          }
+        }
+      },
+      "paths": {
+        "baseline": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 6,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                6,
+                0
+              ],
+              "values": [
+                6,
+                6
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                6,
+                0
+              ],
+              "values": [
+                6,
+                6
+              ]
+            },
+            "B_para": {
+              "wins": [
+                0,
+                3,
+                3
+              ],
+              "values": [
+                7,
+                11
+              ]
+            },
+            "C_para": {
+              "wins": [
+                2,
+                3,
+                1
+              ],
+              "values": [
+                6,
+                7
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                6,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                1,
+                4,
+                1
+              ],
+              "values": [
+                32,
+                32
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                1,
+                4,
+                1
+              ],
+              "values": [
+                33,
+                33
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                4,
+                1,
+                1
+              ],
+              "values": [
+                38,
+                44
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                6,
+                0,
+                0
+              ],
+              "values": [
+                0.23206171795362177,
+                1.0161243242156393
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                4,
+                0,
+                2
+              ],
+              "values": [
+                0.2517777979565087,
+                0.5224868628241549
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                4,
+                0,
+                2
+              ],
+              "values": [
+                0.014906706372030645,
+                0.013743164247831136
+              ]
+            },
+            "near": {
+              "values": [
+                65,
+                65
+              ],
+              "wins": [
+                1,
+                4,
+                1
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 2,
+              "01": 2,
+              "10": 2,
+              "11": 30
+            },
+            "lang": {
+              "00": 0,
+              "01": 3,
+              "10": 3,
+              "11": 30
+            },
+            "far": {
+              "00": 17,
+              "01": 17,
+              "10": 11,
+              "11": 27
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 0,
+            "11": 6
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          }
+        },
+        "constrained": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 0,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                0,
+                0
+              ],
+              "values": [
+                null,
+                null
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                0,
+                0
+              ],
+              "values": [
+                null,
+                null
+              ]
+            },
+            "B_para": {
+              "wins": [
+                0,
+                0,
+                0
+              ],
+              "values": [
+                null,
+                null
+              ]
+            },
+            "C_para": {
+              "wins": [
+                0,
+                0,
+                0
+              ],
+              "values": [
+                null,
+                null
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                0,
+                0
+              ],
+              "values": [
+                null,
+                null
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                0,
+                0,
+                0
+              ],
+              "values": [
+                null,
+                null
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                0,
+                0,
+                0
+              ],
+              "values": [
+                null,
+                null
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                0,
+                0,
+                0
+              ],
+              "values": [
+                null,
+                null
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                0,
+                0,
+                0
+              ],
+              "values": [
+                null,
+                null
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                0,
+                0,
+                0
+              ],
+              "values": [
+                null,
+                null
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                0,
+                0,
+                0
+              ],
+              "values": [
+                null,
+                null
+              ]
+            },
+            "near": {
+              "values": [
+                null,
+                null
+              ],
+              "wins": [
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 0,
+              "01": 0,
+              "10": 0,
+              "11": 0
+            },
+            "lang": {
+              "00": 0,
+              "01": 0,
+              "10": 0,
+              "11": 0
+            },
+            "far": {
+              "00": 0,
+              "01": 0,
+              "10": 0,
+              "11": 0
+            }
+          },
+          "selection": {
+            "00": 3,
+            "01": 1,
+            "10": 2,
+            "11": 0
+          },
+          "old_a": {
+            "a_before": [],
+            "a_after": []
+          }
+        }
+      },
+      "selectors": {
+        "stale": {
+          "order": [
+            "baseline",
+            "constrained"
+          ],
+          "n": 2,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                2,
+                0
+              ],
+              "values": [
+                2,
+                2
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                2,
+                0
+              ],
+              "values": [
+                2,
+                2
+              ]
+            },
+            "B_para": {
+              "wins": [
+                0,
+                2,
+                0
+              ],
+              "values": [
+                2,
+                2
+              ]
+            },
+            "C_para": {
+              "wins": [
+                2,
+                0,
+                0
+              ],
+              "values": [
+                5,
+                0
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                2,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                0,
+                0,
+                2
+              ],
+              "values": [
+                11,
+                5
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                0,
+                0,
+                2
+              ],
+              "values": [
+                12,
+                8
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                0,
+                0,
+                2
+              ],
+              "values": [
+                15,
+                8
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                0,
+                0,
+                2
+              ],
+              "values": [
+                1.199570484195343,
+                0.1711989509461967
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                0,
+                0,
+                2
+              ],
+              "values": [
+                2.2365541952996035,
+                0.09049397390946089
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                0,
+                0,
+                2
+              ],
+              "values": [
+                0.03082959750409359,
+                0.004202901598183633
+              ]
+            },
+            "near": {
+              "values": [
+                23,
+                13
+              ],
+              "wins": [
+                0,
+                0,
+                2
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 1,
+              "01": 0,
+              "10": 6,
+              "11": 5
+            },
+            "lang": {
+              "00": 0,
+              "01": 0,
+              "10": 4,
+              "11": 8
+            },
+            "far": {
+              "00": 9,
+              "01": 0,
+              "10": 7,
+              "11": 8
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 4,
+            "11": 2
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          }
+        },
+        "fresh": {
+          "order": [
+            "baseline",
+            "constrained"
+          ],
+          "n": 1,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                1,
+                1
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                1,
+                1
+              ]
+            },
+            "B_para": {
+              "wins": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                1,
+                3
+              ]
+            },
+            "C_para": {
+              "wins": [
+                1,
+                0,
+                0
+              ],
+              "values": [
+                3,
+                0
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                5,
+                3
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                0,
+                1,
+                0
+              ],
+              "values": [
+                6,
+                6
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                8,
+                6
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                1.4194508511709336,
+                0.2891893894557933
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0.7701934966034246,
+                0.2175730392704589
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                0,
+                0,
+                1
+              ],
+              "values": [
+                0.019897344771019666,
+                0.003951343519664547
+              ]
+            },
+            "near": {
+              "values": [
+                11,
+                9
+              ],
+              "wins": [
+                0,
+                0,
+                1
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 1,
+              "01": 0,
+              "10": 2,
+              "11": 3
+            },
+            "lang": {
+              "00": 0,
+              "01": 0,
+              "10": 0,
+              "11": 6
+            },
+            "far": {
+              "00": 4,
+              "01": 0,
+              "10": 2,
+              "11": 6
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 5,
+            "11": 1
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "memit": {
+      "counts": {
+        "stale": {
+          "baseline": {
+            "scheduled": 6,
+            "decisions_measured": 6,
+            "technically_missing": 0,
+            "selected": 5,
+            "abstained": 1,
+            "measured": 5,
+            "B_direct": 5,
+            "C_direct": 5,
+            "both_direct": 5,
+            "passed": 0,
+            "denominator": 6,
+            "known_lower": 0.0,
+            "possible_upper": 0.0,
+            "failures": {
+              "near": 3,
+              "far": 5,
+              "far_kl": 2,
+              "C_para": 1
+            }
+          },
+          "constrained": {
+            "scheduled": 6,
+            "decisions_measured": 6,
+            "technically_missing": 0,
+            "selected": 2,
+            "abstained": 4,
+            "measured": 2,
+            "B_direct": 2,
+            "C_direct": 2,
+            "both_direct": 2,
+            "passed": 0,
+            "denominator": 6,
+            "known_lower": 0.0,
+            "possible_upper": 0.0,
+            "failures": {
+              "C_para": 2,
+              "far": 1
+            }
+          }
+        },
+        "fresh": {
+          "baseline": {
+            "scheduled": 6,
+            "decisions_measured": 6,
+            "technically_missing": 0,
+            "selected": 6,
+            "abstained": 0,
+            "measured": 6,
+            "B_direct": 6,
+            "C_direct": 6,
+            "both_direct": 6,
+            "passed": 3,
+            "denominator": 6,
+            "known_lower": 0.5,
+            "possible_upper": 0.5,
+            "failures": {
+              "C_para": 3,
+              "far": 1
+            }
+          },
+          "constrained": {
+            "scheduled": 6,
+            "decisions_measured": 6,
+            "technically_missing": 0,
+            "selected": 3,
+            "abstained": 3,
+            "measured": 3,
+            "B_direct": 3,
+            "C_direct": 3,
+            "both_direct": 3,
+            "passed": 3,
+            "denominator": 6,
+            "known_lower": 0.5,
+            "possible_upper": 0.5,
+            "failures": {}
+          }
+        }
+      },
+      "paths": {
+        "baseline": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 5,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                5,
+                0
+              ],
+              "values": [
+                5,
+                5
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                5,
+                0
+              ],
+              "values": [
+                5,
+                5
+              ]
+            },
+            "B_para": {
+              "wins": [
+                1,
+                3,
+                1
+              ],
+              "values": [
+                8,
+                8
+              ]
+            },
+            "C_para": {
+              "wins": [
+                4,
+                1,
+                0
+              ],
+              "values": [
+                9,
+                3
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                5,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                0,
+                1,
+                4
+              ],
+              "values": [
+                25,
+                16
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                0,
+                0,
+                5
+              ],
+              "values": [
+                27,
+                17
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                0,
+                0,
+                5
+              ],
+              "values": [
+                38,
+                10
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                0,
+                0,
+                5
+              ],
+              "values": [
+                0.3768846901692838,
+                0.0841134988118704
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                0,
+                0,
+                5
+              ],
+              "values": [
+                0.41838422726016217,
+                0.10216062555003738
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                0,
+                0,
+                5
+              ],
+              "values": [
+                0.01732592996847837,
+                0.0042674903757615075
+              ]
+            },
+            "near": {
+              "values": [
+                52,
+                33
+              ],
+              "wins": [
+                0,
+                0,
+                5
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 3,
+              "01": 2,
+              "10": 11,
+              "11": 14
+            },
+            "lang": {
+              "00": 3,
+              "01": 0,
+              "10": 10,
+              "11": 17
+            },
+            "far": {
+              "00": 22,
+              "01": 0,
+              "10": 28,
+              "11": 10
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 1,
+            "10": 0,
+            "11": 5
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          }
+        },
+        "constrained": {
+          "order": [
+            "stale",
+            "fresh"
+          ],
+          "n": 2,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                2,
+                0
+              ],
+              "values": [
+                2,
+                2
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                2,
+                0
+              ],
+              "values": [
+                2,
+                2
+              ]
+            },
+            "B_para": {
+              "wins": [
+                2,
+                0,
+                0
+              ],
+              "values": [
+                4,
+                2
+              ]
+            },
+            "C_para": {
+              "wins": [
+                0,
+                0,
+                2
+              ],
+              "values": [
+                0,
+                2
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                2,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                0,
+                1,
+                1
+              ],
+              "values": [
+                6,
+                4
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                2,
+                0,
+                0
+              ],
+              "values": [
+                5,
+                8
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                0,
+                0,
+                2
+              ],
+              "values": [
+                9,
+                4
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                1,
+                0,
+                1
+              ],
+              "values": [
+                0.1191910976449316,
+                0.15271471342949333
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                2,
+                0,
+                0
+              ],
+              "values": [
+                0.09705814475637173,
+                0.13231722531940704
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                2,
+                0,
+                0
+              ],
+              "values": [
+                0.0037311604935443537,
+                0.0038825289478056683
+              ]
+            },
+            "near": {
+              "values": [
+                11,
+                12
+              ],
+              "wins": [
+                1,
+                1,
+                0
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 4,
+              "01": 2,
+              "10": 4,
+              "11": 2
+            },
+            "lang": {
+              "00": 2,
+              "01": 5,
+              "10": 2,
+              "11": 3
+            },
+            "far": {
+              "00": 14,
+              "01": 1,
+              "10": 6,
+              "11": 3
+            }
+          },
+          "selection": {
+            "00": 3,
+            "01": 1,
+            "10": 0,
+            "11": 2
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "selectors": {
+        "stale": {
+          "order": [
+            "baseline",
+            "constrained"
+          ],
+          "n": 2,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                2,
+                0
+              ],
+              "values": [
+                2,
+                2
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                2,
+                0
+              ],
+              "values": [
+                2,
+                2
+              ]
+            },
+            "B_para": {
+              "wins": [
+                0,
+                1,
+                1
+              ],
+              "values": [
+                3,
+                4
+              ]
+            },
+            "C_para": {
+              "wins": [
+                2,
+                0,
+                0
+              ],
+              "values": [
+                5,
+                0
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                2,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                0,
+                0,
+                2
+              ],
+              "values": [
+                11,
+                6
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                0,
+                0,
+                2
+              ],
+              "values": [
+                11,
+                5
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                0,
+                0,
+                2
+              ],
+              "values": [
+                14,
+                9
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                0,
+                0,
+                2
+              ],
+              "values": [
+                0.45457188197582443,
+                0.1191910976449316
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                0,
+                0,
+                2
+              ],
+              "values": [
+                0.5526190441404304,
+                0.09705814475637173
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                0,
+                0,
+                2
+              ],
+              "values": [
+                0.014264449312553874,
+                0.0037311604935443537
+              ]
+            },
+            "near": {
+              "values": [
+                22,
+                11
+              ],
+              "wins": [
+                0,
+                0,
+                2
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 1,
+              "01": 0,
+              "10": 5,
+              "11": 6
+            },
+            "lang": {
+              "00": 1,
+              "01": 0,
+              "10": 6,
+              "11": 5
+            },
+            "far": {
+              "00": 10,
+              "01": 0,
+              "10": 5,
+              "11": 9
+            }
+          },
+          "selection": {
+            "00": 1,
+            "01": 0,
+            "10": 3,
+            "11": 2
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          }
+        },
+        "fresh": {
+          "order": [
+            "baseline",
+            "constrained"
+          ],
+          "n": 3,
+          "axes": {
+            "B_direct": {
+              "wins": [
+                0,
+                3,
+                0
+              ],
+              "values": [
+                3,
+                3
+              ]
+            },
+            "C_direct": {
+              "wins": [
+                0,
+                3,
+                0
+              ],
+              "values": [
+                3,
+                3
+              ]
+            },
+            "B_para": {
+              "wins": [
+                0,
+                3,
+                0
+              ],
+              "values": [
+                4,
+                4
+              ]
+            },
+            "C_para": {
+              "wins": [
+                0,
+                3,
+                0
+              ],
+              "values": [
+                3,
+                3
+              ]
+            },
+            "A_return": {
+              "wins": [
+                0,
+                3,
+                0
+              ],
+              "values": [
+                0,
+                0
+              ]
+            },
+            "geo_changed": {
+              "wins": [
+                0,
+                3,
+                0
+              ],
+              "values": [
+                8,
+                8
+              ]
+            },
+            "lang_changed": {
+              "wins": [
+                0,
+                3,
+                0
+              ],
+              "values": [
+                13,
+                13
+              ]
+            },
+            "far_changed": {
+              "wins": [
+                0,
+                3,
+                0
+              ],
+              "values": [
+                8,
+                8
+              ]
+            },
+            "geo_kl": {
+              "wins": [
+                0,
+                3,
+                0
+              ],
+              "values": [
+                0.15271471342949333,
+                0.15271471342949333
+              ]
+            },
+            "lang_kl": {
+              "wins": [
+                0,
+                3,
+                0
+              ],
+              "values": [
+                0.13231722531940704,
+                0.13231722531940704
+              ]
+            },
+            "far_kl": {
+              "wins": [
+                0,
+                3,
+                0
+              ],
+              "values": [
+                0.0038825289478056683,
+                0.0038825289478056683
+              ]
+            },
+            "near": {
+              "values": [
+                21,
+                21
+              ],
+              "wins": [
+                0,
+                3,
+                0
+              ]
+            }
+          },
+          "change_masks": {
+            "geo": {
+              "00": 10,
+              "01": 0,
+              "10": 0,
+              "11": 8
+            },
+            "lang": {
+              "00": 5,
+              "01": 0,
+              "10": 0,
+              "11": 13
+            },
+            "far": {
+              "00": 28,
+              "01": 0,
+              "10": 0,
+              "11": 8
+            }
+          },
+          "selection": {
+            "00": 0,
+            "01": 0,
+            "10": 3,
+            "11": 3
+          },
+          "old_a": {
+            "a_before": [
+              0,
+              0
+            ],
+            "a_after": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

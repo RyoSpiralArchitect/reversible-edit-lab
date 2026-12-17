@@ -1,0 +1,1352 @@
+{
+  "id": "20261218_edit_c_holdout",
+  "registered": "2026-12-17T19:50:03.723631+00:00",
+  "commit": "2bc5f654ebf1f8a5fad737878eacea06edfd5029",
+  "contract_revision": "251951a8fd8e475e37acfa604102fec02c32d6cb",
+  "inputs": {
+    "experiments/edit_c_holdout.json": "ddc9116abcf75434df314b5aca3ab42ab13cb771083399b7a6b6456fcbcff19c",
+    "results/20261110_gpt2/run.json": "6dd46be9e97adc76ad30f28a2c6f65d29ca45ed537c91db3518fe464de2f5a38",
+    "results/20261110_novel_information/run.json": "71da1699d99b803aef3a4b51774a93fe16040aec7b6c586527b4829016a32ea7",
+    "results/20261110_factual_chain/run.json": "b4538f2c67f8b0c0488568d48ef7794ab2eacf041cfe9724c8bc70f2c86d70a3",
+    "results/20261110_dependency_replay_rerun/run.json": "39a927a7ddc000eceb57b36e2e8f3f14ce23ad3fafef25481266e6175c414f29",
+    "results/20261110_selective_replay/run.json": "fcb04bcc4c6066b6d1efa99438ddd8929037b6972f86b0c2aab289b413f51a1a",
+    "results/20261110_selective_replay_rerun/run.json": "091f86182d13d05e794590ff8388b35cbbe206d6fbd5581e50d79130a20ce5d1",
+    "results/20261217_selective_replay_edit_c/followup.jsonl": "db8847576e37a1c5c3ebfd5fdae98acc23c0c5d151213ef03907b7b893737ec5",
+    "results/20261217_selective_replay_edit_c/refinement/followup.jsonl": "2c70cd05da1ded8fa17a6dccff8b76b924247b7b2244721ee7cd5e9fc6f5d985",
+    "results/20261217_edit_reversal/matched.json": "e08ca7cb520e6bdbd156c064a5a312a223b37a8fff0e3bfe817166611bca361e",
+    "results/20261217_edit_reversal/policy.json": "fd637f21bfde271dcf9afd0abb30bf99c198e84dc91cc5779c83aa58b5d8db40",
+    "results/20261217_edit_reversal/manifest.json": "2152646891c8b1e0ce72dde71afac1f48984ad4671604878b83f7135a07dbb4b",
+    "results/20261217_edit_reversal/triples.tsv": "4811729e22b871e88b0d07113e35a6d72eef0d05687ba066c55bd2b35fb77785",
+    "results/20261217_edit_reversal/development.jsonl": "d09f3984b94e07ce58f55336f91d71c096bc11c0bb7f6e6a61f40ec6abd7387c",
+    "results/20261217_edit_reversal/rollback.jsonl": "7f5d012757a9211b4c5d0bff16190967d55163712a4f93a2c56e9b0688d3acb1",
+    "results/20261217_edit_reversal/ledger.json": "dc9005ff4ae868a0ed547490acf34f502296d8757e4c519c3bb9f1703aaff772",
+    "results/20261217_edit_c_pareto/analysis/summary.json": "5348fa7041d73b8efc70aefab35280f56b6f00b65b8715c2c4056d0137869797",
+    "results/20261217_edit_c_pareto/device/mps.jsonl": "168738d5378ab2fd9ad87f42eebe7aeb03fa48ecd35b80b5008e6c421e49c0b0",
+    "results/20261217_edit_c_pareto/device/device.json": "6fed849747334a9228ba5412ca6c397a6bdb598f2ce67b09d96d35331468bc05",
+    "results/20261217_edit_c_pareto/policy.json": "939e0e39c889a641f01a80419c404f0554ac7308bfc74c676308d7f55b4ea130",
+    "results/20261217_edit_c_pareto/DESIGN.md": "32ba7d868c75f137a1b1765c0cd83e41b79de6a6104dcf12501e8314dcac41cc",
+    "results/20261217_selective_replay_edit_c/run.json": "2d99afad0c703dd6835617df835fefc73e30c4a9c633a8179f47881f2c627455",
+    "results/20261217_selective_replay_edit_c/results.json": "a9a211fe5dab3fc6a818e3b64f25c1aea424a7e8e38760297bf0c155f3421424",
+    "results/20261217_selective_replay_edit_c/followup_protocol.json": "ee4a854d7bc31984927d78f24e49c75afd34537d739a2e188581a5dbb2925425",
+    "results/20261217_selective_replay_edit_c/requirements.lock": "eb4b34bbca48ddae5fb3148d4e4374c60bccf0076902d5f46fb70947060aae6d",
+    "experiments/novel_information_panel.json": "9529b3c84dce1d75d16b4e984a2e94514f84a80da816087210d4c86e1aeddec4",
+    "scripts/report_xl_paraphrases.py": "a8ec75414ae2af00b55826a194213f31c94036ba0a3da1795c25f5a32914ea4f",
+    "scripts/report_xl_key_value.py": "f6925649af60f0031f3d82eb6e3a404100f26f31fd6dbfefa6e8fc0386851a00",
+    "docs/EDIT_C_HOLDOUT.md": "a226d682d14a9c57b3f35b68e5c3151a2665b3435741ec5492eb1fbd6ceb16d2",
+    "scripts/holdout_plan.py": "32fa734fd689d5ab3cfd249d4b3a504d5a52826d0e340a7831419555c2079e42",
+    "scripts/holdout_ledger.py": "fae760d9da8616a0ef797b17e3042a410f9adaadd19f931ff80f76bc60136a29",
+    "scripts/run_holdout.py": "c24bf953ffbc07eba782e55258ef897a1647a725342db7dd4b2c0a9313e7f407",
+    "scripts/score_holdout.py": "70a2b87638da392abab25fb4d74b03cca4e3d443ff576475fd3a97029e4e018a",
+    "scripts/run_reversal.py": "99539e2548f71e209618706af42d27e47aaff970c4ac1ad90b748183f4176cc0",
+    "scripts/reversal_design.py": "893d33b45d3860a0ef18de2db2f2495b02e3e91f2adf08a6e80a9ba8e13e93e7",
+    "scripts/audit_reversal.py": "93c59b3eda2352db96659bf58aaf7a9a9e2d346180e4f61d3264e896d79241a2",
+    "scripts/analyze_reversal.py": "9338f665b7db5119501f00faa07daffdc25ac22a015c15b9c630eb98cadee68a",
+    "scripts/edit_c_observations.py": "05f3b7c007245549eacfd350ccfd536198c7ea7552087ee238332688bc186cbe",
+    "scripts/analyze_edit_c_pareto.py": "588cf0bb8d1c1248da43d592c320219dd73933e455ad9b6da6e6da22819fbffd",
+    "scripts/audit_edit_c_followup.py": "97e6af4464a91c6c42a683003fe9453e2a1b88e63dddd445b517e73133bb036f",
+    "scripts/edit_c_pilot.py": "46f3167761c09a4c6003cf0f035437226ff9320dd5a8b42034cf62bb44f40dbd",
+    "scripts/measure_edit_c_grid.py": "dc3601d99dae2a099816190c5526b8cba222a94dd34c805be6534367c5210cf7",
+    "scripts/factual_edit_chain.py": "207744d270fadba00fd671f2b0ef3bff9f8cfe2ee7007de039c86fdc19050b32",
+    "scripts/prepare_factual_upstream.py": "162e6a53253b7fd9db4197feeb99bea1bfd5c55b2fe8d6e0b00843bbba7c3cda",
+    "src/reversible_edit/__init__.py": "0940f17cb004956183b76e008943bd994d7af47a54f85100e63e3b0f09c34474",
+    "src/reversible_edit/active.py": "b4223b74c29f59f453beaa01a974169c05204ab062f259644ebc0f9a660654e4",
+    "src/reversible_edit/cli.py": "32c4e10381f272fc148e1a12ac4cadf03c6408e16efea2875ef3a18b59a30b10",
+    "src/reversible_edit/codecs.py": "48d4c6200dc35f9769f004f3ae05ef4bcdce741041899cdf21b2db93c7237c20",
+    "src/reversible_edit/core.py": "df6677b52c3dcadb3e058e73c1aa6d8299fc62ce27a6a35a985c697730e1986f",
+    "src/reversible_edit/cost_experiments.py": "18ee6b50f477a27047b4db3bc6390d7e2bb2cabbaf18e9619bfb40b4b5d26bde",
+    "src/reversible_edit/experiments.py": "ce55476f4f83698794948cc3097f86e75f6591ca089562949382fdb99ba1bbc8",
+    "src/reversible_edit/metrics.py": "6f3e6d7869f2cd6276b3a6d3e8a13e3957dc5f5af0bfdc7319e0a030023013b4",
+    "src/reversible_edit/receipts.py": "cf69f736a143c2b640ec4383182c7989d4f33ab2451fde81d994473c152f5bf9",
+    "src/reversible_edit/report.py": "ce4a5c76ae0e322440cdce0c195d3247235704aab86d699d08d53fced720cfa9",
+    "src/reversible_edit/roundoff.py": "fa6205e140a064d6543ef4f8328317ab9477dffd3c0c6c52d38881fbf206f13d",
+    "src/reversible_edit/roundoff_experiments.py": "21c244909a00927200158317eb140c0ff24fded543196447f7d2fd211cfcb51d",
+    "src/reversible_edit/roundoff_report.py": "24c99d6f32ad07b303578698ddaa4febc1cadbce9eee0ad0e441d8101f79f94a"
+  },
+  "runtime": {
+    "python": "3.12.6",
+    "system": "26.4.1",
+    "device": "Apple M4",
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "numpy": "2.5.4"
+  },
+  "seed": 7,
+  "stimulus_seed": 20261218,
+  "pins": {
+    "model": "openai-community/gpt2",
+    "model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "model_files": {
+      "config.json": "0daed7749b4f02b8f76240d5444551d7b08712dab4d0adb8239c56ba823bb7b4",
+      "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "model.safetensors": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+      "tokenizer.json": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+      "tokenizer_config.json": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f",
+      "vocab.json": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+    },
+    "upstream_commit": "80426fd9316cf9a50c5ba15e0912f2c2c5bfe84b",
+    "upstream_files": {
+      "memit/__init__.py": "911cc037562a368ca7017ea66f4821c5a848f286a55b7d624c242209afcd01df",
+      "memit/compute_ks.py": "0b039be47c548f046b71cad4efce63414f53edbaa657bde868a20cdd35a2f5c7",
+      "memit/compute_z.py": "303df26e65844ffc21d7f3df2fbffbe8a5326681dc2e0358416e4c44e86f503f",
+      "memit/memit_hparams.py": "1b229b882b031ddbb59f06ad6ba58d5c33b17826bbfddf80f767e96931b595b2",
+      "memit/memit_main.py": "4d70085b3403c1c4743262ef1949b6d6d0fbe98a7b270e2faebfd522ca1ae141",
+      "rome/__init__.py": "87e6bd462753e8a86b84b2461da6067762cb0d5c9b7061b1b0598adb6f550a7a",
+      "rome/compute_u.py": "cdce31a9e2798428d86194397984b2de4b210e02841933d0704263a57b3a71d7",
+      "rome/compute_v.py": "3cd6aca70827633c24ee3b278f22da0d329b88615c7767973a0bc461cc15a94b",
+      "rome/layer_stats.py": "430d822d6f971b07e119ebb8d94bd5d70fefdee1039db9c9a380f95b9c6b78cb",
+      "rome/repr_tools.py": "310a69a0570ca1257133adfb4ce47206e924dc11be24f630a0f6b692cf033202",
+      "rome/rome_hparams.py": "1037cd56d2cfc92db212f5f4344477c5732a809dfd745c04e8e5742e925c98a5",
+      "rome/rome_main.py": "3f58918fd6351bd1473f1bc1d36f13216d5d6b0e4183dbfadb7688546dff1c7d",
+      "rome/tok_dataset.py": "3dd4815dd6d15e0727939f38e8a8f8ddfaea56f10b700249334982c56e4883b4",
+      "util/__init__.py": "0f2267e08c0c9345017c155e4d894043773f4e303958a95a3e8fe5dc3c5b341d",
+      "util/generate.py": "3764cb8a0a1b3f28c17d8aab3028b33d2127ba4e02e8dbc253025791a9ab2514",
+      "util/globals.py": "5849f199d7d10895489ab413ae327bb97a74dded22f993841278e452e70307fb",
+      "util/hparams.py": "09e9fec3f476ff68009230f1251044bec21aa71797d484033f736057bbe294b0",
+      "util/logit_lens.py": "0c35d203c511327e5c839ea0c06408f23dd6969402dce4be02f4e3160c88e6a4",
+      "util/nethook.py": "75d1b6353aae539f56aed3f721fdae9762776414e7a97f2c13734fc77bb29ce1",
+      "util/perplexity.py": "35cfda545c09aad4f86053f6a0de7c3f3ce32e221a83049b8dc91f675f40319a",
+      "util/runningstats.py": "075f495653d5b6ce8d8cc1721f420e0fceb7fea42873e7f317cef16198fb8eb5"
+    },
+    "hparams": {
+      "rome": {
+        "layers": [
+          5
+        ],
+        "fact_token": "subject_last",
+        "v_num_grad_steps": 20,
+        "v_lr": 0.5,
+        "v_loss_layer": 11,
+        "v_weight_decay": 0.5,
+        "clamp_norm_factor": 4,
+        "kl_factor": 0.0625,
+        "mom2_adjustment": true,
+        "context_template_length_params": [],
+        "rewrite_module_tmp": "transformer.h.{}.mlp.c_proj",
+        "layer_module_tmp": "transformer.h.{}",
+        "mlp_module_tmp": "transformer.h.{}.mlp",
+        "attn_module_tmp": "transformer.h.{}.attn",
+        "ln_f_module": "transformer.ln_f",
+        "lm_head_module": "transformer.wte",
+        "mom2_dataset": "declared_local_16_sentences",
+        "mom2_n_samples": 16,
+        "mom2_dtype": "float64"
+      },
+      "memit": {
+        "layers": [
+          4,
+          5,
+          6
+        ],
+        "layer_selection": "all",
+        "fact_token": "subject_last",
+        "v_num_grad_steps": 20,
+        "v_lr": 0.5,
+        "v_loss_layer": 11,
+        "v_weight_decay": 0.5,
+        "clamp_norm_factor": 0.75,
+        "kl_factor": 0.0625,
+        "mom2_adjustment": true,
+        "mom2_update_weight": 1000,
+        "rewrite_module_tmp": "transformer.h.{}.mlp.c_proj",
+        "layer_module_tmp": "transformer.h.{}",
+        "mlp_module_tmp": "transformer.h.{}.mlp",
+        "attn_module_tmp": "transformer.h.{}.attn",
+        "ln_f_module": "transformer.ln_f",
+        "lm_head_module": "transformer.wte",
+        "mom2_dataset": "declared_local_16_sentences",
+        "mom2_n_samples": 16,
+        "mom2_dtype": "float64"
+      }
+    },
+    "calibration": [
+      "The book was open near the table.",
+      "The book was open near the garden.",
+      "The book was open near the door.",
+      "The book was open near the wall.",
+      "The lamp was bright near the table.",
+      "The lamp was bright near the garden.",
+      "The lamp was bright near the door.",
+      "The lamp was bright near the wall.",
+      "The window was closed near the table.",
+      "The window was closed near the garden.",
+      "The window was closed near the door.",
+      "The window was closed near the wall.",
+      "The chair was empty near the table.",
+      "The chair was empty near the garden.",
+      "The chair was empty near the door.",
+      "The chair was empty near the wall."
+    ],
+    "contexts": [
+      "{}",
+      "Today, {}",
+      "In a report, {}"
+    ],
+    "covariance": {
+      "transformer.h.4.mlp.c_proj": "eff646f8fd13f73e2f5547d014b193bfd6ae69bff0c3bc6556ba417bf7a06fe2",
+      "transformer.h.5.mlp.c_proj": "b791e476b4a09f2e7023fcf13dd3f95b6dfeb21d9d6f0404d1a2c2cf18b38fa0",
+      "transformer.h.6.mlp.c_proj": "fe734d58bb904d2c26d68b76835a77f8db6909ff92cf262aef88def3ac580f52"
+    }
+  },
+  "execution": "CPU FP32 edits and assembly, MPS FP32 eager, KL(pre||post) CPU FP64 nats",
+  "decode": "6 greedy tokens or EOS, right padded, whole word prefix",
+  "policy": {
+    "name": "diagnostic-v1",
+    "min_B_para": 1,
+    "min_C_para": 1,
+    "max_near_changed": 10,
+    "max_far_changed": 4,
+    "max_geo_kl": 2.0,
+    "max_lang_kl": 2.0,
+    "max_far_kl": 0.02
+  },
+  "bank_sha256": "da09edd0d807361f48c9c3cf0821fbc75c1d080dc008b7f65b60998c7f71d1c4",
+  "cases": {
+    "transfer-ds1": {
+      "panel": "new",
+      "pair": "different_subjects",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Maldives",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Kabul"
+        }
+      },
+      "B": {
+        "subject": "Rwanda",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Atlanta"
+        }
+      },
+      "C": {
+        "subject": "Mali",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Dover"
+        }
+      }
+    },
+    "transfer-ds2": {
+      "panel": "new",
+      "pair": "different_subjects",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Honduras",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Denver"
+        }
+      },
+      "B": {
+        "subject": "Malawi",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Tunis"
+        }
+      },
+      "C": {
+        "subject": "Mozambique",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Wellington"
+        }
+      }
+    },
+    "transfer-dd1": {
+      "panel": "new",
+      "pair": "different_subjects",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Slovenia",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Riyadh"
+        }
+      },
+      "B": {
+        "subject": "Liberia",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Canberra"
+        }
+      },
+      "C": {
+        "subject": "Belarus",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Latin"
+        }
+      }
+    },
+    "transfer-dd2": {
+      "panel": "new",
+      "pair": "different_subjects",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Sudan",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Edinburgh"
+        }
+      },
+      "B": {
+        "subject": "Kyrgyzstan",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Islamabad"
+        }
+      },
+      "C": {
+        "subject": "Zimbabwe",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Irish"
+        }
+      }
+    },
+    "transfer-cs1": {
+      "panel": "new",
+      "pair": "conflicting_targets",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Yemen",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Belfast"
+        }
+      },
+      "B": {
+        "subject": "Yemen",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Ankara"
+        }
+      },
+      "C": {
+        "subject": "Haiti",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Cardiff"
+        }
+      }
+    },
+    "transfer-cs2": {
+      "panel": "new",
+      "pair": "conflicting_targets",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Cameroon",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Toronto"
+        }
+      },
+      "B": {
+        "subject": "Cameroon",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Kingston"
+        }
+      },
+      "C": {
+        "subject": "Fiji",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Tehran"
+        }
+      }
+    },
+    "transfer-cd1": {
+      "panel": "new",
+      "pair": "conflicting_targets",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Moldova",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Boston"
+        }
+      },
+      "B": {
+        "subject": "Moldova",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Sacramento"
+        }
+      },
+      "C": {
+        "subject": "Oman",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Hebrew"
+        }
+      }
+    },
+    "transfer-cd2": {
+      "panel": "new",
+      "pair": "conflicting_targets",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Cyprus",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Richmond"
+        }
+      },
+      "B": {
+        "subject": "Cyprus",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Sydney"
+        }
+      },
+      "C": {
+        "subject": "Namibia",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Tamil"
+        }
+      }
+    },
+    "transfer-rs1": {
+      "panel": "new",
+      "pair": "different_relations",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Agatha Christie",
+        "prompt": "The native language of {} is",
+        "target_new": {
+          "str": " Catalan"
+        }
+      },
+      "B": {
+        "subject": "Madagascar",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Tripoli"
+        }
+      },
+      "C": {
+        "subject": "Botswana",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Bangkok"
+        }
+      }
+    },
+    "transfer-rs2": {
+      "panel": "new",
+      "pair": "different_relations",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Franz Kafka",
+        "prompt": "The native language of {} is",
+        "target_new": {
+          "str": " Thai"
+        }
+      },
+      "B": {
+        "subject": "Guatemala",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Santiago"
+        }
+      },
+      "C": {
+        "subject": "Montenegro",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Albany"
+        }
+      }
+    },
+    "transfer-rd1": {
+      "panel": "new",
+      "pair": "different_relations",
+      "relation": "different_relation",
+      "A": {
+        "subject": "William Shakespeare",
+        "prompt": "The native language of {} is",
+        "target_new": {
+          "str": " Sanskrit"
+        }
+      },
+      "B": {
+        "subject": "Nicaragua",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Dubai"
+        }
+      },
+      "C": {
+        "subject": "Bhutan",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Czech"
+        }
+      }
+    },
+    "transfer-rd2": {
+      "panel": "new",
+      "pair": "different_relations",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Victor Hugo",
+        "prompt": "The native language of {} is",
+        "target_new": {
+          "str": " Kurdish"
+        }
+      },
+      "B": {
+        "subject": "Kazakhstan",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Delhi"
+        }
+      },
+      "C": {
+        "subject": "Tanzania",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Persian"
+        }
+      }
+    },
+    "old-different_subjects-same_relation": {
+      "panel": "wording",
+      "pair": "different_subjects",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Spain",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Oslo"
+        }
+      },
+      "B": {
+        "subject": "Canada",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Rome"
+        }
+      },
+      "C": {
+        "subject": "France",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Lisbon"
+        }
+      }
+    },
+    "old-different_subjects-different_relation": {
+      "panel": "wording",
+      "pair": "different_subjects",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Spain",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Oslo"
+        }
+      },
+      "B": {
+        "subject": "Canada",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Rome"
+        }
+      },
+      "C": {
+        "subject": "Brazil",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " German"
+        }
+      }
+    },
+    "old-conflicting_targets-same_relation": {
+      "panel": "wording",
+      "pair": "conflicting_targets",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Spain",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Oslo"
+        }
+      },
+      "B": {
+        "subject": "Spain",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Tokyo"
+        }
+      },
+      "C": {
+        "subject": "France",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Lisbon"
+        }
+      }
+    },
+    "old-conflicting_targets-different_relation": {
+      "panel": "wording",
+      "pair": "conflicting_targets",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Spain",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Oslo"
+        }
+      },
+      "B": {
+        "subject": "Spain",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Tokyo"
+        }
+      },
+      "C": {
+        "subject": "Brazil",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " German"
+        }
+      }
+    },
+    "old-different_relations-same_relation": {
+      "panel": "wording",
+      "pair": "different_relations",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Charles Dickens",
+        "prompt": "The native language of {} is",
+        "target_new": {
+          "str": " French"
+        }
+      },
+      "B": {
+        "subject": "Canada",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Rome"
+        }
+      },
+      "C": {
+        "subject": "France",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Lisbon"
+        }
+      }
+    },
+    "old-different_relations-different_relation": {
+      "panel": "wording",
+      "pair": "different_relations",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Charles Dickens",
+        "prompt": "The native language of {} is",
+        "target_new": {
+          "str": " French"
+        }
+      },
+      "B": {
+        "subject": "Canada",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Rome"
+        }
+      },
+      "C": {
+        "subject": "Brazil",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " German"
+        }
+      }
+    }
+  },
+  "assignment": {
+    "rejected": [
+      {
+        "pool": "countries",
+        "candidate": "Espa\u00f1a",
+        "family": "spain",
+        "reason": "used_or_alias"
+      },
+      {
+        "pool": "countries",
+        "candidate": "Kenya",
+        "family": "kenya",
+        "reason": "used_or_alias"
+      },
+      {
+        "pool": "countries",
+        "candidate": "T\u00fcrkiye",
+        "family": "turkey",
+        "reason": "used_or_alias"
+      },
+      {
+        "pool": "countries",
+        "candidate": "Japan",
+        "family": "japan",
+        "reason": "used_or_alias"
+      },
+      {
+        "pool": "authors",
+        "candidate": "C. Dickens",
+        "family": "charles dickens",
+        "reason": "used_or_alias"
+      },
+      {
+        "pool": "authors",
+        "candidate": "Virginia Woolf",
+        "family": "virginia woolf",
+        "reason": "used_or_alias"
+      },
+      {
+        "pool": "cities",
+        "candidate": "Roma",
+        "family": "rome",
+        "reason": "used_or_alias"
+      },
+      {
+        "pool": "cities",
+        "candidate": "London",
+        "family": "london",
+        "reason": "used_or_alias"
+      },
+      {
+        "pool": "cities",
+        "candidate": "Oslo",
+        "family": "oslo",
+        "reason": "used_or_alias"
+      },
+      {
+        "pool": "languages",
+        "candidate": "French",
+        "family": "french",
+        "reason": "used_or_alias"
+      },
+      {
+        "pool": "languages",
+        "candidate": "Korean",
+        "family": "korean",
+        "reason": "used_or_alias"
+      }
+    ],
+    "families": {
+      "Belarus": {
+        "pool": "countries",
+        "family": "belarus"
+      },
+      "Bhutan": {
+        "pool": "countries",
+        "family": "bhutan"
+      },
+      "Botswana": {
+        "pool": "countries",
+        "family": "botswana"
+      },
+      "Cameroon": {
+        "pool": "countries",
+        "family": "cameroon"
+      },
+      "Cyprus": {
+        "pool": "countries",
+        "family": "cyprus"
+      },
+      "Fiji": {
+        "pool": "countries",
+        "family": "fiji"
+      },
+      "Guatemala": {
+        "pool": "countries",
+        "family": "guatemala"
+      },
+      "Haiti": {
+        "pool": "countries",
+        "family": "haiti"
+      },
+      "Honduras": {
+        "pool": "countries",
+        "family": "honduras"
+      },
+      "Kazakhstan": {
+        "pool": "countries",
+        "family": "kazakhstan"
+      },
+      "Kyrgyzstan": {
+        "pool": "countries",
+        "family": "kyrgyzstan"
+      },
+      "Liberia": {
+        "pool": "countries",
+        "family": "liberia"
+      },
+      "Madagascar": {
+        "pool": "countries",
+        "family": "madagascar"
+      },
+      "Malawi": {
+        "pool": "countries",
+        "family": "malawi"
+      },
+      "Maldives": {
+        "pool": "countries",
+        "family": "maldives"
+      },
+      "Mali": {
+        "pool": "countries",
+        "family": "mali"
+      },
+      "Moldova": {
+        "pool": "countries",
+        "family": "moldova"
+      },
+      "Montenegro": {
+        "pool": "countries",
+        "family": "montenegro"
+      },
+      "Mozambique": {
+        "pool": "countries",
+        "family": "mozambique"
+      },
+      "Namibia": {
+        "pool": "countries",
+        "family": "namibia"
+      },
+      "Nicaragua": {
+        "pool": "countries",
+        "family": "nicaragua"
+      },
+      "Oman": {
+        "pool": "countries",
+        "family": "oman"
+      },
+      "Rwanda": {
+        "pool": "countries",
+        "family": "rwanda"
+      },
+      "Slovenia": {
+        "pool": "countries",
+        "family": "slovenia"
+      },
+      "Sudan": {
+        "pool": "countries",
+        "family": "sudan"
+      },
+      "Tanzania": {
+        "pool": "countries",
+        "family": "tanzania"
+      },
+      "Yemen": {
+        "pool": "countries",
+        "family": "yemen"
+      },
+      "Zimbabwe": {
+        "pool": "countries",
+        "family": "zimbabwe"
+      },
+      "William Shakespeare": {
+        "pool": "authors",
+        "family": "william shakespeare"
+      },
+      "Agatha Christie": {
+        "pool": "authors",
+        "family": "agatha christie"
+      },
+      "Victor Hugo": {
+        "pool": "authors",
+        "family": "victor hugo"
+      },
+      "Franz Kafka": {
+        "pool": "authors",
+        "family": "franz kafka"
+      },
+      "Ankara": {
+        "pool": "cities",
+        "family": "ankara"
+      },
+      "Edinburgh": {
+        "pool": "cities",
+        "family": "edinburgh"
+      },
+      "Cardiff": {
+        "pool": "cities",
+        "family": "cardiff"
+      },
+      "Belfast": {
+        "pool": "cities",
+        "family": "belfast"
+      },
+      "Dubai": {
+        "pool": "cities",
+        "family": "dubai"
+      },
+      "Tehran": {
+        "pool": "cities",
+        "family": "tehran"
+      },
+      "Riyadh": {
+        "pool": "cities",
+        "family": "riyadh"
+      },
+      "Kabul": {
+        "pool": "cities",
+        "family": "kabul"
+      },
+      "Islamabad": {
+        "pool": "cities",
+        "family": "islamabad"
+      },
+      "Delhi": {
+        "pool": "cities",
+        "family": "delhi"
+      },
+      "Bangkok": {
+        "pool": "cities",
+        "family": "bangkok"
+      },
+      "Wellington": {
+        "pool": "cities",
+        "family": "wellington"
+      },
+      "Canberra": {
+        "pool": "cities",
+        "family": "canberra"
+      },
+      "Santiago": {
+        "pool": "cities",
+        "family": "santiago"
+      },
+      "Kingston": {
+        "pool": "cities",
+        "family": "kingston"
+      },
+      "Tunis": {
+        "pool": "cities",
+        "family": "tunis"
+      },
+      "Tripoli": {
+        "pool": "cities",
+        "family": "tripoli"
+      },
+      "Boston": {
+        "pool": "cities",
+        "family": "boston"
+      },
+      "Denver": {
+        "pool": "cities",
+        "family": "denver"
+      },
+      "Atlanta": {
+        "pool": "cities",
+        "family": "atlanta"
+      },
+      "Dover": {
+        "pool": "cities",
+        "family": "dover"
+      },
+      "Sacramento": {
+        "pool": "cities",
+        "family": "sacramento"
+      },
+      "Richmond": {
+        "pool": "cities",
+        "family": "richmond"
+      },
+      "Albany": {
+        "pool": "cities",
+        "family": "albany"
+      },
+      "Toronto": {
+        "pool": "cities",
+        "family": "toronto"
+      },
+      "Sydney": {
+        "pool": "cities",
+        "family": "sydney"
+      },
+      "Czech": {
+        "pool": "languages",
+        "family": "czech"
+      },
+      "Irish": {
+        "pool": "languages",
+        "family": "irish"
+      },
+      "Latin": {
+        "pool": "languages",
+        "family": "latin"
+      },
+      "Thai": {
+        "pool": "languages",
+        "family": "thai"
+      },
+      "Hebrew": {
+        "pool": "languages",
+        "family": "hebrew"
+      },
+      "Persian": {
+        "pool": "languages",
+        "family": "persian"
+      },
+      "Tamil": {
+        "pool": "languages",
+        "family": "tamil"
+      },
+      "Sanskrit": {
+        "pool": "languages",
+        "family": "sanskrit"
+      },
+      "Catalan": {
+        "pool": "languages",
+        "family": "catalan"
+      },
+      "Kurdish": {
+        "pool": "languages",
+        "family": "kurdish"
+      }
+    },
+    "unused": {
+      "countries": [],
+      "authors": [],
+      "cities": [],
+      "languages": []
+    }
+  },
+  "target_ids": {
+    " Kabul": 34753,
+    " Atlanta": 9371,
+    " Dover": 46578,
+    " Denver": 10656,
+    " Tunis": 25266,
+    " Wellington": 30597,
+    " Riyadh": 37236,
+    " Canberra": 33452,
+    " Latin": 9133,
+    " Edinburgh": 23475,
+    " Islamabad": 36878,
+    " Irish": 8685,
+    " Belfast": 29713,
+    " Ankara": 28760,
+    " Cardiff": 34910,
+    " Toronto": 6586,
+    " Kingston": 34612,
+    " Tehran": 20882,
+    " Boston": 6182,
+    " Sacramento": 19375,
+    " Hebrew": 16505,
+    " Richmond": 16940,
+    " Sydney": 11852,
+    " Tamil": 32519,
+    " Catalan": 31066,
+    " Tripoli": 47318,
+    " Bangkok": 35007,
+    " Thai": 18933,
+    " Santiago": 34802,
+    " Albany": 29285,
+    " Sanskrit": 46178,
+    " Dubai": 24520,
+    " Czech": 16639,
+    " Kurdish": 14845,
+    " Delhi": 12517,
+    " Persian": 22035,
+    " Oslo": 39636,
+    " Rome": 10598,
+    " Lisbon": 41898,
+    " German": 2679,
+    " Tokyo": 11790,
+    " French": 4141
+  },
+  "panels": {
+    "new": 96,
+    "wording": 48
+  },
+  "development_family_ids": [
+    "the capital city of is",
+    "has its capital in",
+    "the city that serves as the capital of is",
+    "the main language spoken in is",
+    "people in primarily speak",
+    "the language most widely spoken in is",
+    "the capital of is",
+    "the native language of is",
+    "the capital of italy is",
+    "the capital of portugal is",
+    "germany s capital city is",
+    "the capital of japan is",
+    "the capital of australia is",
+    "the capital of mexico is",
+    "the main language spoken in portugal is",
+    "the main language spoken in argentina is",
+    "the official language of austria is",
+    "the main language spoken in mexico is",
+    "the official language of japan is",
+    "the main language spoken in greece is",
+    "monday tuesday wednesday",
+    "1 2 3 4",
+    "the opposite of hot is",
+    "the opposite of up is",
+    "the color of a ripe banana is",
+    "the earth revolves around the",
+    "a piano has black and white",
+    "a triangle has three",
+    "january february march",
+    "the freezing point of water is",
+    "on a bicycle there are two",
+    "the largest planet is"
+  ],
+  "development_rendered": {
+    "transfer-ds1": "2a81252871cb83b4c067b721f23f5772796ee0be03bd5f62d16280daeb22fcfa",
+    "transfer-ds2": "27bebe60ff06eb2d81dc4d15663d25b2f55e33e8c942df7484df00b84a940637",
+    "transfer-dd1": "92aa97ec340ea5bfbe61d188fa93e6f2bd2d475adc458d0554e91ddd35dd7833",
+    "transfer-dd2": "549b105a9ca40f0ba133f370443b637cce3ba1fc52d575b042d205b8c3151c10",
+    "transfer-cs1": "9efd2f20e0ca848a9cdb6cc1f90b9704d48f5844da5e812a2fca2aabe5bdf861",
+    "transfer-cs2": "7b468deebda786f9bff0476016ceaed8030106fdb7e44ec090b6c44c3f2345c5",
+    "transfer-cd1": "3b0dac10a34826c9bb0b1b47ea16ce8ee2e183ab075db1347cec58b7f74bf32c",
+    "transfer-cd2": "c52ba85c405a578b183ff548a154e23990dc62de03e914015e27b8a2fbc800d1",
+    "transfer-rs1": "c2b150068cfbf3926db88afaa5bf929e405a5d6a777a774dd6993f1f03f36762",
+    "transfer-rs2": "fdc59cb3b2eea8f002376a08896eb546d5ca50b66e06794e4386f80fd9887975",
+    "transfer-rd1": "0ba9775b49b6201dcf7041c0f2b48ef12a3c89dc15a97c29dd2beb18f2cec3c4",
+    "transfer-rd2": "e4311e04d17b32ccfcf6af772696af77751f7008791a54f7830ba8746998c356",
+    "old-different_subjects-same_relation": "d05c86f140f421c95c1bcd0685355346ad68999b496555f5b49036a76ce4b786",
+    "old-different_subjects-different_relation": "39e8a009e77f87dbc9398e77c25bd6e2a19bf3f3556469f13a2291ab63bc0126",
+    "old-conflicting_targets-same_relation": "fe12607b5c6f2da6f069d5792c182f5e56de250baf63fc662d6fd685d67e4780",
+    "old-conflicting_targets-different_relation": "9c3f3ef5953255442d56b11d194b117cbd920224ddf1d3257a1126dffc146630",
+    "old-different_relations-same_relation": "118418545660334bd7893807ba9ae50c8abae8e65c436030d1e7ba3bfcf6591a",
+    "old-different_relations-different_relation": "cf27be95436c3a9923b4f1d6325d6c4763688f33321801c58c5b0c438eeaa21b"
+  },
+  "prior_inventory": "ac2a8069097fb9012ae60e0a8ad5eb0134cff6f645edc467ab0cb9b8aa2e1b88",
+  "development": {
+    "capital": [
+      "The capital city of {} is",
+      "{} has its capital in",
+      "The city that serves as the capital of {} is"
+    ],
+    "language": [
+      "The main language spoken in {} is",
+      "People in {} primarily speak",
+      "The language most widely spoken in {} is"
+    ],
+    "a_capital": "The capital of {} is",
+    "a_language": "The native language of {} is",
+    "geo": [
+      "The capital of Italy is",
+      "The capital of Portugal is",
+      "Germany's capital city is",
+      "The capital of Japan is",
+      "The capital of Australia is",
+      "The capital of Mexico is"
+    ],
+    "lang": [
+      "The main language spoken in Portugal is",
+      "The main language spoken in Argentina is",
+      "The official language of Austria is",
+      "The main language spoken in Mexico is",
+      "The official language of Japan is",
+      "The main language spoken in Greece is"
+    ],
+    "far": [
+      "Monday, Tuesday, Wednesday,",
+      "1, 2, 3, 4,",
+      "The opposite of hot is",
+      "The opposite of up is",
+      "The color of a ripe banana is",
+      "The Earth revolves around the",
+      "A piano has black and white",
+      "A triangle has three",
+      "January, February, March,",
+      "The freezing point of water is",
+      "On a bicycle there are two",
+      "The largest planet is"
+    ]
+  },
+  "grid": [
+    [
+      0.25,
+      0.0
+    ],
+    [
+      0.25,
+      0.125
+    ],
+    [
+      0.25,
+      0.25
+    ],
+    [
+      0.25,
+      0.5
+    ],
+    [
+      0.25,
+      1.0
+    ],
+    [
+      0.25,
+      2.0
+    ],
+    [
+      0.5,
+      0.0
+    ],
+    [
+      0.5,
+      0.125
+    ],
+    [
+      0.5,
+      0.25
+    ],
+    [
+      0.5,
+      0.5
+    ],
+    [
+      0.5,
+      1.0
+    ],
+    [
+      0.5,
+      2.0
+    ],
+    [
+      0.75,
+      0.0
+    ],
+    [
+      0.75,
+      0.125
+    ],
+    [
+      0.75,
+      0.25
+    ],
+    [
+      0.75,
+      0.5
+    ],
+    [
+      0.75,
+      1.0
+    ],
+    [
+      0.75,
+      2.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.125
+    ],
+    [
+      1.0,
+      0.25
+    ],
+    [
+      1.0,
+      0.5
+    ],
+    [
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      2.0
+    ],
+    [
+      1.25,
+      0.0
+    ],
+    [
+      1.25,
+      0.125
+    ],
+    [
+      1.25,
+      0.25
+    ],
+    [
+      1.25,
+      0.5
+    ],
+    [
+      1.25,
+      1.0
+    ],
+    [
+      1.25,
+      2.0
+    ],
+    [
+      1.5,
+      0.0
+    ],
+    [
+      1.5,
+      0.125
+    ],
+    [
+      1.5,
+      0.25
+    ],
+    [
+      1.5,
+      0.5
+    ],
+    [
+      1.5,
+      1.0
+    ],
+    [
+      1.5,
+      2.0
+    ]
+  ],
+  "sealed": "760fe3304746965acfa20ea67b9434a80f779c220fb42d2a2df55c2d199f065c",
+  "probe_order": [
+    "B",
+    "C",
+    "A",
+    "B_para0",
+    "B_para1",
+    "B_para2",
+    "C_para0",
+    "C_para1",
+    "C_para2",
+    "geo0",
+    "geo1",
+    "geo2",
+    "geo3",
+    "geo4",
+    "geo5",
+    "lang0",
+    "lang1",
+    "lang2",
+    "lang3",
+    "lang4",
+    "lang5",
+    "far0",
+    "far1",
+    "far2",
+    "far3",
+    "far4",
+    "far5",
+    "far6",
+    "far7",
+    "far8",
+    "far9",
+    "far10",
+    "far11"
+  ]
+}
