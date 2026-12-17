@@ -13,14 +13,17 @@ from edit_c_observations import (ARCHIVE, AXES, MAXIMIZE, PANELS, PATHS, POLICY,
                                  check, cost, digest, load_archive, load_device)
 
 
+def vector(point):
+    return tuple(point.scores[k] if k in MAXIMIZE else -point.scores[k] for k in AXES)
+
+
+def dominates(x, y):
+    return x != y and all(a >= b for a, b in zip(x, y, strict=True))
+
+
 def frontier(points):
     """Keys of complete nondominated observations. Equal vectors both survive."""
-    vectors = {key: tuple(p.scores[k] if k in MAXIMIZE else -p.scores[k] for k in AXES)
-               for key, p in points.items() if p.complete}
-
-    def dominates(x, y):
-        return x != y and all(a >= b for a, b in zip(x, y, strict=True))
-
+    vectors = {key: vector(p) for key, p in points.items() if p.complete}
     return {k for k, v in vectors.items() if not any(dominates(u, v) for u in vectors.values())}
 
 
@@ -62,9 +65,15 @@ def select(points, limits):
     unresolved = sum(not points[gh].complete for gh in joint)
     observed = min(frontier(feasible), key=cost, default=None)
     baseline = min(joint, key=cost, default=None)
+    better = None
+    if baseline is not None and points[baseline].complete:
+        target = vector(points[baseline])
+        better = sorted((gh for gh, p in points.items() if p.complete and dominates(vector(p), target)),
+                        key=cost)
     return {
         "baseline": baseline,
-        "baseline_eligible": (baseline in feasible if baseline and points[baseline].complete else None),
+        "baseline_eligible": baseline in feasible if better is not None else None,
+        "observed_dominators_of_baseline": better,
         "joint": len(joint),
         "unscored_joint": unresolved,
         "observed_feasible": len(feasible),
@@ -139,6 +148,7 @@ def analyze(cells, limits):
             "missing": {k: sum(r[k] is None for r in arm) for k in AXES},
             **{k: sum(r[k] for r in arm if r[k] is not None)
                for k in ("complete", "front", "pooled_front", "joint", "baseline", "eligible")},
+            "dominated_baselines": sum(bool(case[path]["observed_dominators_of_baseline"]) for case in cases),
             "baseline_eligible": sum(case[path]["baseline_eligible"] is True for case in cases),
             "failures_among_scored_joint": dict(sorted(Counter(
                 reason for r in arm if r["joint"] and r["violations"] for reason in r["violations"].split("|")

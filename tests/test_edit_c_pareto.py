@@ -48,6 +48,13 @@ class ParetoTests(unittest.TestCase):
         s = analysis.select({(1, 0): point(B_para=1), (.5, .25): point()}, LIMITS)
         self.assertEqual(s["baseline"], (1, 0))
         self.assertEqual(s["constrained"], (.5, .25))
+        self.assertEqual(s["observed_dominators_of_baseline"], [(.5, .25)])
+
+    def test_invalid_policy_is_rejected(self):
+        for change in ({"min_C_para": 4}, {"min_B_para": False}, {"max_far_kl": float("nan")},
+                       {"max_lang_kl": -1}, {"extra": 1}):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                analysis.validate_limits({**LIMITS, **change})
 
     def test_no_relaxation_and_no_claim_when_joint_unmeasured(self):
         stages = {(1, 0): point(C_para=0)}
@@ -152,6 +159,19 @@ class ObservationTests(unittest.TestCase):
 
 
 class FrozenRegression(unittest.TestCase):
+    def test_saved_device_analysis_rebuilds_without_torch(self):
+        folder = obs.POLICY.parent
+        with tempfile.TemporaryDirectory() as directory:
+            out = Path(directory) / "analysis"
+            report = analysis.run(obs.ARCHIVE, folder / "device", obs.POLICY, out)
+            for name in ("summary.json", "candidates.csv"):
+                self.assertEqual(obs.digest(out / name), obs.digest(folder / "analysis" / name))
+        self.assertTrue(report["matches_measurement_policy"])
+        self.assertEqual(report["mps_primary"]["same_gain"]["n"], 432)
+        self.assertEqual(report["mps_refinement"]["same_gain"]["n"], 143)
+        self.assertEqual(report["mps_refinement"]["both_joint_same_gain"]["axes"]["C_para"]["values"],
+                         [0, 20])
+
     def test_saved_panels_and_post_hoc_separation(self):
         with tempfile.TemporaryDirectory() as directory:
             out = Path(directory) / "new"
