@@ -1,0 +1,18 @@
+2026-12-18  Apple M4  GPT-2  FP32 eager  MPS  no fallback
+Source holdout revision  0b7913d8f9dddb580d567cf9c6c4c171c45aeea9
+Design c11a708    registration 05522fb    writes 471d56f    measurement cc2e5ac
+12 fixed triples x 2 editors x 2 paths x 7 writes
+48 pre-C activation captures, 336 committed post-write states
+48 complete records with both banks, 33 probes per bank
+Repeated pre-C outputs and full first-step log probabilities identical within each bank
+144/144 pre-C, native and half state hashes matched the development archive
+4752/4752 no-C, native and half generation sequences matched that archive
+Maximum native / half absolute KL delta against that archive  0
+672/672 direct B/C continuations agree between the two banks
+Original guard-B cohort 28. Both answers recovered 27. B only 1. Persistent 0. Other wrong 0.
+Direct verdict FAIL (C direct 46/48). Fresh wording verdict PASS.
+Matched by a separate text check without stored prefix flags  84/84 aggregates
+File-only rebuild byte identical  analysis/paired.csv  analysis/summary.json
+Prior study SHA256SUMS verification  31/31
+Local Python 3.12.6 unittest discovery  154 passed
+No new editor optimization, model download, intervention selection or retry.
