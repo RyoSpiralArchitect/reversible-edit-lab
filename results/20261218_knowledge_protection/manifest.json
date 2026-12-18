@@ -1,0 +1,49 @@
+{
+  "utc": "2026-12-18T03:46:28.284598+00:00",
+  "commit": "45ac222b19aebf006a7b3c2c13e91d7f8716279f",
+  "sources": {
+    "results/20261218_guard_b/manifest.json": "e269904b74b0c2a70870dff38593160b21ec8a23f7d5a1b83edc02f0073dfc00",
+    "results/20261218_guard_b/writes.jsonl": "dc8fa2b382e8b84049bedc322b1a0499a5d03f748280d132b87054badf142922",
+    "results/20261218_guard_b/observations.jsonl": "9211b84669ae7c544ff5cf221067006fdb1f6af945c4f65b6cdeb1600229a8f5",
+    "results/20261218_guard_b/prompts.json": "f9dd24aef998db03ac7592e17a3deede9ab9e136ef3b88e244fe352057799d59",
+    "scripts/run_knowledge.py": "00cb0d99aaa26658d9eeba5231a30060348a96784e9b459b30ffc0da4b03fa8a",
+    "scripts/knowledge_guard.py": "59721d977e6fc3973bc3c08257b4e2e37d72048bc53ba061450f194ef7cb45e2",
+    "results/20261218_knowledge_protection/DESIGN.md": "6e94615b3a089dca612b424b6c3b5997b8ec4dcd525473469dec2574641ec54c"
+  },
+  "cases": [
+    "transfer-ds1",
+    "transfer-ds2",
+    "transfer-dd1",
+    "transfer-dd2",
+    "transfer-cs1",
+    "transfer-cs2",
+    "transfer-cd1",
+    "transfer-cd2",
+    "transfer-rs1",
+    "transfer-rs2",
+    "transfer-rd1",
+    "transfer-rd2"
+  ],
+  "runtime": {
+    "python": "3.12.6",
+    "system": "26.4.1",
+    "device": "Apple M4",
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "numpy": "2.5.4"
+  },
+  "methods": [
+    "guard",
+    "mixed",
+    "near",
+    "far",
+    "hard",
+    "shuffled"
+  ],
+  "primary": "mixed",
+  "penalty": 8.0,
+  "permutation_seed": 173,
+  "seed": 7,
+  "bank_sha256": "83e61e1238c3cf956f167a6c06c7db7f42ca6fdf78bd5549dd0c916d2f9c724f",
+  "sealed": "a6ee736df0c452504402eecb06f565fe15b3ce17df80e1b420b9fbd00311b359"
+}
