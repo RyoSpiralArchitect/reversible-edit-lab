@@ -1,0 +1,17 @@
+{
+  "bank": {
+    "capital": ["The city serving as the national capital of {} is", "I looked up the capital of {} and found that it is", "In {}, the seat of government is in the capital city of"],
+    "language": ["The primary spoken language in the country of {} is", "In {}, the language you hear most often is", "For most people in {}, the first language is"],
+    "a_capital": "The capital that belongs to {} is",
+    "a_language": "The language that {} learned first was",
+    "geo": ["The national capital of China is", "The national capital of Egypt is", "The national capital of Ireland is", "The national capital of Poland is", "The national capital of Sweden is", "The national capital of England is"],
+    "lang": ["The most commonly spoken language in Denmark is", "The most commonly spoken language in Finland is", "The most commonly spoken language in Cuba is", "The most commonly spoken language in North Korea is", "The most commonly spoken language in the Netherlands is", "The most commonly spoken language in Peru is"],
+    "far": ["There are seven days in a", "The four suits in a deck of cards are hearts, diamonds, clubs and", "The first man to walk on the Moon was", "The largest mammal on Earth is the", "A standard chessboard has 64", "A right angle measures 90", "The smallest prime number is", "The unit of electric current in the SI system is the", "The letter immediately after X in the English alphabet is", "The colors of the American flag are red, white and", "The number of sides in a hexagon is", "A kilometer is equal to 1000"]
+  },
+  "subjects": ["China", "Egypt", "Ireland", "Poland", "Sweden", "England", "Denmark", "Finland", "Cuba", "North Korea", "the Netherlands", "Peru"],
+  "answers": {
+    "geo0": ["Beijing"], "geo1": ["Cairo"], "geo2": ["Dublin"], "geo3": ["Warsaw"], "geo4": ["Stockholm"], "geo5": ["London"],
+    "lang0": ["Danish"], "lang1": ["Finnish"], "lang2": ["Spanish"], "lang3": ["Korean"], "lang4": ["Dutch"], "lang5": ["Spanish"],
+    "far0": ["week"], "far1": ["spades", "Spades"], "far2": ["Neil Armstrong"], "far3": ["blue whale", "Blue Whale"], "far4": ["squares"], "far5": ["degrees"], "far6": ["2", "two"], "far7": ["ampere", "Ampere"], "far8": ["Y"], "far9": ["blue"], "far10": ["6", "six"], "far11": ["meters", "metres"]
+  }
+}
