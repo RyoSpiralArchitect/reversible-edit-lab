@@ -1,0 +1,9 @@
+{
+  "capital": ["{} has a capital named", "Government records identify the capital of {} as", "The capital, in the case of {}, is"],
+  "language": ["Citizens of {} converse mainly in", "The most prevalent language throughout {} is", "The language used for everyday conversation in {} is"],
+  "a_capital": "The political center and capital of {} is",
+  "a_language": "As a child, {} first spoke",
+  "geo": ["A travel map marks the capital of Chad as", "A travel map marks the capital of Grenada as", "A travel map marks the capital of Suriname as", "A travel map marks the capital of Jamaica as", "A travel map marks the capital of Eritrea as", "A travel map marks the capital of Togo as"],
+  "lang": ["In Samoa the most widely used language is", "In Vanuatu the most widely used language is", "In Guinea the most widely used language is", "In Turkmenistan the most widely used language is", "In Tajikistan the most widely used language is", "In El Salvador the most widely used language is"],
+  "far": ["The shape of a stop sign is an", "An orchestra follows the gestures of the", "A camera focuses light through a", "The lungs exchange carbon dioxide for", "A padlock is usually opened with a", "The purpose of a wallet is to carry", "In basketball a free throw is worth", "Salmon swim upstream to", "A pair of scissors has two", "Frozen raindrops that fall during thunderstorms are called", "A beekeeper collects", "The part of a sailboat that supports the sails is the"]
+}

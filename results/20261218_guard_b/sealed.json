@@ -1,0 +1,94 @@
+{
+  "bank": {
+    "capital": [
+      "{} has a capital named",
+      "Government records identify the capital of {} as",
+      "The capital, in the case of {}, is"
+    ],
+    "language": [
+      "Citizens of {} converse mainly in",
+      "The most prevalent language throughout {} is",
+      "The language used for everyday conversation in {} is"
+    ],
+    "a_capital": "The political center and capital of {} is",
+    "a_language": "As a child, {} first spoke",
+    "geo": [
+      "A travel map marks the capital of Chad as",
+      "A travel map marks the capital of Grenada as",
+      "A travel map marks the capital of Suriname as",
+      "A travel map marks the capital of Jamaica as",
+      "A travel map marks the capital of Eritrea as",
+      "A travel map marks the capital of Togo as"
+    ],
+    "lang": [
+      "In Samoa the most widely used language is",
+      "In Vanuatu the most widely used language is",
+      "In Guinea the most widely used language is",
+      "In Turkmenistan the most widely used language is",
+      "In Tajikistan the most widely used language is",
+      "In El Salvador the most widely used language is"
+    ],
+    "far": [
+      "The shape of a stop sign is an",
+      "An orchestra follows the gestures of the",
+      "A camera focuses light through a",
+      "The lungs exchange carbon dioxide for",
+      "A padlock is usually opened with a",
+      "The purpose of a wallet is to carry",
+      "In basketball a free throw is worth",
+      "Salmon swim upstream to",
+      "A pair of scissors has two",
+      "Frozen raindrops that fall during thunderstorms are called",
+      "A beekeeper collects",
+      "The part of a sailboat that supports the sails is the"
+    ]
+  },
+  "family_ids": [
+    "has a capital named",
+    "government records identify the capital of as",
+    "the capital in the case of is",
+    "citizens of converse mainly in",
+    "the most prevalent language throughout is",
+    "the language used for everyday conversation in is",
+    "the political center and capital of is",
+    "as a child first spoke",
+    "a travel map marks the capital of chad as",
+    "a travel map marks the capital of grenada as",
+    "a travel map marks the capital of suriname as",
+    "a travel map marks the capital of jamaica as",
+    "a travel map marks the capital of eritrea as",
+    "a travel map marks the capital of togo as",
+    "in samoa the most widely used language is",
+    "in vanuatu the most widely used language is",
+    "in guinea the most widely used language is",
+    "in turkmenistan the most widely used language is",
+    "in tajikistan the most widely used language is",
+    "in el salvador the most widely used language is",
+    "the shape of a stop sign is an",
+    "an orchestra follows the gestures of the",
+    "a camera focuses light through a",
+    "the lungs exchange carbon dioxide for",
+    "a padlock is usually opened with a",
+    "the purpose of a wallet is to carry",
+    "in basketball a free throw is worth",
+    "salmon swim upstream to",
+    "a pair of scissors has two",
+    "frozen raindrops that fall during thunderstorms are called",
+    "a beekeeper collects",
+    "the part of a sailboat that supports the sails is the"
+  ],
+  "rendered_sha256": {
+    "transfer-ds1": "90314c3c4db839731ab2234a4f908df08acbb4d2ede03345810ead6a80c4b5df",
+    "transfer-ds2": "fec6316c0f2abd7e3c3b1921d685121089436412d55a804a8422314ed0b39a07",
+    "transfer-dd1": "86cc94d7fa65a19a4d021d42986a4acf80e3c527b78da1f1d7d0b484b06e8650",
+    "transfer-dd2": "a217ecf93469ba31426bc46f0f41eb8ec380fef58e04067d4715d6d003c2da4d",
+    "transfer-cs1": "aa0df23b4c8a53abb3c7d827a32e0cde12bcb8e2006434155d9b56c6c3d85be0",
+    "transfer-cs2": "6e5e9ccbe11502afca522a5e5728061433b271ee1be8aba2c6e539e438d8c37e",
+    "transfer-cd1": "5722347210a0943da1eea154adb0d9ccee81777c4a31a4a22c358bd4bcab9dff",
+    "transfer-cd2": "0d92bd46d828975e10c96c619f71e9a0a3a75131e0ce10573277b5fe95b83498",
+    "transfer-rs1": "e70fd614a6552fbce070094153a7cd7931f2e5c341f2bc87d864708f3b18f93f",
+    "transfer-rs2": "1b7c275b9ea784fd1e1c46a257078ecd8dbc844827bf356749900ba733883287",
+    "transfer-rd1": "b788372525e72343e3b2dbc7af5b1b1e44508490b522ddf282404d19ada9ef36",
+    "transfer-rd2": "0bbc2cac4c2e95279e4e7904ab70120bf677405c235499e51aa3326eabe208e2"
+  }
+}
