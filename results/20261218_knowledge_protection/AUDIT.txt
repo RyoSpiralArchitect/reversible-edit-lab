@@ -1,0 +1,14 @@
+2026-12-18  GPT-2  FP32 eager  Apple M4  MPS  no fallback
+Source 3f40edc5024f585a7f5c3c55c5ff778bd485eede
+Design 45ac222  registration 1646964  state lock cb13723  measurements a0e0076
+Frozen 12 previously seen triples x 2 editors x 2 paths x 6 methods
+48/48 pre-C and B guard hashes matched the previous study
+288/288 C states measured after commitment
+192/192 direct B and C pre-C / guard continuations reproduced
+48 exact pre-C repeat checks including first-step log probabilities
+6,912 control rows  288 arm-method rows  144 question-method summaries
+72 independent checks of answer counts from saved continuations
+Factual retention PASS. Edit criterion FAIL. Locality PASS. Overall FAIL.
+Python 3.12.6 unittest discovery 164 passed
+File-only rebuild byte-identical for all five analysis artifacts
+No model download, new factor fit, policy change, live retry or per-case selection
