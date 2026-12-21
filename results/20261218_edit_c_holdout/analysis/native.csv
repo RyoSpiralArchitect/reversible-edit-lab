@@ -1,0 +1,9 @@
+panel,editor,path,scheduled,development_joint,B_before,B_after,lost_B,lost_B_to_C,C_after,B_starts_with_C,joint_over_near,development_eligible,selected_native,observed_pass,native_untested
+new,rome,stale,12,3,8,3,6,4,12,6,3,0,3,0,9
+new,rome,fresh,12,1,12,1,11,10,12,10,1,0,1,0,11
+new,memit,stale,12,4,10,4,6,6,12,7,4,0,4,0,8
+new,memit,fresh,12,2,12,2,10,8,12,8,2,0,2,0,10
+wording,rome,stale,6,0,6,0,6,3,6,3,0,0,0,0,6
+wording,rome,fresh,6,0,6,0,6,4,6,4,0,0,0,0,6
+wording,memit,stale,6,2,6,2,4,3,6,3,2,0,2,0,4
+wording,memit,fresh,6,0,6,0,6,3,6,3,0,0,0,0,6

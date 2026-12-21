@@ -280,3 +280,7 @@ ROME のキーを計算する例文と値を学習する例文を独立に変更
 ## B を使い回すか、再計算するか
 
 [GPT-2 での独立検証](results/20261217_edit_reversal/README.ja.md)では、[前回](results/20261217_edit_c_pareto/README.ja.md)に ROME と MEMIT で B の使い回しと再計算の優劣が逆転した現象を調べました。既知の対象で質問だけを変えると2指標で符号が残りました。新しい12対象と未使用の質問を組み合わせると、両編集器で再計算側の B 言い換え成功が多く、同じ逆転は再現しませんでした。[事前の設計](results/20261217_edit_reversal/DESIGN.md)と[再現手順](results/20261217_edit_reversal/REPRO.md)から条件と記録を確認できます。
+
+## 編集対象と質問を分けた独立検証
+
+[実験コンパイラ](docs/HOLDOUT_COMPILER.md)は、使用済みファミリーの除外、質問群の封印、選択台帳の確定、状態照合、独立採点を順に実行します。[新規96判定と言い換え48判定の結果](results/20261218_edit_c_holdout/README.ja.md)と[再現手順](results/20261218_edit_c_holdout/REPRO.md)を公開しています。補正なしの状態で、C を加えたときに B の答えが C の目標語に置き換わった件数も確認できます。

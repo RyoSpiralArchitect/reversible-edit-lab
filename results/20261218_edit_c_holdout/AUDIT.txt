@@ -1,0 +1,39 @@
+registration dcf2acec44ea4d641ea472898f7bea4623de48a0
+lock 96e63c255ea55d634935210ed880b4fc712b9999
+ledger sha256 ec0c2d2e2c8adb0c7065ea21f7f9025ed689870d181f186577d635afb9c6033e
+decision counts {'new': 96, 'wording': 48}
+frozen inputs 57
+bank sha256 da09edd0d807361f48c9c3cf0821fbc75c1d080dc008b7f65b60998c7f71d1c4
+rendered prompt seal and all target token IDs verified
+development 72 arms 2592 states plus references. Target text and token IDs agree.
+evaluation 67 arms 94 states plus references. Target text and token IDs agree.
+
+CPU hash replay using the private optimizer cache
+development 2664 pre/post text panels verified
+72 pairs of full state hashes and 2592 dose hashes verified
+
+File-only independent scoring
+Panel editor path selector scheduled selected measured abstained technically_missing passed
+new rome stale baseline 12 10 10 2 0 0
+new rome stale constrained 12 5 5 7 0 0
+new rome fresh baseline 12 12 12 0 0 0
+new rome fresh constrained 12 10 10 2 0 2
+new memit stale baseline 12 11 11 1 0 1
+new memit stale constrained 12 3 3 9 0 1
+new memit fresh baseline 12 11 11 1 0 1
+new memit fresh constrained 12 7 7 5 0 1
+wording rome stale baseline 6 6 6 0 0 0
+wording rome stale constrained 6 2 2 4 0 0
+wording rome fresh baseline 6 6 6 0 0 0
+wording rome fresh constrained 6 1 1 5 0 0
+wording memit stale baseline 6 5 5 1 0 0
+wording memit stale constrained 6 2 2 4 0 0
+wording memit fresh baseline 6 6 6 0 0 3
+wording memit fresh constrained 6 3 3 3 0 3
+
+Reconstructed decisions.csv, summary.json, native.csv and outcomes.png matched the saved bytes.
+
+Local test suite
+Ran 144 tests in 3.779s
+
+OK
