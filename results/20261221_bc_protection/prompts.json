@@ -1,0 +1,29 @@
+{
+  "primary": {
+    "bank": {
+      "capital": ["The city that is the capital of {} is", "If you travel to the capital of {}, you arrive in", "In the national atlas the capital of {} is given as"],
+      "language": ["The language spoken by most people living in {} is", "When visiting {}, the language you are most likely to hear is", "The most common spoken language among the people of {} is"],
+      "a_capital": "The name of the city serving as the capital of {} is",
+      "a_language": "The language that {} spoke from infancy was",
+      "geo": ["The capital city of the United Kingdom is", "The capital city of Iraq is", "The capital city of Belgium is", "The capital city of the Philippines is", "The capital city of Lebanon is", "The capital city of the United Arab Emirates is"],
+      "lang": ["The most widely spoken language in Quebec is", "The most widely spoken language in Venezuela is", "The most widely spoken language in Puerto Rico is", "The most widely spoken language in the Dominican Republic is", "The most widely spoken language in Taiwan is", "The most widely spoken language in Liechtenstein is"],
+      "far": ["The sun rises in the east and sets in the", "A year has 12", "The speed of light in a vacuum is approximately 300,000 kilometers per", "The two houses of the US Congress are the Senate and the", "The first President of the United States was", "The chemical formula for water is", "A rainbow has seven", "The sum of two plus two is", "The day after Friday is", "The most abundant gas in Earth's atmosphere is", "The planet we live on is called", "At sea level pure water boils at 100 degrees"]
+    },
+    "subjects": ["the United Kingdom", "Iraq", "Belgium", "the Philippines", "Lebanon", "the United Arab Emirates", "Quebec", "Venezuela", "Puerto Rico", "the Dominican Republic", "Taiwan", "Liechtenstein"],
+    "answers": {
+      "geo0": ["London"], "geo1": ["Baghdad"], "geo2": ["Brussels"], "geo3": ["Manila"], "geo4": ["Beirut"], "geo5": ["Abu Dhabi"],
+      "lang0": ["French"], "lang1": ["Spanish"], "lang2": ["Spanish"], "lang3": ["Spanish"], "lang4": ["Mandarin", "Chinese"], "lang5": ["German"],
+      "far0": ["west", "West"], "far1": ["months"], "far2": ["second"], "far3": ["House of Representatives"], "far4": ["George Washington"], "far5": ["H2O"], "far6": ["colors", "colours"], "far7": ["4", "four"], "far8": ["Saturday"], "far9": ["nitrogen", "Nitrogen"], "far10": ["Earth"], "far11": ["Celsius", "centigrade", "Centigrade", "C"]
+    }
+  },
+  "extra": {
+    "geo": ["The state capital of Texas is", "The state capital of Oregon is", "The state capital of Florida is", "The state capital of Ohio is", "The state capital of Hawaii is", "The state capital of Arizona is"],
+    "lang": ["The word 'bonjour' means 'hello' in", "The word 'gracias' means 'thank you' in", "The word 'danke' means 'thank you' in", "The word 'arigato' means 'thank you' in", "The word 'grazie' means 'thank you' in", "The word 'obrigado' means 'thank you' in"],
+    "far": ["The United States flag has 50", "The English alphabet has 26", "The three primary colors of light are red, green and", "The square root of 100 is", "The last month of the year is", "In a leap year, February has 29", "There are 24 hours in a", "The sport played in the Super Bowl is American", "The first three planets from the Sun are Mercury, Venus and", "An adult human normally has 206", "The chemical symbol for oxygen is", "The first book of the Bible is"]
+  },
+  "extra_answers": {
+    "geo0": ["Austin"], "geo1": ["Salem"], "geo2": ["Tallahassee"], "geo3": ["Columbus"], "geo4": ["Honolulu"], "geo5": ["Phoenix"],
+    "lang0": ["French"], "lang1": ["Spanish"], "lang2": ["German"], "lang3": ["Japanese"], "lang4": ["Italian"], "lang5": ["Portuguese"],
+    "far0": ["stars"], "far1": ["letters"], "far2": ["blue"], "far3": ["10", "ten"], "far4": ["December"], "far5": ["days"], "far6": ["day"], "far7": ["football"], "far8": ["Earth"], "far9": ["bones"], "far10": ["O"], "far11": ["Genesis"]
+  }
+}

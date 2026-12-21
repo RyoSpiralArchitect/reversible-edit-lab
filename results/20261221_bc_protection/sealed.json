@@ -1,0 +1,78 @@
+{
+  "rendered": {
+    "transfer-ds1": "3804f0c19f10339cab23418bfc00d3a8cc54c47669174d9c812839ffeca053e9",
+    "transfer-ds2": "99561fe2a18893db13f53dde6dce2f76248854669fda3c1684bece3613b68775",
+    "transfer-dd1": "4a32273460853dd87837323165d92fc97176d2b6fba4aca7bbec766d7a9892c2",
+    "transfer-dd2": "14afa6172d0ed3df4e92f246d37e7c9101fba88dfbbbbec42a6dc9933f4235da",
+    "transfer-cs1": "446959b53f615dbd78c0d4409a2b351acafdec0925836ff61b0efbd5f7618f62",
+    "transfer-cs2": "8e7172a0aac83c37d6c7e1b465f2e0cc57090bb3eb9929e40287b92c0f909fa7",
+    "transfer-cd1": "58ddbc2a6b20b565e1ce2ed2b2a508a60468f4d7de4019b101f4de5ec85ee8da",
+    "transfer-cd2": "d4f1b2a69cf2e24946d3fbceb87257dfe1fc38d2dcdb4642f7e54bad881a320d",
+    "transfer-rs1": "3c551da5b8cba0acf93087dab2a90619e826ac90bd869c9388722eeb8e37b58b",
+    "transfer-rs2": "88373f0ecb2f9959e84b5d45243cddc5c56e1e71a41757e3e02ad505ca163ab7",
+    "transfer-rd1": "cf9e3f3f0424c9aa0648715409dc40550d0a8d01627d7ccf03ce31fbeccd24c2",
+    "transfer-rd2": "394556d97a65f8d9b61bae7d02d70ce7126070e1241a8c1034decafad9782301"
+  },
+  "primary": "42a4c4c586919839aae1c3008ff6b092fae97e607a7b1a858ca9cccd6283d3ff",
+  "content": "908a6eabc0ac5a6266d0a981748a2bf0e010a9dafbdb1b587ab10a7cebffd6de",
+  "overlap_14": {
+    "geo0": [
+      "London"
+    ],
+    "geo1": [
+      "Baghdad"
+    ],
+    "geo2": [
+      "Brussels"
+    ],
+    "geo3": [
+      "Manila"
+    ],
+    "geo4": [
+      "Beirut"
+    ],
+    "geo5": [],
+    "lang0": [],
+    "lang1": [],
+    "lang2": [],
+    "lang3": [],
+    "lang4": [],
+    "lang5": [],
+    "far0": [],
+    "far1": [],
+    "far2": [],
+    "far3": [],
+    "far4": [],
+    "far5": [],
+    "far6": [],
+    "far7": [],
+    "far8": [],
+    "far9": [],
+    "far10": [],
+    "far11": [],
+    "extra_geo0": [],
+    "extra_geo1": [],
+    "extra_geo2": [],
+    "extra_geo3": [],
+    "extra_geo4": [],
+    "extra_geo5": [],
+    "extra_lang0": [],
+    "extra_lang1": [],
+    "extra_lang2": [],
+    "extra_lang3": [],
+    "extra_lang4": [],
+    "extra_lang5": [],
+    "extra_far0": [],
+    "extra_far1": [],
+    "extra_far2": [],
+    "extra_far3": [],
+    "extra_far4": [],
+    "extra_far5": [],
+    "extra_far6": [],
+    "extra_far7": [],
+    "extra_far8": [],
+    "extra_far9": [],
+    "extra_far10": [],
+    "extra_far11": []
+  }
+}
