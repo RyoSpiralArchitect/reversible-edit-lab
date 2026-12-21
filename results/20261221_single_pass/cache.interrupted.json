@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-21T14:44:07.215047+00:00",
+  "reason": "app update during history reconstruction",
+  "completed": 14,
+  "files": 28,
+  "fits": 0,
+  "prefix_sha256": "d332d0b6c0793f90f5f261f8030ab3709b89ac4be085f39aaae31dc3f70bda8d",
+  "next_arm": [
+    "transfer-cd2",
+    "rome"
+  ],
+  "recovery_sha256": "f011e0db5a23cda8a6176128bfbf9a0e832cc768a5616f90c7491edb6bf9b261",
+  "commit": "ef5a796a0d92cce57a48174387c78ec413fea043"
+}
