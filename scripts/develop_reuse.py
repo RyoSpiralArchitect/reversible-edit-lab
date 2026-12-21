@@ -10,6 +10,7 @@ from reuse_tools import (add, bc, check, digest, factors, inputs, label, old, pl
                          read, read_lines, unpack, worker_args)
 from reuse_measure import Panel, counts
 from reuse_write import RULES, activations, rewrite
+from reuse_context import CONTEXTS, context_batch
 from restore_reuse_a import LOCAL, HISTORY, OUT
 from reversal_design import save
 
@@ -31,8 +32,13 @@ def develop(engine, reader, cases, rules, destination, history):
             a = historical(engine, arm, row)
             b, c = factors(engine, arm)
             old.load_state(reader, reader.base)
-            xs = activations(reader, engine.torch, b, {k: case[k] for k in "BC"})
-            proposals = {rule: rewrite(rule, a, b, c, xs) for rule in rules}
+            requests = {k: case[k] for k in "BC"}
+            if all(r in RULES for r in rules):
+                xs = activations(reader, engine.torch, b, requests)
+                proposals = {rule: rewrite(rule, a, b, c, xs) for rule in rules}
+            else:
+                check(all(r in CONTEXTS for r in rules), "mixed capture types")
+                proposals, _ = context_batch(reader, engine.torch, requests, a, b, c, rules)
             panel = Panel(engine, reader, case, bank)
             clean, base_lp = panel.observe(reader.base)
             seen = {}
@@ -55,7 +61,7 @@ def develop(engine, reader, cases, rules, destination, history):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--rules", nargs="+", choices=list(RULES), default=list(RULES))
+    parser.add_argument("--rules", nargs="+", choices=[*RULES, *CONTEXTS], default=list(RULES))
     args = worker_args(parser)
     check(read(OUT / "history.finished.json")["sha256"] == digest(HISTORY), "history receipt")
     cases, runtime, _ = inputs()
