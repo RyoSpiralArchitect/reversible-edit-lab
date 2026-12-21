@@ -1,0 +1,114 @@
+{
+  "joint": {
+    "00": 8,
+    "01": 0,
+    "10": 0,
+    "11": 40
+  },
+  "passed": {
+    "00": 18,
+    "01": 22,
+    "10": 0,
+    "11": 8
+  },
+  "passed_cases": {
+    "guard": 6,
+    "mixed": 12
+  },
+  "geo": {
+    "all": {
+      "n": 288,
+      "distinct_questions": 6,
+      "pre_C": 47,
+      "guard_kept": 29,
+      "mixed_kept": 36,
+      "mixed_only": 7,
+      "guard_only": 0,
+      "guard_correct": 43,
+      "mixed_correct": 46
+    },
+    "clean_correct": {
+      "n": 0,
+      "distinct_questions": 0,
+      "pre_C": 0,
+      "guard_kept": 0,
+      "mixed_kept": 0,
+      "mixed_only": 0,
+      "guard_only": 0,
+      "guard_correct": 0,
+      "mixed_correct": 0
+    }
+  },
+  "lang": {
+    "all": {
+      "n": 288,
+      "distinct_questions": 6,
+      "pre_C": 45,
+      "guard_kept": 13,
+      "mixed_kept": 22,
+      "mixed_only": 11,
+      "guard_only": 2,
+      "guard_correct": 31,
+      "mixed_correct": 42
+    },
+    "clean_correct": {
+      "n": 192,
+      "distinct_questions": 4,
+      "pre_C": 31,
+      "guard_kept": 5,
+      "mixed_kept": 14,
+      "mixed_only": 9,
+      "guard_only": 0,
+      "guard_correct": 20,
+      "mixed_correct": 29
+    }
+  },
+  "near": {
+    "all": {
+      "n": 576,
+      "distinct_questions": 12,
+      "pre_C": 92,
+      "guard_kept": 42,
+      "mixed_kept": 58,
+      "mixed_only": 18,
+      "guard_only": 2,
+      "guard_correct": 74,
+      "mixed_correct": 88
+    },
+    "clean_correct": {
+      "n": 192,
+      "distinct_questions": 4,
+      "pre_C": 31,
+      "guard_kept": 5,
+      "mixed_kept": 14,
+      "mixed_only": 9,
+      "guard_only": 0,
+      "guard_correct": 20,
+      "mixed_correct": 29
+    }
+  },
+  "far": {
+    "all": {
+      "n": 576,
+      "distinct_questions": 12,
+      "pre_C": 127,
+      "guard_kept": 120,
+      "mixed_kept": 121,
+      "mixed_only": 3,
+      "guard_only": 2,
+      "guard_correct": 126,
+      "mixed_correct": 125
+    },
+    "clean_correct": {
+      "n": 144,
+      "distinct_questions": 3,
+      "pre_C": 127,
+      "guard_kept": 120,
+      "mixed_kept": 121,
+      "mixed_only": 3,
+      "guard_only": 2,
+      "guard_correct": 125,
+      "mixed_correct": 125
+    }
+  }
+}

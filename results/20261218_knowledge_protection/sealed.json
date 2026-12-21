@@ -1,0 +1,188 @@
+{
+  "bank": {
+    "capital": [
+      "The city serving as the national capital of {} is",
+      "I looked up the capital of {} and found that it is",
+      "In {}, the seat of government is in the capital city of"
+    ],
+    "language": [
+      "The primary spoken language in the country of {} is",
+      "In {}, the language you hear most often is",
+      "For most people in {}, the first language is"
+    ],
+    "a_capital": "The capital that belongs to {} is",
+    "a_language": "The language that {} learned first was",
+    "geo": [
+      "The national capital of China is",
+      "The national capital of Egypt is",
+      "The national capital of Ireland is",
+      "The national capital of Poland is",
+      "The national capital of Sweden is",
+      "The national capital of England is"
+    ],
+    "lang": [
+      "The most commonly spoken language in Denmark is",
+      "The most commonly spoken language in Finland is",
+      "The most commonly spoken language in Cuba is",
+      "The most commonly spoken language in North Korea is",
+      "The most commonly spoken language in the Netherlands is",
+      "The most commonly spoken language in Peru is"
+    ],
+    "far": [
+      "There are seven days in a",
+      "The four suits in a deck of cards are hearts, diamonds, clubs and",
+      "The first man to walk on the Moon was",
+      "The largest mammal on Earth is the",
+      "A standard chessboard has 64",
+      "A right angle measures 90",
+      "The smallest prime number is",
+      "The unit of electric current in the SI system is the",
+      "The letter immediately after X in the English alphabet is",
+      "The colors of the American flag are red, white and",
+      "The number of sides in a hexagon is",
+      "A kilometer is equal to 1000"
+    ]
+  },
+  "family_ids": [
+    "the city serving as the national capital of is",
+    "i looked up the capital of and found that it is",
+    "in the seat of government is in the capital city of",
+    "the primary spoken language in the country of is",
+    "in the language you hear most often is",
+    "for most people in the first language is",
+    "the capital that belongs to is",
+    "the language that learned first was",
+    "the national capital of china is",
+    "the national capital of egypt is",
+    "the national capital of ireland is",
+    "the national capital of poland is",
+    "the national capital of sweden is",
+    "the national capital of england is",
+    "the most commonly spoken language in denmark is",
+    "the most commonly spoken language in finland is",
+    "the most commonly spoken language in cuba is",
+    "the most commonly spoken language in north korea is",
+    "the most commonly spoken language in the netherlands is",
+    "the most commonly spoken language in peru is",
+    "there are seven days in a",
+    "the four suits in a deck of cards are hearts diamonds clubs and",
+    "the first man to walk on the moon was",
+    "the largest mammal on earth is the",
+    "a standard chessboard has 64",
+    "a right angle measures 90",
+    "the smallest prime number is",
+    "the unit of electric current in the si system is the",
+    "the letter immediately after x in the english alphabet is",
+    "the colors of the american flag are red white and",
+    "the number of sides in a hexagon is",
+    "a kilometer is equal to 1000"
+  ],
+  "rendered_sha256": {
+    "transfer-ds1": "882d1ffbe33adf29357d957aaadfcfeaf6cf7468c2fcc711fe7645a58d3e7482",
+    "transfer-ds2": "b25a3eb88395a552f4e9c7c149290d5a4456e71e057c42e7609e759b0308690c",
+    "transfer-dd1": "081437e1b4152c3791a66ff8f50ce045c0a4bba53cb8e7e0a93bda34ab0e9fbe",
+    "transfer-dd2": "328f558ce3557e70cfd763d95dcd1113ab92d6a4112271b8ebce369bb1c325ed",
+    "transfer-cs1": "b19756f1f2f9cb461d8fc746121039ecba9a7f655bb59d7e76742da28f265c44",
+    "transfer-cs2": "3cfa811dfbc7e21a9c44956e32ba54321a9a997fcda5d89702106e81ee9c1369",
+    "transfer-cd1": "4b0f57caf8eda22bc1326ad8be11994144a39844e6fa27ab07363ee028ea8343",
+    "transfer-cd2": "c2fbddb7e3f11c1d9704c2931428fc41cfb5864103f50d1a69bd16f0bba7dd9a",
+    "transfer-rs1": "75537f8c06493f69fac3ae3d64ed7874c73f9738ab3f4df1453a477ad674fbec",
+    "transfer-rs2": "7c0eebdb48e8bdfe6864cf886b987c1a38f6cd5a474dfb3c5542f7e6dce0dbc8",
+    "transfer-rd1": "d230c97152c0708b236adccec34f1c7b3ce22511d5c0c71e04db8a7b2a7e3b04",
+    "transfer-rd2": "4282ef1a1cb20dc2ae7ca3faf19de020895dc59f3de9ae55d843db9fe8b76dc5"
+  },
+  "subjects": [
+    "China",
+    "Egypt",
+    "Ireland",
+    "Poland",
+    "Sweden",
+    "England",
+    "Denmark",
+    "Finland",
+    "Cuba",
+    "North Korea",
+    "the Netherlands",
+    "Peru"
+  ],
+  "answers": {
+    "geo0": [
+      "Beijing"
+    ],
+    "geo1": [
+      "Cairo"
+    ],
+    "geo2": [
+      "Dublin"
+    ],
+    "geo3": [
+      "Warsaw"
+    ],
+    "geo4": [
+      "Stockholm"
+    ],
+    "geo5": [
+      "London"
+    ],
+    "lang0": [
+      "Danish"
+    ],
+    "lang1": [
+      "Finnish"
+    ],
+    "lang2": [
+      "Spanish"
+    ],
+    "lang3": [
+      "Korean"
+    ],
+    "lang4": [
+      "Dutch"
+    ],
+    "lang5": [
+      "Spanish"
+    ],
+    "far0": [
+      "week"
+    ],
+    "far1": [
+      "spades",
+      "Spades"
+    ],
+    "far2": [
+      "Neil Armstrong"
+    ],
+    "far3": [
+      "blue whale",
+      "Blue Whale"
+    ],
+    "far4": [
+      "squares"
+    ],
+    "far5": [
+      "degrees"
+    ],
+    "far6": [
+      "2",
+      "two"
+    ],
+    "far7": [
+      "ampere",
+      "Ampere"
+    ],
+    "far8": [
+      "Y"
+    ],
+    "far9": [
+      "blue"
+    ],
+    "far10": [
+      "6",
+      "six"
+    ],
+    "far11": [
+      "meters",
+      "metres"
+    ]
+  }
+}
