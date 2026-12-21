@@ -6,20 +6,31 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from knowledge_guard import normalize
-from reuse_tools import check, previous, read, subject_prompt
+from reuse_tools import check, old, plan, previous, read, subject_prompt
 from reuse_write import response
 from reversal_design import CAP, DEV, LANG, REF
 
 # Clean or locally propagated rows, auxiliary subject constraints and calibration penalty.
 CONTEXTS = {"plain": (False, False, 128.), "multi": (False, True, 8.),
             "focused": (False, True, 128.), "dynamic": (True, True, 128.)}
+WIDE = {"single": (True, False, 128.), "varied": (True, True, 8.),
+        "wide": (True, True, 128.), "static": (False, True, 128.)}
+CONTEXTS.update(WIDE)
 # Used as subjects of the additional direct-template background. All from #16.
 BACKGROUND = ("Chad", "Grenada", "Suriname", "Jamaica", "Eritrea", "Togo",
               "Samoa", "Vanuatu", "Guinea", "Turkmenistan", "Tajikistan", "El Salvador")
 
 
-def prompts(tok, requests):
+def background():
+    """Public control texts only. Use no control answers or observed tokens."""
+    groups = [DEV, read(plan.PAST / "matched.json"), read(plan.PAST / "policy.json"),
+              read(old.PREVIOUS / "sealed.json")["bank"], read(previous.OUT / "prompts.json")["bank"]]
+    return list(dict.fromkeys(q for bank in groups for group in plan.PANELS for q in bank[group]))
+
+
+def prompts(tok, requests, wide=False):
     check(set(requests) == {"B", "C"}, "unexpected request")
+    bank = read(previous.CALIBRATION)
     edits, aux = [], []
     for role in "BC":
         r = requests[role]
@@ -27,11 +38,15 @@ def prompts(tok, requests):
         answer = tok.encode(r["target_new"]["str"], add_special_tokens=False)
         check(len(answer) == 1 and r["prompt"] in (CAP, LANG), "edit vocabulary")
         edits.append((ids + answer, i))
-        templates = DEV["capital" if r["prompt"] == CAP else "language"]
+        relation = "capital" if r["prompt"] == CAP else "language"
+        templates = DEV[relation]
+        if wide:
+            templates = [templates[0], bank[relation][1], bank[relation][2]]
         aux.extend(subject_prompt(tok, t, r["subject"]) for t in templates)
-    bank = read(previous.CALIBRATION)
     calibration = bank["geo"] + bank["lang"] + bank["far"] + REF["calibration"]
     calibration += [t.format(s) for s in BACKGROUND for t in (CAP, LANG)]
+    if wide:
+        calibration = list(dict.fromkeys(calibration + background()))
     return edits + aux, [tok.encode(q, add_special_tokens=False) for q in calibration]
 
 
@@ -81,7 +96,9 @@ def context_batch(reader, torch, requests, a, b, c, rules):
     layers in temporary activations. All parameter tensors stay untouched.
     """
     check(a.keys() == b.keys() == c.keys() and b and rules, "layer mismatch")
-    edits, anchors = prompts(reader.tok, requests)
+    modes = {r in WIDE for r in rules}
+    check(len(modes) == 1, "incompatible support sets")
+    edits, anchors = prompts(reader.tok, requests, modes.pop())
     indices = [i for _, i in edits]
     streams = sorted({CONTEXTS[r][0] for r in rules})
     sequences = [ids for _ in streams for ids, _ in edits] + anchors
@@ -95,7 +112,13 @@ def context_batch(reader, torch, requests, a, b, c, rules):
         def collect(_, args, out):
             arr = args[0].detach().cpu().double().numpy()
             rows = [seq[:len(ids)] for seq, ids in zip(arr, sequences, strict=True)]
-            background = np.vstack(rows[-len(anchors):])
+            # One representative per causal prefix in the expanded panel.
+            if rules[0] in WIDE:
+                unique = {tuple(seq[:j+1]): z for seq, part in zip(anchors, rows[-len(anchors):], strict=True)
+                          for j, z in enumerate(part)}
+                calibration = np.stack(list(unique.values()))
+            else:
+                calibration = np.vstack(rows[-len(anchors):])
             for i, dynamic in enumerate(streams):
                 offset = i * len(edits)
                 seq = rows[offset:offset + len(edits)]
@@ -107,7 +130,7 @@ def context_batch(reader, torch, requests, a, b, c, rules):
                         continue
                     check(n not in inputs[rule], "repeated layer")
                     inputs[rule][n] = system(seq, indices, aux)
-                    w = routing(*inputs[rule][n], background, penalty)
+                    w = routing(*inputs[rule][n], calibration, penalty)
                     for k, (value, dtype) in enumerate(zip(values, (b[n][0].dtype, c[n][0].dtype), strict=True)):
                         results[rule][k][n] = w[:, k:k+1].astype(dtype), value[:, None].astype(dtype)
                 if dynamic:
