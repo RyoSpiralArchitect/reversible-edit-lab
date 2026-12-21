@@ -1,0 +1,11 @@
+2026-12-21 UTC   GPT-2   Apple M4   FP32 MPS inference
+Source 04cf5c19547c427e39a1f863a1a59183f0dd98a1 after #18
+Diagnosis design d0828bc   A restoration 92059c1   readout 47ed05e
+24/24 A histories matched the original full-state hashes.
+2 protection settings x 10 interventions x 24 arms x 5 probes = 2,400 decoded continuations verified
+480 repeated #18 B probe continuations and labels matched.
+Protected cached B 32/72   swap input 33/72   swap output 70/72   carry A locally 72/72
+All development rows retained. Three stages with 7, 4 and 4 rules on the 24 exposed arms.
+Only single passed both diagnostic references on every development arm.
+Rebuilt summary.json, development.csv and mechanism.png byte-for-byte.
+Exploratory evidence only. No change to #18 or the adoption decision.

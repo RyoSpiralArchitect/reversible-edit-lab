@@ -1,0 +1,23 @@
+2026-12-21 UTC   GPT-2   Apple M4   FP32 eager MPS inference   no fallback
+Source 04cf5c19547c427e39a1f863a1a59183f0dd98a1 after #18
+Design and scorer 2f6a54d   registration ef5a796   cache a1125c0   lock f0f02c0   readout ed65fd8
+Registered source and reference entries 132   earlier #14 to #18 archive checks 132/132
+Prompt bytes 40edf77a5597e76b4dd2b0e276f4bc60833aae075e1f89936617ddad6d8be5e6
+Envelope 9b3e14aa0217ce411b434baff47a20a290714ddcc17f7116bd37389b88f58ecd
+24 wording arms, 24 novel arms. All 48 included. Historical A reconstructions 24/24.
+Cache interruption after 14 historical records with 0 new fits. Verified 28 files and appended 34 rows.
+Novel CPU fits 120, five per new arm including both control fits.
+192 source and 480 written states verified by CPU reconstruction before and after readout.
+240 distinct final states. Historical direct reference ID changes 0/288.
+Isolated replay matched 48/48 primary pre and final states, counters and residuals.
+One backbone call (192 x 15), zero LM head calls and one installation per replay.
+Maximum relative FP32 residual at subject 2.968e-8, elsewhere 1.323e-7 (rounded).
+Earlier diagnosis 2,400 and registered readout 30,096 continuations re-decoded with exact agreement.
+Readout 24 x 13 x 57 + 24 x 9 x 57. 240 arm rows, 2,160 edit rows and 11,520 control rows.
+File-only export initially failed on the two metadata columns. See TABULATION.md for the adapter.
+Primary B paraphrase recovery vs without_a before and after C passed on both panels.
+Direct B and C 24/24, 24/24. Both diagnostic references 21/24, 22/24. Strict FAIL, FAIL.
+Aggregate vs guard FAIL on C paraphrases for wording, PASS for novel. Previous decisions unchanged.
+Offline reconstruction matched the six registered and descriptive analysis tables and both figures.
+Post-readout comparisons reproduced 1,536 factor summary rows and 48 native C log rows from local files.
+Python 3.12.6 unittest discovery passed 193 tests including an independent raw-text and threshold check.
