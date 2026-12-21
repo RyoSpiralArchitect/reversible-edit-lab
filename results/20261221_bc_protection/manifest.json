@@ -1,0 +1,46 @@
+{
+  "utc": "2026-12-21T12:22:36.313869+00:00",
+  "commit": "354e68b8793d634e1188d6679d9bd976c598a6bd",
+  "sources": {
+    "results/20261218_knowledge_protection/manifest.json": "3aaff22a8a8037a64c39f2ee5c37bb65467181aba6fdf4c42bea8f81f55f66a9",
+    "results/20261218_knowledge_protection/writes.jsonl": "e3e95e5c00b2b6c8f2b2197f66da6bf4af84e43de29dfafba94cf7dd90070e1f",
+    "results/20261218_knowledge_protection/sealed.json": "770a4c6f07f76e9d76b021e2653200e938d3d26888c4336497d15ad92f0e54e2",
+    "results/20261218_knowledge_protection/prompts.json": "83e61e1238c3cf956f167a6c06c7db7f42ca6fdf78bd5549dd0c916d2f9c724f",
+    "scripts/bc_plan.py": "7fbe586d3039842ccabd32d75702ee1b06a6ec77a399fa45bb9c2fb200d3e915",
+    "scripts/run_bc.py": "aaa3e89aa83d2777e65207a3571c74129e667508316bd850af7a78a546ca51f3",
+    "scripts/analyze_bc.py": "62d12d5d8bdba9da18c8b555215aace668f824e63948f7aed71a7a8712bd1fae",
+    "results/20261221_bc_protection/DESIGN.md": "c5c6c47b130ad174f0f1324e3a6107a65ff006b9444c1003e979663cba1ab291"
+  },
+  "cases": [
+    "transfer-ds1",
+    "transfer-ds2",
+    "transfer-dd1",
+    "transfer-dd2",
+    "transfer-cs1",
+    "transfer-cs2",
+    "transfer-cd1",
+    "transfer-cd2",
+    "transfer-rs1",
+    "transfer-rs2",
+    "transfer-rd1",
+    "transfer-rd2"
+  ],
+  "runtime": {
+    "python": "3.12.6",
+    "system": "26.4.1",
+    "device": "Apple M4",
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "numpy": "2.5.4"
+  },
+  "cells": [
+    "00",
+    "10",
+    "01",
+    "11"
+  ],
+  "penalty": 8.0,
+  "seed": 7,
+  "bank_sha256": "6e026c1625e5ba4f5f4eefb43a16f6d479416f751c0dff399f5541564b5b5cea",
+  "sealed": "766b8f922de55979f64d725d1132acd3755eddc9a72d3919e8446f41ebd853f0"
+}
