@@ -1,0 +1,16 @@
+2026-12-21 JST   GPT-2   Apple M4   FP32 eager MPS inference   no fallback
+Source dd41098beb12e79a05334e56fff3c2924efa1d9b after #14, #15, #16, #17
+Design and scorer 354e68b   registration 1e4e2dd   lock b97441f   measurements 10b12e8
+48 paired arms, 48 new CPU C fits on protected B, 192 unique final states
+Original B branch verified against #17 for all 48 original B and 96 final state hashes
+384 local CPU state reconstructions agreed before evaluation and again after
+96 pre-C repeat checks for exact identity including first-step log probabilities
+7 recorded states x 57 probes x 48 arms = 19,152 continuations re-decoded
+288/288 direct reference continuations matched #17
+192 arm rows, 1,728 edit-probe rows, 9,216 factual rows, 192 question summaries
+Common eligibility 6/24 near questions (all language), 9/24 far, repeated across arms
+Both vs neither   continuous PASS   edits FAIL on B paraphrases   locality PASS   overall FAIL
+File-only rebuild reproduced all six analysis data files and the figure byte-for-byte
+Python 3.12.6 unittest discovery 172 passed, including 48 independently recomputed transition totals
+Previous four archives 105/105 checksums still match
+No adoption change, parameter sweep, re-optimization after exposure or new model download
