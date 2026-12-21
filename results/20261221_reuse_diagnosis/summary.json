@@ -1,0 +1,1286 @@
+{
+  "endpoint_mismatches": {
+    "sequences": 0,
+    "labels": 0
+  },
+  "max_absolute_margin_difference": 0.00016021728515625,
+  "all": {
+    "archived": {
+      "stale": {
+        "n": 72,
+        "raw": 0.00768280029296875,
+        "protected": -0.6669540405273438,
+        "change": -0.6325225830078126,
+        "lower": 61,
+        "crossed_down": 6,
+        "crossed_up": 1,
+        "loss_pre_by_bit": {
+          "10": 5,
+          "11": 1,
+          "00": 3
+        }
+      },
+      "fresh": {
+        "n": 72,
+        "raw": 4.061191558837891,
+        "protected": 3.575366973876953,
+        "change": -0.5807723999023438,
+        "lower": 64,
+        "crossed_down": 0,
+        "crossed_up": 0,
+        "loss_pre_by_bit": {}
+      }
+    },
+    "effects": {
+      "0": {
+        "ss": {
+          "n": 24,
+          "direct": 18,
+          "para": 37,
+          "margin": 0.007720947265625,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "fs": {
+          "n": 24,
+          "direct": 18,
+          "para": 34,
+          "margin": -0.17565536499023438,
+          "gained": 0,
+          "lost": 3,
+          "old_A": 0
+        },
+        "sf": {
+          "n": 24,
+          "direct": 24,
+          "para": 72,
+          "margin": 3.726318359375,
+          "gained": 35,
+          "lost": 0,
+          "old_A": 0
+        },
+        "ff": {
+          "n": 24,
+          "direct": 24,
+          "para": 72,
+          "margin": 4.061222076416016,
+          "gained": 35,
+          "lost": 0,
+          "old_A": 0
+        },
+        "direction": {
+          "n": 24,
+          "direct": 24,
+          "para": 71,
+          "margin": 3.981006622314453,
+          "gained": 35,
+          "lost": 1,
+          "old_A": 0
+        },
+        "radius": {
+          "n": 24,
+          "direct": 18,
+          "para": 31,
+          "margin": -0.41487884521484364,
+          "gained": 1,
+          "lost": 7,
+          "old_A": 0
+        },
+        "orthogonal": {
+          "n": 24,
+          "direct": 19,
+          "para": 37,
+          "margin": 0.23456573486328125,
+          "gained": 2,
+          "lost": 2,
+          "old_A": 0
+        },
+        "placebo": {
+          "n": 24,
+          "direct": 18,
+          "para": 36,
+          "margin": 0.06201934814453125,
+          "gained": 0,
+          "lost": 1,
+          "old_A": 0
+        },
+        "transport": {
+          "n": 24,
+          "direct": 23,
+          "para": 72,
+          "margin": 3.670818328857422,
+          "gained": 35,
+          "lost": 0,
+          "old_A": 0
+        },
+        "full_A": {
+          "n": 24,
+          "direct": 24,
+          "para": 72,
+          "margin": 3.5846176147460938,
+          "gained": 35,
+          "lost": 0,
+          "old_A": 10
+        }
+      },
+      "1": {
+        "ss": {
+          "n": 24,
+          "direct": 18,
+          "para": 32,
+          "margin": -0.6668930053710938,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "fs": {
+          "n": 24,
+          "direct": 17,
+          "para": 33,
+          "margin": -0.7933349609374999,
+          "gained": 1,
+          "lost": 0,
+          "old_A": 0
+        },
+        "sf": {
+          "n": 24,
+          "direct": 24,
+          "para": 70,
+          "margin": 2.882465362548828,
+          "gained": 38,
+          "lost": 0,
+          "old_A": 0
+        },
+        "ff": {
+          "n": 24,
+          "direct": 24,
+          "para": 72,
+          "margin": 3.5753211975097656,
+          "gained": 40,
+          "lost": 0,
+          "old_A": 0
+        },
+        "direction": {
+          "n": 24,
+          "direct": 23,
+          "para": 67,
+          "margin": 3.3472557067871094,
+          "gained": 38,
+          "lost": 3,
+          "old_A": 0
+        },
+        "radius": {
+          "n": 24,
+          "direct": 18,
+          "para": 27,
+          "margin": -1.2936973571777344,
+          "gained": 0,
+          "lost": 5,
+          "old_A": 0
+        },
+        "orthogonal": {
+          "n": 24,
+          "direct": 19,
+          "para": 31,
+          "margin": -0.5061111450195312,
+          "gained": 1,
+          "lost": 2,
+          "old_A": 0
+        },
+        "placebo": {
+          "n": 24,
+          "direct": 18,
+          "para": 32,
+          "margin": -0.5963592529296875,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "transport": {
+          "n": 24,
+          "direct": 23,
+          "para": 72,
+          "margin": 3.610790252685547,
+          "gained": 40,
+          "lost": 0,
+          "old_A": 0
+        },
+        "full_A": {
+          "n": 24,
+          "direct": 23,
+          "para": 70,
+          "margin": 3.6389122009277344,
+          "gained": 38,
+          "lost": 0,
+          "old_A": 16
+        }
+      }
+    }
+  },
+  "rome": {
+    "archived": {
+      "stale": {
+        "n": 36,
+        "raw": 0.1348724365234375,
+        "protected": 0.017749786376953125,
+        "change": -0.31857681274414085,
+        "lower": 29,
+        "crossed_down": 1,
+        "crossed_up": 1,
+        "loss_pre_by_bit": {
+          "10": 1,
+          "00": 1
+        }
+      },
+      "fresh": {
+        "n": 36,
+        "raw": 3.8153762817382812,
+        "protected": 3.3196487426757812,
+        "change": -0.4356040954589844,
+        "lower": 31,
+        "crossed_down": 0,
+        "crossed_up": 0,
+        "loss_pre_by_bit": {}
+      }
+    },
+    "effects": {
+      "0": {
+        "ss": {
+          "n": 12,
+          "direct": 8,
+          "para": 18,
+          "margin": 0.13486480712890625,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "fs": {
+          "n": 12,
+          "direct": 8,
+          "para": 18,
+          "margin": 0.13486480712890625,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "sf": {
+          "n": 12,
+          "direct": 12,
+          "para": 36,
+          "margin": 3.815349578857422,
+          "gained": 18,
+          "lost": 0,
+          "old_A": 0
+        },
+        "ff": {
+          "n": 12,
+          "direct": 12,
+          "para": 36,
+          "margin": 3.815349578857422,
+          "gained": 18,
+          "lost": 0,
+          "old_A": 0
+        },
+        "direction": {
+          "n": 12,
+          "direct": 12,
+          "para": 35,
+          "margin": 3.6551551818847656,
+          "gained": 18,
+          "lost": 1,
+          "old_A": 0
+        },
+        "radius": {
+          "n": 12,
+          "direct": 8,
+          "para": 17,
+          "margin": -0.4765930175781251,
+          "gained": 1,
+          "lost": 2,
+          "old_A": 0
+        },
+        "orthogonal": {
+          "n": 12,
+          "direct": 9,
+          "para": 20,
+          "margin": 0.7128143310546876,
+          "gained": 2,
+          "lost": 0,
+          "old_A": 0
+        },
+        "placebo": {
+          "n": 12,
+          "direct": 8,
+          "para": 18,
+          "margin": 0.1414031982421875,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "transport": {
+          "n": 12,
+          "direct": 12,
+          "para": 36,
+          "margin": 3.448284149169922,
+          "gained": 18,
+          "lost": 0,
+          "old_A": 0
+        },
+        "full_A": {
+          "n": 12,
+          "direct": 12,
+          "para": 36,
+          "margin": 3.4293479919433594,
+          "gained": 18,
+          "lost": 0,
+          "old_A": 5
+        }
+      },
+      "1": {
+        "ss": {
+          "n": 12,
+          "direct": 8,
+          "para": 18,
+          "margin": 0.017772674560546875,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "fs": {
+          "n": 12,
+          "direct": 8,
+          "para": 18,
+          "margin": 0.017772674560546875,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "sf": {
+          "n": 12,
+          "direct": 12,
+          "para": 36,
+          "margin": 3.31964111328125,
+          "gained": 18,
+          "lost": 0,
+          "old_A": 0
+        },
+        "ff": {
+          "n": 12,
+          "direct": 12,
+          "para": 36,
+          "margin": 3.31964111328125,
+          "gained": 18,
+          "lost": 0,
+          "old_A": 0
+        },
+        "direction": {
+          "n": 12,
+          "direct": 11,
+          "para": 33,
+          "margin": 3.4818038940429688,
+          "gained": 18,
+          "lost": 3,
+          "old_A": 0
+        },
+        "radius": {
+          "n": 12,
+          "direct": 8,
+          "para": 16,
+          "margin": -1.0120925903320312,
+          "gained": 0,
+          "lost": 2,
+          "old_A": 0
+        },
+        "orthogonal": {
+          "n": 12,
+          "direct": 9,
+          "para": 19,
+          "margin": 0.467010498046875,
+          "gained": 1,
+          "lost": 0,
+          "old_A": 0
+        },
+        "placebo": {
+          "n": 12,
+          "direct": 8,
+          "para": 18,
+          "margin": 0.03778076171875,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "transport": {
+          "n": 12,
+          "direct": 12,
+          "para": 36,
+          "margin": 3.388824462890625,
+          "gained": 18,
+          "lost": 0,
+          "old_A": 0
+        },
+        "full_A": {
+          "n": 12,
+          "direct": 12,
+          "para": 36,
+          "margin": 3.161724090576172,
+          "gained": 18,
+          "lost": 0,
+          "old_A": 8
+        }
+      }
+    }
+  },
+  "memit": {
+    "archived": {
+      "stale": {
+        "n": 36,
+        "raw": 0.00768280029296875,
+        "protected": -0.8916969299316405,
+        "change": -0.7268142700195314,
+        "lower": 32,
+        "crossed_down": 5,
+        "crossed_up": 0,
+        "loss_pre_by_bit": {
+          "10": 4,
+          "11": 1,
+          "00": 2
+        }
+      },
+      "fresh": {
+        "n": 36,
+        "raw": 4.803195953369141,
+        "protected": 3.9896469116210938,
+        "change": -0.6613445281982422,
+        "lower": 33,
+        "crossed_down": 0,
+        "crossed_up": 0,
+        "loss_pre_by_bit": {}
+      }
+    },
+    "effects": {
+      "0": {
+        "ss": {
+          "n": 12,
+          "direct": 10,
+          "para": 19,
+          "margin": 0.007720947265625,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "fs": {
+          "n": 12,
+          "direct": 10,
+          "para": 16,
+          "margin": -0.3487052917480469,
+          "gained": 0,
+          "lost": 3,
+          "old_A": 0
+        },
+        "sf": {
+          "n": 12,
+          "direct": 12,
+          "para": 36,
+          "margin": 3.5164260864257812,
+          "gained": 17,
+          "lost": 0,
+          "old_A": 0
+        },
+        "ff": {
+          "n": 12,
+          "direct": 12,
+          "para": 36,
+          "margin": 4.803173065185547,
+          "gained": 17,
+          "lost": 0,
+          "old_A": 0
+        },
+        "direction": {
+          "n": 12,
+          "direct": 12,
+          "para": 36,
+          "margin": 4.111579895019531,
+          "gained": 17,
+          "lost": 0,
+          "old_A": 0
+        },
+        "radius": {
+          "n": 12,
+          "direct": 10,
+          "para": 14,
+          "margin": -0.41487884521484364,
+          "gained": 0,
+          "lost": 5,
+          "old_A": 0
+        },
+        "orthogonal": {
+          "n": 12,
+          "direct": 10,
+          "para": 17,
+          "margin": -0.125701904296875,
+          "gained": 0,
+          "lost": 2,
+          "old_A": 0
+        },
+        "placebo": {
+          "n": 12,
+          "direct": 10,
+          "para": 18,
+          "margin": 0.06201934814453125,
+          "gained": 0,
+          "lost": 1,
+          "old_A": 0
+        },
+        "transport": {
+          "n": 12,
+          "direct": 11,
+          "para": 36,
+          "margin": 4.186695098876953,
+          "gained": 17,
+          "lost": 0,
+          "old_A": 0
+        },
+        "full_A": {
+          "n": 12,
+          "direct": 12,
+          "para": 36,
+          "margin": 3.9096717834472656,
+          "gained": 17,
+          "lost": 0,
+          "old_A": 5
+        }
+      },
+      "1": {
+        "ss": {
+          "n": 12,
+          "direct": 10,
+          "para": 14,
+          "margin": -0.8916435241699219,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "fs": {
+          "n": 12,
+          "direct": 9,
+          "para": 15,
+          "margin": -1.4650001525878906,
+          "gained": 1,
+          "lost": 0,
+          "old_A": 0
+        },
+        "sf": {
+          "n": 12,
+          "direct": 12,
+          "para": 34,
+          "margin": 2.1489028930664062,
+          "gained": 20,
+          "lost": 0,
+          "old_A": 0
+        },
+        "ff": {
+          "n": 12,
+          "direct": 12,
+          "para": 36,
+          "margin": 3.989635467529297,
+          "gained": 22,
+          "lost": 0,
+          "old_A": 0
+        },
+        "direction": {
+          "n": 12,
+          "direct": 12,
+          "para": 34,
+          "margin": 3.151073455810547,
+          "gained": 20,
+          "lost": 0,
+          "old_A": 0
+        },
+        "radius": {
+          "n": 12,
+          "direct": 10,
+          "para": 11,
+          "margin": -1.5024986267089844,
+          "gained": 0,
+          "lost": 3,
+          "old_A": 0
+        },
+        "orthogonal": {
+          "n": 12,
+          "direct": 10,
+          "para": 12,
+          "margin": -0.9068031311035156,
+          "gained": 0,
+          "lost": 2,
+          "old_A": 0
+        },
+        "placebo": {
+          "n": 12,
+          "direct": 10,
+          "para": 14,
+          "margin": -0.7443199157714844,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "transport": {
+          "n": 12,
+          "direct": 11,
+          "para": 36,
+          "margin": 3.9920310974121094,
+          "gained": 22,
+          "lost": 0,
+          "old_A": 0
+        },
+        "full_A": {
+          "n": 12,
+          "direct": 11,
+          "para": 34,
+          "margin": 3.6959152221679688,
+          "gained": 20,
+          "lost": 0,
+          "old_A": 8
+        }
+      }
+    }
+  },
+  "by_pair": {
+    "conflicting_targets": {
+      "0": {
+        "ss": {
+          "n": 8,
+          "direct": 3,
+          "para": 2,
+          "margin": -2.325634002685547,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "fs": {
+          "n": 8,
+          "direct": 3,
+          "para": 1,
+          "margin": -2.325634002685547,
+          "gained": 0,
+          "lost": 1,
+          "old_A": 0
+        },
+        "sf": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.427814483642578,
+          "gained": 22,
+          "lost": 0,
+          "old_A": 0
+        },
+        "ff": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 4.137809753417969,
+          "gained": 22,
+          "lost": 0,
+          "old_A": 0
+        },
+        "direction": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.845386505126953,
+          "gained": 22,
+          "lost": 0,
+          "old_A": 0
+        },
+        "radius": {
+          "n": 8,
+          "direct": 3,
+          "para": 0,
+          "margin": -3.7568740844726562,
+          "gained": 0,
+          "lost": 2,
+          "old_A": 0
+        },
+        "orthogonal": {
+          "n": 8,
+          "direct": 3,
+          "para": 2,
+          "margin": -1.4145889282226562,
+          "gained": 1,
+          "lost": 1,
+          "old_A": 0
+        },
+        "placebo": {
+          "n": 8,
+          "direct": 3,
+          "para": 2,
+          "margin": -2.31494140625,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "transport": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.5426292419433594,
+          "gained": 22,
+          "lost": 0,
+          "old_A": 0
+        },
+        "full_A": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.304351806640625,
+          "gained": 22,
+          "lost": 0,
+          "old_A": 0
+        }
+      },
+      "1": {
+        "ss": {
+          "n": 8,
+          "direct": 3,
+          "para": 0,
+          "margin": -3.2116241455078125,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "fs": {
+          "n": 8,
+          "direct": 3,
+          "para": 0,
+          "margin": -3.2554092407226562,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "sf": {
+          "n": 8,
+          "direct": 8,
+          "para": 22,
+          "margin": 2.5625534057617188,
+          "gained": 22,
+          "lost": 0,
+          "old_A": 0
+        },
+        "ff": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.5253028869628906,
+          "gained": 24,
+          "lost": 0,
+          "old_A": 0
+        },
+        "direction": {
+          "n": 8,
+          "direct": 8,
+          "para": 22,
+          "margin": 3.1853485107421875,
+          "gained": 22,
+          "lost": 0,
+          "old_A": 0
+        },
+        "radius": {
+          "n": 8,
+          "direct": 3,
+          "para": 0,
+          "margin": -4.107875823974609,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "orthogonal": {
+          "n": 8,
+          "direct": 3,
+          "para": 0,
+          "margin": -2.562252044677734,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "placebo": {
+          "n": 8,
+          "direct": 3,
+          "para": 0,
+          "margin": -3.209522247314453,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "transport": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.4136962890625,
+          "gained": 24,
+          "lost": 0,
+          "old_A": 0
+        },
+        "full_A": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.03973388671875,
+          "gained": 24,
+          "lost": 0,
+          "old_A": 0
+        }
+      }
+    },
+    "different_relations": {
+      "0": {
+        "ss": {
+          "n": 8,
+          "direct": 8,
+          "para": 23,
+          "margin": 3.5845108032226562,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "fs": {
+          "n": 8,
+          "direct": 8,
+          "para": 23,
+          "margin": 3.5417327880859375,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "sf": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 4.396827697753906,
+          "gained": 1,
+          "lost": 0,
+          "old_A": 0
+        },
+        "ff": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 4.480625152587891,
+          "gained": 1,
+          "lost": 0,
+          "old_A": 0
+        },
+        "direction": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 4.245025634765625,
+          "gained": 1,
+          "lost": 0,
+          "old_A": 0
+        },
+        "radius": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.5304107666015625,
+          "gained": 1,
+          "lost": 0,
+          "old_A": 0
+        },
+        "orthogonal": {
+          "n": 8,
+          "direct": 8,
+          "para": 23,
+          "margin": 3.411693572998047,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "placebo": {
+          "n": 8,
+          "direct": 8,
+          "para": 23,
+          "margin": 3.58026123046875,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "transport": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 4.512271881103516,
+          "gained": 1,
+          "lost": 0,
+          "old_A": 0
+        },
+        "full_A": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 4.592769622802734,
+          "gained": 1,
+          "lost": 0,
+          "old_A": 8
+        }
+      },
+      "1": {
+        "ss": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.2916946411132812,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "fs": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.3634300231933594,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "sf": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.6148910522460938,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "ff": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.7384071350097656,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "direction": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.5045852661132812,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "radius": {
+          "n": 8,
+          "direct": 8,
+          "para": 23,
+          "margin": 2.779937744140625,
+          "gained": 0,
+          "lost": 1,
+          "old_A": 0
+        },
+        "orthogonal": {
+          "n": 8,
+          "direct": 8,
+          "para": 23,
+          "margin": 3.2339210510253906,
+          "gained": 0,
+          "lost": 1,
+          "old_A": 0
+        },
+        "placebo": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.2894935607910156,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "transport": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 4.035594940185547,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "full_A": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 4.2599945068359375,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 8
+        }
+      }
+    },
+    "different_subjects": {
+      "0": {
+        "ss": {
+          "n": 8,
+          "direct": 7,
+          "para": 12,
+          "margin": -0.023632049560546875,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "fs": {
+          "n": 8,
+          "direct": 7,
+          "para": 10,
+          "margin": -0.21427154541015625,
+          "gained": 0,
+          "lost": 2,
+          "old_A": 0
+        },
+        "sf": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.3816490173339844,
+          "gained": 12,
+          "lost": 0,
+          "old_A": 0
+        },
+        "ff": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.455974578857422,
+          "gained": 12,
+          "lost": 0,
+          "old_A": 0
+        },
+        "direction": {
+          "n": 8,
+          "direct": 8,
+          "para": 23,
+          "margin": 3.2450828552246094,
+          "gained": 12,
+          "lost": 1,
+          "old_A": 0
+        },
+        "radius": {
+          "n": 8,
+          "direct": 7,
+          "para": 7,
+          "margin": -0.6563835144042969,
+          "gained": 0,
+          "lost": 5,
+          "old_A": 0
+        },
+        "orthogonal": {
+          "n": 8,
+          "direct": 8,
+          "para": 12,
+          "margin": 0.04510498046875,
+          "gained": 1,
+          "lost": 1,
+          "old_A": 0
+        },
+        "placebo": {
+          "n": 8,
+          "direct": 7,
+          "para": 11,
+          "margin": -0.017398834228515625,
+          "gained": 0,
+          "lost": 1,
+          "old_A": 0
+        },
+        "transport": {
+          "n": 8,
+          "direct": 7,
+          "para": 24,
+          "margin": 3.343608856201172,
+          "gained": 12,
+          "lost": 0,
+          "old_A": 0
+        },
+        "full_A": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.295482635498047,
+          "gained": 12,
+          "lost": 0,
+          "old_A": 2
+        }
+      },
+      "1": {
+        "ss": {
+          "n": 8,
+          "direct": 7,
+          "para": 8,
+          "margin": -0.7022056579589844,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "fs": {
+          "n": 8,
+          "direct": 6,
+          "para": 9,
+          "margin": -0.7933349609374999,
+          "gained": 1,
+          "lost": 0,
+          "old_A": 0
+        },
+        "sf": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 2.216297149658203,
+          "gained": 16,
+          "lost": 0,
+          "old_A": 0
+        },
+        "ff": {
+          "n": 8,
+          "direct": 8,
+          "para": 24,
+          "margin": 3.5368309020996094,
+          "gained": 16,
+          "lost": 0,
+          "old_A": 0
+        },
+        "direction": {
+          "n": 8,
+          "direct": 7,
+          "para": 21,
+          "margin": 3.1999893188476562,
+          "gained": 16,
+          "lost": 3,
+          "old_A": 0
+        },
+        "radius": {
+          "n": 8,
+          "direct": 7,
+          "para": 4,
+          "margin": -1.4521751403808594,
+          "gained": 0,
+          "lost": 4,
+          "old_A": 0
+        },
+        "orthogonal": {
+          "n": 8,
+          "direct": 8,
+          "para": 8,
+          "margin": -0.566925048828125,
+          "gained": 1,
+          "lost": 1,
+          "old_A": 0
+        },
+        "placebo": {
+          "n": 8,
+          "direct": 7,
+          "para": 8,
+          "margin": -0.5963592529296875,
+          "gained": 0,
+          "lost": 0,
+          "old_A": 0
+        },
+        "transport": {
+          "n": 8,
+          "direct": 7,
+          "para": 24,
+          "margin": 2.7008132934570312,
+          "gained": 16,
+          "lost": 0,
+          "old_A": 0
+        },
+        "full_A": {
+          "n": 8,
+          "direct": 7,
+          "para": 22,
+          "margin": 3.2443199157714844,
+          "gained": 14,
+          "lost": 0,
+          "old_A": 8
+        }
+      }
+    }
+  },
+  "layers": {
+    "rome.transformer.h.5.mlp.c_proj.weight": {
+      "same_key": 12,
+      "same_value": 0,
+      "key_cos": 1.0,
+      "value_cos": 0.5032781357999278,
+      "A_cos": -0.028047096668736324,
+      "value_ratio": 0.7022279536586283,
+      "context_ratio": 0.6672895814139974,
+      "s": {
+        "max_direct_error": 3.0641717866724866e-07,
+        "median_para_ratio": 0.9159112157139037,
+        "reduced": 35
+      },
+      "f": {
+        "max_direct_error": 3.0630608409181247e-07,
+        "median_para_ratio": 0.9159112149443112,
+        "reduced": 35
+      }
+    },
+    "memit.transformer.h.4.mlp.c_proj.weight": {
+      "same_key": 12,
+      "same_value": 0,
+      "key_cos": 1.0,
+      "value_cos": 0.489350785811079,
+      "A_cos": -0.05128217155035464,
+      "value_ratio": 0.9018719316022672,
+      "context_ratio": 0.6224356329006495,
+      "s": {
+        "max_direct_error": 1.519564569246015e-07,
+        "median_para_ratio": 0.9154172889375943,
+        "reduced": 34
+      },
+      "f": {
+        "max_direct_error": 1.5130527812318243e-07,
+        "median_para_ratio": 0.9154172899512975,
+        "reduced": 34
+      }
+    },
+    "memit.transformer.h.5.mlp.c_proj.weight": {
+      "same_key": 0,
+      "same_value": 0,
+      "key_cos": 0.8533444271085837,
+      "value_cos": 0.4742950978913162,
+      "A_cos": 0.019630533750603266,
+      "value_ratio": 0.9064988956779823,
+      "context_ratio": 0.8341687239205313,
+      "s": {
+        "max_direct_error": 3.9405664803717753e-07,
+        "median_para_ratio": 0.9180896077141342,
+        "reduced": 35
+      },
+      "f": {
+        "max_direct_error": 3.0286298757512117e-07,
+        "median_para_ratio": 0.9192702565215443,
+        "reduced": 35
+      }
+    },
+    "memit.transformer.h.6.mlp.c_proj.weight": {
+      "same_key": 0,
+      "same_value": 0,
+      "key_cos": 0.7196662058120111,
+      "value_cos": 0.4533031124714786,
+      "A_cos": 0.051672597076963506,
+      "value_ratio": 0.9137144747291858,
+      "context_ratio": 1.0124397701946262,
+      "s": {
+        "max_direct_error": 2.8899536663581176e-07,
+        "median_para_ratio": 0.9378765676216017,
+        "reduced": 35
+      },
+      "f": {
+        "max_direct_error": 2.505591657305223e-07,
+        "median_para_ratio": 0.9402213024588335,
+        "reduced": 35
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-21T14:22:18.754399+00:00",
+  "commit": "92059c1c69ad536f913e34c5b7a345d2de317917",
+  "runtime": {
+    "python": "3.12.6",
+    "system": "26.4.1",
+    "device": "Apple M4",
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "numpy": "2.5.4"
+  },
+  "methods": [
+    "ss",
+    "fs",
+    "sf",
+    "ff",
+    "direction",
+    "radius",
+    "orthogonal",
+    "placebo",
+    "transport",
+    "full_A"
+  ]
+}
