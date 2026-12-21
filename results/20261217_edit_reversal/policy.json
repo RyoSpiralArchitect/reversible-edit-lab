@@ -1,0 +1,9 @@
+{
+  "capital": ["{}'s national capital:", "The name of the capital of {} is", "The official capital listed for {} is"],
+  "language": ["{}'s principal language:", "The usual language of conversation in {} is", "When speaking to one another, most people in {} use"],
+  "a_capital": "The city designated as the capital by {} is",
+  "a_language": "{} grew up speaking",
+  "geo": ["The capital on a map of Armenia is", "The capital on a map of Azerbaijan is", "The capital on a map of Qatar is", "The capital on a map of Zambia is", "The capital on a map of Laos is", "The capital on a map of Jordan is"],
+  "lang": ["In Costa Rica most people speak", "In Uzbekistan most people speak", "In Panama most people speak", "In Paraguay most people speak", "In Malta most people speak", "In Iran most people speak"],
+  "far": ["A dozen eggs means", "The human body is mostly made of", "A caterpillar becomes a", "Birds build their nests in", "The instrument used to measure temperature is a", "The first letter of the alphabet is", "A cow produces", "The square root of nine is", "The sound of a dog is a", "A diamond is a form of", "The currency of the United States is the", "An orchestra is led by a"]
+}
