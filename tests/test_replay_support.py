@@ -16,9 +16,11 @@ class SupportTest(unittest.TestCase):
             support.check_near(bank)
         for block in (bank["primary"]["bank"], bank["extra"]):
             first = block["geo"][0]
-            block["geo"][0] = "The national capital of Utah is"
-            with self.assertRaisesRegex(ValueError, "retired"):
-                support.check_near(bank, include_replay=False)
+            for sentence in ("The national capital of Utah is", "For Croatia, write down the capital:",
+                             "A travel map marks the capital of Croatia as"):
+                block["geo"][0] = sentence
+                with self.assertRaisesRegex(ValueError, "retired"):
+                    support.check_near(bank, include_replay=False)
             block["geo"][0] = first
 
     def test_comparison_support(self):
@@ -33,6 +35,9 @@ class SupportTest(unittest.TestCase):
     def test_saved_denominators(self):
         data = support.audit()
         for panel in ("wording", "novel"):
+            passing = data[panel]["replay_passing_both"]
+            self.assertEqual(passing["any_miss"], 17 if panel == "wording" else 16)
+            self.assertEqual(passing["eligible"], 20 * passing["passing"])
             for comparison in data[panel]["all"].values():
                 for group, n in [("near", 192), ("far", 288)]:
                     self.assertEqual((comparison[group]["eligible"], comparison[group]["n"]), (n, 576))

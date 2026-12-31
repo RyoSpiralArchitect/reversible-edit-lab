@@ -5,7 +5,8 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import one_pass_plan as p
-from reuse_tools import bc, check, plan, previous, read
+from reuse_tools import bc, check, old, plan, previous, read
+from reversal_design import DEV
 from score_one_pass import transitions
 from tabulate_one_pass import analyze
 
@@ -16,7 +17,10 @@ def shapes(bank):
 
 def check_near(data, *, include_replay=True):
     """Additional preflight for both blocks. Use the default on any *new* bank."""
-    retired = shapes(read(previous.OUT / "prompts.json")["bank"])
+    earlier = [DEV, read(plan.PAST / "matched.json"), read(plan.PAST / "policy.json"),
+               read(old.PREVIOUS / "sealed.json")["bank"], read(previous.CALIBRATION),
+               read(previous.OUT / "prompts.json")["bank"]]
+    retired = set().union(*(shapes(bank) for bank in earlier))
     for directory in ([bc.OUT, p.OUT] if include_replay else [bc.OUT]):
         past = read(directory / "prompts.json")
         retired.update(shapes(past["primary"]["bank"]) | shapes(past["extra"]))
@@ -39,13 +43,24 @@ def matched(rows, method):
     return dict(all_rows, eligible=n)
 
 
+def continuity(tables, panel):
+    """Conditional description only. Neither diagnostic requires perfect continuity."""
+    passing = {(r["case"], r["editor"]) for r in tables["arms"]
+               if r["panel"] == panel and r["method"] == "replay" and r["passed"] and r["chain_passed"]}
+    eligible = [r for r in tables["facts"] if r["panel"] == panel and r["method"] == "replay"
+                and (r["case"], r["editor"]) in passing and r["clean"]]
+    missed = [r for r in eligible if not r["continuous"]]
+    return dict(passing=len(passing), any_miss=len({(r["case"], r["editor"]) for r in missed}),
+                eligible=len(eligible), missed=len(missed), recovered=sum(r["recovered"] for r in missed))
+
+
 def audit():
     check_near(read(p.OUT / "prompts.json"), include_replay=False)
     summary, tables = analyze()
     check(summary == read(p.OUT / "analysis/summary.json"), "registered table drift")
     out = {}
     for panel, strata in summary.items():
-        out[panel] = {}
+        out[panel] = {"replay_passing_both": continuity(tables, panel)}
         for editor, stats in strata.items():
             comparisons = {}
             for method, original in stats["replay_vs"].items():

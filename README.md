@@ -287,4 +287,4 @@ ROME のキーを計算する例文と値を学習する例文を独立に変更
 
 ## 消した A の履歴と B の言い換え
 
-[要因の切り分け](results/20261221_reuse_diagnosis/README.ja.md)を経て、B と C を一度に書き込む[事前固定試験](results/20261221_single_pass/README.ja.md)を行いました。B・C の直接質問は両パネルで各24/24、保持を含む両診断の通過は21/24と22/24でした。[同じ重みでの文型診断](results/20261222_b_wording/README.ja.md)と[保持の分母・文型検査・再現手順の補足](docs/ONE_PASS_AUDIT.ja.md)も参照できます。
+[要因の切り分け](results/20261221_reuse_diagnosis/README.ja.md)を経て、B と C を一度に書き込む[事前固定試験](results/20261221_single_pass/README.ja.md)を行いました。B・C の直接質問は両パネルで各24/24、B 直後と未編集時を基準とする両診断の通過は既知21/24・新規22/24でした。[同じ重みでの文型診断](results/20261222_b_wording/README.ja.md)と[連続正答の分母・文型検査・再現手順の補足](docs/ONE_PASS_AUDIT.ja.md)も参照できます。
