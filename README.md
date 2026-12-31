@@ -284,3 +284,7 @@ ROME のキーを計算する例文と値を学習する例文を独立に変更
 ## 編集対象と質問を分けた独立検証
 
 [実験コンパイラ](docs/HOLDOUT_COMPILER.md)は、使用済みファミリーの除外、質問群の封印、選択台帳の確定、状態照合、独立採点を順に実行します。[新規96判定と言い換え48判定の結果](results/20261218_edit_c_holdout/README.ja.md)と[再現手順](results/20261218_edit_c_holdout/REPRO.md)を公開しています。補正なしの状態で、C を加えたときに B の答えが C の目標語に置き換わった件数も確認できます。
+
+## 消した A の履歴と B の言い換え
+
+[要因の切り分け](results/20261221_reuse_diagnosis/README.ja.md)を経て、B と C を一度に書き込む[事前固定試験](results/20261221_single_pass/README.ja.md)を行いました。B・C の直接質問は両パネルで各24/24、保持を含む両診断の通過は21/24と22/24でした。[同じ重みでの文型診断](results/20261222_b_wording/README.ja.md)と[保持の分母・文型検査・再現手順の補足](docs/ONE_PASS_AUDIT.ja.md)も参照できます。
