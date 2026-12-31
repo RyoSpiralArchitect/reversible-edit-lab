@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-31T19:10:02.740965+00:00",
+  "sha256": "454b5fc18ef19c57b34c0d80e7bb4bc1332aa494b06b19169926808f01d988c5",
+  "runner": "bcbc3ec8cd72e0e798a7b1086edfbfbc932d750babeea5d74f360e9602f72eda",
+  "runtime": {
+    "python": "3.12.6",
+    "system": "26.7.5",
+    "device": "Apple M4",
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "numpy": "2.5.4"
+  }
+}
