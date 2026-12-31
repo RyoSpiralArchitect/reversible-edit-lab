@@ -1,5 +1,6 @@
 """Score fixed first-layer estimates, or audit their archived comparisons without a model."""
 import argparse
+import csv
 from datetime import datetime
 from hashlib import sha256
 import math
@@ -22,6 +23,12 @@ RESULT = f.OUT / "comparison.json"
 GROUPS = ("twins", "conflicting_targets", "different_subjects", "different_relations")
 ED = ("rome", "memit")
 ELTS = 3072 * 768
+
+
+def twin_digests():
+    with (f.t.OUT / "analysis/first_layer.csv").open() as stream:
+        return {(row["case"+k], row["editor"]): (row["Au"+k], row["Av"+k], row["Bu"+k])
+                for row in csv.DictReader(stream) for k in ("1", "2")}
 
 
 def receipts():
@@ -55,13 +62,15 @@ def receipts():
             check(orig["source"] == writer["sources"]["recipient"] and request["bc"] == orig["BC"]["arrays"],
                   "previous sources")
         group = "twins" if twin else cases[arm[0]]["pair"]
+        check(all(is_sha(v) for v in (request["memo"], request["bc"], request["response"], writer["factors"])),
+              "archive references")
         header = dict(arm=arm, group=group, layer=n, estimate=est["estimate"], control=writer["factors"],
                       original=orig["factors"] if twin else orig["AB"]["arrays"])
         yield request, est, header
     check(len(activations) == 64, "activation coverage")
 
 
-def measure(model, locked):
+def examples(model, locked):
     """No new forward passes. Check the private inputs and recompute each comparison."""
     from safetensors import safe_open
     path = model / "model.safetensors"
@@ -84,22 +93,31 @@ def measure(model, locked):
         b = written["without_a/B/v"+n][:, 0]
         check(same(b, (est["gain"] * v.astype(float)).astype(v.dtype)), "without_a differs")
         a = (truth["Au"+n][:, 0], truth["Av"+n][:, 0])
-        yield {**header, **compare(x, a, (u, v), r, vhat, base[n])}
+        yield header, (x, a, (u, v), r, vhat, base[n])
+
+
+def measure(model, locked):
+    for header, inputs in examples(model, locked):
+        yield {**header, **compare(*inputs)}
 
 
 def verify(rows, locked):
+    columns = twin_digests()
     for row, (_, est, header) in zip(rows, locked, strict=True):
         check(all(row[k] == v for k, v in header.items()), "comparison pairing")
+        if row["group"] == "twins":
+            check(columns[tuple(row["arm"])] == (row["au"], row["av"], est["u"]), "factor contrast drift")
         for col in ("u", "v"):
-            check(is_sha(row["a"+col]) and row["same_"+col] == int(est[col] == row["a"+col]), "column digest")
+            check(is_sha(row["a"+col]) and type(row["same_"+col]) == int and
+                  row["same_"+col] == int(est[col] == row["a"+col]), "column digest")
         local, matrix, lower, mx = [row[k] for k in ("local_error", "matrix_error", "lower_bound", "max_abs")]
-        check(all(math.isfinite(x) and x >= 0 for x in (local, matrix, lower, mx))
+        check(all(type(x) in (float, int) and math.isfinite(x) and x >= 0 for x in (local, matrix, lower, mx))
               and lower <= 1 + 1e-12 and matrix + 1e-12 >= lower, "invalid error or bound")
         if row["same_u"]:
             check(lower == 0. and (not row["same_v"] or matrix == 0.), "identical input")
         n = row["unequal"]
         check(type(n) == int and 0 <= n <= ELTS and (n == 0) == (mx == 0.)
-              and row["same_state"] in (0, 1) and (not row["same_state"] or n == 0)
+              and type(row["same_state"]) == int and row["same_state"] in (0, 1) and (not row["same_state"] or n == 0)
               and (matrix > 0 or n == 0), "invalid rounded counts")
     blocks = []
     for name in GROUPS:
@@ -135,7 +153,7 @@ def audit(data, history=False):
     locked = list(receipts())
     summary = verify(data["rows"], locked)
     check(summary == data["summary"] and is_commit(data["parent"]) and data["estimates"] == digest(f.PREDICTIONS)
-          and read(f.DONE)["utc"] < data["utc"], "comparison summary")
+          and datetime.fromisoformat(read(f.DONE)["utc"]) < datetime.fromisoformat(data["utc"]), "comparison summary")
     if history:
         check(git_history() == data["parent"] == prior.git("rev-parse", prior.original(RESULT) + "^"),
               "wrong comparison parent")
