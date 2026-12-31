@@ -1,0 +1,84 @@
+{
+  "run": "20270101_history_twins",
+  "seed": 20270101,
+  "countries": [
+    "India",
+    "Burkina Faso",
+    "Comoros",
+    "New Zealand",
+    "Sri Lanka",
+    "Afghanistan",
+    "Kuwait",
+    "Myanmar",
+    "Switzerland",
+    "South Africa",
+    "Cabo Verde",
+    "North Macedonia",
+    "Saudi Arabia",
+    "Israel",
+    "Trinidad and Tobago",
+    "Timor-Leste"
+  ],
+  "cities": [
+    "Oxford",
+    "Dallas",
+    "Nashville",
+    "Leicester",
+    "Vancouver",
+    "Cleveland",
+    "Baltimore",
+    "Newcastle",
+    "Oakland",
+    "Jacksonville",
+    "Indianapolis",
+    "Dayton",
+    "Perth",
+    "Melbourne",
+    "Adelaide",
+    "Brisbane",
+    "Auckland",
+    "Winnipeg",
+    "Milwaukee",
+    "Frankfurt",
+    "Sheffield",
+    "Newark",
+    "Chicago",
+    "Barcelona",
+    "Edmonton",
+    "Dortmund",
+    "Venice",
+    "Osaka"
+  ],
+  "languages": [
+    "Hungarian",
+    "Vietnamese",
+    "Greek",
+    "Turkish"
+  ],
+  "aliases": {
+    "Timor-Leste": [
+      "East Timor"
+    ],
+    "Myanmar": [
+      "Burma"
+    ],
+    "Sri Lanka": [
+      "Ceylon"
+    ],
+    "North Macedonia": [
+      "Macedonia"
+    ],
+    "New Zealand": [
+      "Aotearoa"
+    ],
+    "Kuwait": [
+      "State of Kuwait"
+    ],
+    "South Africa": [
+      "Republic of South Africa"
+    ],
+    "Saudi Arabia": [
+      "Kingdom of Saudi Arabia"
+    ]
+  }
+}

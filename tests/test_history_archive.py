@@ -20,11 +20,13 @@ class HistoryReceipts(unittest.TestCase):
         first = read_lines(native.OUT / "split.jsonl")[0]
         case = read(p.MANIFEST)["cases"][first["arm"][0]]
         verify_requests(case, first)
-        first["AB"]["info"] = "0"*64
-        with self.assertRaisesRegex(ValueError, "partition request"):
-            verify_requests(case, first)
-        with self.assertRaisesRegex(ValueError, "matched displacement"):
-            release.matched_bound(dict(a=5., projection=3., error=100000.))
+        for side in ("AB", "BC"):
+            altered = {**first, side: {**first[side], "info": "0"*64}}
+            with self.assertRaisesRegex(ValueError, "partition request"):
+                verify_requests(case, altered)
+        for bad in (100000., 8.001):
+            with self.assertRaisesRegex(ValueError, "matched displacement"):
+                release.matched_bound(dict(a=5., projection=3., error=bad))
         release.matched_bound(dict(a=5., projection=3., error=8.))
         self.assertEqual(release.additional_checks(), dict(matched_layers=96, checks=240, distinct=193))
 

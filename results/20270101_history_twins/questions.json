@@ -1,0 +1,13 @@
+{
+  "capital": [
+    "A resident of the capital of {} lives in",
+    "The capital named on a postage stamp from {} is",
+    "An encyclopedia entry for {} gives its capital as"
+  ],
+  "language": [
+    "A local newspaper printed in the main language of {} is written in",
+    "Most families in {} speak the country's leading language,",
+    "To address the largest language group in {}, a speaker would use"
+  ],
+  "a_capital": "The capital city I remember from my visit to {} was"
+}
