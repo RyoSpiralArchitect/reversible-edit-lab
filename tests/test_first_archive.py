@@ -64,3 +64,12 @@ class FirstArchiveTest(unittest.TestCase):
             rows[i][mode].update(patch)
             with self.assertRaises(ValueError):
                 precision.verify(rows, self.rows)
+
+    def test_identical_precision_columns_require_identical_comparisons(self):
+        rows = deepcopy(self.extra["rows"])
+        row = rows[1]
+        row["float32"]["column"] = row["float64"]["column"]
+        with self.assertRaisesRegex(ValueError, "identical estimate"):
+            precision.verify(rows, self.rows)
+        row["float32"] = deepcopy(row["float64"])
+        self.assertEqual(len(precision.verify(rows, self.rows)), 8)

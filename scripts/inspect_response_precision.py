@@ -57,6 +57,10 @@ def verify(rows, reference):
         check(row["arm"] == ref["arm"] == lock["arm"]
               and row["estimate"] == ref["estimate"] == lock["estimate"], "precision pairing")
         native = "float32" if row["arm"][1] == "rome" else "float64"
+        # A fixed B key, base and addition must give the same comparison
+        # whenever the two storage modes produce the same estimated column.
+        if row["float32"]["column"] == row["float64"]["column"]:
+            check(row["float32"] == row["float64"], "identical estimate, inconsistent installation")
         for k in WIDTHS:
             result = row[k]
             n, mx = result["unequal"], result["max_abs"]
