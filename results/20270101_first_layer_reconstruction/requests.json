@@ -1,0 +1,1218 @@
+{
+  "order": [
+    {
+      "arm": [
+        "twin-01-1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Saudi Arabia"
+      },
+      "twin": true,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "80e052ede8eb73f6f9060ac3b1bd06cb1da10a5b68c29ddfc6689c8f8907a0b7",
+      "memo": "2fb8766f54e11acaf738a39114d910149080ff17ea9b10b8ed8c0b0ca50a6632",
+      "response": "5815775bbf517da8baca698c5836976cafc2d97b5ba7612992526929ec69ea7d"
+    },
+    {
+      "arm": [
+        "twin-01-1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Saudi Arabia"
+      },
+      "twin": true,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "1f0e06953bf4c8542defd99042b6b1f17ed2ac512295030344f2b7812dc78a56",
+      "memo": "6e36d70c63324900d97615be3c0f7a3db13c7420fd8567017040f3afc55218d2",
+      "response": "a7fe8ac2983de4603f9db29525c71309dad40299f307359647fb4757c6b3febe"
+    },
+    {
+      "arm": [
+        "twin-01-2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Saudi Arabia"
+      },
+      "twin": true,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "8d9963b8d0809a6b7bbe6f6039ee41256ab725ecc1272ba36704cf08c0272b3d",
+      "memo": "1204c0cd54868e305d7b38abb1a92dff0c9f1fe9867652c92187fac4a605b0d0",
+      "response": "dcf805c6b30741f4e8cf49d40a6dc35391465e5c83cc62bbb444035b26fb38dc"
+    },
+    {
+      "arm": [
+        "twin-01-2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Saudi Arabia"
+      },
+      "twin": true,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "50d93acbf789e31cc36430a40a1fb19dd2bbdceaf29d507309c501dd616b9eef",
+      "memo": "df9433c53d4bb1d19ed9839b0d940aa3aad4e47d6092e968acfbde533ee533d5",
+      "response": "aac39d0905f24aaca32fbb21d22da50653a5326f39175eab16b100d7a6d1b2e8"
+    },
+    {
+      "arm": [
+        "twin-02-1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Israel"
+      },
+      "twin": true,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "124c740e9b253691edde9e54708ea34a3792e18624cdca873347a039110ae052",
+      "memo": "ec5ac62785aaa0b2f6afeb1c8e9b0fa2ef15b6911908d289791c245b7b4d0c32",
+      "response": "e65f0f1c80f5bb2249080f056518fba2adc3e9653f591cc244e4ea7f5fda6546"
+    },
+    {
+      "arm": [
+        "twin-02-1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Israel"
+      },
+      "twin": true,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "a8678f4f526ef63c0b092f128bc7bd8c70651f71fa1dae3b70c3efe7fc1dcaa2",
+      "memo": "59eeaed0bfcd9bcdbd7793bb8aaa814ac34ac24979bdc17b8cdfd05ccb1d717b",
+      "response": "7535389361d91eca86480e931bc58424d357d43dc8f7b164f15c990ffc745a71"
+    },
+    {
+      "arm": [
+        "twin-02-2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Israel"
+      },
+      "twin": true,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "15156ec2eddb6dfff011b200e758c231df24569fd4190ea45957a0313fd5e6f7",
+      "memo": "90a5e5600932d9b6b2e9fe66c7c76f5d401f4d842b48884723013db48a138944",
+      "response": "146804f2d06e15e177909727fc937f743949ca4c531eaa4be0d2a347dd107195"
+    },
+    {
+      "arm": [
+        "twin-02-2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Israel"
+      },
+      "twin": true,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "93353700cde0eee235a99ab6efe2bb44a0f9768c18e0ffea7ae610a253254280",
+      "memo": "e2fa1f0ff5ad66861f5e95c934cdde6c2d1de3fddd53aaa8a3b5580bf88e886d",
+      "response": "9c6761fd51f42e9868eb4e297318cbd3b2457a25c57102995235c366b1defd64"
+    },
+    {
+      "arm": [
+        "twin-03-1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Burkina Faso"
+      },
+      "twin": true,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "9096f6cb12301404613bfc287051da3fceaf9bdde34c01b1a0cd205db0e08b12",
+      "memo": "96ed45a2f378cfa7f4d02ddc442d3c63eea6d1f902a796b7d8b81a5647f1d31f",
+      "response": "c783dc0319f16acc0cf9e0d5d83449e0320876f3b9bd7db8b8686d704ebb6d80"
+    },
+    {
+      "arm": [
+        "twin-03-1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Burkina Faso"
+      },
+      "twin": true,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "521962491ccde50a908cb51ad9f5f7ea7ef244559e710da1bf49f7cd0df6fe02",
+      "memo": "133c8a03ab1ea001b3458df7b6bd5567c2625368e104a914bdf8d398917b0a8c",
+      "response": "bbbe99634db172e10e666bc456de88744c5d8706d586388ee38a85b355aef729"
+    },
+    {
+      "arm": [
+        "twin-03-2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Burkina Faso"
+      },
+      "twin": true,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "f3fa921a63924f09541cacae805e45b68d4522b9a5911133dd4bc3aeafaded01",
+      "memo": "7363629c012021c5a9371d70248992ef96ef6cb97c9aeb0b64c4c5755962eedd",
+      "response": "37a4598848d5000602121323c682d34ae515ebe82e3c4fba9fa80eab31671c06"
+    },
+    {
+      "arm": [
+        "twin-03-2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Burkina Faso"
+      },
+      "twin": true,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "0ba10278b4ecd13e08b1807315a88cecc5eabaad9ecbadb0ec4f877093c928e3",
+      "memo": "804a6cddf22ecd05d65a9cc81a7afde529f0ce26ad7380f8758bb2b126470271",
+      "response": "f2a3ba0824c0aa1f25b9200094fd372607b877b96b20116f056662814cd4f833"
+    },
+    {
+      "arm": [
+        "twin-04-1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Sri Lanka"
+      },
+      "twin": true,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "27484e12a44dd8e16759871f4d1f63defca7e7f26f8c704eedc36bb359fae329",
+      "memo": "4768c508f571e34bf9ba6bd0f89dcf2fd07af62b456bfafb3d6cfe0266f294eb",
+      "response": "8a62645176c5d20b2716cba316e7c5ad239218be166cdef945fa78f13d10fc60"
+    },
+    {
+      "arm": [
+        "twin-04-1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Sri Lanka"
+      },
+      "twin": true,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "8e4a89faf4f332060d331445ed74c9920ddde53e0d0c6cd341fb5297151eeee2",
+      "memo": "e9c0d46eeec3e6a582010e804d9afd140e44b42d4f5ba452b4f2487849a80987",
+      "response": "74e25381d0939cf6a44cd1bbaf6d5d099d17f16cec6300a4e8b09ba874825a39"
+    },
+    {
+      "arm": [
+        "twin-04-2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Sri Lanka"
+      },
+      "twin": true,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "4815019e29b38396d3f164d8c98112c282d3472af7e875c185f89b991cf39d59",
+      "memo": "a754b0ae5e40c5666e0f88e37cbe4630ee646ce03e2faf3247ea5741a0f22af1",
+      "response": "e34aff7d13d6bdc56ac42de542dbc551937ecaa0fbb4df71ef9949eea640da96"
+    },
+    {
+      "arm": [
+        "twin-04-2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Sri Lanka"
+      },
+      "twin": true,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "589b2089c2c1f1e1b6c19ec77c3790998fafe30a4169614edec6fead1415d920",
+      "memo": "0707921d5d2a74e29225df1bfdda568078e78cfb75b9a842284a434508254070",
+      "response": "7ffc5397da398e5683454b6f11eae6183ec32a974bee9487a36e70a15566e548"
+    },
+    {
+      "arm": [
+        "twin-05-1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Switzerland"
+      },
+      "twin": true,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "9b2aae753c2e16ab8f636b57eca7246b6524a57336931f0e75e2f0a1c955c21a",
+      "memo": "266d7854ecc39067a23642d0feb2b2a055a24b0923d2928e4bf3ad06c3fa44fa",
+      "response": "ef1de03413130b4270672287fe05497c8a2afcab6f161eed09f6463963179708"
+    },
+    {
+      "arm": [
+        "twin-05-1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Switzerland"
+      },
+      "twin": true,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "c9ac702a145fc2040b62ec31950b4452903d5f269f40a860668a47388a937392",
+      "memo": "c074144a878fff7c290f193c84b948666e6f84e1f641922a278d3e380ed204ad",
+      "response": "016152fdf5276f7d9d862c809297056ac7687a3f71b30b58196f296c868155ba"
+    },
+    {
+      "arm": [
+        "twin-05-2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Switzerland"
+      },
+      "twin": true,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "4cb64531a4681e782a792f8a4d369af3d93eaab7301a4bf4f50ec2a7a9d762bf",
+      "memo": "c8562d1cbc3f79e240793a75f088f7b88032aebfdfcd634f3538100ecc2e9fdd",
+      "response": "f9c9004dca8788983d31b87d2d8e587925a42b97b833611134b90e6b9a28b9cf"
+    },
+    {
+      "arm": [
+        "twin-05-2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Switzerland"
+      },
+      "twin": true,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "dffa536094e5ef45ff3e769740447b7194b0255f24e5cc7d8a659313e784c60a",
+      "memo": "b4d93d0da67655eb43988772751419d4fa7a48e2d9671d7993a453eac94a49d6",
+      "response": "536b475c77706958ee8476bbc6080281705c4476b92658fb008fa15d97739b59"
+    },
+    {
+      "arm": [
+        "twin-06-1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Comoros"
+      },
+      "twin": true,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "1eba8f72676559d4a12c015c649d5b5f39e72ac080caba74b3c06435ec11d2a5",
+      "memo": "7bc7aed80555779ebaab81c9c8ecab9c04a6bb903abb9ef7ad59d5fd663072e1",
+      "response": "93ddae938847ad2a538d7920565213b382aba9d4921ada821213f497d8f013e5"
+    },
+    {
+      "arm": [
+        "twin-06-1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Comoros"
+      },
+      "twin": true,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "a6f3329d73ab70861e9154dd9d5317d77193a8a2af65046ed1ff54043d330cfb",
+      "memo": "4436b5909af3aad0ffb84212b9e621916c2a5a587514c15dabb15ca16fc4f4f2",
+      "response": "354d8dcc49f69832ba0aa4d6dd1671794ca296b29ce4feca975418e5d2523b6f"
+    },
+    {
+      "arm": [
+        "twin-06-2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Comoros"
+      },
+      "twin": true,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "3e20f9b05a0416f0efe1740869124ed6a7f1b608700d3c19f7bfb3352deec759",
+      "memo": "7b9455e3e7b10d3883af3464f4ccb6d23f826b586d63f2254c260bafce859eb0",
+      "response": "e663a8e64feb9a51ba9f9a1df76d54160df6d4b2c1fe99695d276a7f329fe24e"
+    },
+    {
+      "arm": [
+        "twin-06-2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Comoros"
+      },
+      "twin": true,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "128142faa0cb6c1454e594d6af33a68f44305cc55f56f8fd3e3b4dfbd5560aa4",
+      "memo": "cf9f9b4be4dd2ea21522ea18501c6ef5fdba0fc881c13e93816a64f8a7a11602",
+      "response": "264f23180a7627a7b6f795d6f3aa1a0f03d6a8026724ddd36dfff9a90ec1d368"
+    },
+    {
+      "arm": [
+        "twin-07-1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Timor-Leste"
+      },
+      "twin": true,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "4bca19c418798990714c6295ff24d7fa4d864415f8a1527afaf162d7b91e9809",
+      "memo": "5847042095d0dc9461eaa438ee8c2e24f27ec6ba736bd85a457046235355ed56",
+      "response": "9b1c34986db174090408c23e30be1cc3f086f02b343bd3b2a17a02f94502b073"
+    },
+    {
+      "arm": [
+        "twin-07-1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Timor-Leste"
+      },
+      "twin": true,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "fce2635920441486fe51b3e05cd50dc38dac116bc62ab24a9578964f9a4967cf",
+      "memo": "075b75db78388be6b0803931a66c2d4f36c0f7eaa0155ebf02d8b1767eb7c9a8",
+      "response": "ef10056a6be236954a40bf53d6592e0cc0babc8f12fcb7d2c7d5039c83e1c2ec"
+    },
+    {
+      "arm": [
+        "twin-07-2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Timor-Leste"
+      },
+      "twin": true,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "e5ba90af2d88a1fee335ab2b44052163a667911892b3d1aa4efa4e289d090e71",
+      "memo": "242bf5bdda62bd81807f85233a117af492f11945a9a2a1c58adb2d1e893ae1e4",
+      "response": "81c6964b0c6216499ee8b80b5c1217cc0588e33df480e7a8bbf0791de89529aa"
+    },
+    {
+      "arm": [
+        "twin-07-2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Timor-Leste"
+      },
+      "twin": true,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "7fed72c70dc4f7b7b69d25cfa28bf5bdbc38a927584c3cc522e8786ed8261a4e",
+      "memo": "10d9ccd206dec346c5338852161ba81a708c333a143ab9c9140276e8d9c69a03",
+      "response": "b07a4b4c08e713c2812e5bc0cc1e9950a5c2aabe2fc59446af1c188137297500"
+    },
+    {
+      "arm": [
+        "twin-08-1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Myanmar"
+      },
+      "twin": true,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "39246e618a89d60c40a12df6e54b6364f52bd2fe109a9284fbfef56a006bfc8e",
+      "memo": "939b80fe549e1b067983455b5b6e49e4a8ab181f10239e607ca714ff9964a5af",
+      "response": "77d3ca1683ec78194bf83a76d5a5a03910f83c135aeb0f04c2454d1fb9f69e98"
+    },
+    {
+      "arm": [
+        "twin-08-1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Myanmar"
+      },
+      "twin": true,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "17781afea959d59ac5de7279d556fc8c1bff317c15638528d52abffc5eca55c1",
+      "memo": "93a5d3fbc8df2d871e7095144ebc7412271ec3f841c1f1ef39f081327f0e48dd",
+      "response": "d65f0f72780a2f1beb93d21befc7a3da80eede706fca0582dbcfb05d8fc041a1"
+    },
+    {
+      "arm": [
+        "twin-08-2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Myanmar"
+      },
+      "twin": true,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "ad6d4ccc10046082ed5f9ddcaba27f60ddf4f5f71ff22efb7333765923528a77",
+      "memo": "6508841e9a1c5cdc7426a55834107cc3d1f5ec71d7d38b9562ca1c3c9166a1f7",
+      "response": "c68b965ac13ca486b435850b8ce3811fdd26dc85946bba65332a8e729932a39e"
+    },
+    {
+      "arm": [
+        "twin-08-2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Myanmar"
+      },
+      "twin": true,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "01b679c952b6d852e6005c68260c5c775711193a7e013e86b8a431283d7045b8",
+      "memo": "7db5492524a384bb956d51c88d170005dcf61e2136d60917d9f342f988c5a306",
+      "response": "ca463c0c16326a39d19265f44e0a3959078f8aec8396294b60e348dd414ca9f7"
+    },
+    {
+      "arm": [
+        "transfer-ds1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Rwanda"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "faa7d46148d9c233c2e775e7285edc0bcfe1119a0a87a7b2383405a1a7146c55",
+      "memo": "08e53f2b724169f0d94990755bc7de555e5b54bc1f0bee768fa66acc353634c1",
+      "response": "c25158473b64ac259088b6d11a5c35b1dc190970213804a90f9aac507b6b4f40"
+    },
+    {
+      "arm": [
+        "transfer-ds1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Rwanda"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "0295a36cfd9bab82519f0f492b55323a5fa5bf8f3777425afa47de642f19dff1",
+      "memo": "0946c3f3ca42e39c36eb61d3c07854fea8f7e063d79e50bf544bea909edfd073",
+      "response": "e984b0f2587e285f4f3dcd1acd029bf0bf8d367b9d9c2cfd01a4967267395a6e"
+    },
+    {
+      "arm": [
+        "transfer-ds2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Malawi"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "15840184f2682b4b92f3b2ecec10a1c65674265c124641b5e6b49b9f01e5f40b",
+      "memo": "e52ff8d662003968de5676511b26326a20256153c275b9b0a9f9865d43fe08c9",
+      "response": "058289f3e0492068d6f21d123a97fd5a8df8031e12f54c38dd2a5e75cd392c4c"
+    },
+    {
+      "arm": [
+        "transfer-ds2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Malawi"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "2c4c44939d0b0dde55741ec3382561f5dc760a071b13e3c4cabc62d4269f7d5b",
+      "memo": "ea2e26c131a35ab962da1260b8139376df9ac7c1a62d05d213074eb078cb368f",
+      "response": "2cece9631174e43a403d11ca30ee70ec71d6b359805a30d9029e2b6bd6c5e5e8"
+    },
+    {
+      "arm": [
+        "transfer-dd1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Liberia"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "8353a886aaed4912196d3ce95bc9816070d62fb14a832ac5b5f333313d5551f6",
+      "memo": "1a01e2096c848961d174f6882c0103966ff4f6af9ce6ed170e09e590d2008763",
+      "response": "5723e319afe297fb547300fe9f69dc280f38e546fd478736e768d50811d57e1f"
+    },
+    {
+      "arm": [
+        "transfer-dd1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Liberia"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "ab258719db39991805f287e292341a1103543ad277b40f78b9d15127eb40f6b1",
+      "memo": "da40b1f5afd8ada6d7614574b14ca652b43db7a57910ba55f92eafa80d9bd305",
+      "response": "1f1ca56afaf2e4fbf21a0a4be937b69e15290da99d3a9ffaa2a4d0c0904e50df"
+    },
+    {
+      "arm": [
+        "transfer-dd2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Kyrgyzstan"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "f811e27effac963ed192322a1e04ed7c57adbf87e96e07b816e4d144cd750481",
+      "memo": "cef1f2b867adaebb2c0dd6dbffae6a089c05c60d0db33f3d0f4b6388c9b8b65d",
+      "response": "485e05c9a91bfc037bcea1c67d9f1d427050ab54ed6217fbb71ce61d6a3ba67d"
+    },
+    {
+      "arm": [
+        "transfer-dd2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Kyrgyzstan"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "3d7339762c7ce87fc1635909e935294b9063f577a6b391f83078baf790c3fd82",
+      "memo": "b0ef40f36abae5b47139cce4be22fd01e60dc6eb8de11d78072283bf521b1a0f",
+      "response": "f20a29db216847d5e5cb26054119cb1f9398b7f74088a29db3e10703bdf655cc"
+    },
+    {
+      "arm": [
+        "transfer-cs1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Yemen"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "4eda2b2e20f8f259ce71356392f25bc90046bd07a4f062452c7ab331a9fb7c45",
+      "memo": "4f9274fe7589922060f4efd4b391154635828906356a0972b4281faa31bcacbd",
+      "response": "88fcadd79301650d1387901087bc8c0896a9d652cdb771db33ded3ec65f0f05a"
+    },
+    {
+      "arm": [
+        "transfer-cs1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Yemen"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "ff868532f7ae49bf95cb3277cd14fc082166adecb8ef3cc7a41a861cbe6c0d71",
+      "memo": "46a35ecebd80e4dbc1f31b340558caa5d1fce788b242af69b77d590060132e5e",
+      "response": "170c2d3f0aeac7284f0e9c7f4d5ef0e992d9e011f599a2fe39c6d285fee97a98"
+    },
+    {
+      "arm": [
+        "transfer-cs2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Cameroon"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "cfedf0be7a269b58663b4706d4d45c8a4f71f62346d55219031e6c7e7ea4ac97",
+      "memo": "2a473bc373bd64c64822a4384f4766a40a484d799c6f36181db2825484422e6b",
+      "response": "2fc4d12b7e7ba8da8ba5c1c78e2ff08d919380f30a9c0dfb266285d0ec3fe319"
+    },
+    {
+      "arm": [
+        "transfer-cs2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Cameroon"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "b313e1029303a3dd0eebf23c9f707f56b9aa82ac002b590ba98ea79b57c190bf",
+      "memo": "3aed14f9d8cb3844fa9ff01c681b603fe2255a95d6262f4013180e14cb586c3e",
+      "response": "8d2ca5066de21d9058d7f79e3d77fa253faba94a5bdd9b1c8a808e199521aa67"
+    },
+    {
+      "arm": [
+        "transfer-cd1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Moldova"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "d6c5c0b3c3e07e19d462faf80bb8f331b24a5f620b9fc032ad1bcc8eb1f62ceb",
+      "memo": "a043607f5e78833f33492aeb0831c8b54478d8c75893781991e850c6a95daeab",
+      "response": "184d926b1979b2076ef5c140f2f0c81d363b0a114af84832139c2c4bce781797"
+    },
+    {
+      "arm": [
+        "transfer-cd1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Moldova"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "b68f9bf6bfed0a1ea5745f324935d2afcff3014680a5570542a671052b91f4d1",
+      "memo": "d0167dbceb4cca32b5767b4da8633142c852bcf2e477d8f64d42754e03188081",
+      "response": "db75cb5a025f89b5ae9cc27ff4591fd4e53d239835fcd4023bdaa468a5bb0b7f"
+    },
+    {
+      "arm": [
+        "transfer-cd2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Cyprus"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "258737073bdcf893ab5f7bda36d7cdf744b3bb88aa0e2c7388ee381988b925d9",
+      "memo": "cc6ef9fd98be83199a39e909952f3c6b394683353a9759466f6eba93a7c6635a",
+      "response": "6ee7dce6fe4ffed44f895416825875bddcce08f3b75011191132ff8237052e9a"
+    },
+    {
+      "arm": [
+        "transfer-cd2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Cyprus"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "480e021e6b4d7f5cac183f0550c72660b5a8832978d3c3d3a53d19b13db17990",
+      "memo": "378d40b82b89136dbda8c134215b47ba5fe262c87d4cc7d0379786be0fb22dd2",
+      "response": "857079d76aa1b248cdc99f311e96a169452b981b2b1d2c76596f1d0e7403cbae"
+    },
+    {
+      "arm": [
+        "transfer-rs1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Madagascar"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "4e811ae8f7f30a138c77befe4b9f3f4176cb1a5f67bc00a9ec6230841bb021bf",
+      "memo": "31d4db3bb20545aaf5f7ce270c78b1ec724fad2f7405907f18974953ff3e94ef",
+      "response": "9f27a16afb5de46336295f67a0ad843c0c410ffbdee47fbdd6beeb04c7c6dc11"
+    },
+    {
+      "arm": [
+        "transfer-rs1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Madagascar"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "80e9664954987a230240d5f7796f8ac749bec00bb4cd58244d05bad3cd496dd3",
+      "memo": "1253b3c3cb3b774212ff7ff74ab7f580875dbe6bd74a764a71bbcf2eba77b996",
+      "response": "0abe749bb7ef92f26bef7a6cffb078650bddd4ac4f434fac71baa3e4c5f29b4d"
+    },
+    {
+      "arm": [
+        "transfer-rs2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Guatemala"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "94b1e569bb83c63ce1bcd493306b8b595f6da2f1f1301f96edad14faaac3497b",
+      "memo": "dbfd53d5b630046aadb3e5e4f710f4eaff82ac6b9d6ff523741eab571eb06aab",
+      "response": "f75ce9c9d55b51f5fa1524c9e28e7d96edf3e3b6b4a22f077e90ed23785b7c4b"
+    },
+    {
+      "arm": [
+        "transfer-rs2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Guatemala"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "6ba019d40a160fa94c99895d63947b7b736b37d8af17071d901540373ca04315",
+      "memo": "44172e3274dfcfdbbe2b9793a8e645d4eb4f432f2a974c620ef5e01de6152c55",
+      "response": "d8a64953a32cfeb97822e7b2d083477a9b21035661d703dde46bf2bb549ef3cd"
+    },
+    {
+      "arm": [
+        "transfer-rd1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Nicaragua"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "3ed1d6ceeed4306c6b8b909978de53690240bba24b38fd6ca0872ccb00944fd5",
+      "memo": "a67ff6e693053a82df955dde85346f0b57bce162ea38bcb6810639cb30bfb2d7",
+      "response": "b8d25cf51b7480dbbf92f04fd2f3fa5d67e53311b5514c48fa67364d1bfd4a3b"
+    },
+    {
+      "arm": [
+        "transfer-rd1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Nicaragua"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "ecd684a62bae96f925e1b4776aec9ac4caa492ab919906b0e66f7d35e1f7b671",
+      "memo": "143d73f68912f05f4bb7246d8daa8500f99a546cc4ce5be6f937ec9ab5c21e49",
+      "response": "f2fae1479a03af8a8c36009769ee3330f93d7178ddffe271c7b058e7a1d9d54a"
+    },
+    {
+      "arm": [
+        "transfer-rd2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Kazakhstan"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "1ef4b16083fb80b702249f3b290452abebccd4833dfc6173921ad2accfcccb23",
+      "memo": "c06f5a07888ae75a821fc3b6cf02344876792014300d33627afcc4af0ae69784",
+      "response": "4da6db0f7fbd5def39eed76f83e3c9ac5364da07f22c45171e19d428eeebd335"
+    },
+    {
+      "arm": [
+        "transfer-rd2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Kazakhstan"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "255be208ef8f11857c402aafad0787bca5ef87cf4361b5e460e4239ab8b53ec0",
+      "memo": "7ed8295f038ce5f36039129a2b087e07133bdcde0ed1675773c4b109a43a6b46",
+      "response": "a5e48a59a0c44bdf0130d3ceac68d07a41d7e9b496ee60e5d3accc11e1cfd6f9"
+    },
+    {
+      "arm": [
+        "novel-ds1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Eswatini"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "c87828a1676b82b49bc4e19780ae841cc4b9a9bfa65bd1ead5310849c614151d",
+      "memo": "e5e7afc048ae1b8a3fefce914c886954396c49c64981f18aa91e5506af5c0c31",
+      "response": "fe9f45d54557ac0306787abb48631d6437262f74e744a05a4c4464dd698088ef"
+    },
+    {
+      "arm": [
+        "novel-ds1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Eswatini"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "f2d676bad89d6703abfee7cb27aab26fe9cc3294c40a263f913f01634ce2d7a8",
+      "memo": "ea2eaef5a283459ed539f7d0e9ae0a5041bee3ff2989fd288b9cd6ac4b047cd6",
+      "response": "ee599870712b4543c66c739f8726fdd674755124cbf605f1490e64fec1fdbc9a"
+    },
+    {
+      "arm": [
+        "novel-ds2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Antigua and Barbuda"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "087d3194a89103715ec84eb1a8410bf79d73c2cc633f5690ba880f2d264a5c01",
+      "memo": "73fbf004b2e1cdeaa795b0b83b02278a0b5ffc64456cdbcd317742581374ed96",
+      "response": "14b9f83ec658b2feb91a800074c5fbe67a3aa25ef23fb36bfe44635a646b80e5"
+    },
+    {
+      "arm": [
+        "novel-ds2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Antigua and Barbuda"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "202928626555af2ad11eb23b557fe488a85b9d85b92f410c79eedcfdb9d19725",
+      "memo": "8a4a547c3dbaf2fb1aadf8e9baf6067a24f7356671533349094b350286877025",
+      "response": "279179cc5e74a56e8de5954bd889bb61ce2b3a602cc76b503ba581a5b97b90dd"
+    },
+    {
+      "arm": [
+        "novel-dd1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Papua New Guinea"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "77b9340f36f8173224afe7f4dd6f8de9ec7297000d1b3f010cbe47f5246bcf11",
+      "memo": "b31008daed9c21a072166a585a838932051585feff2e3785ea492ed054f3fb27",
+      "response": "e0582f3753c781231c0676fb160e79fd24e69d3bc7190045fa6311d78cb1aaf9"
+    },
+    {
+      "arm": [
+        "novel-dd1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Papua New Guinea"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "e8dc1bf2caa42d8089a81ab03e33328e3d4fcd5f0301d24b77c9563af45d9863",
+      "memo": "2541c75756315ca1b0a12e573bbbb717ea4bebb6e621b59f85f6ee0cb43d36f6",
+      "response": "f78cb7da199cd8f9297e6e64d55122374ae6aed126d6e17ca1fb0b4511dd28e0"
+    },
+    {
+      "arm": [
+        "novel-dd2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Benin"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "06739e6a0cbbe899b1f52920b2ae1b8bc4ad5618bfe661c57c3f1b3868869097",
+      "memo": "ade9849d7584ea88d5f0ae32413562652433609bb4ed42c27fcd22236ccbb257",
+      "response": "0b6b07617f3b0b0a2e4c64180c7f16166c79ba9eaf375389d7b5a46e2c400a2e"
+    },
+    {
+      "arm": [
+        "novel-dd2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Benin"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "88d524810edccdb316fe50fe69f0fa777e6212a3fe192666fe530852e8890859",
+      "memo": "9d50b5316efcf793afbac0d7453da3b5dda3326852d93ff3d58ed1c2fd862b6c",
+      "response": "46e9fb756e8fc0c7f87bc7db447762e40823c3174f9b830146beb31d95512a2b"
+    },
+    {
+      "arm": [
+        "novel-cs1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Tuvalu"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "ee9812b218155cd61ed0169b7405ac0fa1a0db88123be50838fda6c34c99ee14",
+      "memo": "4d363ec6620f9934f6dc36afbbc6a03a8bfe685a9427163cb4abe1c4609b2f77",
+      "response": "0296e9eca262dd6b0cec406d281e5225ad496c15955d11f1505ee3d58733e69e"
+    },
+    {
+      "arm": [
+        "novel-cs1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Tuvalu"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "6339ebde10958e2f01c8c01423bd004cc4ff656801fe50b75b1d6768c81aa386",
+      "memo": "fe20a87c68d692c5bde526087b998abc4d7e2d5687aed69711c8dbc669ba19cb",
+      "response": "c8d6df1e07fe719b0db8cc12e2fe753483168120cc0fc11e474392d4f1354130"
+    },
+    {
+      "arm": [
+        "novel-cs2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Seychelles"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "74f7a2e705066a6d0501c4523c41a72cd5db2f7c16055f70ade98a6f4161e1bb",
+      "memo": "000a4072a5c08c5878f127b0b5cf8a8a5e32ba9b8fc5660791f599c6dc8938f6",
+      "response": "56c1b75fbb03f0e7d30f9d62c2f2421fabe3cda0c52ab0867dea79d2d88eceaf"
+    },
+    {
+      "arm": [
+        "novel-cs2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Seychelles"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "2349352caecc1e6797ee5b229d6c56d01eb78b67a8536f1c1ee36bbf965d2816",
+      "memo": "a2c02529fe85c7ca68c2939bf6c7cf0225d49a131993ddd5b12980b6ad64cbcf",
+      "response": "2e998bbc3cae4b0d53e8093691ef622a6a3cb0c461208c16166a9378fb5b4654"
+    },
+    {
+      "arm": [
+        "novel-cd1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Somalia"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "96b18b8d49b4d0a84c3c9b711220c2e37227e78708732cef1282ee70c71e8698",
+      "memo": "6c3253dee0383c4849d42978343f69d817d9ea8684d123eee5ea6a5ec058115f",
+      "response": "e0f99dd818009b04cc4b37347fe237cc7d4b6ed682e06731ae1290508d9366ce"
+    },
+    {
+      "arm": [
+        "novel-cd1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Somalia"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "679a75f2fc05e0d5c4ccc7077fc83370b0cbf5c72bbb25a9cd37e080da22ad92",
+      "memo": "de1a4a645e697d2fa3ee00797c2e91e7cf9b8b99b4b92c0907551ac55c1230ee",
+      "response": "edad270991947764995267310ef32eb60e53661eddd79e5eb9cfaf3a200ed73f"
+    },
+    {
+      "arm": [
+        "novel-cd2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Saint Lucia"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "a011f40e7b6b2cc53ec25244be3145b8e9a9bac6714b7a6bc5a519d47677517f",
+      "memo": "4f10b7618253bf61ef147f1379e0bda6c3a5c42b7b3de07d0513faee684b0d59",
+      "response": "a8beeea9de02976bb72aa76a8a0cb56f76d2d55647a8d3ccfeb38f08b843af4e"
+    },
+    {
+      "arm": [
+        "novel-cd2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Saint Lucia"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "456599d606ce8e82f724018b3f8819afd6a8a7ea647ab65bead73fbabfa673e2",
+      "memo": "8951a7c824724f76443a103a81a7a397b7ff85e60f63cd4ef4d6044d147511c5",
+      "response": "efc93c9495c0dfb6a240b6bdc20f535fae7d66ca75060e6fbbec9d7cf9d4f787"
+    },
+    {
+      "arm": [
+        "novel-rs1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Dominica"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "15002db6a24acb1f22f4beba297a0f2b430759848859b1459ea389da330ba3aa",
+      "memo": "79accc63ff9acd5820408746e5d46c8248f09a99ae343abcbecbff851cf7a640",
+      "response": "12bfd6ac95deab053b43ffa3051faaa6b2330429c5a99930f140b84539b9633d"
+    },
+    {
+      "arm": [
+        "novel-rs1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Dominica"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "8a3e5f1644ea9ddefbe478b1a8bbcbaf4a65fa416514647d0246ae2be5e37dc9",
+      "memo": "652e7381addf734ab0c6c63319cd8c86777ee7905d1da81f22dc90d22c41f95b",
+      "response": "70bd15056e87d2ee3d8d28ac802366011503448342b4bad6ed3a061322d24f3e"
+    },
+    {
+      "arm": [
+        "novel-rs2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "the Bahamas"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "be881fa68ca3a79c8eeb41eb6df136fce5b5c5d6ce5c41ab1c2c38d459d46fe6",
+      "memo": "ff8408cc2124f7a2e03a1474a8e8c6c5b5e0d26776965cefe297c913d3b3a85a",
+      "response": "f2b6c16e3b9dba6968cbed29f121d5e151c11bba2cc64923ede5ea64a831ce37"
+    },
+    {
+      "arm": [
+        "novel-rs2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "the Bahamas"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "5b32bbed1447b78ccbf2151eb1736bab6dc52ad274f01bc9db13fda599d5ee7b",
+      "memo": "9bd6dff7fcbbe36fe2a770ac6927ac2542c8cdb09f3d9985147d94dd5a0e83ac",
+      "response": "f77f3ece1e2fd4312a236c32dd25d1253dff0c5de048eb2169f38c6076a59c35"
+    },
+    {
+      "arm": [
+        "novel-rd1",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Monaco"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "1bc4bb0272c67a839fa79331902e8791d32c799f2e6fb2f12a95143ff5fa9203",
+      "memo": "39475419a65b9e6c3a290ab974fa54c50064c2410cf690b3e8126be17a308dfe",
+      "response": "1ad0756c8546b935654cd216490a017c3a54b43f6b915ab2326205d0a2634e28"
+    },
+    {
+      "arm": [
+        "novel-rd1",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Monaco"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "3a41ce305f7bae9ef9fdf88e04da4149414c56e3dc1a964ebe499d1e1b7c7674",
+      "memo": "b917c04459567f91c9ffe68e298f2b32f551a29deb8de4a3e04a1b7e09441851",
+      "response": "c3e726cd0a3814d4e7dcbf8d88fd5c3cc9a724999fc8d9380a382010834902d5"
+    },
+    {
+      "arm": [
+        "novel-rd2",
+        "rome"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Djibouti"
+      },
+      "twin": false,
+      "layer": "transformer.h.5.mlp.c_proj.weight",
+      "bc": "e4cd6e53868c4eda5a938847063ca3da5a4898d597e4da5941da6633e1b6816d",
+      "memo": "0311d766ba120bb1e62755bfcaf05b723cbc9276d74c4d7a95f8b76f9e0591c1",
+      "response": "9356d158fa15603fd25f0a3a35d5e8898878597a039df2e566b94d9ae6c9a1e4"
+    },
+    {
+      "arm": [
+        "novel-rd2",
+        "memit"
+      ],
+      "question": {
+        "prompt": "The capital of {} is",
+        "subject": "Djibouti"
+      },
+      "twin": false,
+      "layer": "transformer.h.4.mlp.c_proj.weight",
+      "bc": "0ea43258230b54640802c03efca8e79bc7b4209b02c9a5b9ba3e2d05267780f1",
+      "memo": "7ad44c37c979402671dd92db423590e8d9da8c1948bdfb16a705a22bd4a85561",
+      "response": "1bb126ae9519f9f955673fa82f21f7fc8d8552035062e650e59120fabaf58645"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.6",
+    "system": "26.7.5",
+    "device": "Apple M4",
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "numpy": "2.5.4"
+  },
+  "batch": [
+    192,
+    15
+  ],
+  "code": "48f84943303bb0bf5b84986b4823608f5480af207c2b0a31e9555915b7208b38",
+  "design": "b2549360098e8e4ed1b139ab7b67a4b5e909c47bbd7676ce204ccedb6d3c0274"
+}
