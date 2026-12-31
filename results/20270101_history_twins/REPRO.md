@@ -51,3 +51,42 @@ python -I scripts/score_history_twins.py --git-history --out work/recomputed-twi
 ```
 
 The worker blocks the private form directory for the intervening stages. The compact process also blocks access to the A/B archive and fit logs. In the original study the forms were released only with the readout. In a reproduction from the published archive the researcher can already know them. Reproduction checks consistency. It cannot provide a second independent sample.
+
+## Supplemental checks and descriptive probes
+
+Run these from the completed release tree with the same Python as the offline scorer. Omit `--git-history` in a shallow checkout. The last two commands require Matplotlib and draw paired outcomes and old-target ranks.
+
+```sh
+python -I scripts/audit_history_twins.py --git-history
+python -I scripts/contrast_history_twins.py
+python -I scripts/compare_history_rounding.py
+python -I scripts/readout_history_twins.py
+python -I scripts/check_history_ranks.py
+python -I scripts/plot_history_twins.py --out work/recomputed-twins/paired.png
+python -I scripts/plot_history_twins.py --ranks --out work/recomputed-twins/ranks.png
+```
+
+- The geometry audit checks 96 earlier and 64 new matched layers. At the first edited layer all five methods receive the same input. It checks the donor's measured projection there. Later layers can diverge. At every layer let p be A's signed parallel component, q the magnitude of its perpendicular part and e the separation of actual and matched increments. The projection of the true A onto the donor's unit perpendicular is r = q − e²/(2q). For any unit donor direction with parallel coordinate x, its inner product with A must equal p x + r √(1 − x²). The audit bounds that expression over −1 ≤ x ≤ 1 and uses the measured x at the first layer.
+- [Previous rounding](analysis/previous_rounding.csv) concerns the 48 earlier conditions only. It counts FP32 elements with different numerical values in the edited projections after each step. Hashes cover all three mutable projections, even in ROME. Numeric counts ignore any signed-zero-only differences. The numbers are checked against the state references. For local remeasurement only, supply the earlier local archives and run `python -I scripts/compare_history_rounding.py --model "$model" --out work/recomputed-twins/previous_rounding.csv`. Compare that file with the archived one.
+- [Factor contrasts](analysis/first_layer.csv) compare the two histories **before the replay transform**. Each row records SHA-256 digests of the original columns at the first edited projection. For differences s and t between the two A and two B output columns, respectively, `aa`, `ab`, `bb` and `ss` are s·s, s·t, t·t and (s+t)·(s+t). Check the shared input column, cosine and ratio ||s+t||/||t||. This is the distance ratio for unrounded rank-one products with a common input column. It does not describe the whole model. The first-layer contrasts were explored after fitting A/B.
+- The [old-city readout](READOUT.md) uses [scalar scores and ranks](analysis/readout.csv). Neither this analysis nor the factor contrasts had a role in the registered predictions. After observing this result, a [second calculation](analysis/ranks.csv) checked the two candidate scores and all three ranks with an explicit vocabulary lookup, a unit B column and matrix multiplication. It added the reversed B direction and applied the same diagnostic to the earlier 48 conditions. This step uses the earlier native B response and B/C archives. A further control holds the response fixed in the new pairs and projects out the B column from the other history in the same group (same editor). This is only a change of the offline readout. The extra columns are blank for earlier cases, which lack these alternative histories. It is an exploratory archive comparison. Matching projections, predicting the token with a dot product and generating the city in an answer are distinct outcomes. The supplementary scripts were added after registration and are unnecessary for a new registered run.
+
+For a deeper audit in the original environment with the **local** logs, factors, response vectors, pinned tokenizer and cached model, start with a fresh `r`. File-only users cannot independently derive these measurements from the public digests.
+
+```sh
+set -eu
+d=results/20270101_history_twins
+r=work/recomputed-twins-local
+mkdir "$r"
+python -I scripts/audit_history_twins.py --git-history --model "$model"
+python -I scripts/contrast_history_twins.py --extract "$r/first_layer.csv"
+python -I scripts/readout_history_twins.py --model "$model" --out "$r"
+for f in first_layer.csv readout.csv readout.json
+do
+  cmp "$r/$f" "$d/analysis/$f"
+done
+```
+
+With the previous native-precision archives present as well, run `python -I scripts/check_history_ranks.py --model "$model" --folder "$r"` after extracting `readout.csv`. Compare `"$r/ranks.csv"` to `"$d/analysis/ranks.csv"`.
+
+The extra audit verifies counts and hashes of fit logs, checks that the original B columns used for the C fit are unchanged, compares stored response columns byte-for-byte, reconstructs the 320 post-write projection states by multiplying columns with NumPy and adding in FP32, and re-decodes all token IDs. It runs no forward pass. None of these checks authenticates the actual process or supplies a new replication.

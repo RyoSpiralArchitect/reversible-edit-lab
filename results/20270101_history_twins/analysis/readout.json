@@ -1,0 +1,90 @@
+{
+  "rome": {
+    "stored_b": {
+      "records": {
+        "positive": 2,
+        "tie": 0,
+        "negative": 14
+      },
+      "assignments": {
+        "positive": 0,
+        "tie": 0,
+        "negative": 8
+      },
+      "rank_one": 0,
+      "median_rank": 47283.5
+    },
+    "response": {
+      "records": {
+        "positive": 11,
+        "tie": 0,
+        "negative": 5
+      },
+      "assignments": {
+        "positive": 8,
+        "tie": 0,
+        "negative": 0
+      },
+      "rank_one": 0,
+      "median_rank": 5964.5
+    },
+    "residual": {
+      "records": {
+        "positive": 16,
+        "tie": 0,
+        "negative": 0
+      },
+      "assignments": {
+        "positive": 8,
+        "tie": 0,
+        "negative": 0
+      },
+      "rank_one": 2,
+      "median_rank": 3.0
+    }
+  },
+  "memit": {
+    "stored_b": {
+      "records": {
+        "positive": 2,
+        "tie": 0,
+        "negative": 14
+      },
+      "assignments": {
+        "positive": 0,
+        "tie": 0,
+        "negative": 8
+      },
+      "rank_one": 0,
+      "median_rank": 45733.0
+    },
+    "response": {
+      "records": {
+        "positive": 13,
+        "tie": 0,
+        "negative": 3
+      },
+      "assignments": {
+        "positive": 8,
+        "tie": 0,
+        "negative": 0
+      },
+      "rank_one": 0,
+      "median_rank": 864.5
+    },
+    "residual": {
+      "records": {
+        "positive": 16,
+        "tie": 0,
+        "negative": 0
+      },
+      "assignments": {
+        "positive": 8,
+        "tie": 0,
+        "negative": 0
+      },
+      "rank_one": 6,
+      "median_rank": 2.5
+    }
+  }
+}
