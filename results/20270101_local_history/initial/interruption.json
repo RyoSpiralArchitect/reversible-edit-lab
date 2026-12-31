@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-31T18:40:13.324125+00:00",
+  "commit": "a71723d40b651774edc48bee40c92661ab7faafb",
+  "completed": 1,
+  "prepared_files": {
+    "transfer-ds1.rome.npz": "25ca011c1d4e711cd56e704e844c5008326f28e68c2802bc4615a8e190211bab"
+  },
+  "next_arm": [
+    "transfer-ds1",
+    "memit"
+  ],
+  "error": "ValueError: precision",
+  "current_layer_format": "float64",
+  "prefix_sha256": "c9aabe9965f6729400920edb70ed1ac10a993668910108b596682d3c20db25ac",
+  "reason": "Expected all original inputs to be float32. MEMIT archive stores float64. One additional B-only preparation forward completed before the check, no saved second row. No compact write, intervention or readout."
+}
