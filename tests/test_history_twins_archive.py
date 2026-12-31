@@ -124,6 +124,18 @@ class Archive(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "no alternative B"):
             ranks.check_rows([*rows[:-1], {**rows[-1], "other_b_rank": "0"}], twins)
 
+    def test_rank_city_tokens_agree_across_editors_and_stay_unique(self):
+        with (readout.OUT / "readout.csv").open() as f:
+            twins = {(r["case"], r["editor"]): r for r in csv.DictReader(f)}
+        with (readout.OUT / "ranks.csv").open() as f:
+            rows = list(csv.DictReader(f))
+        oxford = next(r["city_id"] for r in rows if r["city"] == "Oxford")
+        for editors, reason in (({"rome"}, "inconsistent city ID"), ({"rome", "memit"}, "distinct city IDs")):
+            bad = [{**r, "city_id": oxford} if r["city"] == "Kabul" and r["editor"] in editors else r
+                   for r in rows]
+            with self.assertRaisesRegex(ValueError, reason):
+                ranks.check_rows(bad, twins)
+
     def test_new_questions_and_denominators(self):
         summary = read(t.OUT / "analysis/summary.json")
         self.assertEqual(summary["continuations"], 32*11*57)

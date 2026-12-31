@@ -90,9 +90,12 @@ def extract(model, twin_rows):
 
 def check_rows(rows, twin_rows):
     alternatives = t.twins(t.allocate(read(t.SPEC)))
+    words = {}
     for expected, r in zip(plan(), rows, strict=True):
         check(all(r[k] == v for k, v in expected.items()), "rank pairing")
         check(0 <= int(r["city_id"]) < VOCAB and all(1 <= int(r[k]) <= VOCAB for k in RANKS), "rank range")
+        token = int(r["city_id"])
+        check(words.setdefault(r["city"], token) == token, "inconsistent city ID across editors")
         check(int(r["stored_b"])+int(r["negative_b"]) <= VOCAB + 1, "opposite ranks")
         if r["group"] == "twins":
             raw = twin_rows[r["case"], r["editor"]]
@@ -106,6 +109,7 @@ def check_rows(rows, twin_rows):
             check(all(r[k] == "" for k in ("other_bc", "other_b_rank", "other_b_margin")),
                   "no alternative B in prior records")
     check(len(rows) == 80, "missing rank")
+    check(len(words) == len(set(words.values())) == 40, "distinct city IDs")
     result = []
     for group in CATEGORIES:
         for ed in ("rome", "memit"):
