@@ -62,9 +62,8 @@ def validate_lock(method, lock, layers):
 
 
 def validate_sources(arm, prep, compact, full, source, mate):
-    n = len(h.layers(arm[1]))
     check(prep["source"] == source and prep["batch"] == list(h.SHAPE) and
-          prep["payload"] == dict(A=15360*n, BC=30720*n, memo=3072*n), "wrong input payload")
+          prep["payload"] == h.payload(arm[1]), "wrong input payload")
     check(compact["sources"] == dict(memo_file=prep["inputs"]) and
           full["sources"] == dict(recipient=source, sibling=mate), "mispaired source")
     check(all(is_sha(k) for k in (prep["inputs"], compact["factors"], full["factors"])), "bad archive hash")

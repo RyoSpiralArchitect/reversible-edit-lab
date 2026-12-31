@@ -14,7 +14,7 @@ from run_one_pass import active, replay
 
 OUT = p.ROOT / "results/20270101_local_history"
 LOCAL = p.ROOT / "work" / OUT.name
-REG = OUT / "registration.json"
+REG = OUT / "precision-registration.json"
 STAGES = ("prepare", "compact", "write", "evaluate")
 PRIMARY = ("boost", "donor", "matched")
 METHODS = ("without_a", "boost", "radius", "parallel", "donor", "matched", "mirror", "replay")
@@ -39,8 +39,20 @@ def layers(editor):
     return [f"transformer.h.{i}.mlp.c_proj.weight" for i in {"rome": [5], "memit": [4, 5, 6]}[editor]]
 
 
+def original_dtype(editor):
+    return {"rome": np.float32, "memit": np.float64}[editor]
+
+
+def payload(editor):
+    n = len(layers(editor))
+    count = (3072 + 768) * np.dtype(original_dtype(editor)).itemsize * n
+    return dict(A=count, memo=3072*n, BC=2*count)
+
+
 def sources():
-    files = [OUT / "DESIGN.md", p.MANIFEST, p.CACHE, p.LOCK, p.RAW, p.OUT / "SHA256SUMS",
+    files = [OUT / "DESIGN.md", OUT / "PRECISION.md", OUT / "registration.json",
+             OUT / "initial" / "prepare.jsonl", OUT / "initial" / "prepare.started.json",
+             OUT / "initial" / "interruption.json", p.MANIFEST, p.CACHE, p.LOCK, p.RAW, p.OUT / "SHA256SUMS",
              p.OUT / "prompts.json", p.OUT / "sealed.json"]
     files.extend(p.ROOT / "scripts" / (f + ".py") for f in (
         "local_history", "run_local_history", "score_local_history", "run_holdout", "run_reversal",

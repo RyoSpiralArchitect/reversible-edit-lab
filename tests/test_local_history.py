@@ -80,6 +80,10 @@ class GeometryTest(unittest.TestCase):
 
 
 class HistoryScoreTest(unittest.TestCase):
+    def test_numeric_storage_tracks_actual_source_types(self):
+        self.assertEqual(h.payload("rome"), dict(A=15360, BC=30720, memo=3072))
+        self.assertEqual(h.payload("memit"), dict(A=92160, BC=184320, memo=9216))
+
     def test_all_nine_contrasts_required_and_drift_withholds(self):
         controls = {m: {"B_final": {"delta": 1}} for m in h.PRIMARY}
         groups = {g: {"replay_vs": deepcopy(controls)} for g in ("wording", "novel", "conflict")}

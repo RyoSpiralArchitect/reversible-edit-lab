@@ -59,10 +59,24 @@ def require_parent(step, cases):
     return reg["runtime"]
 
 
-def prepare(engine, reader, cases, stream):
+def prepare(engine, reader, cases, stream, resume=False):
     destination = h.LOCAL / "inputs"
-    destination.mkdir(parents=True)
-    for arm, row in zip(p.arms(cases), read_lines(p.CACHE), strict=True):
+    schedule = list(zip(p.arms(cases), read_lines(p.CACHE), strict=True))
+    if resume:
+        prefix = h.OUT / "initial" / "prepare.jsonl"
+        interrupted = read(h.OUT / "initial" / "interruption.json")
+        first, = read_lines(prefix)
+        arm, row = schedule.pop(0)
+        check(digest(prefix) == interrupted["prefix_sha256"] and first["arm"] == list(arm)
+              and first["payload"] == h.payload(arm[1]) and first["source"] == row["files"]["stale"]
+              and interrupted["next_arm"] == list(schedule[0][0])
+              and {f.name: digest(f) for f in destination.iterdir()} == interrupted["prepared_files"]
+              == {label(arm) + ".npz": first["inputs"]}, "interrupted prefix drift")
+        stream.write(prefix.read_text())
+        stream.flush()
+    else:
+        destination.mkdir(parents=True)
+    for arm, row in schedule:
         source = source_path(arm)
         check(row["arm"] == list(arm) and digest(source) == row["files"]["stale"], "history mismatch")
         with np.load(source, allow_pickle=False) as data:
@@ -72,12 +86,15 @@ def prepare(engine, reader, cases, stream):
             memo = h.compile_b(engine, reader, question["prompt"], question["subject"], a, b)
             c = unpack(engine, data, "C")
         arrays = {**pack(b, "B"), **pack(c, "C"), **{"memo/" + n: v for n, v in memo.items()}}
-        check(all(x.dtype == np.float32 for x in [*arrays.values(), *pack(a, "A").values()]), "precision")
+        check(all(v.dtype == np.float32 for v in memo.values()) and
+              all(x.dtype == h.original_dtype(arm[1]) for tag, pairs in (("A", a), ("B", b), ("C", c))
+                  for x in pack(pairs, tag).values()), "precision")
         path = destination / (label(arm) + ".npz")
         with path.open("xb") as f:
             np.savez(f, **arrays)
         sizes = dict(A=sum(x.nbytes for x in pack(a, "A").values()), memo=sum(v.nbytes for v in memo.values()),
                      BC=sum(v.nbytes for tag, pairs in (("B", b), ("C", c)) for v in pack(pairs, tag).values()))
+        check(sizes == h.payload(arm[1]), "payload")
         engine.record(stream, dict(arm=arm, source=row["files"]["stale"], inputs=digest(path),
                                    payload=sizes, batch=h.SHAPE))
         print("prepare", label(arm), flush=True)
@@ -155,7 +172,9 @@ def evaluate(engine, reader, cases, stream):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("step", choices=("register", *h.STAGES))
+    parser.add_argument("--resume-first", action="store_true", help="only for the recorded initial interruption")
     args = worker_args(parser)
+    check(not args.resume_first or args.step == "prepare", "unexpected resume")
     if args.step == "compact":
         block_originals()
     check(not prior.git("status", "--porcelain"), "commit the previous stage first")
@@ -167,13 +186,15 @@ def main():
                                     runtime=engine.runtime()))
     runtime = require_parent(args.step, cases)
     path = h.OUT / (args.step + ".jsonl")
-    save(h.OUT / (args.step + ".started.json"), dict(utc=prior.utc(), commit=head))
+    save(h.OUT / (args.step + ".started.json"), dict(utc=prior.utc(), commit=head, resume_first=args.resume_first))
     with prior.worker(args, h.LOCAL, cases) as (engine, tok), engine.torch.no_grad():
         check(runtime == engine.runtime(), "runtime drift")
         reader = engine.Reader(args, tok)
         with path.open("x") as stream:
-            if args.step in ("prepare", "evaluate"):
-                (prepare if args.step == "prepare" else evaluate)(engine, reader, cases, stream)
+            if args.step == "prepare":
+                prepare(engine, reader, cases, stream, args.resume_first)
+            elif args.step == "evaluate":
+                evaluate(engine, reader, cases, stream)
             else:
                 write(engine, reader, cases, stream, args.step == "compact")
     save(h.OUT / (args.step + ".finished.json"), dict(utc=prior.utc(), sha256=digest(path)))

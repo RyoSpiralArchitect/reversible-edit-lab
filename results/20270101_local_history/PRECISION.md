@@ -1,0 +1,5 @@
+# Archive precision amendment before any compact or comparison write
+
+The first preparation stopped at the second arm after computing its B-only vector. The input check incorrectly required all factors to be FP32. Every original #19 stale cache was inspected against its recorded digest. All 24 ROME files contain FP32 factors and all 24 MEMIT files contain FP64 factors. Model weights and the proposed memo remain FP32. MEMIT's FP64 factors can make a pre-cast difference visible in installed weights, even if a generated answer is unchanged. The requirement for exact equivalence still applies.
+
+The initial registration, first row and failure receipt are preserved. Re-register the precision checks, numeric byte counts and prefix recovery. Preserve the first complete row verbatim, verify its private file and prepare the remaining 47. Charge the discarded MEMIT preparation forward separately (49 in all). No outcome was measured or used to change the design. The original source types remain intact. The direction, scoring, donor map, FP32 memo and stopping rules stay fixed.
