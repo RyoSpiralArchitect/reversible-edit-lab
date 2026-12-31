@@ -1,5 +1,6 @@
 """Regression examples from the independent replay review."""
 from pathlib import Path
+from copy import deepcopy
 import sys
 import unittest
 
@@ -23,6 +24,20 @@ class SupportTest(unittest.TestCase):
                     support.check_near(bank, include_replay=False)
             block["geo"][0] = first
 
+    def test_each_retired_block_and_group(self):
+        p = support.p
+        banks = [support.DEV, read(p.plan.PAST / "matched.json"), read(p.plan.PAST / "policy.json"),
+                 read(p.old.PREVIOUS / "sealed.json")["bank"], read(p.previous.CALIBRATION),
+                 read(p.previous.OUT / "prompts.json")["bank"]]
+        old = read(p.bc.OUT / "prompts.json")
+        bank = read(OUT / "prompts.json")
+        for retired in banks + [old["primary"]["bank"], old["extra"]]:
+            for group in ("geo", "lang"):
+                altered = deepcopy(bank)
+                altered["extra"][group][0] = retired[group][0]
+                with self.assertRaisesRegex(ValueError, "retired near shape in extra"):
+                    support.check_near(altered, include_replay=False)
+
     def test_comparison_support(self):
         rows = [dict(case="A", editor="rome", key=i, method=m, clean=i < 2, continuous=int(i == hit))
                 for m, hit in (("guard", 0), ("replay", 1)) for i in range(3)]
@@ -36,8 +51,9 @@ class SupportTest(unittest.TestCase):
         data = support.audit()
         for panel in ("wording", "novel"):
             passing = data[panel]["replay_passing_both"]
-            self.assertEqual(passing["any_miss"], 17 if panel == "wording" else 16)
-            self.assertEqual(passing["eligible"], 20 * passing["passing"])
+            self.assertEqual(passing, dict(passing=21, any_miss=17, eligible=420, missed=28, recovered=2)
+                             if panel == "wording" else
+                             dict(passing=22, any_miss=16, eligible=440, missed=30, recovered=7))
             for comparison in data[panel]["all"].values():
                 for group, n in [("near", 192), ("far", 288)]:
                     self.assertEqual((comparison[group]["eligible"], comparison[group]["n"]), (n, 576))
