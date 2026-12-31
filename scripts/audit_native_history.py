@@ -4,6 +4,7 @@ from collections import Counter
 import csv
 from datetime import datetime
 from hashlib import sha256
+import json
 from pathlib import Path
 import sys
 
@@ -28,6 +29,14 @@ def load(path, checksum):
 
 def same(left, right):
     return int(left.dtype == right.dtype and left.shape == right.shape and left.tobytes() == right.tobytes())
+
+
+def verify_requests(case, split):
+    """Rebuild the exact request bytes, including the preparation field whitelist."""
+    for k, request in (("AB", {f: case["B"][f] for f in ("prompt", "subject")}),
+                       ("BC", {f: case[f] for f in "BC"})):
+        payload = (json.dumps(request, indent=2, allow_nan=False) + "\n").encode()
+        check(sha256(payload).hexdigest() == split[k]["info"], "partition request mismatch")
 
 
 def local_rows(arm, case, split, prep, applied, inputs, compact, lock, reference):
@@ -85,6 +94,7 @@ def audit(local=False):
             p.arms(cases), *stages, history, inputs, compact, locks, read_lines(p.LOCK), strict=True):
         check(all(r["arm"] == list(arm) for r in (split, prep, app, original, fp, small, full, ref)), "order")
         layers = h.layers(arm[1])
+        verify_requests(cases[arm[0]], split)
         check(split["source"] == original["files"]["stale"] == fp["source"] and
               split["AB"] == prep["inputs"] and split["BC"] == app["inputs"]
               and all(is_sha(split[k][f]) for k in ("AB", "BC") for f in ("arrays", "info")), "split drift")

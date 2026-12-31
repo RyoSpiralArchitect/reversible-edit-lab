@@ -9,13 +9,25 @@ import check_history_release as release
 import local_history as h
 import one_pass_plan as p
 import run_native_history as native
-from audit_native_history import audit
+from audit_native_history import audit, verify_requests
 from reuse_tools import digest, read, read_lines
 import score_local_history as registered
 from tabulate_local_history import analyze, is_commit
 
 
 class HistoryReceipts(unittest.TestCase):
+    def test_request_reconstruction_and_displacement(self):
+        first = read_lines(native.OUT / "split.jsonl")[0]
+        case = read(p.MANIFEST)["cases"][first["arm"][0]]
+        verify_requests(case, first)
+        first["AB"]["info"] = "0"*64
+        with self.assertRaisesRegex(ValueError, "partition request"):
+            verify_requests(case, first)
+        with self.assertRaisesRegex(ValueError, "matched displacement"):
+            release.matched_bound(dict(a=5., projection=3., error=100000.))
+        release.matched_bound(dict(a=5., projection=3., error=8.))
+        self.assertEqual(release.additional_checks(), dict(matched_layers=96, checks=240, distinct=193))
+
     def test_scoped_identifier_adapter(self):
         self.assertTrue(is_commit("a" * 40))
         self.assertFalse(is_commit("a" * 64))

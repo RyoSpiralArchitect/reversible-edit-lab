@@ -2,6 +2,7 @@
 import argparse
 from datetime import datetime
 import hashlib
+import math
 from pathlib import Path
 import sys
 
@@ -13,6 +14,23 @@ from reuse_tools import check, digest, prior, read, read_lines
 from reversal_design import REF
 from tabulate_local_history import analyze
 from audit_native_history import audit
+
+
+def matched_bound(s):
+    """The difference of two perpendicular components of length q is at most 2q."""
+    q = math.sqrt(max(0., s["a"]**2 - s["projection"]**2))
+    check(0 <= s["error"] <= 2*q + 1e-8*max(1., s["a"]), "impossible matched displacement")
+
+
+def additional_checks():
+    rows = read_lines(h.OUT / "write.jsonl")
+    columns = [z for r in rows for z in r["variants"]["matched"]["geometry"].values()]
+    check(len(columns) == 96, "missing matched layer")
+    for z in columns:
+        matched_bound(z)
+    states = [r["clean"]["state"] for r in read_lines(h.OUT / "evaluate.jsonl")]
+    states += [r["variants"][m][k] for r in rows for m in ("without_a", "replay") for k in ("pre", "state")]
+    return dict(matched_layers=len(columns), checks=len(states), distinct=len(set(states)))
 
 
 def compare_protocols():
@@ -100,6 +118,7 @@ if __name__ == "__main__":
     parser.add_argument("--model", type=Path)
     opt = parser.parse_args()
     print("original prefix preserved", check_recovery())
+    print("supplemental checks", additional_checks())
     result, rows = analyze()
     print("checked rows", len(rows), result["checks"])
     print("source-precision check", audit()[0]["all_hashes_match"])
