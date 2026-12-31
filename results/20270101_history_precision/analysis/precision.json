@@ -1,0 +1,30 @@
+{
+  "editors": {
+    "rome": {
+      "arms": 24,
+      "layers": 24,
+      "native_bytes": 73728,
+      "fp32_bytes": 73728,
+      "original_bytes": 368640,
+      "bc_bytes": 737280,
+      "native_pre": 24,
+      "fp32_pre": 24,
+      "native_state": 24,
+      "fp32_state": 24
+    },
+    "memit": {
+      "arms": 24,
+      "layers": 72,
+      "native_bytes": 442368,
+      "fp32_bytes": 221184,
+      "original_bytes": 2211840,
+      "bc_bytes": 4423680,
+      "native_pre": 24,
+      "fp32_pre": 0,
+      "native_state": 24,
+      "fp32_state": 0
+    }
+  },
+  "all_hashes_match": true,
+  "max_residual": 1.3223198619150175e-07
+}

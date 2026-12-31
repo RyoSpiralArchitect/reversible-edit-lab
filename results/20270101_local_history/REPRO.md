@@ -12,7 +12,7 @@ r=work/check-history
 mkdir -p work && mkdir "$r"
 (cd "$d" && shasum -a 256 -c SHA256SUMS)
 (cd "$n" && shasum -a 256 -c SHA256SUMS)
-python -I scripts/score_local_history.py --out "$r/scores"
+python -I scripts/tabulate_local_history.py --out "$r/scores"
 python -I scripts/audit_native_history.py --out "$r/native"
 cmp "$r/scores/arms.csv" "$d/analysis/arms.csv"
 cmp "$r/scores/summary.json" "$d/analysis/summary.json"
@@ -21,7 +21,7 @@ python -I scripts/check_history_release.py
 python -I -m unittest discover -s tests -p 'test_*history*.py'
 ```
 
-With the original **full** Git history add `--git-history` to the release checker. It checks both source registrations and the predecessor chain for each stage. The first preparation stopped before writing the second row. See [the retained interruption](initial/interruption.json) and [the precision amendment](PRECISION.md). The first completed row is byte-identical in the resumed file. The failed preparation cost one extra B-only forward, charged separately. No directional or memo measurements preceded the amendment.
+Use the [export adapter](TABULATION.md) to check Git names separately from SHA-256 values. With the original **full** Git history add `--git-history` to the release checker. It checks both source registrations and the predecessor chain for each stage. The first preparation stopped before writing the second row. See [the retained interruption](initial/interruption.json) and [the precision amendment](PRECISION.md). The first completed row is byte-identical in the resumed file. The failed preparation cost one extra B-only forward, charged separately. No directional or memo readouts preceded the amendment.
 
 ## Reading the numbers
 
@@ -59,7 +59,10 @@ do
   git add "$d"
   git commit -m "Replicate history $step"
 done
-python -I scripts/score_local_history.py --out work/recomputed-history
+git restore --source="$release" -- scripts/tabulate_local_history.py
+git add scripts/tabulate_local_history.py
+git commit -m 'Include the identifier adapter for export'
+python -I scripts/tabulate_local_history.py --out work/recomputed-history
 git restore --source="$release" -- scripts/run_native_history.py scripts/audit_native_history.py "$n/DESIGN.md"
 git add scripts/run_native_history.py scripts/audit_native_history.py "$n/DESIGN.md"
 git commit -m 'Include the separate precision follow-up'

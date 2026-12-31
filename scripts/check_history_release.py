@@ -11,7 +11,7 @@ import one_pass_plan as p
 import run_native_history as run
 from reuse_tools import check, digest, prior, read, read_lines
 from reversal_design import REF
-from score_local_history import analyze
+from tabulate_local_history import analyze
 from audit_native_history import audit
 
 

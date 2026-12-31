@@ -17,6 +17,7 @@ import run_native_history as run
 from reuse_tools import check, digest, label, read, read_lines
 from reversal_design import save
 from score_local_history import is_sha, validate_lock
+from tabulate_local_history import is_commit
 
 
 def load(path, checksum):
@@ -69,7 +70,7 @@ def audit(local=False):
     for step in run.STEPS:
         path = run.OUT / (step + ".jsonl")
         begin, end = [read(run.OUT / f"{step}.{s}.json") for s in ("started", "finished")]
-        check(is_sha(begin["commit"]) and end["sha256"] == digest(path)
+        check(is_commit(begin["commit"]) and end["sha256"] == digest(path)
               and end["runner"] == digest(Path(run.__file__)) and end["runtime"] == read(h.REG)["runtime"],
               "precision stage drift")
         times.extend([datetime.fromisoformat(r["utc"]) for r in (begin, end)])
