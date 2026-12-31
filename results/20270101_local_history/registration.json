@@ -1,0 +1,292 @@
+{
+  "utc": "2026-12-31T18:39:12.343192+00:00",
+  "commit": "4a17392a5849f9721277c630a0667ed01f6c93d4",
+  "protocol": {
+    "sources": {
+      "results/20270101_local_history/DESIGN.md": "36101ba18648920f461150392a624255e98fd6c3580aa1006e65b45840b0fc87",
+      "results/20261221_single_pass/manifest.json": "d327e3c9f30684ceea99b92fccf81608f1f2ee737c7b03c6a6c800a53d4326ed",
+      "results/20261221_single_pass/cache.jsonl": "c1880b197c61ace0bfd0d5d8688e6c5f0c3383d90c67d1a4c7d46fd371092aeb",
+      "results/20261221_single_pass/writes.jsonl": "e7fce8148286826b5e66e85df0cad6ec0b87225e9848af0b980efa151fa6cede",
+      "results/20261221_single_pass/observations.jsonl": "5f40edb9556336d7c5ccf24488a692f352cb8742ebdb9df2680e1fc94dee7d30",
+      "results/20261221_single_pass/SHA256SUMS": "3e08c21c5be342fb090d548bc359518f77344f72b48f0e741022339dc0e7b2d1",
+      "results/20261221_single_pass/prompts.json": "40edf77a5597e76b4dd2b0e276f4bc60833aae075e1f89936617ddad6d8be5e6",
+      "results/20261221_single_pass/sealed.json": "79d5ef9505ccc55aa9779b0ab835fc649d4ec03e33f6dee2d37dad86c741422b",
+      "scripts/local_history.py": "946087f0cab915e429bbbfb512e712a157818a49b924fd73b026b4f6ff44234c",
+      "scripts/run_local_history.py": "30efebb55a9139b2a44dfc6ca64e186a99b2b5654b98c152881520083e95b0a2",
+      "scripts/score_local_history.py": "fcc88dc0e13adce5db323d0f59e28072dc27de7c828699618a6817fc56e95e21",
+      "scripts/run_holdout.py": "c24bf953ffbc07eba782e55258ef897a1647a725342db7dd4b2c0a9313e7f407",
+      "scripts/run_reversal.py": "99539e2548f71e209618706af42d27e47aaff970c4ac1ad90b748183f4176cc0",
+      "scripts/reversal_design.py": "893d33b45d3860a0ef18de2db2f2495b02e3e91f2adf08a6e80a9ba8e13e93e7",
+      "scripts/holdout_plan.py": "32fa734fd689d5ab3cfd249d4b3a504d5a52826d0e340a7831419555c2079e42",
+      "scripts/bc_plan.py": "7fbe586d3039842ccabd32d75702ee1b06a6ec77a399fa45bb9c2fb200d3e915",
+      "scripts/run_bc.py": "aaa3e89aa83d2777e65207a3571c74129e667508316bd850af7a78a546ca51f3",
+      "scripts/run_guard_b.py": "386088e85518f41321ac4b87648e4b62c358e60d4215c3a4cff2d15cdef083ff",
+      "scripts/run_knowledge.py": "00cb0d99aaa26658d9eeba5231a30060348a96784e9b459b30ffc0da4b03fa8a",
+      "scripts/knowledge_guard.py": "59721d977e6fc3973bc3c08257b4e2e37d72048bc53ba061450f194ef7cb45e2",
+      "scripts/tabulate_one_pass.py": "98c017d378d62328ae6f867171bf0e4cbbc6252905782ae91e4df855b01931c3"
+    },
+    "order": [
+      [
+        "transfer-ds1",
+        "rome"
+      ],
+      [
+        "transfer-ds1",
+        "memit"
+      ],
+      [
+        "transfer-ds2",
+        "rome"
+      ],
+      [
+        "transfer-ds2",
+        "memit"
+      ],
+      [
+        "transfer-dd1",
+        "rome"
+      ],
+      [
+        "transfer-dd1",
+        "memit"
+      ],
+      [
+        "transfer-dd2",
+        "rome"
+      ],
+      [
+        "transfer-dd2",
+        "memit"
+      ],
+      [
+        "transfer-cs1",
+        "rome"
+      ],
+      [
+        "transfer-cs1",
+        "memit"
+      ],
+      [
+        "transfer-cs2",
+        "rome"
+      ],
+      [
+        "transfer-cs2",
+        "memit"
+      ],
+      [
+        "transfer-cd1",
+        "rome"
+      ],
+      [
+        "transfer-cd1",
+        "memit"
+      ],
+      [
+        "transfer-cd2",
+        "rome"
+      ],
+      [
+        "transfer-cd2",
+        "memit"
+      ],
+      [
+        "transfer-rs1",
+        "rome"
+      ],
+      [
+        "transfer-rs1",
+        "memit"
+      ],
+      [
+        "transfer-rs2",
+        "rome"
+      ],
+      [
+        "transfer-rs2",
+        "memit"
+      ],
+      [
+        "transfer-rd1",
+        "rome"
+      ],
+      [
+        "transfer-rd1",
+        "memit"
+      ],
+      [
+        "transfer-rd2",
+        "rome"
+      ],
+      [
+        "transfer-rd2",
+        "memit"
+      ],
+      [
+        "novel-ds1",
+        "rome"
+      ],
+      [
+        "novel-ds1",
+        "memit"
+      ],
+      [
+        "novel-ds2",
+        "rome"
+      ],
+      [
+        "novel-ds2",
+        "memit"
+      ],
+      [
+        "novel-dd1",
+        "rome"
+      ],
+      [
+        "novel-dd1",
+        "memit"
+      ],
+      [
+        "novel-dd2",
+        "rome"
+      ],
+      [
+        "novel-dd2",
+        "memit"
+      ],
+      [
+        "novel-cs1",
+        "rome"
+      ],
+      [
+        "novel-cs1",
+        "memit"
+      ],
+      [
+        "novel-cs2",
+        "rome"
+      ],
+      [
+        "novel-cs2",
+        "memit"
+      ],
+      [
+        "novel-cd1",
+        "rome"
+      ],
+      [
+        "novel-cd1",
+        "memit"
+      ],
+      [
+        "novel-cd2",
+        "rome"
+      ],
+      [
+        "novel-cd2",
+        "memit"
+      ],
+      [
+        "novel-rs1",
+        "rome"
+      ],
+      [
+        "novel-rs1",
+        "memit"
+      ],
+      [
+        "novel-rs2",
+        "rome"
+      ],
+      [
+        "novel-rs2",
+        "memit"
+      ],
+      [
+        "novel-rd1",
+        "rome"
+      ],
+      [
+        "novel-rd1",
+        "memit"
+      ],
+      [
+        "novel-rd2",
+        "rome"
+      ],
+      [
+        "novel-rd2",
+        "memit"
+      ]
+    ],
+    "donors": {
+      "transfer-ds1": "transfer-ds2",
+      "transfer-ds2": "transfer-ds1",
+      "transfer-dd1": "transfer-dd2",
+      "transfer-dd2": "transfer-dd1",
+      "transfer-cs1": "transfer-cs2",
+      "transfer-cs2": "transfer-cs1",
+      "transfer-cd1": "transfer-cd2",
+      "transfer-cd2": "transfer-cd1",
+      "transfer-rs1": "transfer-rs2",
+      "transfer-rs2": "transfer-rs1",
+      "transfer-rd1": "transfer-rd2",
+      "transfer-rd2": "transfer-rd1",
+      "novel-ds1": "novel-ds2",
+      "novel-ds2": "novel-ds1",
+      "novel-dd1": "novel-dd2",
+      "novel-dd2": "novel-dd1",
+      "novel-cs1": "novel-cs2",
+      "novel-cs2": "novel-cs1",
+      "novel-cd1": "novel-cd2",
+      "novel-cd2": "novel-cd1",
+      "novel-rs1": "novel-rs2",
+      "novel-rs2": "novel-rs1",
+      "novel-rd1": "novel-rd2",
+      "novel-rd2": "novel-rd1"
+    },
+    "methods": [
+      "without_a",
+      "boost",
+      "radius",
+      "parallel",
+      "donor",
+      "matched",
+      "mirror",
+      "replay",
+      "memo"
+    ],
+    "primary": [
+      "boost",
+      "donor",
+      "matched"
+    ],
+    "shape": [
+      192,
+      15
+    ],
+    "stages": [
+      "prepare",
+      "compact",
+      "write",
+      "evaluate"
+    ],
+    "original_runtime": {
+      "python": "3.12.6",
+      "system": "26.4.1",
+      "device": "Apple M4",
+      "torch": "2.15.0",
+      "transformers": "5.22.2",
+      "numpy": "2.5.4"
+    },
+    "scope": "exposed diagnostic"
+  },
+  "runtime": {
+    "python": "3.12.6",
+    "system": "26.7.5",
+    "device": "Apple M4",
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "numpy": "2.5.4"
+  }
+}
