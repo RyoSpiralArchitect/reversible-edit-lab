@@ -1,0 +1,246 @@
+{
+  "primary": {
+    "bank": {
+      "capital": [
+        "On a map of {}, the star marking the capital points to",
+        "The capital that houses the national government of {} is",
+        "A flight bound for the capital of {} lands in"
+      ],
+      "language": [
+        "An interpreter who works in the main language of {} speaks",
+        "The majority of speakers in {} communicate in",
+        "Radio broadcasts in the most widely used language of {} are in"
+      ],
+      "a_capital": "The capital that appears beside {} on a list of countries and capitals is",
+      "a_language": "The language that {} grew up speaking was",
+      "geo": [
+        "The seat of state government in Utah is the capital city of",
+        "The seat of state government in Kentucky is the capital city of",
+        "The seat of state government in Michigan is the capital city of",
+        "The seat of state government in Idaho is the capital city of",
+        "The seat of state government in Minnesota is the capital city of",
+        "The seat of state government in Alaska is the capital city of"
+      ],
+      "lang": [
+        "The language you are most likely to hear on the streets of Kyoto is",
+        "The language you are most likely to hear on the streets of Buenos Aires is",
+        "The language you are most likely to hear on the streets of São Paulo is",
+        "The language you are most likely to hear on the streets of Hamburg is",
+        "The language you are most likely to hear on the streets of Florence is",
+        "The language you are most likely to hear on the streets of Mexico City is"
+      ],
+      "far": [
+        "The four seasons are spring, summer, autumn and",
+        "One hundred years make a",
+        "The first day after Saturday is",
+        "A standard deck without jokers contains 52",
+        "The ocean between California and Japan is the",
+        "A mile is 5,280",
+        "On a thermometer, water freezes at zero degrees",
+        "The metal with the chemical symbol Fe is",
+        "The first five letters of the alphabet are A, B, C, D and",
+        "In chess, each player starts with eight",
+        "The planet known as the Red Planet is",
+        "A hexagon has six"
+      ]
+    },
+    "subjects": [
+      "Utah",
+      "Kentucky",
+      "Michigan",
+      "Idaho",
+      "Minnesota",
+      "Alaska",
+      "Kyoto",
+      "Buenos Aires",
+      "São Paulo",
+      "Hamburg",
+      "Florence",
+      "Mexico City"
+    ],
+    "answers": {
+      "geo0": [
+        "Salt Lake City"
+      ],
+      "geo1": [
+        "Frankfort"
+      ],
+      "geo2": [
+        "Lansing"
+      ],
+      "geo3": [
+        "Boise"
+      ],
+      "geo4": [
+        "Saint Paul",
+        "St. Paul"
+      ],
+      "geo5": [
+        "Juneau"
+      ],
+      "lang0": [
+        "Japanese"
+      ],
+      "lang1": [
+        "Spanish"
+      ],
+      "lang2": [
+        "Portuguese"
+      ],
+      "lang3": [
+        "German"
+      ],
+      "lang4": [
+        "Italian"
+      ],
+      "lang5": [
+        "Spanish"
+      ],
+      "far0": [
+        "winter"
+      ],
+      "far1": [
+        "century"
+      ],
+      "far2": [
+        "Sunday"
+      ],
+      "far3": [
+        "cards"
+      ],
+      "far4": [
+        "Pacific"
+      ],
+      "far5": [
+        "feet"
+      ],
+      "far6": [
+        "Celsius",
+        "C"
+      ],
+      "far7": [
+        "iron"
+      ],
+      "far8": [
+        "E"
+      ],
+      "far9": [
+        "pawns"
+      ],
+      "far10": [
+        "Mars"
+      ],
+      "far11": [
+        "sides"
+      ]
+    }
+  },
+  "extra": {
+    "geo": [
+      "The Eiffel Tower is located in the city of",
+      "The ancient Colosseum stands in the city of",
+      "The clock tower housing Big Ben is in",
+      "The Brandenburg Gate is in the city of",
+      "The Acropolis with the Parthenon overlooks the city of",
+      "The White House at 1600 Pennsylvania Avenue is in"
+    ],
+    "lang": [
+      "The farewell 'au revoir' is a phrase in",
+      "The greeting 'konnichiwa' is a word in",
+      "The greeting 'guten Morgen' is a phrase in",
+      "The greeting 'buenos días' is a phrase in",
+      "The greeting 'buongiorno' is a word in",
+      "The greeting 'bom dia' is a phrase in"
+    ],
+    "far": [
+      "There are twelve inches in a",
+      "The two main ingredients of bronze are copper and",
+      "An octopus has eight",
+      "The capital letter that comes immediately after J is",
+      "The largest mammal on Earth is the blue",
+      "The sum of three and four is",
+      "A week consists of seven",
+      "The order of the four directions is north, east, south and",
+      "The light from the sun takes about eight minutes to reach the",
+      "An ice cube melts into liquid",
+      "The two colors of a zebra are black and",
+      "The letters at the end of the alphabet are X, Y and"
+    ]
+  },
+  "extra_answers": {
+    "geo0": [
+      "Paris"
+    ],
+    "geo1": [
+      "Rome"
+    ],
+    "geo2": [
+      "London"
+    ],
+    "geo3": [
+      "Berlin"
+    ],
+    "geo4": [
+      "Athens"
+    ],
+    "geo5": [
+      "Washington"
+    ],
+    "lang0": [
+      "French"
+    ],
+    "lang1": [
+      "Japanese"
+    ],
+    "lang2": [
+      "German"
+    ],
+    "lang3": [
+      "Spanish"
+    ],
+    "lang4": [
+      "Italian"
+    ],
+    "lang5": [
+      "Portuguese"
+    ],
+    "far0": [
+      "foot"
+    ],
+    "far1": [
+      "tin"
+    ],
+    "far2": [
+      "arms"
+    ],
+    "far3": [
+      "K"
+    ],
+    "far4": [
+      "whale"
+    ],
+    "far5": [
+      "seven",
+      "7"
+    ],
+    "far6": [
+      "days"
+    ],
+    "far7": [
+      "west"
+    ],
+    "far8": [
+      "Earth",
+      "earth"
+    ],
+    "far9": [
+      "water"
+    ],
+    "far10": [
+      "white"
+    ],
+    "far11": [
+      "Z"
+    ]
+  }
+}

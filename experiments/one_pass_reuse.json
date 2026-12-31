@@ -1,0 +1,141 @@
+{
+  "run": "20261221_single_pass",
+  "seed": 20261221,
+  "countries": [
+    "Andorra",
+    "Antigua and Barbuda",
+    "Benin",
+    "Burkina Faso",
+    "Comoros",
+    "Djibouti",
+    "Dominica",
+    "the Gambia",
+    "Mauritania",
+    "Mauritius",
+    "Nauru",
+    "Niger",
+    "Papua New Guinea",
+    "Seychelles",
+    "Sierra Leone",
+    "Somalia",
+    "Sri Lanka",
+    "the Bahamas",
+    "Bosnia and Herzegovina",
+    "Cabo Verde",
+    "the Central African Republic",
+    "Eswatini",
+    "Kiribati",
+    "the Marshall Islands",
+    "Micronesia",
+    "Monaco",
+    "Palau",
+    "Saint Lucia",
+    "San Marino",
+    "the Solomon Islands",
+    "Tonga",
+    "Tuvalu"
+  ],
+  "authors": [
+    "Louisa May Alcott",
+    "George Orwell",
+    "Jules Verne",
+    "James Joyce",
+    "Oscar Wilde",
+    "Herman Melville"
+  ],
+  "cities": [
+    "Portland",
+    "Cambridge",
+    "Seattle",
+    "Oxford",
+    "Philadelphia",
+    "Pittsburgh",
+    "Dallas",
+    "Nashville",
+    "Miami",
+    "Toledo",
+    "Birmingham",
+    "Memphis",
+    "Houston",
+    "Detroit",
+    "Buffalo",
+    "Manchester",
+    "Glasgow",
+    "Leicester",
+    "Liverpool",
+    "Leeds",
+    "Vancouver",
+    "Cleveland",
+    "Baltimore",
+    "Bristol",
+    "Newcastle",
+    "Montgomery",
+    "Oakland",
+    "Omaha",
+    "Charlotte",
+    "Charleston",
+    "Jacksonville",
+    "Orlando",
+    "Cincinnati",
+    "Indianapolis",
+    "Louisville",
+    "Dayton",
+    "Tampa",
+    "Minneapolis"
+  ],
+  "languages": [
+    "Vietnamese",
+    "Hungarian",
+    "Romanian",
+    "Turkish",
+    "Norwegian",
+    "Serbian",
+    "Croatian",
+    "Bulgarian",
+    "Icelandic",
+    "Indonesian",
+    "Ukrainian",
+    "Armenian",
+    "Georgian",
+    "Greek",
+    "Filipino"
+  ],
+  "aliases": {
+    "the Bahamas": [
+      "Bahamas"
+    ],
+    "the Gambia": [
+      "Gambia"
+    ],
+    "the Central African Republic": [
+      "Central African Republic"
+    ],
+    "the Marshall Islands": [
+      "Marshall Islands"
+    ],
+    "the Solomon Islands": [
+      "Solomon Islands"
+    ],
+    "Eswatini": [
+      "Swaziland"
+    ],
+    "Cabo Verde": [
+      "Cape Verde"
+    ],
+    "George Orwell": [
+      "Eric Blair"
+    ],
+    "Jules Verne": [
+      "J. Verne"
+    ],
+    "Louisa May Alcott": [
+      "L. M. Alcott"
+    ],
+    "Bosnia and Herzegovina": [
+      "Bosnia"
+    ],
+    "Micronesia": [
+      "Federated States of Micronesia"
+    ]
+  }
+}

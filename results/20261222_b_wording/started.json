@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-21T15:16:39.099820+00:00",
+  "commit": "ed4392c65499f44f7f56e54ac7d5fafa11149e3d",
+  "sources": {
+    "probe_b_wording.py": "1009ca31b4334156acf94e0395976678f2abbd8949fa8287b3b886052a03e272",
+    "DESIGN.md": "52f18849f08879613dccf8e6ef6ab31666f4687a47070bad9102493572b2441d",
+    "SHA256SUMS": "3e08c21c5be342fb090d548bc359518f77344f72b48f0e741022339dc0e7b2d1"
+  },
+  "runtime": {
+    "python": "3.12.6",
+    "system": "26.4.1",
+    "device": "Apple M4",
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "numpy": "2.5.4"
+  },
+  "clean": "c37d66b8f63b55c80b668925f04fc286e0eda3d15d14d9e8f4c9eecab1803b2b"
+}

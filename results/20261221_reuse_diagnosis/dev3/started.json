@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-21T14:32:52.786691+00:00",
+  "commit": "f3771f4df21c333b05dc4e28006d037dc14a6701",
+  "rules": [
+    "single",
+    "varied",
+    "wide",
+    "static"
+  ],
+  "panel": "20261221_bc_protection"
+}

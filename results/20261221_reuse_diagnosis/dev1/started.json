@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-21T14:25:51.467647+00:00",
+  "commit": "0e72f787f030ea07bc27af0c05da626c3d21bcb2",
+  "rules": [
+    "cached",
+    "carry_B",
+    "carry_BC",
+    "separate",
+    "subjects",
+    "compact",
+    "compact_B"
+  ],
+  "panel": "20261221_bc_protection"
+}

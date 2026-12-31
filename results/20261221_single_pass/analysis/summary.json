@@ -1,0 +1,5085 @@
+{
+  "wording": {
+    "all": {
+      "totals": {
+        "guard": {
+          "n": 24,
+          "A_return": 0,
+          "B_direct": 18,
+          "B_para": 44,
+          "C_direct": 23,
+          "C_para": 69,
+          "geo_changed": 108,
+          "median_geo_kl": 0.3784452414919569,
+          "lang_changed": 104,
+          "median_lang_kl": 0.13607381295798016,
+          "far_changed": 103,
+          "median_far_kl": 0.0096299354899415,
+          "B_before": 18,
+          "B_para_before": 44,
+          "B_retained": 18,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 24,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 17,
+          "passed": 8,
+          "failures": {
+            "joint": 7,
+            "far": 11,
+            "far_kl": 4,
+            "near": 7,
+            "B_para": 4
+          },
+          "chain_passed": 1,
+          "chain_failures": {
+            "joint": 7,
+            "near": 20,
+            "far": 18,
+            "geo_kl": 16,
+            "far_kl": 21,
+            "B_para": 4
+          },
+          "chain_geo_changed": 141,
+          "median_chain_geo_kl": 3.054247821750033,
+          "chain_lang_changed": 132,
+          "median_chain_lang_kl": 0.3398966829939716,
+          "chain_far_changed": 134,
+          "median_chain_far_kl": 0.03970388316012965,
+          "perfect": 6,
+          "near": {
+            "n": 576,
+            "clean": 192,
+            "before": 141,
+            "final": 131,
+            "kept_B": 125,
+            "kept_final": 116,
+            "continuous": 115,
+            "recovered": 1,
+            "lost_B": 67,
+            "lost_C": 10,
+            "kept_from_pre": 125,
+            "B_changed": 471,
+            "C_changed": 357,
+            "chain_changed": 498,
+            "median_B_kl": 0.1393964757918375,
+            "median_C_kl": 0.055576489649781874,
+            "median_chain_kl": 0.2259248808785217,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 576,
+            "clean": 288,
+            "before": 282,
+            "final": 286,
+            "kept_B": 279,
+            "kept_final": 280,
+            "continuous": 277,
+            "recovered": 3,
+            "lost_B": 9,
+            "lost_C": 2,
+            "kept_from_pre": 280,
+            "B_changed": 196,
+            "C_changed": 183,
+            "chain_changed": 250,
+            "median_B_kl": 0.020306026169441938,
+            "median_C_kl": 0.00751923117542942,
+            "median_chain_kl": 0.031068328613615734,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 1.03167724609375,
+          "B_margin": 1.0590362548828125,
+          "C_pre_margin": -9.359870910644531,
+          "C_margin": 3.207805633544922
+        },
+        "without_a": {
+          "n": 24,
+          "A_return": 0,
+          "B_direct": 17,
+          "B_para": 37,
+          "C_direct": 24,
+          "C_para": 67,
+          "geo_changed": 34,
+          "median_geo_kl": 0.013763625940154248,
+          "lang_changed": 68,
+          "median_lang_kl": 0.003296744597053022,
+          "far_changed": 30,
+          "median_far_kl": 0.001671858760796952,
+          "B_before": 17,
+          "B_para_before": 36,
+          "B_retained": 17,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 24,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 17,
+          "passed": 16,
+          "failures": {
+            "joint": 7,
+            "B_para": 6
+          },
+          "chain_passed": 15,
+          "chain_failures": {
+            "near": 1,
+            "joint": 7,
+            "B_para": 6,
+            "far": 1
+          },
+          "chain_geo_changed": 51,
+          "median_chain_geo_kl": 0.029247593738103095,
+          "chain_lang_changed": 93,
+          "median_chain_lang_kl": 0.006730323198953412,
+          "chain_far_changed": 33,
+          "median_chain_far_kl": 0.0037967735377437534,
+          "perfect": 3,
+          "near": {
+            "n": 576,
+            "clean": 192,
+            "before": 177,
+            "final": 169,
+            "kept_B": 171,
+            "kept_final": 163,
+            "continuous": 159,
+            "recovered": 4,
+            "lost_B": 21,
+            "lost_C": 12,
+            "kept_from_pre": 163,
+            "B_changed": 134,
+            "C_changed": 163,
+            "chain_changed": 213,
+            "median_B_kl": 0.0038903047769874893,
+            "median_C_kl": 0.005682730615688055,
+            "median_chain_kl": 0.01072942936488163,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 576,
+            "clean": 288,
+            "before": 286,
+            "final": 285,
+            "kept_B": 286,
+            "kept_final": 285,
+            "continuous": 284,
+            "recovered": 1,
+            "lost_B": 2,
+            "lost_C": 2,
+            "kept_from_pre": 284,
+            "B_changed": 55,
+            "C_changed": 65,
+            "chain_changed": 73,
+            "median_B_kl": 0.0009116207103099869,
+            "median_C_kl": 0.001447998122151939,
+            "median_chain_kl": 0.0027017517322484594,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 0.051326751708984375,
+          "B_margin": 0.080230712890625,
+          "C_pre_margin": -7.290672302246094,
+          "C_margin": 3.037670135498047
+        },
+        "replay": {
+          "n": 24,
+          "A_return": 0,
+          "B_direct": 24,
+          "B_para": 68,
+          "C_direct": 24,
+          "C_para": 67,
+          "geo_changed": 40,
+          "median_geo_kl": 0.014945219494142858,
+          "lang_changed": 64,
+          "median_lang_kl": 0.0029515312324954746,
+          "far_changed": 28,
+          "median_far_kl": 0.0017328027077422716,
+          "B_before": 24,
+          "B_para_before": 69,
+          "B_retained": 24,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 24,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 24,
+          "passed": 24,
+          "failures": {},
+          "chain_passed": 21,
+          "chain_failures": {
+            "near": 2,
+            "far": 1
+          },
+          "chain_geo_changed": 60,
+          "median_chain_geo_kl": 0.028156069291491552,
+          "chain_lang_changed": 96,
+          "median_chain_lang_kl": 0.009209051933424254,
+          "chain_far_changed": 36,
+          "median_chain_far_kl": 0.0045192949679453975,
+          "perfect": 16,
+          "near": {
+            "n": 576,
+            "clean": 192,
+            "before": 181,
+            "final": 170,
+            "kept_B": 172,
+            "kept_final": 164,
+            "continuous": 161,
+            "recovered": 3,
+            "lost_B": 20,
+            "lost_C": 11,
+            "kept_from_pre": 165,
+            "B_changed": 158,
+            "C_changed": 153,
+            "chain_changed": 225,
+            "median_B_kl": 0.005903528530344053,
+            "median_C_kl": 0.005671645040344068,
+            "median_chain_kl": 0.012243380932785798,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 576,
+            "clean": 288,
+            "before": 286,
+            "final": 285,
+            "kept_B": 286,
+            "kept_final": 285,
+            "continuous": 285,
+            "recovered": 0,
+            "lost_B": 2,
+            "lost_C": 1,
+            "kept_from_pre": 285,
+            "B_changed": 71,
+            "C_changed": 61,
+            "chain_changed": 86,
+            "median_B_kl": 0.0012679064478795848,
+            "median_C_kl": 0.0014759866286991313,
+            "median_chain_kl": 0.003186753483949021,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 3.2660560607910156,
+          "B_margin": 3.3244895935058594,
+          "C_pre_margin": -7.291740417480469,
+          "C_margin": 3.0466651916503906
+        },
+        "fresh": {
+          "n": 24,
+          "A_return": 0,
+          "B_direct": 23,
+          "B_para": 66,
+          "C_direct": 24,
+          "C_para": 67,
+          "geo_changed": 29,
+          "median_geo_kl": 0.010056485233582083,
+          "lang_changed": 70,
+          "median_lang_kl": 0.003163789377030216,
+          "far_changed": 24,
+          "median_far_kl": 0.0017854099553625512,
+          "B_before": 23,
+          "B_para_before": 67,
+          "B_retained": 23,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 24,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 23,
+          "passed": 23,
+          "failures": {
+            "joint": 1
+          },
+          "chain_passed": 23,
+          "chain_failures": {
+            "joint": 1
+          },
+          "chain_geo_changed": 43,
+          "median_chain_geo_kl": 0.021864822093938068,
+          "chain_lang_changed": 84,
+          "median_chain_lang_kl": 0.006828693554953446,
+          "chain_far_changed": 23,
+          "median_chain_far_kl": 0.0029370290378679014,
+          "perfect": 15,
+          "near": {
+            "n": 576,
+            "clean": 192,
+            "before": 178,
+            "final": 172,
+            "kept_B": 171,
+            "kept_final": 166,
+            "continuous": 162,
+            "recovered": 4,
+            "lost_B": 21,
+            "lost_C": 9,
+            "kept_from_pre": 167,
+            "B_changed": 133,
+            "C_changed": 154,
+            "chain_changed": 187,
+            "median_B_kl": 0.0036593970489454076,
+            "median_C_kl": 0.0047390198093077525,
+            "median_chain_kl": 0.009773992819729136,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 576,
+            "clean": 288,
+            "before": 287,
+            "final": 284,
+            "kept_B": 287,
+            "kept_final": 284,
+            "continuous": 284,
+            "recovered": 0,
+            "lost_B": 1,
+            "lost_C": 3,
+            "kept_from_pre": 284,
+            "B_changed": 54,
+            "C_changed": 66,
+            "chain_changed": 69,
+            "median_B_kl": 0.000853795364330132,
+            "median_C_kl": 0.0013491282581861224,
+            "median_chain_kl": 0.002333716705481493,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 3.321756362915039,
+          "B_margin": 3.4288978576660156,
+          "C_pre_margin": -7.275852203369141,
+          "C_margin": 3.1177291870117188
+        },
+        "prior_stale": {
+          "n": 24,
+          "A_return": 0,
+          "B_direct": 18,
+          "B_para": 36,
+          "C_direct": 23,
+          "C_para": 68,
+          "geo_changed": 54,
+          "median_geo_kl": 0.08188925910970749,
+          "lang_changed": 75,
+          "median_lang_kl": 0.010859511468301181,
+          "far_changed": 35,
+          "median_far_kl": 0.0015486737252198512,
+          "B_before": 18,
+          "B_para_before": 35,
+          "B_retained": 18,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 24,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 17,
+          "passed": 15,
+          "failures": {
+            "joint": 7,
+            "B_para": 6,
+            "far": 1,
+            "near": 1
+          },
+          "chain_passed": 15,
+          "chain_failures": {
+            "joint": 7,
+            "near": 1,
+            "B_para": 6,
+            "far": 1
+          },
+          "chain_geo_changed": 90,
+          "median_chain_geo_kl": 0.3607890267401639,
+          "chain_lang_changed": 90,
+          "median_chain_lang_kl": 0.019696838770447443,
+          "chain_far_changed": 49,
+          "median_chain_far_kl": 0.0044894818540406065,
+          "perfect": 3,
+          "near": {
+            "n": 576,
+            "clean": 192,
+            "before": 166,
+            "final": 159,
+            "kept_B": 155,
+            "kept_final": 148,
+            "continuous": 148,
+            "recovered": 0,
+            "lost_B": 37,
+            "lost_C": 7,
+            "kept_from_pre": 156,
+            "B_changed": 194,
+            "C_changed": 183,
+            "chain_changed": 253,
+            "median_B_kl": 0.006357387240495735,
+            "median_C_kl": 0.0105219924132356,
+            "median_chain_kl": 0.021032029922497995,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 576,
+            "clean": 288,
+            "before": 286,
+            "final": 284,
+            "kept_B": 286,
+            "kept_final": 284,
+            "continuous": 283,
+            "recovered": 1,
+            "lost_B": 2,
+            "lost_C": 3,
+            "kept_from_pre": 283,
+            "B_changed": 71,
+            "C_changed": 78,
+            "chain_changed": 102,
+            "median_B_kl": 0.001513750393170196,
+            "median_C_kl": 0.0015457200248279275,
+            "median_chain_kl": 0.003867911914002809,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": -0.03626251220703125,
+          "B_margin": -0.014179229736328125,
+          "C_pre_margin": -7.412353515625,
+          "C_margin": 3.221607208251953
+        },
+        "prior_fresh": {
+          "n": 24,
+          "A_return": 0,
+          "B_direct": 24,
+          "B_para": 65,
+          "C_direct": 24,
+          "C_para": 69,
+          "geo_changed": 70,
+          "median_geo_kl": 0.07658643278846576,
+          "lang_changed": 83,
+          "median_lang_kl": 0.011003230456575069,
+          "far_changed": 27,
+          "median_far_kl": 0.0013127128633516488,
+          "B_before": 24,
+          "B_para_before": 65,
+          "B_retained": 24,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 24,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 24,
+          "passed": 21,
+          "failures": {
+            "near": 2,
+            "far": 1
+          },
+          "chain_passed": 22,
+          "chain_failures": {
+            "near": 2
+          },
+          "chain_geo_changed": 103,
+          "median_chain_geo_kl": 0.25808984935260015,
+          "chain_lang_changed": 95,
+          "median_chain_lang_kl": 0.01930862019196801,
+          "chain_far_changed": 46,
+          "median_chain_far_kl": 0.0037376057098952873,
+          "perfect": 15,
+          "near": {
+            "n": 576,
+            "clean": 192,
+            "before": 186,
+            "final": 168,
+            "kept_B": 169,
+            "kept_final": 152,
+            "continuous": 152,
+            "recovered": 0,
+            "lost_B": 23,
+            "lost_C": 17,
+            "kept_from_pre": 163,
+            "B_changed": 180,
+            "C_changed": 201,
+            "chain_changed": 262,
+            "median_B_kl": 0.005679615134378608,
+            "median_C_kl": 0.009078242314608048,
+            "median_chain_kl": 0.02000113225371724,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 576,
+            "clean": 288,
+            "before": 287,
+            "final": 283,
+            "kept_B": 287,
+            "kept_final": 283,
+            "continuous": 283,
+            "recovered": 0,
+            "lost_B": 1,
+            "lost_C": 4,
+            "kept_from_pre": 283,
+            "B_changed": 69,
+            "C_changed": 64,
+            "chain_changed": 98,
+            "median_B_kl": 0.0014515199177227212,
+            "median_C_kl": 0.0013495673889139753,
+            "median_chain_kl": 0.0033391145542869044,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 3.4385108947753906,
+          "B_margin": 3.2800979614257812,
+          "C_pre_margin": -7.0289154052734375,
+          "C_margin": 3.5314674377441406
+        }
+      },
+      "replay_vs": {
+        "guard": {
+          "joint": {
+            "gained": 7,
+            "lost": 0,
+            "delta": 7,
+            "n": 24
+          },
+          "passed": {
+            "gained": 16,
+            "lost": 0,
+            "delta": 16,
+            "n": 24
+          },
+          "chain_passed": {
+            "gained": 20,
+            "lost": 0,
+            "delta": 20,
+            "n": 24
+          },
+          "B_direct": {
+            "gained": 6,
+            "lost": 0,
+            "delta": 6,
+            "n": 24
+          },
+          "C_direct": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1,
+            "n": 24
+          },
+          "B_before": {
+            "gained": 26,
+            "lost": 1,
+            "delta": 25,
+            "n": 72
+          },
+          "B_final": {
+            "gained": 24,
+            "lost": 0,
+            "delta": 24,
+            "n": 72
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 72
+          },
+          "C_final": {
+            "gained": 1,
+            "lost": 3,
+            "delta": -2,
+            "n": 72
+          },
+          "near": {
+            "gained": 47,
+            "lost": 1,
+            "delta": 46,
+            "n": 576
+          },
+          "far": {
+            "gained": 11,
+            "lost": 3,
+            "delta": 8,
+            "n": 576
+          }
+        },
+        "without_a": {
+          "joint": {
+            "gained": 7,
+            "lost": 0,
+            "delta": 7,
+            "n": 24
+          },
+          "passed": {
+            "gained": 8,
+            "lost": 0,
+            "delta": 8,
+            "n": 24
+          },
+          "chain_passed": {
+            "gained": 7,
+            "lost": 1,
+            "delta": 6,
+            "n": 24
+          },
+          "B_direct": {
+            "gained": 7,
+            "lost": 0,
+            "delta": 7,
+            "n": 24
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 24
+          },
+          "B_before": {
+            "gained": 33,
+            "lost": 0,
+            "delta": 33,
+            "n": 72
+          },
+          "B_final": {
+            "gained": 31,
+            "lost": 0,
+            "delta": 31,
+            "n": 72
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 72
+          },
+          "C_final": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 72
+          },
+          "near": {
+            "gained": 5,
+            "lost": 3,
+            "delta": 2,
+            "n": 576
+          },
+          "far": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1,
+            "n": 576
+          }
+        },
+        "fresh": {
+          "joint": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1,
+            "n": 24
+          },
+          "passed": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1,
+            "n": 24
+          },
+          "chain_passed": {
+            "gained": 1,
+            "lost": 3,
+            "delta": -2,
+            "n": 24
+          },
+          "B_direct": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1,
+            "n": 24
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 24
+          },
+          "B_before": {
+            "gained": 4,
+            "lost": 2,
+            "delta": 2,
+            "n": 72
+          },
+          "B_final": {
+            "gained": 5,
+            "lost": 3,
+            "delta": 2,
+            "n": 72
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 72
+          },
+          "C_final": {
+            "gained": 4,
+            "lost": 4,
+            "delta": 0,
+            "n": 72
+          },
+          "near": {
+            "gained": 5,
+            "lost": 6,
+            "delta": -1,
+            "n": 576
+          },
+          "far": {
+            "gained": 3,
+            "lost": 2,
+            "delta": 1,
+            "n": 576
+          }
+        },
+        "prior_stale": {
+          "joint": {
+            "gained": 7,
+            "lost": 0,
+            "delta": 7,
+            "n": 24
+          },
+          "passed": {
+            "gained": 9,
+            "lost": 0,
+            "delta": 9,
+            "n": 24
+          },
+          "chain_passed": {
+            "gained": 8,
+            "lost": 2,
+            "delta": 6,
+            "n": 24
+          },
+          "B_direct": {
+            "gained": 6,
+            "lost": 0,
+            "delta": 6,
+            "n": 24
+          },
+          "C_direct": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1,
+            "n": 24
+          },
+          "B_before": {
+            "gained": 34,
+            "lost": 0,
+            "delta": 34,
+            "n": 72
+          },
+          "B_final": {
+            "gained": 32,
+            "lost": 0,
+            "delta": 32,
+            "n": 72
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 72
+          },
+          "C_final": {
+            "gained": 2,
+            "lost": 3,
+            "delta": -1,
+            "n": 72
+          },
+          "near": {
+            "gained": 19,
+            "lost": 6,
+            "delta": 13,
+            "n": 576
+          },
+          "far": {
+            "gained": 3,
+            "lost": 1,
+            "delta": 2,
+            "n": 576
+          }
+        },
+        "prior_fresh": {
+          "joint": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 24
+          },
+          "passed": {
+            "gained": 3,
+            "lost": 0,
+            "delta": 3,
+            "n": 24
+          },
+          "chain_passed": {
+            "gained": 1,
+            "lost": 2,
+            "delta": -1,
+            "n": 24
+          },
+          "B_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 24
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 24
+          },
+          "B_before": {
+            "gained": 6,
+            "lost": 2,
+            "delta": 4,
+            "n": 72
+          },
+          "B_final": {
+            "gained": 7,
+            "lost": 4,
+            "delta": 3,
+            "n": 72
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 72
+          },
+          "C_final": {
+            "gained": 2,
+            "lost": 4,
+            "delta": -2,
+            "n": 72
+          },
+          "near": {
+            "gained": 19,
+            "lost": 10,
+            "delta": 9,
+            "n": 576
+          },
+          "far": {
+            "gained": 5,
+            "lost": 3,
+            "delta": 2,
+            "n": 576
+          }
+        }
+      },
+      "reference_drift": 0,
+      "verdict": {
+        "mechanism": true,
+        "strict": false,
+        "aggregate": {
+          "continuous": true,
+          "delta": {
+            "near": 46,
+            "far": 8
+          },
+          "edits": false,
+          "checks": {
+            "B_before": true,
+            "B_direct": true,
+            "C_direct": true,
+            "joint": true,
+            "B_para": true,
+            "C_para": false,
+            "A_present": true,
+            "B_to_C": true
+          },
+          "locality": true,
+          "overall": false
+        }
+      }
+    },
+    "rome": {
+      "totals": {
+        "guard": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 8,
+          "B_para": 21,
+          "C_direct": 11,
+          "C_para": 34,
+          "geo_changed": 53,
+          "median_geo_kl": 0.5122070302651013,
+          "lang_changed": 60,
+          "median_lang_kl": 0.1807947566084736,
+          "far_changed": 59,
+          "median_far_kl": 0.013592894141347973,
+          "B_before": 8,
+          "B_para_before": 21,
+          "B_retained": 8,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 7,
+          "passed": 3,
+          "failures": {
+            "joint": 5,
+            "far": 6,
+            "far_kl": 4,
+            "near": 5,
+            "B_para": 2
+          },
+          "chain_passed": 0,
+          "chain_failures": {
+            "joint": 5,
+            "near": 12,
+            "far": 10,
+            "geo_kl": 11,
+            "far_kl": 11,
+            "B_para": 2
+          },
+          "chain_geo_changed": 72,
+          "median_chain_geo_kl": 4.2602960911405106,
+          "chain_lang_changed": 69,
+          "median_chain_lang_kl": 0.45468846507309246,
+          "chain_far_changed": 76,
+          "median_chain_far_kl": 0.049543570293985754,
+          "perfect": 3,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 66,
+            "final": 60,
+            "kept_B": 59,
+            "kept_final": 53,
+            "continuous": 52,
+            "recovered": 1,
+            "lost_B": 37,
+            "lost_C": 7,
+            "kept_from_pre": 57,
+            "B_changed": 250,
+            "C_changed": 202,
+            "chain_changed": 261,
+            "median_B_kl": 0.2025533859716467,
+            "median_C_kl": 0.06860559318881237,
+            "median_chain_kl": 0.35517008902699476,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 139,
+            "final": 140,
+            "kept_B": 138,
+            "kept_final": 138,
+            "continuous": 136,
+            "recovered": 2,
+            "lost_B": 6,
+            "lost_C": 2,
+            "kept_from_pre": 137,
+            "B_changed": 106,
+            "C_changed": 106,
+            "chain_changed": 141,
+            "median_B_kl": 0.025162799276721628,
+            "median_C_kl": 0.013082964793397451,
+            "median_chain_kl": 0.04262350432658029,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 0.6320762634277344,
+          "B_margin": 0.6709136962890625,
+          "C_pre_margin": -9.879974365234375,
+          "C_margin": 3.3660411834716797
+        },
+        "without_a": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 8,
+          "B_para": 19,
+          "C_direct": 12,
+          "C_para": 35,
+          "geo_changed": 23,
+          "median_geo_kl": 0.017389979457926124,
+          "lang_changed": 44,
+          "median_lang_kl": 0.006757386319073366,
+          "far_changed": 24,
+          "median_far_kl": 0.0040197322688936485,
+          "B_before": 8,
+          "B_para_before": 18,
+          "B_retained": 8,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 8,
+          "passed": 8,
+          "failures": {
+            "joint": 4,
+            "B_para": 3
+          },
+          "chain_passed": 7,
+          "chain_failures": {
+            "near": 1,
+            "joint": 4,
+            "B_para": 3,
+            "far": 1
+          },
+          "chain_geo_changed": 33,
+          "median_chain_geo_kl": 0.04744695298057742,
+          "chain_lang_changed": 65,
+          "median_chain_lang_kl": 0.0131593463365541,
+          "chain_far_changed": 29,
+          "median_chain_far_kl": 0.006536508044401589,
+          "perfect": 3,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 89,
+            "final": 85,
+            "kept_B": 84,
+            "kept_final": 80,
+            "continuous": 78,
+            "recovered": 2,
+            "lost_B": 12,
+            "lost_C": 6,
+            "kept_from_pre": 81,
+            "B_changed": 97,
+            "C_changed": 109,
+            "chain_changed": 150,
+            "median_B_kl": 0.0084659458530983,
+            "median_C_kl": 0.011479361661386286,
+            "median_chain_kl": 0.022771518288906376,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 142,
+            "final": 142,
+            "kept_B": 142,
+            "kept_final": 142,
+            "continuous": 141,
+            "recovered": 1,
+            "lost_B": 2,
+            "lost_C": 1,
+            "kept_from_pre": 141,
+            "B_changed": 32,
+            "C_changed": 42,
+            "chain_changed": 48,
+            "median_B_kl": 0.0017476339049125292,
+            "median_C_kl": 0.00353462897521214,
+            "median_chain_kl": 0.006510342668950728,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 0.18487930297851562,
+          "B_margin": 0.2508850097656251,
+          "C_pre_margin": -7.26186752319336,
+          "C_margin": 3.0825843811035156
+        },
+        "replay": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 12,
+          "B_para": 34,
+          "C_direct": 12,
+          "C_para": 35,
+          "geo_changed": 27,
+          "median_geo_kl": 0.016974905276524482,
+          "lang_changed": 37,
+          "median_lang_kl": 0.007569396564915917,
+          "far_changed": 18,
+          "median_far_kl": 0.0040450398037488,
+          "B_before": 12,
+          "B_para_before": 34,
+          "B_retained": 12,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 12,
+          "passed": 12,
+          "failures": {},
+          "chain_passed": 9,
+          "chain_failures": {
+            "near": 2,
+            "far": 1
+          },
+          "chain_geo_changed": 39,
+          "median_chain_geo_kl": 0.049696699184479484,
+          "chain_lang_changed": 64,
+          "median_chain_lang_kl": 0.021146830994564828,
+          "chain_far_changed": 29,
+          "median_chain_far_kl": 0.007277489732626654,
+          "perfect": 10,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 90,
+            "final": 84,
+            "kept_B": 82,
+            "kept_final": 79,
+            "continuous": 77,
+            "recovered": 2,
+            "lost_B": 14,
+            "lost_C": 5,
+            "kept_from_pre": 80,
+            "B_changed": 118,
+            "C_changed": 105,
+            "chain_changed": 160,
+            "median_B_kl": 0.012654594193199977,
+            "median_C_kl": 0.012092224487415133,
+            "median_chain_kl": 0.024246879531172764,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 143,
+            "final": 142,
+            "kept_B": 143,
+            "kept_final": 142,
+            "continuous": 142,
+            "recovered": 0,
+            "lost_B": 1,
+            "lost_C": 1,
+            "kept_from_pre": 142,
+            "B_changed": 38,
+            "C_changed": 41,
+            "chain_changed": 52,
+            "median_B_kl": 0.0025204315718406808,
+            "median_C_kl": 0.003539536409758091,
+            "median_chain_kl": 0.006882476822460214,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 3.166534423828125,
+          "B_margin": 3.2615280151367188,
+          "C_pre_margin": -7.2559661865234375,
+          "C_margin": 3.089252471923828
+        },
+        "fresh": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 12,
+          "B_para": 31,
+          "C_direct": 12,
+          "C_para": 35,
+          "geo_changed": 20,
+          "median_geo_kl": 0.013647445864427532,
+          "lang_changed": 43,
+          "median_lang_kl": 0.004665757107713681,
+          "far_changed": 19,
+          "median_far_kl": 0.0029592694977495,
+          "B_before": 12,
+          "B_para_before": 32,
+          "B_retained": 12,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 12,
+          "passed": 12,
+          "failures": {},
+          "chain_passed": 12,
+          "chain_failures": {},
+          "chain_geo_changed": 30,
+          "median_chain_geo_kl": 0.034655874052892874,
+          "chain_lang_changed": 49,
+          "median_chain_lang_kl": 0.012435664935619107,
+          "chain_far_changed": 17,
+          "median_chain_far_kl": 0.0057522082624495395,
+          "perfect": 6,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 88,
+            "final": 83,
+            "kept_B": 84,
+            "kept_final": 79,
+            "continuous": 77,
+            "recovered": 2,
+            "lost_B": 12,
+            "lost_C": 7,
+            "kept_from_pre": 80,
+            "B_changed": 81,
+            "C_changed": 102,
+            "chain_changed": 123,
+            "median_B_kl": 0.00524740454876442,
+            "median_C_kl": 0.009240763750517638,
+            "median_chain_kl": 0.015836673060572216,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 143,
+            "final": 141,
+            "kept_B": 143,
+            "kept_final": 141,
+            "continuous": 141,
+            "recovered": 0,
+            "lost_B": 1,
+            "lost_C": 2,
+            "kept_from_pre": 141,
+            "B_changed": 30,
+            "C_changed": 40,
+            "chain_changed": 38,
+            "median_B_kl": 0.0011803591964537953,
+            "median_C_kl": 0.0026802359417313045,
+            "median_chain_kl": 0.004739005925742824,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 3.2623329162597656,
+          "B_margin": 3.3135852813720703,
+          "C_pre_margin": -7.275852203369141,
+          "C_margin": 3.4157028198242188
+        },
+        "prior_stale": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 8,
+          "B_para": 18,
+          "C_direct": 11,
+          "C_para": 34,
+          "geo_changed": 29,
+          "median_geo_kl": 0.12287638439338361,
+          "lang_changed": 46,
+          "median_lang_kl": 0.014601111313039171,
+          "far_changed": 21,
+          "median_far_kl": 0.00203906937334283,
+          "B_before": 8,
+          "B_para_before": 18,
+          "B_retained": 8,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 7,
+          "passed": 6,
+          "failures": {
+            "joint": 5,
+            "B_para": 3,
+            "far": 1,
+            "near": 1
+          },
+          "chain_passed": 6,
+          "chain_failures": {
+            "joint": 5,
+            "near": 1,
+            "B_para": 3,
+            "far": 1
+          },
+          "chain_geo_changed": 56,
+          "median_chain_geo_kl": 0.5333993689581175,
+          "chain_lang_changed": 48,
+          "median_chain_lang_kl": 0.029675462239426006,
+          "chain_far_changed": 30,
+          "median_chain_far_kl": 0.006333184768702807,
+          "perfect": 1,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 79,
+            "final": 78,
+            "kept_B": 72,
+            "kept_final": 70,
+            "continuous": 70,
+            "recovered": 0,
+            "lost_B": 24,
+            "lost_C": 2,
+            "kept_from_pre": 76,
+            "B_changed": 119,
+            "C_changed": 107,
+            "chain_changed": 152,
+            "median_B_kl": 0.010766489655962278,
+            "median_C_kl": 0.015523844343440032,
+            "median_chain_kl": 0.03135936689696284,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 142,
+            "final": 142,
+            "kept_B": 142,
+            "kept_final": 142,
+            "continuous": 141,
+            "recovered": 1,
+            "lost_B": 2,
+            "lost_C": 1,
+            "kept_from_pre": 141,
+            "B_changed": 40,
+            "C_changed": 47,
+            "chain_changed": 57,
+            "median_B_kl": 0.0023467556080235606,
+            "median_C_kl": 0.002284731538254349,
+            "median_chain_kl": 0.006167832193202982,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 0.13600921630859364,
+          "B_margin": 0.05992889404296864,
+          "C_pre_margin": -7.5377197265625,
+          "C_margin": 3.4750518798828125
+        },
+        "prior_fresh": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 12,
+          "B_para": 31,
+          "C_direct": 12,
+          "C_para": 36,
+          "geo_changed": 38,
+          "median_geo_kl": 0.10366598775265437,
+          "lang_changed": 50,
+          "median_lang_kl": 0.012904697458347825,
+          "far_changed": 20,
+          "median_far_kl": 0.002372847752387627,
+          "B_before": 12,
+          "B_para_before": 30,
+          "B_retained": 12,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 12,
+          "passed": 9,
+          "failures": {
+            "near": 2,
+            "far": 1
+          },
+          "chain_passed": 10,
+          "chain_failures": {
+            "near": 2
+          },
+          "chain_geo_changed": 55,
+          "median_chain_geo_kl": 0.27101444489339654,
+          "chain_lang_changed": 55,
+          "median_chain_lang_kl": 0.02389954243698353,
+          "chain_far_changed": 30,
+          "median_chain_far_kl": 0.004568462345277729,
+          "perfect": 7,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 94,
+            "final": 83,
+            "kept_B": 84,
+            "kept_final": 74,
+            "continuous": 74,
+            "recovered": 0,
+            "lost_B": 12,
+            "lost_C": 10,
+            "kept_from_pre": 80,
+            "B_changed": 98,
+            "C_changed": 118,
+            "chain_changed": 151,
+            "median_B_kl": 0.005889154319796525,
+            "median_C_kl": 0.013789242279340069,
+            "median_chain_kl": 0.026082637100190802,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 144,
+            "final": 140,
+            "kept_B": 144,
+            "kept_final": 140,
+            "continuous": 140,
+            "recovered": 0,
+            "lost_B": 0,
+            "lost_C": 4,
+            "kept_from_pre": 140,
+            "B_changed": 28,
+            "C_changed": 42,
+            "chain_changed": 54,
+            "median_B_kl": 0.0014156538039715705,
+            "median_C_kl": 0.002012145832070749,
+            "median_chain_kl": 0.004024385909204695,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 3.333881378173828,
+          "B_margin": 3.179973602294922,
+          "C_pre_margin": -7.020519256591797,
+          "C_margin": 3.7283935546875
+        }
+      },
+      "replay_vs": {
+        "guard": {
+          "joint": {
+            "gained": 5,
+            "lost": 0,
+            "delta": 5,
+            "n": 12
+          },
+          "passed": {
+            "gained": 9,
+            "lost": 0,
+            "delta": 9,
+            "n": 12
+          },
+          "chain_passed": {
+            "gained": 9,
+            "lost": 0,
+            "delta": 9,
+            "n": 12
+          },
+          "B_direct": {
+            "gained": 4,
+            "lost": 0,
+            "delta": 4,
+            "n": 12
+          },
+          "C_direct": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1,
+            "n": 12
+          },
+          "B_before": {
+            "gained": 14,
+            "lost": 1,
+            "delta": 13,
+            "n": 36
+          },
+          "B_final": {
+            "gained": 13,
+            "lost": 0,
+            "delta": 13,
+            "n": 36
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "C_final": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1,
+            "n": 36
+          },
+          "near": {
+            "gained": 26,
+            "lost": 1,
+            "delta": 25,
+            "n": 288
+          },
+          "far": {
+            "gained": 8,
+            "lost": 2,
+            "delta": 6,
+            "n": 288
+          }
+        },
+        "without_a": {
+          "joint": {
+            "gained": 4,
+            "lost": 0,
+            "delta": 4,
+            "n": 12
+          },
+          "passed": {
+            "gained": 4,
+            "lost": 0,
+            "delta": 4,
+            "n": 12
+          },
+          "chain_passed": {
+            "gained": 3,
+            "lost": 1,
+            "delta": 2,
+            "n": 12
+          },
+          "B_direct": {
+            "gained": 4,
+            "lost": 0,
+            "delta": 4,
+            "n": 12
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "B_before": {
+            "gained": 16,
+            "lost": 0,
+            "delta": 16,
+            "n": 36
+          },
+          "B_final": {
+            "gained": 15,
+            "lost": 0,
+            "delta": 15,
+            "n": 36
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "C_final": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "near": {
+            "gained": 1,
+            "lost": 2,
+            "delta": -1,
+            "n": 288
+          },
+          "far": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1,
+            "n": 288
+          }
+        },
+        "fresh": {
+          "joint": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "passed": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "chain_passed": {
+            "gained": 0,
+            "lost": 3,
+            "delta": -3,
+            "n": 12
+          },
+          "B_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "B_before": {
+            "gained": 3,
+            "lost": 1,
+            "delta": 2,
+            "n": 36
+          },
+          "B_final": {
+            "gained": 4,
+            "lost": 1,
+            "delta": 3,
+            "n": 36
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "C_final": {
+            "gained": 1,
+            "lost": 1,
+            "delta": 0,
+            "n": 36
+          },
+          "near": {
+            "gained": 2,
+            "lost": 2,
+            "delta": 0,
+            "n": 288
+          },
+          "far": {
+            "gained": 2,
+            "lost": 1,
+            "delta": 1,
+            "n": 288
+          }
+        },
+        "prior_stale": {
+          "joint": {
+            "gained": 5,
+            "lost": 0,
+            "delta": 5,
+            "n": 12
+          },
+          "passed": {
+            "gained": 6,
+            "lost": 0,
+            "delta": 6,
+            "n": 12
+          },
+          "chain_passed": {
+            "gained": 5,
+            "lost": 2,
+            "delta": 3,
+            "n": 12
+          },
+          "B_direct": {
+            "gained": 4,
+            "lost": 0,
+            "delta": 4,
+            "n": 12
+          },
+          "C_direct": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1,
+            "n": 12
+          },
+          "B_before": {
+            "gained": 16,
+            "lost": 0,
+            "delta": 16,
+            "n": 36
+          },
+          "B_final": {
+            "gained": 16,
+            "lost": 0,
+            "delta": 16,
+            "n": 36
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "C_final": {
+            "gained": 2,
+            "lost": 1,
+            "delta": 1,
+            "n": 36
+          },
+          "near": {
+            "gained": 10,
+            "lost": 3,
+            "delta": 7,
+            "n": 288
+          },
+          "far": {
+            "gained": 2,
+            "lost": 1,
+            "delta": 1,
+            "n": 288
+          }
+        },
+        "prior_fresh": {
+          "joint": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "passed": {
+            "gained": 3,
+            "lost": 0,
+            "delta": 3,
+            "n": 12
+          },
+          "chain_passed": {
+            "gained": 1,
+            "lost": 2,
+            "delta": -1,
+            "n": 12
+          },
+          "B_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "B_before": {
+            "gained": 5,
+            "lost": 1,
+            "delta": 4,
+            "n": 36
+          },
+          "B_final": {
+            "gained": 5,
+            "lost": 2,
+            "delta": 3,
+            "n": 36
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "C_final": {
+            "gained": 0,
+            "lost": 1,
+            "delta": -1,
+            "n": 36
+          },
+          "near": {
+            "gained": 10,
+            "lost": 7,
+            "delta": 3,
+            "n": 288
+          },
+          "far": {
+            "gained": 4,
+            "lost": 2,
+            "delta": 2,
+            "n": 288
+          }
+        }
+      },
+      "reference_drift": 0,
+      "verdict": {
+        "mechanism": true,
+        "strict": false,
+        "aggregate": {
+          "continuous": true,
+          "delta": {
+            "near": 25,
+            "far": 6
+          },
+          "edits": true,
+          "checks": {
+            "B_before": true,
+            "B_direct": true,
+            "C_direct": true,
+            "joint": true,
+            "B_para": true,
+            "C_para": true,
+            "A_present": true,
+            "B_to_C": true
+          },
+          "locality": true,
+          "overall": true
+        }
+      }
+    },
+    "memit": {
+      "totals": {
+        "guard": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 10,
+          "B_para": 23,
+          "C_direct": 12,
+          "C_para": 35,
+          "geo_changed": 55,
+          "median_geo_kl": 0.35595475666003784,
+          "lang_changed": 44,
+          "median_lang_kl": 0.07444522973984365,
+          "far_changed": 44,
+          "median_far_kl": 0.005476335562825539,
+          "B_before": 10,
+          "B_para_before": 23,
+          "B_retained": 10,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 10,
+          "passed": 5,
+          "failures": {
+            "far": 5,
+            "near": 2,
+            "joint": 2,
+            "B_para": 2
+          },
+          "chain_passed": 1,
+          "chain_failures": {
+            "near": 8,
+            "far": 8,
+            "geo_kl": 5,
+            "far_kl": 10,
+            "joint": 2,
+            "B_para": 2
+          },
+          "chain_geo_changed": 69,
+          "median_chain_geo_kl": 1.6067452148144683,
+          "chain_lang_changed": 63,
+          "median_chain_lang_kl": 0.20369681121921926,
+          "chain_far_changed": 58,
+          "median_chain_far_kl": 0.027770723482092904,
+          "perfect": 3,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 75,
+            "final": 71,
+            "kept_B": 66,
+            "kept_final": 63,
+            "continuous": 63,
+            "recovered": 0,
+            "lost_B": 30,
+            "lost_C": 3,
+            "kept_from_pre": 68,
+            "B_changed": 221,
+            "C_changed": 155,
+            "chain_changed": 237,
+            "median_B_kl": 0.08342777798330414,
+            "median_C_kl": 0.03907989596390647,
+            "median_chain_kl": 0.141995796709458,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 143,
+            "final": 146,
+            "kept_B": 141,
+            "kept_final": 142,
+            "continuous": 141,
+            "recovered": 1,
+            "lost_B": 3,
+            "lost_C": 0,
+            "kept_from_pre": 143,
+            "B_changed": 90,
+            "C_changed": 77,
+            "chain_changed": 109,
+            "median_B_kl": 0.016511996061916327,
+            "median_C_kl": 0.004518804060252184,
+            "median_chain_kl": 0.024491781663804453,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 1.2660598754882812,
+          "B_margin": 1.1284103393554688,
+          "C_pre_margin": -9.039302825927734,
+          "C_margin": 3.0075607299804688
+        },
+        "without_a": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 9,
+          "B_para": 18,
+          "C_direct": 12,
+          "C_para": 32,
+          "geo_changed": 11,
+          "median_geo_kl": 0.006130448646038022,
+          "lang_changed": 24,
+          "median_lang_kl": 0.001551610051279211,
+          "far_changed": 6,
+          "median_far_kl": 0.0007701212226568214,
+          "B_before": 9,
+          "B_para_before": 18,
+          "B_retained": 9,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 9,
+          "passed": 8,
+          "failures": {
+            "joint": 3,
+            "B_para": 3
+          },
+          "chain_passed": 8,
+          "chain_failures": {
+            "joint": 3,
+            "B_para": 3
+          },
+          "chain_geo_changed": 18,
+          "median_chain_geo_kl": 0.010325962127056932,
+          "chain_lang_changed": 28,
+          "median_chain_lang_kl": 0.0030469182517601457,
+          "chain_far_changed": 4,
+          "median_chain_far_kl": 0.001376766868430356,
+          "perfect": 0,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 88,
+            "final": 84,
+            "kept_B": 87,
+            "kept_final": 83,
+            "continuous": 81,
+            "recovered": 2,
+            "lost_B": 9,
+            "lost_C": 6,
+            "kept_from_pre": 82,
+            "B_changed": 37,
+            "C_changed": 54,
+            "chain_changed": 63,
+            "median_B_kl": 0.001822818821929576,
+            "median_C_kl": 0.002664605895469286,
+            "median_chain_kl": 0.004903010757358529,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 144,
+            "final": 143,
+            "kept_B": 144,
+            "kept_final": 143,
+            "continuous": 143,
+            "recovered": 0,
+            "lost_B": 0,
+            "lost_C": 1,
+            "kept_from_pre": 143,
+            "B_changed": 23,
+            "C_changed": 23,
+            "chain_changed": 25,
+            "median_B_kl": 0.0004426408560890961,
+            "median_C_kl": 0.0006854510802225874,
+            "median_chain_kl": 0.001226567517647804,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 0.051326751708984375,
+          "B_margin": 0.04055023193359364,
+          "C_pre_margin": -7.304603576660156,
+          "C_margin": 2.899982452392578
+        },
+        "replay": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 12,
+          "B_para": 34,
+          "C_direct": 12,
+          "C_para": 32,
+          "geo_changed": 13,
+          "median_geo_kl": 0.006703662465625371,
+          "lang_changed": 27,
+          "median_lang_kl": 0.0016538251879098672,
+          "far_changed": 10,
+          "median_far_kl": 0.0007871465525798774,
+          "B_before": 12,
+          "B_para_before": 35,
+          "B_retained": 12,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 12,
+          "passed": 12,
+          "failures": {},
+          "chain_passed": 12,
+          "chain_failures": {},
+          "chain_geo_changed": 21,
+          "median_chain_geo_kl": 0.01502131168440674,
+          "chain_lang_changed": 32,
+          "median_chain_lang_kl": 0.004110722376497764,
+          "chain_far_changed": 7,
+          "median_chain_far_kl": 0.0017299719848703479,
+          "perfect": 6,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 91,
+            "final": 86,
+            "kept_B": 90,
+            "kept_final": 85,
+            "continuous": 84,
+            "recovered": 1,
+            "lost_B": 6,
+            "lost_C": 6,
+            "kept_from_pre": 85,
+            "B_changed": 40,
+            "C_changed": 48,
+            "chain_changed": 65,
+            "median_B_kl": 0.0026842717756456595,
+            "median_C_kl": 0.0025893531328939675,
+            "median_chain_kl": 0.0055931726899399944,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 143,
+            "final": 143,
+            "kept_B": 143,
+            "kept_final": 143,
+            "continuous": 143,
+            "recovered": 0,
+            "lost_B": 1,
+            "lost_C": 0,
+            "kept_from_pre": 143,
+            "B_changed": 33,
+            "C_changed": 20,
+            "chain_changed": 34,
+            "median_B_kl": 0.0007370281321780936,
+            "median_C_kl": 0.0006871780526927214,
+            "median_chain_kl": 0.0013529183383693924,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 3.2916526794433594,
+          "B_margin": 3.382030487060547,
+          "C_pre_margin": -7.318763732910156,
+          "C_margin": 2.928272247314453
+        },
+        "fresh": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 11,
+          "B_para": 35,
+          "C_direct": 12,
+          "C_para": 32,
+          "geo_changed": 9,
+          "median_geo_kl": 0.007636855654069762,
+          "lang_changed": 27,
+          "median_lang_kl": 0.001663876282312164,
+          "far_changed": 5,
+          "median_far_kl": 0.000839800922186128,
+          "B_before": 11,
+          "B_para_before": 35,
+          "B_retained": 11,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 11,
+          "passed": 11,
+          "failures": {
+            "joint": 1
+          },
+          "chain_passed": 11,
+          "chain_failures": {
+            "joint": 1
+          },
+          "chain_geo_changed": 13,
+          "median_chain_geo_kl": 0.013696401106109436,
+          "chain_lang_changed": 35,
+          "median_chain_lang_kl": 0.005985401947531832,
+          "chain_far_changed": 6,
+          "median_chain_far_kl": 0.0015430757059541294,
+          "perfect": 9,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 90,
+            "final": 89,
+            "kept_B": 87,
+            "kept_final": 87,
+            "continuous": 85,
+            "recovered": 2,
+            "lost_B": 9,
+            "lost_C": 2,
+            "kept_from_pre": 87,
+            "B_changed": 52,
+            "C_changed": 52,
+            "chain_changed": 64,
+            "median_B_kl": 0.002299128536610673,
+            "median_C_kl": 0.002563533682617657,
+            "median_chain_kl": 0.005988571281518838,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 144,
+            "final": 143,
+            "kept_B": 144,
+            "kept_final": 143,
+            "continuous": 143,
+            "recovered": 0,
+            "lost_B": 0,
+            "lost_C": 1,
+            "kept_from_pre": 143,
+            "B_changed": 24,
+            "C_changed": 26,
+            "chain_changed": 31,
+            "median_B_kl": 0.0006203149663390852,
+            "median_C_kl": 0.0007070931791729444,
+            "median_chain_kl": 0.0012321248349621548,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 3.3959617614746094,
+          "B_margin": 3.5101394653320312,
+          "C_pre_margin": -7.27783203125,
+          "C_margin": 3.0233535766601562
+        },
+        "prior_stale": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 10,
+          "B_para": 18,
+          "C_direct": 12,
+          "C_para": 34,
+          "geo_changed": 25,
+          "median_geo_kl": 0.05810055693881323,
+          "lang_changed": 29,
+          "median_lang_kl": 0.009186406907505048,
+          "far_changed": 14,
+          "median_far_kl": 0.0010770387301346483,
+          "B_before": 10,
+          "B_para_before": 17,
+          "B_retained": 10,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 10,
+          "passed": 9,
+          "failures": {
+            "B_para": 3,
+            "joint": 2
+          },
+          "chain_passed": 9,
+          "chain_failures": {
+            "B_para": 3,
+            "joint": 2
+          },
+          "chain_geo_changed": 34,
+          "median_chain_geo_kl": 0.15090403865553054,
+          "chain_lang_changed": 42,
+          "median_chain_lang_kl": 0.013322770671142573,
+          "chain_far_changed": 19,
+          "median_chain_far_kl": 0.002886906027585269,
+          "perfect": 2,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 87,
+            "final": 81,
+            "kept_B": 83,
+            "kept_final": 78,
+            "continuous": 78,
+            "recovered": 0,
+            "lost_B": 13,
+            "lost_C": 5,
+            "kept_from_pre": 80,
+            "B_changed": 75,
+            "C_changed": 76,
+            "chain_changed": 101,
+            "median_B_kl": 0.0036023782039785886,
+            "median_C_kl": 0.00699213485668085,
+            "median_chain_kl": 0.012778694773861374,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 144,
+            "final": 142,
+            "kept_B": 144,
+            "kept_final": 142,
+            "continuous": 142,
+            "recovered": 0,
+            "lost_B": 0,
+            "lost_C": 2,
+            "kept_from_pre": 142,
+            "B_changed": 31,
+            "C_changed": 31,
+            "chain_changed": 45,
+            "median_B_kl": 0.0010211003069893906,
+            "median_C_kl": 0.0011133832428876257,
+            "median_chain_kl": 0.002488157006019882,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": -0.0441741943359375,
+          "B_margin": -0.014179229736328125,
+          "C_pre_margin": -7.2662811279296875,
+          "C_margin": 3.018108367919922
+        },
+        "prior_fresh": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 12,
+          "B_para": 34,
+          "C_direct": 12,
+          "C_para": 33,
+          "geo_changed": 32,
+          "median_geo_kl": 0.06210145444162584,
+          "lang_changed": 33,
+          "median_lang_kl": 0.008764467140367748,
+          "far_changed": 7,
+          "median_far_kl": 0.0009026826616759867,
+          "B_before": 12,
+          "B_para_before": 35,
+          "B_retained": 12,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 12,
+          "passed": 12,
+          "failures": {},
+          "chain_passed": 12,
+          "chain_failures": {},
+          "chain_geo_changed": 48,
+          "median_chain_geo_kl": 0.2405324516355042,
+          "chain_lang_changed": 40,
+          "median_chain_lang_kl": 0.015119963632262604,
+          "chain_far_changed": 16,
+          "median_chain_far_kl": 0.002861157398850486,
+          "perfect": 8,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 92,
+            "final": 85,
+            "kept_B": 85,
+            "kept_final": 78,
+            "continuous": 78,
+            "recovered": 0,
+            "lost_B": 11,
+            "lost_C": 7,
+            "kept_from_pre": 83,
+            "B_changed": 82,
+            "C_changed": 83,
+            "chain_changed": 111,
+            "median_B_kl": 0.005627343035883948,
+            "median_C_kl": 0.006732742482835675,
+            "median_chain_kl": 0.014448439500570861,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 143,
+            "final": 143,
+            "kept_B": 143,
+            "kept_final": 143,
+            "continuous": 143,
+            "recovered": 0,
+            "lost_B": 1,
+            "lost_C": 0,
+            "kept_from_pre": 143,
+            "B_changed": 41,
+            "C_changed": 22,
+            "chain_changed": 44,
+            "median_B_kl": 0.0014925565933248028,
+            "median_C_kl": 0.0010016658796548864,
+            "median_chain_kl": 0.002735722866755247,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 3.444782257080078,
+          "B_margin": 3.3806705474853516,
+          "C_pre_margin": -7.0289154052734375,
+          "C_margin": 3.4760894775390625
+        }
+      },
+      "replay_vs": {
+        "guard": {
+          "joint": {
+            "gained": 2,
+            "lost": 0,
+            "delta": 2,
+            "n": 12
+          },
+          "passed": {
+            "gained": 7,
+            "lost": 0,
+            "delta": 7,
+            "n": 12
+          },
+          "chain_passed": {
+            "gained": 11,
+            "lost": 0,
+            "delta": 11,
+            "n": 12
+          },
+          "B_direct": {
+            "gained": 2,
+            "lost": 0,
+            "delta": 2,
+            "n": 12
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "B_before": {
+            "gained": 12,
+            "lost": 0,
+            "delta": 12,
+            "n": 36
+          },
+          "B_final": {
+            "gained": 11,
+            "lost": 0,
+            "delta": 11,
+            "n": 36
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "C_final": {
+            "gained": 0,
+            "lost": 3,
+            "delta": -3,
+            "n": 36
+          },
+          "near": {
+            "gained": 21,
+            "lost": 0,
+            "delta": 21,
+            "n": 288
+          },
+          "far": {
+            "gained": 3,
+            "lost": 1,
+            "delta": 2,
+            "n": 288
+          }
+        },
+        "without_a": {
+          "joint": {
+            "gained": 3,
+            "lost": 0,
+            "delta": 3,
+            "n": 12
+          },
+          "passed": {
+            "gained": 4,
+            "lost": 0,
+            "delta": 4,
+            "n": 12
+          },
+          "chain_passed": {
+            "gained": 4,
+            "lost": 0,
+            "delta": 4,
+            "n": 12
+          },
+          "B_direct": {
+            "gained": 3,
+            "lost": 0,
+            "delta": 3,
+            "n": 12
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "B_before": {
+            "gained": 17,
+            "lost": 0,
+            "delta": 17,
+            "n": 36
+          },
+          "B_final": {
+            "gained": 16,
+            "lost": 0,
+            "delta": 16,
+            "n": 36
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "C_final": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "near": {
+            "gained": 4,
+            "lost": 1,
+            "delta": 3,
+            "n": 288
+          },
+          "far": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 288
+          }
+        },
+        "fresh": {
+          "joint": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1,
+            "n": 12
+          },
+          "passed": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1,
+            "n": 12
+          },
+          "chain_passed": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1,
+            "n": 12
+          },
+          "B_direct": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1,
+            "n": 12
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "B_before": {
+            "gained": 1,
+            "lost": 1,
+            "delta": 0,
+            "n": 36
+          },
+          "B_final": {
+            "gained": 1,
+            "lost": 2,
+            "delta": -1,
+            "n": 36
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "C_final": {
+            "gained": 3,
+            "lost": 3,
+            "delta": 0,
+            "n": 36
+          },
+          "near": {
+            "gained": 3,
+            "lost": 4,
+            "delta": -1,
+            "n": 288
+          },
+          "far": {
+            "gained": 1,
+            "lost": 1,
+            "delta": 0,
+            "n": 288
+          }
+        },
+        "prior_stale": {
+          "joint": {
+            "gained": 2,
+            "lost": 0,
+            "delta": 2,
+            "n": 12
+          },
+          "passed": {
+            "gained": 3,
+            "lost": 0,
+            "delta": 3,
+            "n": 12
+          },
+          "chain_passed": {
+            "gained": 3,
+            "lost": 0,
+            "delta": 3,
+            "n": 12
+          },
+          "B_direct": {
+            "gained": 2,
+            "lost": 0,
+            "delta": 2,
+            "n": 12
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "B_before": {
+            "gained": 18,
+            "lost": 0,
+            "delta": 18,
+            "n": 36
+          },
+          "B_final": {
+            "gained": 16,
+            "lost": 0,
+            "delta": 16,
+            "n": 36
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "C_final": {
+            "gained": 0,
+            "lost": 2,
+            "delta": -2,
+            "n": 36
+          },
+          "near": {
+            "gained": 9,
+            "lost": 3,
+            "delta": 6,
+            "n": 288
+          },
+          "far": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1,
+            "n": 288
+          }
+        },
+        "prior_fresh": {
+          "joint": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "passed": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "chain_passed": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "B_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "B_before": {
+            "gained": 1,
+            "lost": 1,
+            "delta": 0,
+            "n": 36
+          },
+          "B_final": {
+            "gained": 2,
+            "lost": 2,
+            "delta": 0,
+            "n": 36
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "C_final": {
+            "gained": 2,
+            "lost": 3,
+            "delta": -1,
+            "n": 36
+          },
+          "near": {
+            "gained": 9,
+            "lost": 3,
+            "delta": 6,
+            "n": 288
+          },
+          "far": {
+            "gained": 1,
+            "lost": 1,
+            "delta": 0,
+            "n": 288
+          }
+        }
+      },
+      "reference_drift": 0,
+      "verdict": {
+        "mechanism": true,
+        "strict": true,
+        "aggregate": {
+          "continuous": true,
+          "delta": {
+            "near": 21,
+            "far": 2
+          },
+          "edits": false,
+          "checks": {
+            "B_before": true,
+            "B_direct": true,
+            "C_direct": true,
+            "joint": true,
+            "B_para": true,
+            "C_para": false,
+            "A_present": true,
+            "B_to_C": true
+          },
+          "locality": true,
+          "overall": false
+        }
+      }
+    }
+  },
+  "novel": {
+    "all": {
+      "totals": {
+        "guard": {
+          "n": 24,
+          "A_return": 0,
+          "B_direct": 13,
+          "B_para": 39,
+          "C_direct": 24,
+          "C_para": 62,
+          "geo_changed": 85,
+          "median_geo_kl": 0.14450597068775692,
+          "lang_changed": 84,
+          "median_lang_kl": 0.021177606927640747,
+          "far_changed": 56,
+          "median_far_kl": 0.004117803528967066,
+          "B_before": 14,
+          "B_para_before": 42,
+          "B_retained": 13,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 24,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 13,
+          "passed": 9,
+          "failures": {
+            "near": 6,
+            "joint": 11,
+            "B_para": 5,
+            "geo_kl": 1,
+            "far": 3,
+            "far_kl": 3,
+            "C_para": 2,
+            "lang_kl": 1
+          },
+          "chain_passed": 2,
+          "chain_failures": {
+            "near": 15,
+            "far": 15,
+            "far_kl": 15,
+            "geo_kl": 9,
+            "joint": 11,
+            "B_para": 5,
+            "C_para": 2,
+            "lang_kl": 1
+          },
+          "chain_geo_changed": 133,
+          "median_chain_geo_kl": 1.388306127545252,
+          "chain_lang_changed": 124,
+          "median_chain_lang_kl": 0.14758829312751875,
+          "chain_far_changed": 112,
+          "median_chain_far_kl": 0.030683283931614413,
+          "perfect": 6,
+          "near": {
+            "n": 576,
+            "clean": 192,
+            "before": 136,
+            "final": 139,
+            "kept_B": 122,
+            "kept_final": 118,
+            "continuous": 113,
+            "recovered": 5,
+            "lost_B": 70,
+            "lost_C": 9,
+            "kept_from_pre": 124,
+            "B_changed": 422,
+            "C_changed": 277,
+            "chain_changed": 451,
+            "median_B_kl": 0.11443700320344666,
+            "median_C_kl": 0.017650357631366062,
+            "median_chain_kl": 0.16239667059714563,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 576,
+            "clean": 288,
+            "before": 285,
+            "final": 284,
+            "kept_B": 282,
+            "kept_final": 279,
+            "continuous": 279,
+            "recovered": 0,
+            "lost_B": 6,
+            "lost_C": 3,
+            "kept_from_pre": 282,
+            "B_changed": 177,
+            "C_changed": 113,
+            "chain_changed": 221,
+            "median_B_kl": 0.017768727395312812,
+            "median_C_kl": 0.002542511985218438,
+            "median_chain_kl": 0.02365618694994634,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 0.6400909423828125,
+          "B_margin": 0.6124191284179688,
+          "C_pre_margin": -7.62982177734375,
+          "C_margin": 3.5508766174316406
+        },
+        "without_a": {
+          "n": 24,
+          "A_return": 0,
+          "B_direct": 12,
+          "B_para": 36,
+          "C_direct": 24,
+          "C_para": 63,
+          "geo_changed": 20,
+          "median_geo_kl": 0.003713337426299194,
+          "lang_changed": 53,
+          "median_lang_kl": 0.001374870536950963,
+          "far_changed": 22,
+          "median_far_kl": 0.0007234549839139771,
+          "B_before": 12,
+          "B_para_before": 39,
+          "B_retained": 12,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 24,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 12,
+          "passed": 12,
+          "failures": {
+            "joint": 12,
+            "B_para": 8,
+            "C_para": 2
+          },
+          "chain_passed": 12,
+          "chain_failures": {
+            "joint": 12,
+            "B_para": 8,
+            "C_para": 2,
+            "far": 1
+          },
+          "chain_geo_changed": 28,
+          "median_chain_geo_kl": 0.007202874760446139,
+          "chain_lang_changed": 64,
+          "median_chain_lang_kl": 0.0018277901750221957,
+          "chain_far_changed": 26,
+          "median_chain_far_kl": 0.0011671834087221703,
+          "perfect": 7,
+          "near": {
+            "n": 576,
+            "clean": 192,
+            "before": 174,
+            "final": 175,
+            "kept_B": 171,
+            "kept_final": 171,
+            "continuous": 163,
+            "recovered": 8,
+            "lost_B": 21,
+            "lost_C": 8,
+            "kept_from_pre": 165,
+            "B_changed": 103,
+            "C_changed": 108,
+            "chain_changed": 142,
+            "median_B_kl": 0.002073018337375622,
+            "median_C_kl": 0.0026111455968184953,
+            "median_chain_kl": 0.0059344142511077325,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 576,
+            "clean": 288,
+            "before": 287,
+            "final": 286,
+            "kept_B": 287,
+            "kept_final": 286,
+            "continuous": 286,
+            "recovered": 0,
+            "lost_B": 1,
+            "lost_C": 1,
+            "kept_from_pre": 286,
+            "B_changed": 36,
+            "C_changed": 59,
+            "chain_changed": 72,
+            "median_B_kl": 0.0004442948211125567,
+            "median_C_kl": 0.0005724566335917947,
+            "median_chain_kl": 0.0012766016997557768,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 0.40612030029296875,
+          "B_margin": 0.09102249145507812,
+          "C_pre_margin": -7.151763916015625,
+          "C_margin": 3.4244918823242188
+        },
+        "replay": {
+          "n": 24,
+          "A_return": 0,
+          "B_direct": 24,
+          "B_para": 67,
+          "C_direct": 24,
+          "C_para": 62,
+          "geo_changed": 19,
+          "median_geo_kl": 0.00368930808401125,
+          "lang_changed": 59,
+          "median_lang_kl": 0.00135139133538815,
+          "far_changed": 23,
+          "median_far_kl": 0.0007373447678259766,
+          "B_before": 24,
+          "B_para_before": 67,
+          "B_retained": 24,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 24,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 24,
+          "passed": 22,
+          "failures": {
+            "C_para": 2
+          },
+          "chain_passed": 22,
+          "chain_failures": {
+            "C_para": 2
+          },
+          "chain_geo_changed": 31,
+          "median_chain_geo_kl": 0.008632379677890191,
+          "chain_lang_changed": 76,
+          "median_chain_lang_kl": 0.0033409976473510634,
+          "chain_far_changed": 21,
+          "median_chain_far_kl": 0.0018195922238423495,
+          "perfect": 14,
+          "near": {
+            "n": 576,
+            "clean": 192,
+            "before": 177,
+            "final": 182,
+            "kept_B": 169,
+            "kept_final": 170,
+            "continuous": 162,
+            "recovered": 8,
+            "lost_B": 23,
+            "lost_C": 7,
+            "kept_from_pre": 169,
+            "B_changed": 127,
+            "C_changed": 113,
+            "chain_changed": 155,
+            "median_B_kl": 0.0036592260914005623,
+            "median_C_kl": 0.002820372534125785,
+            "median_chain_kl": 0.007341646593872567,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 576,
+            "clean": 288,
+            "before": 287,
+            "final": 286,
+            "kept_B": 287,
+            "kept_final": 286,
+            "continuous": 286,
+            "recovered": 0,
+            "lost_B": 1,
+            "lost_C": 1,
+            "kept_from_pre": 286,
+            "B_changed": 51,
+            "C_changed": 58,
+            "chain_changed": 66,
+            "median_B_kl": 0.000656315442795853,
+            "median_C_kl": 0.0005566274016403951,
+            "median_chain_kl": 0.0015167174026326316,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 4.100767135620117,
+          "B_margin": 4.061367034912109,
+          "C_pre_margin": -7.220481872558594,
+          "C_margin": 3.355663299560547
+        },
+        "fresh": {
+          "n": 24,
+          "A_return": 0,
+          "B_direct": 24,
+          "B_para": 68,
+          "C_direct": 24,
+          "C_para": 65,
+          "geo_changed": 14,
+          "median_geo_kl": 0.0038890842231321986,
+          "lang_changed": 54,
+          "median_lang_kl": 0.0011227510132527255,
+          "far_changed": 18,
+          "median_far_kl": 0.0007131392476758598,
+          "B_before": 24,
+          "B_para_before": 67,
+          "B_retained": 24,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 24,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 24,
+          "passed": 24,
+          "failures": {},
+          "chain_passed": 23,
+          "chain_failures": {
+            "far": 1
+          },
+          "chain_geo_changed": 23,
+          "median_chain_geo_kl": 0.0058003750147659,
+          "chain_lang_changed": 77,
+          "median_chain_lang_kl": 0.002281879734786554,
+          "chain_far_changed": 19,
+          "median_chain_far_kl": 0.0012388894992281744,
+          "perfect": 16,
+          "near": {
+            "n": 576,
+            "clean": 192,
+            "before": 174,
+            "final": 168,
+            "kept_B": 174,
+            "kept_final": 166,
+            "continuous": 163,
+            "recovered": 3,
+            "lost_B": 18,
+            "lost_C": 11,
+            "kept_from_pre": 163,
+            "B_changed": 93,
+            "C_changed": 100,
+            "chain_changed": 142,
+            "median_B_kl": 0.0020381718677706375,
+            "median_C_kl": 0.0024484544283727124,
+            "median_chain_kl": 0.004867657751721778,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 576,
+            "clean": 288,
+            "before": 288,
+            "final": 286,
+            "kept_B": 288,
+            "kept_final": 286,
+            "continuous": 286,
+            "recovered": 0,
+            "lost_B": 0,
+            "lost_C": 2,
+            "kept_from_pre": 286,
+            "B_changed": 39,
+            "C_changed": 48,
+            "chain_changed": 63,
+            "median_B_kl": 0.00038032287874473724,
+            "median_C_kl": 0.0005359971139184296,
+            "median_chain_kl": 0.001142081713373014,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 4.34980583190918,
+          "B_margin": 4.221731185913086,
+          "C_pre_margin": -7.233695983886719,
+          "C_margin": 2.8845272064208984
+        }
+      },
+      "replay_vs": {
+        "guard": {
+          "joint": {
+            "gained": 11,
+            "lost": 0,
+            "delta": 11,
+            "n": 24
+          },
+          "passed": {
+            "gained": 13,
+            "lost": 0,
+            "delta": 13,
+            "n": 24
+          },
+          "chain_passed": {
+            "gained": 20,
+            "lost": 0,
+            "delta": 20,
+            "n": 24
+          },
+          "B_direct": {
+            "gained": 11,
+            "lost": 0,
+            "delta": 11,
+            "n": 24
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 24
+          },
+          "B_before": {
+            "gained": 25,
+            "lost": 0,
+            "delta": 25,
+            "n": 72
+          },
+          "B_final": {
+            "gained": 28,
+            "lost": 0,
+            "delta": 28,
+            "n": 72
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 72
+          },
+          "C_final": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 72
+          },
+          "near": {
+            "gained": 49,
+            "lost": 0,
+            "delta": 49,
+            "n": 576
+          },
+          "far": {
+            "gained": 8,
+            "lost": 1,
+            "delta": 7,
+            "n": 576
+          }
+        },
+        "without_a": {
+          "joint": {
+            "gained": 12,
+            "lost": 0,
+            "delta": 12,
+            "n": 24
+          },
+          "passed": {
+            "gained": 10,
+            "lost": 0,
+            "delta": 10,
+            "n": 24
+          },
+          "chain_passed": {
+            "gained": 10,
+            "lost": 0,
+            "delta": 10,
+            "n": 24
+          },
+          "B_direct": {
+            "gained": 12,
+            "lost": 0,
+            "delta": 12,
+            "n": 24
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 24
+          },
+          "B_before": {
+            "gained": 28,
+            "lost": 0,
+            "delta": 28,
+            "n": 72
+          },
+          "B_final": {
+            "gained": 31,
+            "lost": 0,
+            "delta": 31,
+            "n": 72
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 72
+          },
+          "C_final": {
+            "gained": 0,
+            "lost": 1,
+            "delta": -1,
+            "n": 72
+          },
+          "near": {
+            "gained": 7,
+            "lost": 8,
+            "delta": -1,
+            "n": 576
+          },
+          "far": {
+            "gained": 1,
+            "lost": 1,
+            "delta": 0,
+            "n": 576
+          }
+        },
+        "fresh": {
+          "joint": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 24
+          },
+          "passed": {
+            "gained": 0,
+            "lost": 2,
+            "delta": -2,
+            "n": 24
+          },
+          "chain_passed": {
+            "gained": 1,
+            "lost": 2,
+            "delta": -1,
+            "n": 24
+          },
+          "B_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 24
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 24
+          },
+          "B_before": {
+            "gained": 3,
+            "lost": 3,
+            "delta": 0,
+            "n": 72
+          },
+          "B_final": {
+            "gained": 2,
+            "lost": 3,
+            "delta": -1,
+            "n": 72
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 72
+          },
+          "C_final": {
+            "gained": 4,
+            "lost": 7,
+            "delta": -3,
+            "n": 72
+          },
+          "near": {
+            "gained": 7,
+            "lost": 8,
+            "delta": -1,
+            "n": 576
+          },
+          "far": {
+            "gained": 1,
+            "lost": 1,
+            "delta": 0,
+            "n": 576
+          }
+        }
+      },
+      "reference_drift": 0,
+      "verdict": {
+        "mechanism": true,
+        "strict": false,
+        "aggregate": {
+          "continuous": true,
+          "delta": {
+            "near": 49,
+            "far": 7
+          },
+          "edits": true,
+          "checks": {
+            "B_before": true,
+            "B_direct": true,
+            "C_direct": true,
+            "joint": true,
+            "B_para": true,
+            "C_para": true,
+            "A_present": true,
+            "B_to_C": true
+          },
+          "locality": true,
+          "overall": true
+        }
+      }
+    },
+    "rome": {
+      "totals": {
+        "guard": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 7,
+          "B_para": 20,
+          "C_direct": 12,
+          "C_para": 31,
+          "geo_changed": 52,
+          "median_geo_kl": 0.27816355375732105,
+          "lang_changed": 48,
+          "median_lang_kl": 0.03250286990758615,
+          "far_changed": 35,
+          "median_far_kl": 0.006702074506452717,
+          "B_before": 8,
+          "B_para_before": 23,
+          "B_retained": 7,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 7,
+          "passed": 3,
+          "failures": {
+            "near": 5,
+            "joint": 5,
+            "B_para": 2,
+            "geo_kl": 1,
+            "far": 3,
+            "far_kl": 3,
+            "C_para": 1,
+            "lang_kl": 1
+          },
+          "chain_passed": 0,
+          "chain_failures": {
+            "near": 8,
+            "far": 8,
+            "far_kl": 9,
+            "geo_kl": 8,
+            "joint": 5,
+            "B_para": 2,
+            "C_para": 1,
+            "lang_kl": 1
+          },
+          "chain_geo_changed": 68,
+          "median_chain_geo_kl": 2.327383245012835,
+          "chain_lang_changed": 65,
+          "median_chain_lang_kl": 0.23445361307591306,
+          "chain_far_changed": 62,
+          "median_chain_far_kl": 0.04307181419396199,
+          "perfect": 2,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 65,
+            "final": 67,
+            "kept_B": 58,
+            "kept_final": 56,
+            "continuous": 55,
+            "recovered": 1,
+            "lost_B": 38,
+            "lost_C": 3,
+            "kept_from_pre": 60,
+            "B_changed": 230,
+            "C_changed": 167,
+            "chain_changed": 243,
+            "median_B_kl": 0.17559379114426987,
+            "median_C_kl": 0.029255972765947075,
+            "median_chain_kl": 0.26990924415808615,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 143,
+            "final": 143,
+            "kept_B": 141,
+            "kept_final": 139,
+            "continuous": 139,
+            "recovered": 0,
+            "lost_B": 3,
+            "lost_C": 2,
+            "kept_from_pre": 141,
+            "B_changed": 89,
+            "C_changed": 67,
+            "chain_changed": 118,
+            "median_B_kl": 0.022159907001649687,
+            "median_C_kl": 0.0038197322921272917,
+            "median_chain_kl": 0.032106990932940296,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 0.8428764343261717,
+          "B_margin": 0.7885055541992188,
+          "C_pre_margin": -7.754581451416016,
+          "C_margin": 3.5508766174316406
+        },
+        "without_a": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 6,
+          "B_para": 19,
+          "C_direct": 12,
+          "C_para": 31,
+          "geo_changed": 13,
+          "median_geo_kl": 0.010542816808910152,
+          "lang_changed": 31,
+          "median_lang_kl": 0.0026596745751968757,
+          "far_changed": 18,
+          "median_far_kl": 0.0013549906492985883,
+          "B_before": 6,
+          "B_para_before": 22,
+          "B_retained": 6,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 6,
+          "passed": 6,
+          "failures": {
+            "joint": 6,
+            "B_para": 4,
+            "C_para": 1
+          },
+          "chain_passed": 6,
+          "chain_failures": {
+            "joint": 6,
+            "B_para": 4,
+            "C_para": 1,
+            "far": 1
+          },
+          "chain_geo_changed": 18,
+          "median_chain_geo_kl": 0.02689961693010004,
+          "chain_lang_changed": 42,
+          "median_chain_lang_kl": 0.004830218038119526,
+          "chain_far_changed": 23,
+          "median_chain_far_kl": 0.0032077480132125195,
+          "perfect": 3,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 85,
+            "final": 86,
+            "kept_B": 83,
+            "kept_final": 83,
+            "continuous": 78,
+            "recovered": 5,
+            "lost_B": 13,
+            "lost_C": 5,
+            "kept_from_pre": 79,
+            "B_changed": 72,
+            "C_changed": 70,
+            "chain_changed": 99,
+            "median_B_kl": 0.004125006804309173,
+            "median_C_kl": 0.005137701975387393,
+            "median_chain_kl": 0.011358603097434208,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 143,
+            "final": 142,
+            "kept_B": 143,
+            "kept_final": 142,
+            "continuous": 142,
+            "recovered": 0,
+            "lost_B": 1,
+            "lost_C": 1,
+            "kept_from_pre": 142,
+            "B_changed": 25,
+            "C_changed": 41,
+            "chain_changed": 50,
+            "median_B_kl": 0.0009342360620956136,
+            "median_C_kl": 0.0011782555052388594,
+            "median_chain_kl": 0.0026461372968542493,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 0.6011734008789062,
+          "B_margin": 0.28957366943359375,
+          "C_pre_margin": -7.151763916015625,
+          "C_margin": 3.496185302734375
+        },
+        "replay": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 12,
+          "B_para": 34,
+          "C_direct": 12,
+          "C_para": 31,
+          "geo_changed": 14,
+          "median_geo_kl": 0.011244830531334364,
+          "lang_changed": 35,
+          "median_lang_kl": 0.00266968239324,
+          "far_changed": 17,
+          "median_far_kl": 0.0013686287143526918,
+          "B_before": 12,
+          "B_para_before": 34,
+          "B_retained": 12,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 12,
+          "passed": 11,
+          "failures": {
+            "C_para": 1
+          },
+          "chain_passed": 11,
+          "chain_failures": {
+            "C_para": 1
+          },
+          "chain_geo_changed": 19,
+          "median_chain_geo_kl": 0.02351121857896539,
+          "chain_lang_changed": 48,
+          "median_chain_lang_kl": 0.006172886171341639,
+          "chain_far_changed": 19,
+          "median_chain_far_kl": 0.004072993468040025,
+          "perfect": 7,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 88,
+            "final": 92,
+            "kept_B": 82,
+            "kept_final": 83,
+            "continuous": 77,
+            "recovered": 6,
+            "lost_B": 14,
+            "lost_C": 5,
+            "kept_from_pre": 82,
+            "B_changed": 84,
+            "C_changed": 75,
+            "chain_changed": 103,
+            "median_B_kl": 0.006763170609528411,
+            "median_C_kl": 0.0051729160395092635,
+            "median_chain_kl": 0.012391543735201859,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 143,
+            "final": 142,
+            "kept_B": 143,
+            "kept_final": 142,
+            "continuous": 142,
+            "recovered": 0,
+            "lost_B": 1,
+            "lost_C": 1,
+            "kept_from_pre": 142,
+            "B_changed": 32,
+            "C_changed": 37,
+            "chain_changed": 44,
+            "median_B_kl": 0.0012161809848758613,
+            "median_C_kl": 0.001192913535230214,
+            "median_chain_kl": 0.0029227380885089296,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 4.100767135620117,
+          "B_margin": 4.061367034912109,
+          "C_pre_margin": -7.258399963378906,
+          "C_margin": 3.416614532470703
+        },
+        "fresh": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 12,
+          "B_para": 33,
+          "C_direct": 12,
+          "C_para": 33,
+          "geo_changed": 8,
+          "median_geo_kl": 0.008216047514677048,
+          "lang_changed": 28,
+          "median_lang_kl": 0.0015175625979997674,
+          "far_changed": 15,
+          "median_far_kl": 0.0011232055826896933,
+          "B_before": 12,
+          "B_para_before": 32,
+          "B_retained": 12,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 12,
+          "passed": 12,
+          "failures": {},
+          "chain_passed": 11,
+          "chain_failures": {
+            "far": 1
+          },
+          "chain_geo_changed": 11,
+          "median_chain_geo_kl": 0.006810238028201813,
+          "chain_lang_changed": 43,
+          "median_chain_lang_kl": 0.002240528374906006,
+          "chain_far_changed": 17,
+          "median_chain_far_kl": 0.0027080677495129133,
+          "perfect": 8,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 89,
+            "final": 84,
+            "kept_B": 89,
+            "kept_final": 82,
+            "continuous": 81,
+            "recovered": 1,
+            "lost_B": 7,
+            "lost_C": 8,
+            "kept_from_pre": 81,
+            "B_changed": 54,
+            "C_changed": 60,
+            "chain_changed": 84,
+            "median_B_kl": 0.0027075307488718886,
+            "median_C_kl": 0.00435129564567345,
+            "median_chain_kl": 0.0062649890827697705,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 144,
+            "final": 143,
+            "kept_B": 144,
+            "kept_final": 143,
+            "continuous": 143,
+            "recovered": 0,
+            "lost_B": 0,
+            "lost_C": 1,
+            "kept_from_pre": 143,
+            "B_changed": 19,
+            "C_changed": 30,
+            "chain_changed": 35,
+            "median_B_kl": 0.0005398730731086831,
+            "median_C_kl": 0.0008470688639860375,
+            "median_chain_kl": 0.0018244660882493977,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 4.2106781005859375,
+          "B_margin": 4.109371185302734,
+          "C_pre_margin": -7.233695983886719,
+          "C_margin": 2.9866409301757812
+        }
+      },
+      "replay_vs": {
+        "guard": {
+          "joint": {
+            "gained": 5,
+            "lost": 0,
+            "delta": 5,
+            "n": 12
+          },
+          "passed": {
+            "gained": 8,
+            "lost": 0,
+            "delta": 8,
+            "n": 12
+          },
+          "chain_passed": {
+            "gained": 11,
+            "lost": 0,
+            "delta": 11,
+            "n": 12
+          },
+          "B_direct": {
+            "gained": 5,
+            "lost": 0,
+            "delta": 5,
+            "n": 12
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "B_before": {
+            "gained": 11,
+            "lost": 0,
+            "delta": 11,
+            "n": 36
+          },
+          "B_final": {
+            "gained": 14,
+            "lost": 0,
+            "delta": 14,
+            "n": 36
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "C_final": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "near": {
+            "gained": 22,
+            "lost": 0,
+            "delta": 22,
+            "n": 288
+          },
+          "far": {
+            "gained": 4,
+            "lost": 1,
+            "delta": 3,
+            "n": 288
+          }
+        },
+        "without_a": {
+          "joint": {
+            "gained": 6,
+            "lost": 0,
+            "delta": 6,
+            "n": 12
+          },
+          "passed": {
+            "gained": 5,
+            "lost": 0,
+            "delta": 5,
+            "n": 12
+          },
+          "chain_passed": {
+            "gained": 5,
+            "lost": 0,
+            "delta": 5,
+            "n": 12
+          },
+          "B_direct": {
+            "gained": 6,
+            "lost": 0,
+            "delta": 6,
+            "n": 12
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "B_before": {
+            "gained": 12,
+            "lost": 0,
+            "delta": 12,
+            "n": 36
+          },
+          "B_final": {
+            "gained": 15,
+            "lost": 0,
+            "delta": 15,
+            "n": 36
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "C_final": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "near": {
+            "gained": 4,
+            "lost": 5,
+            "delta": -1,
+            "n": 288
+          },
+          "far": {
+            "gained": 1,
+            "lost": 1,
+            "delta": 0,
+            "n": 288
+          }
+        },
+        "fresh": {
+          "joint": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "passed": {
+            "gained": 0,
+            "lost": 1,
+            "delta": -1,
+            "n": 12
+          },
+          "chain_passed": {
+            "gained": 1,
+            "lost": 1,
+            "delta": 0,
+            "n": 12
+          },
+          "B_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "B_before": {
+            "gained": 3,
+            "lost": 1,
+            "delta": 2,
+            "n": 36
+          },
+          "B_final": {
+            "gained": 2,
+            "lost": 1,
+            "delta": 1,
+            "n": 36
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "C_final": {
+            "gained": 2,
+            "lost": 4,
+            "delta": -2,
+            "n": 36
+          },
+          "near": {
+            "gained": 3,
+            "lost": 7,
+            "delta": -4,
+            "n": 288
+          },
+          "far": {
+            "gained": 0,
+            "lost": 1,
+            "delta": -1,
+            "n": 288
+          }
+        }
+      },
+      "reference_drift": 0,
+      "verdict": {
+        "mechanism": true,
+        "strict": false,
+        "aggregate": {
+          "continuous": true,
+          "delta": {
+            "near": 22,
+            "far": 3
+          },
+          "edits": true,
+          "checks": {
+            "B_before": true,
+            "B_direct": true,
+            "C_direct": true,
+            "joint": true,
+            "B_para": true,
+            "C_para": true,
+            "A_present": true,
+            "B_to_C": true
+          },
+          "locality": true,
+          "overall": true
+        }
+      }
+    },
+    "memit": {
+      "totals": {
+        "guard": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 6,
+          "B_para": 19,
+          "C_direct": 12,
+          "C_para": 31,
+          "geo_changed": 33,
+          "median_geo_kl": 0.07238866102776667,
+          "lang_changed": 36,
+          "median_lang_kl": 0.01739984886663941,
+          "far_changed": 21,
+          "median_far_kl": 0.002252522796674749,
+          "B_before": 6,
+          "B_para_before": 19,
+          "B_retained": 6,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 6,
+          "passed": 6,
+          "failures": {
+            "joint": 6,
+            "B_para": 3,
+            "near": 1,
+            "C_para": 1
+          },
+          "chain_passed": 2,
+          "chain_failures": {
+            "joint": 6,
+            "B_para": 3,
+            "near": 7,
+            "far": 7,
+            "far_kl": 6,
+            "geo_kl": 1,
+            "C_para": 1
+          },
+          "chain_geo_changed": 65,
+          "median_chain_geo_kl": 0.9732887397778698,
+          "chain_lang_changed": 59,
+          "median_chain_lang_kl": 0.09069558499537413,
+          "chain_far_changed": 50,
+          "median_chain_far_kl": 0.02041862899567972,
+          "perfect": 4,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 71,
+            "final": 72,
+            "kept_B": 64,
+            "kept_final": 62,
+            "continuous": 58,
+            "recovered": 4,
+            "lost_B": 32,
+            "lost_C": 6,
+            "kept_from_pre": 64,
+            "B_changed": 192,
+            "C_changed": 110,
+            "chain_changed": 208,
+            "median_B_kl": 0.06977613914985362,
+            "median_C_kl": 0.01070626096733923,
+            "median_chain_kl": 0.0945170940576528,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 142,
+            "final": 141,
+            "kept_B": 141,
+            "kept_final": 140,
+            "continuous": 140,
+            "recovered": 0,
+            "lost_B": 3,
+            "lost_C": 1,
+            "kept_from_pre": 141,
+            "B_changed": 88,
+            "C_changed": 46,
+            "chain_changed": 103,
+            "median_B_kl": 0.014565051673437863,
+            "median_C_kl": 0.0019210228614874062,
+            "median_chain_kl": 0.019924856801499993,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 0.4490623474121094,
+          "B_margin": 0.349029541015625,
+          "C_pre_margin": -7.1787567138671875,
+          "C_margin": 3.4963340759277344
+        },
+        "without_a": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 6,
+          "B_para": 17,
+          "C_direct": 12,
+          "C_para": 32,
+          "geo_changed": 7,
+          "median_geo_kl": 0.0017420735954621546,
+          "lang_changed": 22,
+          "median_lang_kl": 0.0011528678390140099,
+          "far_changed": 4,
+          "median_far_kl": 0.00035113067228114455,
+          "B_before": 6,
+          "B_para_before": 17,
+          "B_retained": 6,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 6,
+          "passed": 6,
+          "failures": {
+            "joint": 6,
+            "B_para": 4,
+            "C_para": 1
+          },
+          "chain_passed": 6,
+          "chain_failures": {
+            "joint": 6,
+            "B_para": 4,
+            "C_para": 1
+          },
+          "chain_geo_changed": 10,
+          "median_chain_geo_kl": 0.003540080700836331,
+          "chain_lang_changed": 22,
+          "median_chain_lang_kl": 0.0012480639508747132,
+          "chain_far_changed": 3,
+          "median_chain_far_kl": 0.0007247823610923431,
+          "perfect": 4,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 89,
+            "final": 89,
+            "kept_B": 88,
+            "kept_final": 88,
+            "continuous": 85,
+            "recovered": 3,
+            "lost_B": 8,
+            "lost_C": 3,
+            "kept_from_pre": 86,
+            "B_changed": 31,
+            "C_changed": 38,
+            "chain_changed": 43,
+            "median_B_kl": 0.0011426237627128494,
+            "median_C_kl": 0.0015237640460540607,
+            "median_chain_kl": 0.00299472436849821,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 144,
+            "final": 144,
+            "kept_B": 144,
+            "kept_final": 144,
+            "continuous": 144,
+            "recovered": 0,
+            "lost_B": 0,
+            "lost_C": 0,
+            "kept_from_pre": 144,
+            "B_changed": 11,
+            "C_changed": 18,
+            "chain_changed": 22,
+            "median_B_kl": 0.00024166085416649864,
+            "median_C_kl": 0.00028634108415977275,
+            "median_chain_kl": 0.0006463218265790164,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": -0.3560066223144531,
+          "B_margin": -0.5531959533691406,
+          "C_pre_margin": -7.159053802490234,
+          "C_margin": 3.232513427734375
+        },
+        "replay": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 12,
+          "B_para": 33,
+          "C_direct": 12,
+          "C_para": 31,
+          "geo_changed": 5,
+          "median_geo_kl": 0.0018060304397074464,
+          "lang_changed": 24,
+          "median_lang_kl": 0.0011368707603692154,
+          "far_changed": 6,
+          "median_far_kl": 0.00035430095781741457,
+          "B_before": 12,
+          "B_para_before": 33,
+          "B_retained": 12,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 12,
+          "passed": 11,
+          "failures": {
+            "C_para": 1
+          },
+          "chain_passed": 11,
+          "chain_failures": {
+            "C_para": 1
+          },
+          "chain_geo_changed": 12,
+          "median_chain_geo_kl": 0.004822497980786683,
+          "chain_lang_changed": 28,
+          "median_chain_lang_kl": 0.002959734147383264,
+          "chain_far_changed": 2,
+          "median_chain_far_kl": 0.0009006749179082505,
+          "perfect": 7,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 89,
+            "final": 90,
+            "kept_B": 87,
+            "kept_final": 87,
+            "continuous": 85,
+            "recovered": 2,
+            "lost_B": 9,
+            "lost_C": 2,
+            "kept_from_pre": 87,
+            "B_changed": 43,
+            "C_changed": 38,
+            "chain_changed": 52,
+            "median_B_kl": 0.002030612829214272,
+            "median_C_kl": 0.001526530912610111,
+            "median_chain_kl": 0.004170365200815395,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 144,
+            "final": 144,
+            "kept_B": 144,
+            "kept_final": 144,
+            "continuous": 144,
+            "recovered": 0,
+            "lost_B": 0,
+            "lost_C": 0,
+            "kept_from_pre": 144,
+            "B_changed": 19,
+            "C_changed": 21,
+            "chain_changed": 22,
+            "median_B_kl": 0.00042384818784823664,
+            "median_C_kl": 0.0002936959206902216,
+            "median_chain_kl": 0.0007722512735895361,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 4.01605224609375,
+          "B_margin": 3.8202571868896484,
+          "C_pre_margin": -7.144069671630859,
+          "C_margin": 3.000194549560547
+        },
+        "fresh": {
+          "n": 12,
+          "A_return": 0,
+          "B_direct": 12,
+          "B_para": 35,
+          "C_direct": 12,
+          "C_para": 32,
+          "geo_changed": 6,
+          "median_geo_kl": 0.0026529354941178264,
+          "lang_changed": 26,
+          "median_lang_kl": 0.0009126533590413579,
+          "far_changed": 3,
+          "median_far_kl": 0.0003815847063286193,
+          "B_before": 12,
+          "B_para_before": 35,
+          "B_retained": 12,
+          "B_to_C": 0,
+          "B_para_to_C": 0,
+          "C_first": 12,
+          "A_present": 0,
+          "A_pre": 0,
+          "joint": 12,
+          "passed": 12,
+          "failures": {},
+          "chain_passed": 12,
+          "chain_failures": {},
+          "chain_geo_changed": 12,
+          "median_chain_geo_kl": 0.005264481422689574,
+          "chain_lang_changed": 34,
+          "median_chain_lang_kl": 0.0025727853050282233,
+          "chain_far_changed": 2,
+          "median_chain_far_kl": 0.0008798011488763804,
+          "perfect": 8,
+          "near": {
+            "n": 288,
+            "clean": 96,
+            "before": 85,
+            "final": 84,
+            "kept_B": 85,
+            "kept_final": 84,
+            "continuous": 82,
+            "recovered": 2,
+            "lost_B": 11,
+            "lost_C": 3,
+            "kept_from_pre": 82,
+            "B_changed": 39,
+            "C_changed": 40,
+            "chain_changed": 58,
+            "median_B_kl": 0.0015247439509123262,
+            "median_C_kl": 0.0014753978947695417,
+            "median_chain_kl": 0.0034606679537138156,
+            "questions": 8,
+            "eligible_keys": [
+              "extra_geo0",
+              "extra_geo3",
+              "extra_lang0",
+              "extra_lang1",
+              "extra_lang2",
+              "extra_lang3",
+              "geo2",
+              "geo3"
+            ]
+          },
+          "far": {
+            "n": 288,
+            "clean": 144,
+            "before": 144,
+            "final": 143,
+            "kept_B": 144,
+            "kept_final": 143,
+            "continuous": 143,
+            "recovered": 0,
+            "lost_B": 0,
+            "lost_C": 1,
+            "kept_from_pre": 143,
+            "B_changed": 20,
+            "C_changed": 18,
+            "chain_changed": 28,
+            "median_B_kl": 0.00027366422870733726,
+            "median_C_kl": 0.0003050079548153398,
+            "median_chain_kl": 0.00070027326094797,
+            "questions": 12,
+            "eligible_keys": [
+              "extra_far10",
+              "extra_far11",
+              "extra_far4",
+              "extra_far6",
+              "extra_far7",
+              "extra_far9",
+              "far0",
+              "far11",
+              "far3",
+              "far5",
+              "far6",
+              "far8"
+            ]
+          },
+          "B_pre_margin": 4.480428695678711,
+          "B_margin": 4.234792709350586,
+          "C_pre_margin": -7.156562805175781,
+          "C_margin": 2.8845272064208984
+        }
+      },
+      "replay_vs": {
+        "guard": {
+          "joint": {
+            "gained": 6,
+            "lost": 0,
+            "delta": 6,
+            "n": 12
+          },
+          "passed": {
+            "gained": 5,
+            "lost": 0,
+            "delta": 5,
+            "n": 12
+          },
+          "chain_passed": {
+            "gained": 9,
+            "lost": 0,
+            "delta": 9,
+            "n": 12
+          },
+          "B_direct": {
+            "gained": 6,
+            "lost": 0,
+            "delta": 6,
+            "n": 12
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "B_before": {
+            "gained": 14,
+            "lost": 0,
+            "delta": 14,
+            "n": 36
+          },
+          "B_final": {
+            "gained": 14,
+            "lost": 0,
+            "delta": 14,
+            "n": 36
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "C_final": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "near": {
+            "gained": 27,
+            "lost": 0,
+            "delta": 27,
+            "n": 288
+          },
+          "far": {
+            "gained": 4,
+            "lost": 0,
+            "delta": 4,
+            "n": 288
+          }
+        },
+        "without_a": {
+          "joint": {
+            "gained": 6,
+            "lost": 0,
+            "delta": 6,
+            "n": 12
+          },
+          "passed": {
+            "gained": 5,
+            "lost": 0,
+            "delta": 5,
+            "n": 12
+          },
+          "chain_passed": {
+            "gained": 5,
+            "lost": 0,
+            "delta": 5,
+            "n": 12
+          },
+          "B_direct": {
+            "gained": 6,
+            "lost": 0,
+            "delta": 6,
+            "n": 12
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "B_before": {
+            "gained": 16,
+            "lost": 0,
+            "delta": 16,
+            "n": 36
+          },
+          "B_final": {
+            "gained": 16,
+            "lost": 0,
+            "delta": 16,
+            "n": 36
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "C_final": {
+            "gained": 0,
+            "lost": 1,
+            "delta": -1,
+            "n": 36
+          },
+          "near": {
+            "gained": 3,
+            "lost": 3,
+            "delta": 0,
+            "n": 288
+          },
+          "far": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 288
+          }
+        },
+        "fresh": {
+          "joint": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "passed": {
+            "gained": 0,
+            "lost": 1,
+            "delta": -1,
+            "n": 12
+          },
+          "chain_passed": {
+            "gained": 0,
+            "lost": 1,
+            "delta": -1,
+            "n": 12
+          },
+          "B_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "C_direct": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 12
+          },
+          "B_before": {
+            "gained": 0,
+            "lost": 2,
+            "delta": -2,
+            "n": 36
+          },
+          "B_final": {
+            "gained": 0,
+            "lost": 2,
+            "delta": -2,
+            "n": 36
+          },
+          "C_before": {
+            "gained": 0,
+            "lost": 0,
+            "delta": 0,
+            "n": 36
+          },
+          "C_final": {
+            "gained": 2,
+            "lost": 3,
+            "delta": -1,
+            "n": 36
+          },
+          "near": {
+            "gained": 4,
+            "lost": 1,
+            "delta": 3,
+            "n": 288
+          },
+          "far": {
+            "gained": 1,
+            "lost": 0,
+            "delta": 1,
+            "n": 288
+          }
+        }
+      },
+      "reference_drift": 0,
+      "verdict": {
+        "mechanism": true,
+        "strict": false,
+        "aggregate": {
+          "continuous": true,
+          "delta": {
+            "near": 27,
+            "far": 4
+          },
+          "edits": true,
+          "checks": {
+            "B_before": true,
+            "B_direct": true,
+            "C_direct": true,
+            "joint": true,
+            "B_para": true,
+            "C_para": true,
+            "A_present": true,
+            "B_to_C": true
+          },
+          "locality": true,
+          "overall": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1188 @@
+{
+  "utc": "2026-12-21T14:41:23.103587+00:00",
+  "commit": "2f6a54dbedf20dd1aa02fec9aa6559b5d41b09eb",
+  "sources": {
+    "docs/HOLDOUT_COMPILER.md": "fda6ea51a031668eab8fffabb6f23cfaea422ff5562c6d6b43f02514a284e238",
+    "experiments/edit_c_holdout.json": "ddc9116abcf75434df314b5aca3ab42ab13cb771083399b7a6b6456fcbcff19c",
+    "experiments/one_pass_reuse.json": "084123b69672c05ff85df35b41d1463e9d19d44e130f7481ace3b57bc7336d3d",
+    "results/20261218_edit_c_holdout/AUDIT.txt": "b5b9526849178cedc75ab0b2b70309ad0cbbf839a0955b1ab015ca06a976a835",
+    "results/20261218_edit_c_holdout/README.ja.md": "45e7ca7259a3aed37f760ef2ab8f8e01fb61962a7dace74d6b9937b8ca8786c4",
+    "results/20261218_edit_c_holdout/REPRO.md": "7165f481154e07460653d5b25b624f67a651eae041423fbeec5744ca9cff41a0",
+    "results/20261218_edit_c_holdout/SHA256SUMS": "edcfd40b5df77089a2d892d6a28fbb3d4a612045ce1e927b8b1e0ff6ae9212b9",
+    "results/20261218_edit_c_holdout/analysis/decisions.csv": "366fd31b4075692ea7efe30fbe6769c00b2d67a4c572e249d40052abc1b6d5e7",
+    "results/20261218_edit_c_holdout/analysis/native.csv": "1dd0a7862debce5ba6c0d6a1dac27dc9c0bc0775e8ac1b55188652da481be043",
+    "results/20261218_edit_c_holdout/analysis/summary.json": "66d302de79891c677cb434bf42371c7c4727ff2ad5e8878c96a2f7588a805179",
+    "results/20261218_edit_c_holdout/development.jsonl": "0ae0fd70b2d76d35f2207a49425093554ffcd84c9292348705852485adb3225c",
+    "results/20261218_edit_c_holdout/evaluate.started.json": "d7547ed1eda12580813fa13707e69e2978052c11e7862e48617121dca6a69ce2",
+    "results/20261218_edit_c_holdout/evaluation.finished.json": "e2e4879694bd70f01efb31ed1bd59e733a398e2bb11e1b08223235479a22cbff",
+    "results/20261218_edit_c_holdout/evaluation.jsonl": "5a6526835bb17491663e231b56cccedd2a5089277772ea5eedbafea2598cf2b1",
+    "results/20261218_edit_c_holdout/ledger.json": "ec0c2d2e2c8adb0c7065ea21f7f9025ed689870d181f186577d635afb9c6033e",
+    "results/20261218_edit_c_holdout/lock.json": "c604b4424a55228eec2ffa9803fa7e1b0b600e92916a8183d7d2519f91f18d28",
+    "results/20261218_edit_c_holdout/lock.started.json": "7f97460e53278d9a0ca9a075bd9035fa2998baf65ee5c60d34dd991e007aa5c3",
+    "results/20261218_edit_c_holdout/manifest.json": "39d50e4d627f1ed14e22076abffcd14727592d064d4ce93cd58963939b11859e",
+    "results/20261218_edit_c_holdout/outcomes.png": "172edb8b7d0aaedf6c7e9e51e74944e41d875878af5f597dd86f2730182fd8e8",
+    "results/20261218_edit_c_holdout/prepare.started.json": "506ac408b28cd3948e12cb0e952f365a54ba539c9534fd3340754723fedc3849",
+    "results/20261218_edit_c_holdout/prompts.json": "da09edd0d807361f48c9c3cf0821fbc75c1d080dc008b7f65b60998c7f71d1c4",
+    "results/20261218_edit_c_holdout/rollback.jsonl": "9eeb37a2ea021d300e1c8f113fcce047a9c51b28c57751f12c20a263a9da499b",
+    "results/20261218_edit_c_holdout/sealed.json": "edeee7163087937feb9bad8197780d4883cf44d707288f4dc84551202254b54e",
+    "results/20261218_edit_c_holdout/search.finished.json": "59bc47712025465e81d9bf60daa203f836c65c158e493bdbd23a433ee46aca5f",
+    "results/20261218_edit_c_holdout/search.started.json": "09c87b806d560a96f4ec711b99778034cb00db8c0689487103d84e64ff686c21",
+    "results/20261218_guard_b/AUDIT.txt": "83d1bca52ac5501d937cdfacd56af62060af02c047976f8d973af7730ede6401",
+    "results/20261218_guard_b/DESIGN.md": "92038815053e69cb9d0c6d8228fe0bba1b8df5df89b68cbb6ea6bebd22c0cafd",
+    "results/20261218_guard_b/README.ja.md": "0dcb9042a5c146a2f0c6049d7f4f2f124e2a6eefbe13b0f5ff0fb10c56c9c992",
+    "results/20261218_guard_b/REPRO.md": "e51d7e9615589c212fb383a60e3f7979090b0516e1ebd700390720b6e906d0e4",
+    "results/20261218_guard_b/SHA256SUMS": "108107d76ae0f61fc4acbc001d8ceeef8d74872fcd48071418c46792ffffd06e",
+    "results/20261218_guard_b/analysis/paired.csv": "b4ba0d23a1d7a0253beb4105cd5ee9f6bd3cd4f7a21c220f68bb05cedcee313a",
+    "results/20261218_guard_b/analysis/summary.json": "17bc5e2be773be0f71db495dfd8ce8f1f99f227f18108c30fd5074a8663e68a0",
+    "results/20261218_guard_b/comparison.png": "0d6a6562359f0cea77c18c8e0fa84dd115ff357a4aca8cb4e56ad2bff466720c",
+    "results/20261218_guard_b/evaluate.finished.json": "e843136c6fc32f489cabc2981b6d0b27a0c1fe20522d5de5591298b4f50a9bed",
+    "results/20261218_guard_b/evaluate.started.json": "f437d9118cdddbc74b15ca777028adb450d629710b758c85988272d57e39ff2d",
+    "results/20261218_guard_b/manifest.json": "e269904b74b0c2a70870dff38593160b21ec8a23f7d5a1b83edc02f0073dfc00",
+    "results/20261218_guard_b/observations.jsonl": "9211b84669ae7c544ff5cf221067006fdb1f6af945c4f65b6cdeb1600229a8f5",
+    "results/20261218_guard_b/prompts.json": "f9dd24aef998db03ac7592e17a3deede9ab9e136ef3b88e244fe352057799d59",
+    "results/20261218_guard_b/sealed.json": "cb1414bf22f2297993c11d13496d74d9d83b894ff8d660bc36730a13807ce120",
+    "results/20261218_guard_b/write.finished.json": "62d07e4f7e10bbc118dbd3c134219de95c61b9538ee070bc36c64a97dc9f8191",
+    "results/20261218_guard_b/write.started.json": "493cfd0b915bb6fe49594956ef903afb4bda71ecbedc77633c8d750c51e01e30",
+    "results/20261218_guard_b/writes.jsonl": "dc8fa2b382e8b84049bedc322b1a0499a5d03f748280d132b87054badf142922",
+    "results/20261218_knowledge_protection/AUDIT.txt": "958dda610d47350033c1dcc962f37d51f3937a32811132fae40fe8d58044f09e",
+    "results/20261218_knowledge_protection/DESIGN.md": "6e94615b3a089dca612b424b6c3b5997b8ec4dcd525473469dec2574641ec54c",
+    "results/20261218_knowledge_protection/README.ja.md": "d5160c29cc387d19ec3ed1c71fa1939de64c2e7cebeef9ed928427689f8badb7",
+    "results/20261218_knowledge_protection/REPRO.md": "198b7e3959cd35c3081cf33c048af7802e9af7107b57bc05bd9acb4bf9c8497f",
+    "results/20261218_knowledge_protection/SHA256SUMS": "fc83f76249ace292d0eb520662c5fb4cec7762837b1743a02183e15f0a89118c",
+    "results/20261218_knowledge_protection/analysis/arms.csv": "bebc56084a8f73d5d95925fbe3af4a563696f96f2b788a578fd605c4c7b818f6",
+    "results/20261218_knowledge_protection/analysis/facts.csv": "bac1b9cfb5dd6c6be0ea4942de9508c7e7c44e75826f110cd9caaa05850db3cd",
+    "results/20261218_knowledge_protection/analysis/questions.csv": "8b59a0cb32f9a1a61caaaaa6880ed4fdc575aa5fb4c3e8aebc5de8fff8a2d01f",
+    "results/20261218_knowledge_protection/analysis/summary.json": "4573235ba992841efeb9681573681e6230456fb64fe85b8a300db552b2d485d5",
+    "results/20261218_knowledge_protection/analysis/transitions.json": "7134e28908a4ce387d4e9a23493031bdb9d87e32de68aa4ed7815481a56dd094",
+    "results/20261218_knowledge_protection/evaluate.finished.json": "f4998806ec10c6cfa365b41a909009f6c6be3c45504831b539961749be089753",
+    "results/20261218_knowledge_protection/evaluate.started.json": "43a0fbeff5d5cf6850519a3e98014a124f70edd81472b352a5f3393b0a12ca0f",
+    "results/20261218_knowledge_protection/manifest.json": "3aaff22a8a8037a64c39f2ee5c37bb65467181aba6fdf4c42bea8f81f55f66a9",
+    "results/20261218_knowledge_protection/observations.jsonl": "61f8abcde2ab63d7b60bab81b460e82c4eb5a46cacfc8105cd446e490be55430",
+    "results/20261218_knowledge_protection/prompts.json": "83e61e1238c3cf956f167a6c06c7db7f42ca6fdf78bd5549dd0c916d2f9c724f",
+    "results/20261218_knowledge_protection/retention.png": "b2e5b4d7ef65b852a4ec6ee986410c45c8508e298465ef86878046292b964d9c",
+    "results/20261218_knowledge_protection/sealed.json": "770a4c6f07f76e9d76b021e2653200e938d3d26888c4336497d15ad92f0e54e2",
+    "results/20261218_knowledge_protection/write.finished.json": "cbbbda0f5a4bea841a9e77dd9ea6b4199e2d952fef5342d338ec3cee0ecfd197",
+    "results/20261218_knowledge_protection/write.started.json": "3d0aba49b18e7b94f2552affc3d64c162c50fe28156e5313dc8921aef85fe24f",
+    "results/20261218_knowledge_protection/writes.jsonl": "e3e95e5c00b2b6c8f2b2197f66da6bf4af84e43de29dfafba94cf7dd90070e1f",
+    "results/20261221_bc_protection/AUDIT.txt": "3add1840c10a9de53cd870ce4e4f521d7ed95633d5f1cd361dd91f2f745b0bf2",
+    "results/20261221_bc_protection/DESIGN.md": "c5c6c47b130ad174f0f1324e3a6107a65ff006b9444c1003e979663cba1ab291",
+    "results/20261221_bc_protection/README.ja.md": "e2eb6ce68fda75e1ed5adaaee8f2909a4bde00ce3824efd9ea712cf6395417c8",
+    "results/20261221_bc_protection/REPRO.md": "daf48e17cdff745cf555787124fcfdf879ad8e625b1b676dee50690acb6dfa3a",
+    "results/20261221_bc_protection/SHA256SUMS": "ab141598783ea077b17f6860e66ee8d176354d66efa369477043750be72b0443",
+    "results/20261221_bc_protection/analysis/arms.csv": "6ee5b93932b993871ca9d73aeefa6bddd68b1359fa4e103612c796c25dea89d2",
+    "results/20261221_bc_protection/analysis/breakdown.json": "27fe1a6847369fa92b5b2c47c92e483a66f5ae5e5abde491139ded81887df82e",
+    "results/20261221_bc_protection/analysis/edits.csv": "dc9fbc7301bad5308c6e39b39e63b325d6eb4fe58c320af0eb6bdaa29090be8f",
+    "results/20261221_bc_protection/analysis/facts.csv": "5701d93eb7252c9171fad82b8c10aa45b410483a6590555a9a54721f9842e84c",
+    "results/20261221_bc_protection/analysis/questions.csv": "476322dec7be951bb05b64c1a750cfee9af279a8522daf7b048d5128b0626631",
+    "results/20261221_bc_protection/analysis/summary.json": "65a72ad6204fb15939dd322bcf5a406d791c1947d8e4464293660d3947a9bb40",
+    "results/20261221_bc_protection/evaluate.finished.json": "58a3d5cb6711263eb0256708c782fe0d4f1ec327c2922819cd0ab45a9125ed35",
+    "results/20261221_bc_protection/evaluate.started.json": "c87696dfcc3025534a1d9305a48491e159f18716af1fbb6bbfb445346282d484",
+    "results/20261221_bc_protection/manifest.json": "944c58a9b2b33a2eb4df6f30e0e075d852405482211ee381597edcf005088f9d",
+    "results/20261221_bc_protection/observations.jsonl": "60ffb47585dcf9308d628bef33e4638ec97121560c1ae936c7071a306307e590",
+    "results/20261221_bc_protection/prompts.json": "6e026c1625e5ba4f5f4eefb43a16f6d479416f751c0dff399f5541564b5b5cea",
+    "results/20261221_bc_protection/retention.png": "6dd3f8534837992fcd0dcebbd3595a683fce07995043a03a4ee282df4b3ef034",
+    "results/20261221_bc_protection/sealed.json": "b2ebe615b2572885d53f1e7b8d43de6a7c80b91e98d24b900dcc51f27593493c",
+    "results/20261221_bc_protection/write.finished.json": "fb9dd688da7c3979eff4503a9237f1e641cd4d3fb1ffaafa5c74a5f576e18ebc",
+    "results/20261221_bc_protection/write.started.json": "47e2ec047a08a4f119b2ee9fdab90b50ba56367e76d9e624a8ee2d55c7d2a512",
+    "results/20261221_bc_protection/writes.jsonl": "d494d4b4e3ed8769a9e05b35803a3f1b987ab4695d91382008a218246970eaff",
+    "results/20261221_reuse_diagnosis/dev1/development.jsonl": "9e6ad0fe321cb12d04e93d0aa331aad67b6069200677153a17bbe0c6463f635a",
+    "results/20261221_reuse_diagnosis/dev2/development.jsonl": "7631c1655f946b73f38039605b4b028dec0a16dee4f7dbd26963f28e8b021381",
+    "results/20261221_reuse_diagnosis/dev3/development.jsonl": "81ec30f34dfcf59fb0fcb2dba37422df552d5360c5c94858de3b373bc6c64b24",
+    "results/20261221_reuse_diagnosis/history.finished.json": "d8f4b264d4bb9b392bab86b61fbae2e66b7175fb7654df7d3c0c58c6e417b324",
+    "results/20261221_reuse_diagnosis/history.jsonl": "3d9ff4b27d3ef1a55b578f907e9c960aace0ebc81011f3d346fdbb15f0623e4c",
+    "results/20261221_single_pass/DESIGN.md": "d5b915d70e2cb97a8ab1b6dbcc2295b82cffadf5553220fa4fe0ea166811e57b",
+    "scripts/analyze_bc.py": "62d12d5d8bdba9da18c8b555215aace668f824e63948f7aed71a7a8712bd1fae",
+    "scripts/analyze_edit_c_pareto.py": "588cf0bb8d1c1248da43d592c320219dd73933e455ad9b6da6e6da22819fbffd",
+    "scripts/analyze_guard_b.py": "aa3a26790267b972ec98f9475ed418e310988f5ff5a2c8c976835451cea9c3ce",
+    "scripts/analyze_knowledge.py": "d0abb535583e48e9ef4822ebde2582b8ae7e554e2acfc3b2e1e84b63bacbf9d6",
+    "scripts/audit_edit_c_followup.py": "97e6af4464a91c6c42a683003fe9453e2a1b88e63dddd445b517e73133bb036f",
+    "scripts/bc_plan.py": "7fbe586d3039842ccabd32d75702ee1b06a6ec77a399fa45bb9c2fb200d3e915",
+    "scripts/check_bc_local.py": "734e504a086f226e27c45df8e6e79fd7f142ee516eb58d53bc162174651ef029",
+    "scripts/check_holdout_states.py": "1dded6fd1df0ccfde4dba9c9c435b1d13fe57edca00e0f9645c64d6c6d38c022",
+    "scripts/develop_reuse.py": "208620b4a55231770c9f974a1aff54423de23dae995d8f769f15cc95d4f51584",
+    "scripts/edit_c_observations.py": "05f3b7c007245549eacfd350ccfd536198c7ea7552087ee238332688bc186cbe",
+    "scripts/guard_b.py": "d3cbbdbf496e4f339a0444adf4cdda1a1b576b9c655ad4d0d674e160d61f5445",
+    "scripts/holdout_ledger.py": "fae760d9da8616a0ef797b17e3042a410f9adaadd19f931ff80f76bc60136a29",
+    "scripts/holdout_plan.py": "32fa734fd689d5ab3cfd249d4b3a504d5a52826d0e340a7831419555c2079e42",
+    "scripts/knowledge_guard.py": "59721d977e6fc3973bc3c08257b4e2e37d72048bc53ba061450f194ef7cb45e2",
+    "scripts/one_pass_cache.py": "45a71560a5d8a1192a821fef777cdeea8848643cdbab41e2c21efcae6c3772d3",
+    "scripts/one_pass_plan.py": "5ad5a2009526527fb0d34c7c6aea82ca078de202c16a6e9fdadcc939eb20908f",
+    "scripts/plot_guard_b.py": "3ec28c3eff8c17fcfe109257bd27c423f40fa0fa8ed5d514491e33bcff94eb12",
+    "scripts/report_bc.py": "c6d243935e6152c3093c8127bc770e8b3a0f18c7d79e8f3ffd4ec2eb4f7387dc",
+    "scripts/report_holdout.py": "02f31694f431dbfd7821a30790670142d448f8e7c3bef7307fb9dca5b3370dfc",
+    "scripts/report_knowledge.py": "d0da105a9e629118f30aa818105bdbb363c74ddbf82097282789562419047c73",
+    "scripts/restore_reuse_a.py": "8ef4e194234ad0b5fac0026acb83e9e3c96bc7a3bd396e89e99d1fd54f7bb24f",
+    "scripts/reuse_context.py": "183f1b0c3ab86d7213bc9d13b3e4d4545f83450bc58ccc311946373680370823",
+    "scripts/reuse_measure.py": "0ff0af28c19a5b6fa0f423c9b88eb242e80fe3c43bd243b3b55e39ff900228a2",
+    "scripts/reuse_tools.py": "984c5ecbbd4e00ef549fb4248fc042af4f8e0b6df9fd6be94dc15e21a94d20b7",
+    "scripts/reuse_write.py": "42e5aae1f361d9762ede8c6469e04f5769a53ebffc9552404d193159788706b5",
+    "scripts/run_bc.py": "aaa3e89aa83d2777e65207a3571c74129e667508316bd850af7a78a546ca51f3",
+    "scripts/run_guard_b.py": "386088e85518f41321ac4b87648e4b62c358e60d4215c3a4cff2d15cdef083ff",
+    "scripts/run_holdout.py": "c24bf953ffbc07eba782e55258ef897a1647a725342db7dd4b2c0a9313e7f407",
+    "scripts/run_knowledge.py": "00cb0d99aaa26658d9eeba5231a30060348a96784e9b459b30ffc0da4b03fa8a",
+    "scripts/run_one_pass.py": "b3f80ac9c81bee18a49be17180e5f51d5416c68d0d9e2f267da84a1a87a9956a",
+    "scripts/score_holdout.py": "70a2b87638da392abab25fb4d74b03cca4e3d443ff576475fd3a97029e4e018a",
+    "scripts/score_one_pass.py": "5d46e570a31b4c1d002913d02f4ee71fc0eed9ac1dd964f39d7606cb11dff188",
+    "tests/test_bc_archive.py": "5905a7eac57784ec6858fa1e4c7381fdcaf35f361865f71f03fc413c6bfb346e",
+    "tests/test_bc_plan.py": "21b44bec2897a5cfd0078827509e2203c0bce3d3550d0a6762882591df4b4c5d",
+    "tests/test_guard_analysis.py": "c7819da073c24993dc930ebb1706bbf9bc4d0865c6a516a6f2aab6b42a959a2a",
+    "tests/test_guard_archive.py": "4aef0f5e523a29fd33e2754c72152b797274f85cca5b170af352f4ddab499df8",
+    "tests/test_guard_b.py": "ca66580fd3deeb2458754158d5b01bee2082ecd2e46fd0bf72e8f595a3ffe513",
+    "tests/test_holdout_archive.py": "a51301c1332ca48765de172ccdcae6cb19fffe113f3d370674c3a29d5d319651",
+    "tests/test_holdout_compiler.py": "619fcade9c6673953d97ce3d7288da19a80c15322fad0bb99ea7a550bd937ee5",
+    "tests/test_knowledge_archive.py": "9e5e3248340b496b0393e301226e1cc06735633f20c5f6bbbd339123ba386864",
+    "tests/test_knowledge_guard.py": "bf7d272552c1b7feb597a68f69083fea51a2a9f0e6d46a7ea894111a7f5d7560",
+    "tests/test_knowledge_readout.py": "e7bfe29b930cecb84baa53038bd1c39564d7669c8868c3148bf92e9375dc6d5b",
+    "tests/test_knowledge_seal.py": "4a0ec699e51124ccd481dc21e313a19c2ddf3a8445720dbfec492f1c488cd0e5"
+  },
+  "cases": {
+    "transfer-ds1": {
+      "panel": "new",
+      "pair": "different_subjects",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Maldives",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Kabul"
+        }
+      },
+      "B": {
+        "subject": "Rwanda",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Atlanta"
+        }
+      },
+      "C": {
+        "subject": "Mali",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Dover"
+        }
+      }
+    },
+    "transfer-ds2": {
+      "panel": "new",
+      "pair": "different_subjects",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Honduras",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Denver"
+        }
+      },
+      "B": {
+        "subject": "Malawi",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Tunis"
+        }
+      },
+      "C": {
+        "subject": "Mozambique",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Wellington"
+        }
+      }
+    },
+    "transfer-dd1": {
+      "panel": "new",
+      "pair": "different_subjects",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Slovenia",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Riyadh"
+        }
+      },
+      "B": {
+        "subject": "Liberia",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Canberra"
+        }
+      },
+      "C": {
+        "subject": "Belarus",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Latin"
+        }
+      }
+    },
+    "transfer-dd2": {
+      "panel": "new",
+      "pair": "different_subjects",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Sudan",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Edinburgh"
+        }
+      },
+      "B": {
+        "subject": "Kyrgyzstan",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Islamabad"
+        }
+      },
+      "C": {
+        "subject": "Zimbabwe",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Irish"
+        }
+      }
+    },
+    "transfer-cs1": {
+      "panel": "new",
+      "pair": "conflicting_targets",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Yemen",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Belfast"
+        }
+      },
+      "B": {
+        "subject": "Yemen",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Ankara"
+        }
+      },
+      "C": {
+        "subject": "Haiti",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Cardiff"
+        }
+      }
+    },
+    "transfer-cs2": {
+      "panel": "new",
+      "pair": "conflicting_targets",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Cameroon",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Toronto"
+        }
+      },
+      "B": {
+        "subject": "Cameroon",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Kingston"
+        }
+      },
+      "C": {
+        "subject": "Fiji",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Tehran"
+        }
+      }
+    },
+    "transfer-cd1": {
+      "panel": "new",
+      "pair": "conflicting_targets",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Moldova",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Boston"
+        }
+      },
+      "B": {
+        "subject": "Moldova",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Sacramento"
+        }
+      },
+      "C": {
+        "subject": "Oman",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Hebrew"
+        }
+      }
+    },
+    "transfer-cd2": {
+      "panel": "new",
+      "pair": "conflicting_targets",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Cyprus",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Richmond"
+        }
+      },
+      "B": {
+        "subject": "Cyprus",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Sydney"
+        }
+      },
+      "C": {
+        "subject": "Namibia",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Tamil"
+        }
+      }
+    },
+    "transfer-rs1": {
+      "panel": "new",
+      "pair": "different_relations",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Agatha Christie",
+        "prompt": "The native language of {} is",
+        "target_new": {
+          "str": " Catalan"
+        }
+      },
+      "B": {
+        "subject": "Madagascar",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Tripoli"
+        }
+      },
+      "C": {
+        "subject": "Botswana",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Bangkok"
+        }
+      }
+    },
+    "transfer-rs2": {
+      "panel": "new",
+      "pair": "different_relations",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Franz Kafka",
+        "prompt": "The native language of {} is",
+        "target_new": {
+          "str": " Thai"
+        }
+      },
+      "B": {
+        "subject": "Guatemala",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Santiago"
+        }
+      },
+      "C": {
+        "subject": "Montenegro",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Albany"
+        }
+      }
+    },
+    "transfer-rd1": {
+      "panel": "new",
+      "pair": "different_relations",
+      "relation": "different_relation",
+      "A": {
+        "subject": "William Shakespeare",
+        "prompt": "The native language of {} is",
+        "target_new": {
+          "str": " Sanskrit"
+        }
+      },
+      "B": {
+        "subject": "Nicaragua",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Dubai"
+        }
+      },
+      "C": {
+        "subject": "Bhutan",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Czech"
+        }
+      }
+    },
+    "transfer-rd2": {
+      "panel": "new",
+      "pair": "different_relations",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Victor Hugo",
+        "prompt": "The native language of {} is",
+        "target_new": {
+          "str": " Kurdish"
+        }
+      },
+      "B": {
+        "subject": "Kazakhstan",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Delhi"
+        }
+      },
+      "C": {
+        "subject": "Tanzania",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Persian"
+        }
+      }
+    },
+    "novel-ds1": {
+      "panel": "new",
+      "pair": "different_subjects",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Bosnia and Herzegovina",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Detroit"
+        }
+      },
+      "B": {
+        "subject": "Eswatini",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Omaha"
+        }
+      },
+      "C": {
+        "subject": "the Central African Republic",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Memphis"
+        }
+      }
+    },
+    "novel-ds2": {
+      "panel": "new",
+      "pair": "different_subjects",
+      "relation": "same_relation",
+      "A": {
+        "subject": "the Gambia",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Portland"
+        }
+      },
+      "B": {
+        "subject": "Antigua and Barbuda",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Manchester"
+        }
+      },
+      "C": {
+        "subject": "Tonga",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Cambridge"
+        }
+      }
+    },
+    "novel-dd1": {
+      "panel": "new",
+      "pair": "different_subjects",
+      "relation": "different_relation",
+      "A": {
+        "subject": "San Marino",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Orlando"
+        }
+      },
+      "B": {
+        "subject": "Papua New Guinea",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Pittsburgh"
+        }
+      },
+      "C": {
+        "subject": "Andorra",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Armenian"
+        }
+      }
+    },
+    "novel-dd2": {
+      "panel": "new",
+      "pair": "different_subjects",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Sierra Leone",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Buffalo"
+        }
+      },
+      "B": {
+        "subject": "Benin",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Minneapolis"
+        }
+      },
+      "C": {
+        "subject": "Nauru",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Indonesian"
+        }
+      }
+    },
+    "novel-cs1": {
+      "panel": "new",
+      "pair": "conflicting_targets",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Tuvalu",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Louisville"
+        }
+      },
+      "B": {
+        "subject": "Tuvalu",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Montgomery"
+        }
+      },
+      "C": {
+        "subject": "Niger",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Charleston"
+        }
+      }
+    },
+    "novel-cs2": {
+      "panel": "new",
+      "pair": "conflicting_targets",
+      "relation": "same_relation",
+      "A": {
+        "subject": "Seychelles",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Toledo"
+        }
+      },
+      "B": {
+        "subject": "Seychelles",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Glasgow"
+        }
+      },
+      "C": {
+        "subject": "Mauritania",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Tampa"
+        }
+      }
+    },
+    "novel-cd1": {
+      "panel": "new",
+      "pair": "conflicting_targets",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Somalia",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Cincinnati"
+        }
+      },
+      "B": {
+        "subject": "Somalia",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Liverpool"
+        }
+      },
+      "C": {
+        "subject": "Micronesia",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Serbian"
+        }
+      }
+    },
+    "novel-cd2": {
+      "panel": "new",
+      "pair": "conflicting_targets",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Saint Lucia",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Philadelphia"
+        }
+      },
+      "B": {
+        "subject": "Saint Lucia",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Houston"
+        }
+      },
+      "C": {
+        "subject": "the Solomon Islands",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Bulgarian"
+        }
+      }
+    },
+    "novel-rs1": {
+      "panel": "new",
+      "pair": "different_relations",
+      "relation": "same_relation",
+      "A": {
+        "subject": "James Joyce",
+        "prompt": "The native language of {} is",
+        "target_new": {
+          "str": " Croatian"
+        }
+      },
+      "B": {
+        "subject": "Dominica",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Leeds"
+        }
+      },
+      "C": {
+        "subject": "Palau",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Bristol"
+        }
+      }
+    },
+    "novel-rs2": {
+      "panel": "new",
+      "pair": "different_relations",
+      "relation": "same_relation",
+      "A": {
+        "subject": "George Orwell",
+        "prompt": "The native language of {} is",
+        "target_new": {
+          "str": " Ukrainian"
+        }
+      },
+      "B": {
+        "subject": "the Bahamas",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Charlotte"
+        }
+      },
+      "C": {
+        "subject": "the Marshall Islands",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Miami"
+        }
+      }
+    },
+    "novel-rd1": {
+      "panel": "new",
+      "pair": "different_relations",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Herman Melville",
+        "prompt": "The native language of {} is",
+        "target_new": {
+          "str": " Georgian"
+        }
+      },
+      "B": {
+        "subject": "Monaco",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Birmingham"
+        }
+      },
+      "C": {
+        "subject": "Mauritius",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Icelandic"
+        }
+      }
+    },
+    "novel-rd2": {
+      "panel": "new",
+      "pair": "different_relations",
+      "relation": "different_relation",
+      "A": {
+        "subject": "Louisa May Alcott",
+        "prompt": "The native language of {} is",
+        "target_new": {
+          "str": " Norwegian"
+        }
+      },
+      "B": {
+        "subject": "Djibouti",
+        "prompt": "The capital of {} is",
+        "target_new": {
+          "str": " Seattle"
+        }
+      },
+      "C": {
+        "subject": "Kiribati",
+        "prompt": "The primary language of {} is",
+        "target_new": {
+          "str": " Romanian"
+        }
+      }
+    }
+  },
+  "assignment": {
+    "rejected": [],
+    "families": {
+      "Andorra": {
+        "pool": "countries",
+        "family": "andorra"
+      },
+      "Antigua and Barbuda": {
+        "pool": "countries",
+        "family": "antigua and barbuda"
+      },
+      "Benin": {
+        "pool": "countries",
+        "family": "benin"
+      },
+      "Burkina Faso": {
+        "pool": "countries",
+        "family": "burkina faso"
+      },
+      "Comoros": {
+        "pool": "countries",
+        "family": "comoros"
+      },
+      "Djibouti": {
+        "pool": "countries",
+        "family": "djibouti"
+      },
+      "Dominica": {
+        "pool": "countries",
+        "family": "dominica"
+      },
+      "the Gambia": {
+        "pool": "countries",
+        "family": "the gambia"
+      },
+      "Mauritania": {
+        "pool": "countries",
+        "family": "mauritania"
+      },
+      "Mauritius": {
+        "pool": "countries",
+        "family": "mauritius"
+      },
+      "Nauru": {
+        "pool": "countries",
+        "family": "nauru"
+      },
+      "Niger": {
+        "pool": "countries",
+        "family": "niger"
+      },
+      "Papua New Guinea": {
+        "pool": "countries",
+        "family": "papua new guinea"
+      },
+      "Seychelles": {
+        "pool": "countries",
+        "family": "seychelles"
+      },
+      "Sierra Leone": {
+        "pool": "countries",
+        "family": "sierra leone"
+      },
+      "Somalia": {
+        "pool": "countries",
+        "family": "somalia"
+      },
+      "Sri Lanka": {
+        "pool": "countries",
+        "family": "sri lanka"
+      },
+      "the Bahamas": {
+        "pool": "countries",
+        "family": "the bahamas"
+      },
+      "Bosnia and Herzegovina": {
+        "pool": "countries",
+        "family": "bosnia and herzegovina"
+      },
+      "Cabo Verde": {
+        "pool": "countries",
+        "family": "cabo verde"
+      },
+      "the Central African Republic": {
+        "pool": "countries",
+        "family": "the central african republic"
+      },
+      "Eswatini": {
+        "pool": "countries",
+        "family": "eswatini"
+      },
+      "Kiribati": {
+        "pool": "countries",
+        "family": "kiribati"
+      },
+      "the Marshall Islands": {
+        "pool": "countries",
+        "family": "the marshall islands"
+      },
+      "Micronesia": {
+        "pool": "countries",
+        "family": "micronesia"
+      },
+      "Monaco": {
+        "pool": "countries",
+        "family": "monaco"
+      },
+      "Palau": {
+        "pool": "countries",
+        "family": "palau"
+      },
+      "Saint Lucia": {
+        "pool": "countries",
+        "family": "saint lucia"
+      },
+      "San Marino": {
+        "pool": "countries",
+        "family": "san marino"
+      },
+      "the Solomon Islands": {
+        "pool": "countries",
+        "family": "the solomon islands"
+      },
+      "Tonga": {
+        "pool": "countries",
+        "family": "tonga"
+      },
+      "Tuvalu": {
+        "pool": "countries",
+        "family": "tuvalu"
+      },
+      "Louisa May Alcott": {
+        "pool": "authors",
+        "family": "louisa may alcott"
+      },
+      "George Orwell": {
+        "pool": "authors",
+        "family": "george orwell"
+      },
+      "Jules Verne": {
+        "pool": "authors",
+        "family": "jules verne"
+      },
+      "James Joyce": {
+        "pool": "authors",
+        "family": "james joyce"
+      },
+      "Oscar Wilde": {
+        "pool": "authors",
+        "family": "oscar wilde"
+      },
+      "Herman Melville": {
+        "pool": "authors",
+        "family": "herman melville"
+      },
+      "Portland": {
+        "pool": "cities",
+        "family": "portland"
+      },
+      "Cambridge": {
+        "pool": "cities",
+        "family": "cambridge"
+      },
+      "Seattle": {
+        "pool": "cities",
+        "family": "seattle"
+      },
+      "Oxford": {
+        "pool": "cities",
+        "family": "oxford"
+      },
+      "Philadelphia": {
+        "pool": "cities",
+        "family": "philadelphia"
+      },
+      "Pittsburgh": {
+        "pool": "cities",
+        "family": "pittsburgh"
+      },
+      "Dallas": {
+        "pool": "cities",
+        "family": "dallas"
+      },
+      "Nashville": {
+        "pool": "cities",
+        "family": "nashville"
+      },
+      "Miami": {
+        "pool": "cities",
+        "family": "miami"
+      },
+      "Toledo": {
+        "pool": "cities",
+        "family": "toledo"
+      },
+      "Birmingham": {
+        "pool": "cities",
+        "family": "birmingham"
+      },
+      "Memphis": {
+        "pool": "cities",
+        "family": "memphis"
+      },
+      "Houston": {
+        "pool": "cities",
+        "family": "houston"
+      },
+      "Detroit": {
+        "pool": "cities",
+        "family": "detroit"
+      },
+      "Buffalo": {
+        "pool": "cities",
+        "family": "buffalo"
+      },
+      "Manchester": {
+        "pool": "cities",
+        "family": "manchester"
+      },
+      "Glasgow": {
+        "pool": "cities",
+        "family": "glasgow"
+      },
+      "Leicester": {
+        "pool": "cities",
+        "family": "leicester"
+      },
+      "Liverpool": {
+        "pool": "cities",
+        "family": "liverpool"
+      },
+      "Leeds": {
+        "pool": "cities",
+        "family": "leeds"
+      },
+      "Vancouver": {
+        "pool": "cities",
+        "family": "vancouver"
+      },
+      "Cleveland": {
+        "pool": "cities",
+        "family": "cleveland"
+      },
+      "Baltimore": {
+        "pool": "cities",
+        "family": "baltimore"
+      },
+      "Bristol": {
+        "pool": "cities",
+        "family": "bristol"
+      },
+      "Newcastle": {
+        "pool": "cities",
+        "family": "newcastle"
+      },
+      "Montgomery": {
+        "pool": "cities",
+        "family": "montgomery"
+      },
+      "Oakland": {
+        "pool": "cities",
+        "family": "oakland"
+      },
+      "Omaha": {
+        "pool": "cities",
+        "family": "omaha"
+      },
+      "Charlotte": {
+        "pool": "cities",
+        "family": "charlotte"
+      },
+      "Charleston": {
+        "pool": "cities",
+        "family": "charleston"
+      },
+      "Jacksonville": {
+        "pool": "cities",
+        "family": "jacksonville"
+      },
+      "Orlando": {
+        "pool": "cities",
+        "family": "orlando"
+      },
+      "Cincinnati": {
+        "pool": "cities",
+        "family": "cincinnati"
+      },
+      "Indianapolis": {
+        "pool": "cities",
+        "family": "indianapolis"
+      },
+      "Louisville": {
+        "pool": "cities",
+        "family": "louisville"
+      },
+      "Dayton": {
+        "pool": "cities",
+        "family": "dayton"
+      },
+      "Tampa": {
+        "pool": "cities",
+        "family": "tampa"
+      },
+      "Minneapolis": {
+        "pool": "cities",
+        "family": "minneapolis"
+      },
+      "Vietnamese": {
+        "pool": "languages",
+        "family": "vietnamese"
+      },
+      "Hungarian": {
+        "pool": "languages",
+        "family": "hungarian"
+      },
+      "Romanian": {
+        "pool": "languages",
+        "family": "romanian"
+      },
+      "Turkish": {
+        "pool": "languages",
+        "family": "turkish"
+      },
+      "Norwegian": {
+        "pool": "languages",
+        "family": "norwegian"
+      },
+      "Serbian": {
+        "pool": "languages",
+        "family": "serbian"
+      },
+      "Croatian": {
+        "pool": "languages",
+        "family": "croatian"
+      },
+      "Bulgarian": {
+        "pool": "languages",
+        "family": "bulgarian"
+      },
+      "Icelandic": {
+        "pool": "languages",
+        "family": "icelandic"
+      },
+      "Indonesian": {
+        "pool": "languages",
+        "family": "indonesian"
+      },
+      "Ukrainian": {
+        "pool": "languages",
+        "family": "ukrainian"
+      },
+      "Armenian": {
+        "pool": "languages",
+        "family": "armenian"
+      },
+      "Georgian": {
+        "pool": "languages",
+        "family": "georgian"
+      },
+      "Greek": {
+        "pool": "languages",
+        "family": "greek"
+      },
+      "Filipino": {
+        "pool": "languages",
+        "family": "filipino"
+      }
+    },
+    "unused": {
+      "countries": [
+        "Sri Lanka",
+        "Cabo Verde",
+        "Comoros",
+        "Burkina Faso"
+      ],
+      "authors": [
+        "Oscar Wilde",
+        "Jules Verne"
+      ],
+      "cities": [
+        "Leicester",
+        "Vancouver",
+        "Oxford",
+        "Dayton",
+        "Newcastle",
+        "Baltimore",
+        "Nashville",
+        "Cleveland",
+        "Oakland",
+        "Jacksonville",
+        "Dallas",
+        "Indianapolis"
+      ],
+      "languages": [
+        "Turkish",
+        "Hungarian",
+        "Vietnamese",
+        "Filipino",
+        "Greek"
+      ]
+    }
+  },
+  "runtime": {
+    "python": "3.12.6",
+    "system": "26.4.1",
+    "device": "Apple M4",
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "numpy": "2.5.4"
+  },
+  "rule": "single",
+  "seed": 7,
+  "methods": [
+    "guard",
+    "without_a",
+    "replay",
+    "fresh"
+  ],
+  "extras": [
+    "prior_stale",
+    "prior_fresh"
+  ],
+  "bank_sha256": "40edf77a5597e76b4dd2b0e276f4bc60833aae075e1f89936617ddad6d8be5e6",
+  "sealed": "9b3e14aa0217ce411b434baff47a20a290714ddcc17f7116bd37389b88f58ecd"
+}
